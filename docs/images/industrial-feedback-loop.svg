@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" width="720" height="600" role="img" aria-label="第一次工业革命的正反馈循环。煤供蒸汽机燃烧;蒸汽机给矿井抽水、提升,挖出更多的煤;蒸汽机给焦炭炼铁、鼓风、轧铁提供动力,得到更多更便宜的铁;铁做成铁制机床,机床造出更多更好的蒸汽机和机器,也造出铁路和蒸汽船;铁路、蒸汽船把煤、矿石、粮食运得更远更便宜,回到循环起点。循环一旦转起来,每一圈都比上一圈大。难点在于让它转第一圈: 第一台蒸汽机得用人力和水力造出来,第一批铁得用木炭炼,第一台机床得用手工做" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>第一次工业革命的正反馈循环</title>
+<defs>
+<marker id="arK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+<marker id="arR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+</defs>
+<g fill="#222">
+<text x="360" y="30" font-size="18" font-weight="bold" text-anchor="middle">第一次工业革命的正反馈循环</text>
+<text x="360" y="54" font-size="14" text-anchor="middle" fill="#555">煤让机器转,机器挖出更多的煤、炼出更多的铁,铁又造出更多的机器</text>
+</g>
+
+<g stroke="#333" stroke-width="1.5">
+<rect x="265" y="80" width="190" height="60" rx="10" fill="#e8e8e8"/>
+<rect x="495" y="200" width="190" height="60" rx="10" fill="#fde7d4"/>
+<rect x="425" y="390" width="190" height="60" rx="10" fill="#dfe9f5"/>
+<rect x="105" y="390" width="190" height="60" rx="10" fill="#e2f1e0"/>
+<rect x="35" y="200" width="190" height="60" rx="10" fill="#f3eccf"/>
+<rect x="290" y="222" width="140" height="52" rx="10" fill="#fff" stroke="#c33" stroke-dasharray="5 3"/>
+</g>
+<g fill="#222" font-size="16" text-anchor="middle">
+<text x="360" y="106" font-weight="bold">煤</text>
+<text x="360" y="128" font-size="13" fill="#444">燃料: 烧锅炉、炼焦</text>
+<text x="590" y="226" font-weight="bold">蒸汽机(烧煤)</text>
+<text x="590" y="248" font-size="13" fill="#444">不靠河、不怕枯水的动力</text>
+<text x="520" y="416" font-weight="bold">焦炭炼铁、鼓风、轧铁</text>
+<text x="520" y="438" font-size="13" fill="#444">更多更便宜的铁</text>
+<text x="200" y="416" font-weight="bold">铁制机床</text>
+<text x="200" y="438" font-size="13" fill="#444">更多更好的蒸汽机、机器</text>
+<text x="130" y="226" font-weight="bold">铁路、蒸汽船</text>
+<text x="130" y="248" font-size="13" fill="#444">运得更远、更便宜</text>
+<text x="360" y="244" font-size="14" fill="#c33">给矿井抽水、</text>
+<text x="360" y="263" font-size="14" fill="#c33">提升</text>
+</g>
+
+<g fill="none" stroke="#444" stroke-width="2" marker-end="url(#arK)">
+<path d="M457,112 Q560,120 585,196"/>
+<path d="M600,262 Q610,330 545,387"/>
+<path d="M423,420 L299,420"/>
+<path d="M190,388 Q160,320 140,264"/>
+<path d="M120,198 Q140,105 261,108"/>
+<path d="M292,404 Q440,330 545,264" stroke-dasharray="6 4"/>
+</g>
+<g fill="none" stroke="#c33" stroke-width="2" marker-end="url(#arR)">
+<path d="M493,236 L434,244"/>
+<path d="M360,220 L360,144"/>
+</g>
+<g fill="#222" font-size="13">
+<text x="505" y="104">烧煤</text>
+<text x="616" y="320">鼓风、轧铁</text><text x="616" y="338">的动力</text>
+<text x="361" y="410" text-anchor="middle">铁</text>
+<text x="30" y="330">造机车、轮船</text>
+<text x="105" y="140" text-anchor="middle">运煤、矿石、粮食</text>
+<text x="105" y="158" text-anchor="middle">回到起点</text>
+<text x="368" y="190" fill="#c33">更多的煤</text>
+<text x="420" y="372" fill="#555">机床造出更多蒸汽机</text>
+</g>
+
+<g>
+<rect x="20" y="478" width="680" height="104" rx="8" fill="#fff6e5" stroke="#d9a441" stroke-width="1.5"/>
+<text x="40" y="506" font-size="15" font-weight="bold" fill="#8a5a00">循环一旦转起来,每一圈都比上一圈大。难点是让它转第一圈:</text>
+<text x="40" y="532" font-size="14" fill="#333">· 第一台蒸汽机得用人力和水力造出来(第01、02章)</text>
+<text x="40" y="554" font-size="14" fill="#333">· 第一批铁得用木炭炼(第05部分、第04章)</text>
+<text x="40" y="576" font-size="14" fill="#333">· 第一台机床得用手工做(第02章)</text>
+</g>
+</svg>

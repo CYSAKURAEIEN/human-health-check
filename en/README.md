@@ -328,7 +328,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 
 <!-- 示意图目录开始: 由 tools/build_figure_index.py 生成,不要手工编辑 -->
 
-170 diagrams in all (174 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
+173 diagrams in all (177 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
 
 ### I. First Aid and Family Health Handbook
 
@@ -470,6 +470,10 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Fungi, Algae, Resins and Others](docs/10-chinese-medicinal-herbs/07-fungi-algae-resins-and-others.md)**: [Dongchongxiacao (Chinese caterpillar fungus): genuine and common fakes](docs/10-chinese-medicinal-herbs/07-fungi-algae-resins-and-others.md#14-dongchongxiacao-chinese-caterpillar-fungus)
 - **[Animal and Mineral Medicines](docs/10-chinese-medicinal-herbs/08-animal-and-mineral-medicines.md)**: [Zheshi (haematite) compared with toxic red minerals](docs/10-chinese-medicinal-herbs/08-animal-and-mineral-medicines.md#46-zheshi-haematite)
 - **[Toxic Herbs and Poisonous Look-alikes](docs/10-chinese-medicinal-herbs/09-toxic-herbs-and-poisonous-look-alikes.md)**: [Gouwen vs honeysuckle](docs/10-chinese-medicinal-herbs/09-toxic-herbs-and-poisonous-look-alikes.md#42-gouwen-heartbreak-grass-vs-jinyinhua-honeysuckle)
+
+### XI. Rebuilding the Industrial Revolution
+
+- **[总论与路线图](../docs/11-工业革命重建/00-总论与路线图.md)**: [第一次工业革命的正反馈循环](../docs/11-工业革命重建/00-总论与路线图.md#13-工业革命的本质-正反馈循环) · [工业化的六个阶段](../docs/11-工业革命重建/00-总论与路线图.md#41-总览) · [第11部分各章的依赖关系和阅读路线](../docs/11-工业革命重建/00-总论与路线图.md#52-推荐阅读顺序)
 
 <!-- 示意图目录结束 -->
 

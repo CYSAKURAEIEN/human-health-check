@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640" role="img" aria-label="第11部分各章的依赖关系和三条阅读路线,箭头表示需要先有。01水车风车到02机床到05蒸汽机到07蒸汽应用;01到03煤与焦炭到04钢铁到06锅炉;04钢铁也供02机床,06锅炉供05蒸汽机;03煤到08化工到09电池电磁到10发电机电动机到11电力系统;捷径: 01水车风车直接带发电机,通向09和10。12从技术到工业和每一章都相关,随时回来读。路线A完整路线: 00、12、01、02、03、04、05、06、07、08、09、10、11。路线B废墟材料还多时先通电: 00、09、10、01、11,再回到02、03、04。路线C只为矿井排水和动力: 00、01、02(镗床部分)、03、05、06、07。无论哪条路线: 动手做锅炉之前必须读完06章的安全部分;下煤窑之前必须读完03章的安全部分;碰任何超过36 V的电之前必须读完11章的电气安全部分" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>第11部分各章的依赖关系和阅读路线</title>
+<defs>
+<marker id="arK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+<marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker>
+</defs>
+<text x="360" y="30" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">各章的依赖关系和阅读路线</text>
+<text x="360" y="54" font-size="14" text-anchor="middle" fill="#555">箭头表示"需要先有"</text>
+
+<g stroke="#333" stroke-width="1.5">
+<rect x="30" y="80" width="140" height="46" rx="8" fill="#dff0f7"/>
+<rect x="210" y="80" width="140" height="46" rx="8" fill="#dff0f7"/>
+<rect x="390" y="80" width="140" height="46" rx="8" fill="#fde7d4"/>
+<rect x="560" y="80" width="140" height="46" rx="8" fill="#fde7d4"/>
+<rect x="30" y="170" width="140" height="46" rx="8" fill="#dff0f7"/>
+<rect x="210" y="170" width="140" height="46" rx="8" fill="#dff0f7"/>
+<rect x="390" y="170" width="140" height="46" rx="8" fill="#fde7d4"/>
+<rect x="30" y="260" width="140" height="46" rx="8" fill="#e8e1f3"/>
+<rect x="210" y="260" width="140" height="46" rx="8" fill="#fff3c4"/>
+<rect x="390" y="260" width="140" height="46" rx="8" fill="#fff3c4"/>
+<rect x="560" y="260" width="140" height="46" rx="8" fill="#fff3c4"/>
+</g>
+<g fill="#222" font-size="15" text-anchor="middle">
+<text x="100" y="108">01 水车风车</text>
+<text x="280" y="108">02 机床</text>
+<text x="460" y="108">05 蒸汽机</text>
+<text x="630" y="108">07 蒸汽应用</text>
+<text x="100" y="198">03 煤与焦炭</text>
+<text x="280" y="198">04 钢铁</text>
+<text x="460" y="198">06 锅炉</text>
+<text x="100" y="288">08 化工</text>
+<text x="280" y="288">09 电池电磁</text>
+<text x="460" y="288">10 发电机电动机</text>
+<text x="630" y="288">11 电力系统</text>
+</g>
+<g fill="none" stroke="#444" stroke-width="2" marker-end="url(#arK)">
+<path d="M170,103 H206"/><path d="M350,103 H386"/><path d="M530,103 H556"/>
+<path d="M100,126 V166"/><path d="M170,193 H206"/><path d="M350,193 H386"/>
+<path d="M280,170 V130"/><path d="M460,170 V130"/>
+<path d="M100,216 V256"/><path d="M170,283 H206"/><path d="M350,283 H386"/><path d="M530,283 H556"/>
+</g>
+<path d="M30,103 H14 V330 H460 V310" fill="none" stroke="#0b5cad" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arB)"/>
+<path d="M280,330 V310" fill="none" stroke="#0b5cad" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arB)"/>
+<text x="600" y="335" font-size="13" fill="#0b5cad" text-anchor="middle">捷径: 水车直接带发电机</text>
+
+<rect x="30" y="350" width="670" height="36" rx="8" fill="#f3eccf" stroke="#b39b3a" stroke-width="1.5"/>
+<text x="365" y="374" font-size="15" text-anchor="middle" fill="#222"><tspan font-weight="bold">12 从技术到工业</tspan>: 和每一章都相关,随时回来读</text>
+
+<g font-size="14" fill="#222">
+<text x="30" y="420" font-weight="bold">三条阅读路线</text>
+<text x="30" y="446"><tspan font-weight="bold" fill="#0b5cad">A 完整路线</tspan>(负责规划的人): 00 → 12 → 01 → 02 → 03 → 04 → 05 → 06 → 07</text>
+<text x="190" y="466">→ 08 → 09 → 10 → 11</text>
+<text x="30" y="492"><tspan font-weight="bold" fill="#0b5cad">B 先通电</tspan>(废墟材料还多时): 00 → 09 → 10 → 01 → 11,再回到 02、03、04</text>
+<text x="30" y="518"><tspan font-weight="bold" fill="#0b5cad">C 矿井排水和动力</tspan>: 00 → 01 → 02(镗床部分)→ 03 → 05 → 06 → 07</text>
+</g>
+<rect x="20" y="536" width="680" height="92" rx="8" fill="#fdecec" stroke="#c33" stroke-width="1.5"/>
+<g font-size="14" fill="#a00">
+<text x="36" y="560" font-weight="bold">无论走哪条路线:</text>
+<text x="36" y="582">⚠ 动手做锅炉之前,必须读完06章的安全部分</text>
+<text x="36" y="602">⚠ 下煤窑之前,必须读完03章的安全部分</text>
+<text x="36" y="622">⚠ 碰任何超过36 V 的电之前,必须读完11章的电气安全部分</text>
+</g>
+</svg>

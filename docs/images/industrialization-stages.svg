@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 610" width="720" height="610" role="img" aria-label="工业化的六个阶段和第09部分技术树的对应。贯穿始终: 组织(分工、标准、图纸、学校、记账),第12章。阶段一 水力机械化: 水车风车、磨坊、锻锤、鼓风,第01章。阶段二 机床与测量: 平板、车床、丝杠、量具,第02章。阶段三 煤、焦炭和铁: 煤窑、炼焦、高炉、搅炼、轧铁,第03、04章。阶段一到三对应第09部分阶段2 冶金与机械。阶段四 蒸汽动力: 大气压机、瓦特机、高压锅炉,第05、06、07章,对应第09部分阶段4 动力。阶段五 基础化工: 硫酸、纯碱、漂白粉、化肥、玻璃,第08章,可与阶段三、四并行,对应第09部分阶段3 基础化工与材料。阶段六 电力: 电池电报、发电机电动机、小电网,第09、10、11章,有回收铜线磁铁时可大大提前,对应第09部分阶段5 电力。阶段之间有重叠,后一个阶段开始时前一个阶段还在继续扩大" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>工业化的六个阶段</title>
+<defs>
+<marker id="arK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+</defs>
+<text x="360" y="30" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">工业化的六个阶段</text>
+<text x="360" y="54" font-size="14" text-anchor="middle" fill="#555">左: 本部分的阶段和章节;右: 对应第09部分技术重建路线图的阶段</text>
+
+<rect x="60" y="70" width="410" height="36" rx="8" fill="#f3eccf" stroke="#b39b3a" stroke-width="1.5"/>
+<text x="265" y="94" font-size="15" text-anchor="middle" fill="#222"><tspan font-weight="bold">贯穿始终: 组织</tspan>(分工、标准、图纸、学校、记账) 第12章</text>
+
+<g stroke="#333" stroke-width="1.5">
+<rect x="60" y="120" width="410" height="54" rx="8" fill="#dff0f7"/>
+<rect x="60" y="190" width="410" height="54" rx="8" fill="#dff0f7"/>
+<rect x="60" y="260" width="410" height="54" rx="8" fill="#dff0f7"/>
+<rect x="60" y="330" width="410" height="54" rx="8" fill="#fde7d4"/>
+<rect x="60" y="400" width="410" height="54" rx="8" fill="#e8e1f3"/>
+<rect x="60" y="470" width="410" height="54" rx="8" fill="#fff3c4"/>
+</g>
+<g fill="#222" font-size="15">
+<text x="74" y="143" font-weight="bold">阶段一 水力机械化</text><text x="456" y="143" text-anchor="end" fill="#0b5cad">第01章</text>
+<text x="74" y="164" font-size="13" fill="#444">水车风车、磨坊、锻锤、鼓风</text>
+<text x="74" y="213" font-weight="bold">阶段二 机床与测量</text><text x="456" y="213" text-anchor="end" fill="#0b5cad">第02章</text>
+<text x="74" y="234" font-size="13" fill="#444">平板、车床、丝杠、量具</text>
+<text x="74" y="283" font-weight="bold">阶段三 煤、焦炭和铁</text><text x="456" y="283" text-anchor="end" fill="#0b5cad">第03、04章</text>
+<text x="74" y="304" font-size="13" fill="#444">煤窑、炼焦、高炉、搅炼、轧铁</text>
+<text x="74" y="353" font-weight="bold">阶段四 蒸汽动力</text><text x="456" y="353" text-anchor="end" fill="#0b5cad">第05、06、07章</text>
+<text x="74" y="374" font-size="13" fill="#444">大气压机 → 瓦特机 → 高压锅炉</text>
+<text x="74" y="423" font-weight="bold">阶段五 基础化工</text><text x="456" y="423" text-anchor="end" fill="#0b5cad">第08章</text>
+<text x="74" y="444" font-size="13" fill="#444">硫酸、纯碱、漂白粉、化肥、玻璃</text>
+<text x="74" y="493" font-weight="bold">阶段六 电力</text><text x="456" y="493" text-anchor="end" fill="#0b5cad">第09、10、11章</text>
+<text x="74" y="514" font-size="13" fill="#444">电池电报 → 发电机电动机 → 小电网</text>
+</g>
+<g stroke="#444" stroke-width="2" marker-end="url(#arK)">
+<path d="M265,174 v14"/><path d="M265,244 v14"/><path d="M265,314 v14"/><path d="M265,384 v14"/><path d="M265,454 v14"/>
+</g>
+
+<!-- 并行和提前 -->
+<path d="M58,427 H38 V287 H56" fill="none" stroke="#8a5cc2" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arK)"/>
+<text x="28" y="357" font-size="13" fill="#8a5cc2" text-anchor="middle" transform="rotate(-90 28 357)">可与三、四并行</text>
+<path d="M14,497 H6 V140 H56" fill="none" stroke="#b08900" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arK)"/>
+
+<!-- 第09部分 -->
+<g stroke="#999" stroke-width="1.5" fill="#f5f8fc">
+<rect x="510" y="120" width="190" height="194" rx="8"/>
+<rect x="510" y="330" width="190" height="54" rx="8"/>
+<rect x="510" y="400" width="190" height="54" rx="8"/>
+<rect x="510" y="470" width="190" height="54" rx="8"/>
+</g>
+<g fill="#222" font-size="14" text-anchor="middle">
+<text x="605" y="212" font-weight="bold">第09部分 阶段2</text>
+<text x="605" y="234">冶金与机械</text>
+<text x="605" y="353" font-weight="bold">阶段4 动力</text>
+<text x="605" y="374" font-size="13" fill="#555">热力学与动力机械</text>
+<text x="605" y="423" font-weight="bold">阶段3 基础化工与材料</text>
+<text x="605" y="444" font-size="13" fill="#555">化学进阶</text>
+<text x="605" y="493" font-weight="bold">阶段5 电力</text>
+<text x="605" y="514" font-size="13" fill="#555">电气工程与电子学</text>
+</g>
+<g stroke="#999" stroke-width="1.5" stroke-dasharray="4 3">
+<path d="M470,217 H510"/><path d="M470,357 H510"/><path d="M470,427 H510"/><path d="M470,497 H510"/>
+</g>
+
+<rect x="20" y="540" width="680" height="58" rx="8" fill="#fff6e5" stroke="#d9a441" stroke-width="1.5"/>
+<text x="36" y="564" font-size="14" fill="#333">阶段之间有重叠: 后一个阶段开始时,前一个阶段还在继续扩大。</text>
+<text x="36" y="586" font-size="14" fill="#8a5a00">黄色虚线: 有回收的铜线、磁铁时,电力可以大大提前(水车直接带发电机)</text>
+</svg>
