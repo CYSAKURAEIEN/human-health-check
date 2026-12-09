@@ -176,7 +176,7 @@ Three-phase induction motor (the most common industrial motor):
   Three-phase current produces a rotating magnetic field that drags the rotor round,
   turning slightly slower than the field
   Field speed (synchronous speed) = 60 × f ÷ number of pole pairs
-  (3000 rpm at 50 Hz with 2 poles)
+  (3000 r/min at 50 Hz with 2 poles)
   → simple, robust and durable, needing almost no maintenance
 
 Motors and generators are the same machine: feed in electrical energy and it turns;

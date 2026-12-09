@@ -249,14 +249,14 @@ Bed ways: the precision reference for the whole lathe
 ### 9.2 Cutting speed and spindle speed
 
 ```
-Spindle speed (rpm) = 1000 × cutting speed (m/min) ÷ (π × workpiece diameter (mm))
+Spindle speed (r/min) = 1000 × cutting speed (m/min) ÷ (π × workpiece diameter (mm))
 
 Cutting speeds for high-speed steel tools (rough figures):
   Mild steel: about 20-30 m/min
   Cast iron: about 15-25 m/min
   Brass, aluminium: faster
 Example: turning mild steel 50 mm in diameter, take 25 m/min
-  Speed = 1000 × 25 ÷ (3.14 × 50) ≈ 160 rpm
+  Speed = 1000 × 25 ÷ (3.14 × 50) ≈ 160 r/min
 
 The larger the workpiece, the lower the speed; if the tool glows red or gives off blue smoke → too fast
 ```

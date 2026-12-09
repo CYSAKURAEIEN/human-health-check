@@ -186,6 +186,15 @@ A field guide to common Chinese medicinal herbs: how to recognise them, where to
 - **Toxic Chinese herbs and poisonous look-alikes**: the 28 toxic Chinese medicines, highly toxic herbs, herbs containing aristolochic acid, telling apart easily confused poisonous plants such as *Gouwen* (Gelsemium elegans, heartbreak grass)
 - **Herb name index**: all herbs in Pinyin order with common alternative names; click to go straight to the entry
 
+### [XI. Rebuilding the Industrial Revolution](../docs/11-工业革命重建/README.md)
+
+A theory-and-practice route for recreating the two industrial revolutions (steam; electricity and chemicals) from scratch. *Not yet translated: the link goes to the Chinese original.*
+
+- **Overview and roadmap**, **water wheels and windmills**, **precision machine tools and measurement**, **coal and coke**, **scaling up iron and steel**
+- **Steam engines**, **boilers and high-pressure steam**, **applications of steam power** (line shafts, textiles, mine pumping, ships, railways)
+- **Basic chemical industry** (principles and process flow only), **batteries and electromagnetism**, **generators and motors**, **power systems and their uses**
+- **From technology to industry**: division of labour, standards, measurement, drawings, apprenticeship, capital, transport, safety and public health
+
 ## 🎯 How to use this handbook
 
 1. **Emergencies**: quickly find the relevant chapter and follow the emergency steps
@@ -228,9 +237,13 @@ In case one day nobody knows how big these units really are, the "How to rebuild
 | W, kW | watt, kilowatt | Power | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#71-mechanics-and-heat) |
 | hp | horsepower | About 735 W | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#71-mechanics-and-heat) |
 | Wh, kWh | watt-hour, kilowatt-hour | Electrical energy; 1 kWh is what is commonly called "1 *du*" of electricity in Chinese | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#72-electricity) |
-| V, A, mA, Ω | volt, ampere, milliampere, ohm | Voltage, current, resistance | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#72-electricity) |
+| V, kV, A, mA, Ω | volt, kilovolt, ampere, milliampere, ohm | Voltage, current, resistance; 1 kV = 1000 V | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#72-electricity) |
 | Ah | ampere-hour | Battery capacity; energy (Wh) = voltage (V) × capacity (Ah) | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#72-electricity) |
 | Hz | hertz | Frequency, how many times per second; China's power grid runs at 50 Hz | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#71-mechanics-and-heat) |
+| VA, kVA | volt-ampere, kilovolt-ampere | Rating of AC equipment and transformers (apparent power): voltage times current | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#72-electricity) |
+| T, Wb, H | tesla, weber, henry | Magnetic flux density, magnetic flux, inductance; 1 Wb = 1 T·m² | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#72-electricity) |
+| lm | lumen | Luminous flux, how bright a lamp is; carbon-filament lamp about 3 lm/W, LED lamp about 100 lm/W | — |
+| r/min | revolutions per minute | Rotational speed; 60 r/min = 1 revolution per second | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#2-the-second-from-the-stars) |
 | mol | mole | Amount of substance; mol/L is the concentration of a solution | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#73-chemistry-and-atoms) |
 | eV | electronvolt | Unit of energy on the atomic scale, about 1.6 × 10⁻¹⁹ J | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#73-chemistry-and-atoms) |
 | Bq, Sv, mSv | becquerel, sievert, millisievert | Radioactivity, radiation dose | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#74-units-you-cannot-make) |
