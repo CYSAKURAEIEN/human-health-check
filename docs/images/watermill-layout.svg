@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" role="img" aria-label="水力作坊的总布局(俯视)。在河流上游筑拦河低堰,抬高水位,把水引进水渠;渠口有进水闸控制进渠水量,洪水时关闭。引水渠沿等高线走,坡度约1/1000-1/2000,比河道平缓得多,走到水车处就攒出了落差。渠尾是前池(磨坊塘),储水、沉沙;前池必须有溢洪道,多余的水从这里回到河里。前池出口有控制闸和拦污栅,水经水槽落到水车上。水车后的尾水渠回到河里,要比水车底部低,水能迅速流走" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>水力作坊的总布局</title>
+<defs><marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">水力作坊的总布局(俯视)</text>
+
+<!-- 河流 -->
+<path d="M90,50 C130,160 230,270 330,330 S520,440 640,480" fill="none" stroke="#9cc3e6" stroke-width="50"/>
+<path d="M90,50 C130,160 230,270 330,330 S520,440 640,480" fill="none" stroke="#d6e9f7" stroke-width="44"/>
+<path d="M100,70 C130,150 200,230 270,285" fill="none" stroke="#0b5cad" stroke-width="2" marker-end="url(#arB)"/>
+<text x="40" y="160" font-size="15" font-weight="bold" fill="#0b5cad">河流</text>
+<text x="40" y="180" font-size="12" fill="#555">坡度陡,</text>
+<text x="40" y="196" font-size="12" fill="#555">约1/100-1/1000</text>
+
+<!-- 拦河堰 -->
+<path d="M76,112 L148,92" stroke="#7a5a2a" stroke-width="7"/>
+<text x="20" y="96" font-size="13" fill="#222">拦河低堰</text>
+<text x="20" y="112" font-size="12" fill="#555">抬高水位</text>
+<!-- 进水闸 -->
+<rect x="146" y="80" width="16" height="20" fill="#555"/>
+<text x="138" y="70" font-size="13" fill="#222">进水闸(洪水时关闭)</text>
+
+<!-- 引水渠 -->
+<path d="M160,90 H470 Q540,92 548,168" fill="none" stroke="#9cc3e6" stroke-width="14"/>
+<path d="M160,90 H470 Q540,92 548,168" fill="none" stroke="#d6e9f7" stroke-width="10"/>
+<path d="M240,90 H330" stroke="#0b5cad" stroke-width="2" marker-end="url(#arB)"/>
+<text x="250" y="122" font-size="14" font-weight="bold" fill="#222">引水渠: 沿等高线走</text>
+<text x="250" y="140" font-size="12" fill="#555">坡度约1/1000-1/2000,河越走越低、渠几乎不降</text>
+<text x="250" y="156" font-size="12" fill="#555">→ 到水车处就"攒"出了落差</text>
+
+<!-- 前池 -->
+<rect x="500" y="168" width="130" height="68" rx="16" fill="#d6e9f7" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="565" y="198" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">前池(磨坊塘)</text>
+<text x="565" y="216" font-size="12" text-anchor="middle" fill="#555">储水、沉沙</text>
+<!-- 溢洪道 -->
+<path d="M500,220 Q430,250 372,326" fill="none" stroke="#9cc3e6" stroke-width="10"/>
+<path d="M480,230 Q440,252 408,286" fill="none" stroke="#0b5cad" stroke-width="2" marker-end="url(#arB)"/>
+<text x="352" y="232" font-size="13" font-weight="bold" fill="#c33">溢洪道(必须有!)</text>
+<text x="352" y="250" font-size="12" fill="#555">多余的水回到河里</text>
+
+<!-- 控制闸、拦污栅、水槽、水车 -->
+<rect x="582" y="236" width="20" height="8" fill="#555"/>
+<path d="M580,250 h24 M584,246 v8 M590,246 v8 M596,246 v8 M602,246 v8" stroke="#333" stroke-width="1.2"/>
+<text x="612" y="252" font-size="12" fill="#222">控制闸+拦污栅</text>
+<rect x="586" y="256" width="12" height="30" fill="#c8a165" stroke="#6b4a1f"/>
+<text x="612" y="276" font-size="12" fill="#222">水槽</text>
+<rect x="548" y="286" width="110" height="56" fill="none" stroke="#555" stroke-width="1.5" stroke-dasharray="5 3"/>
+<rect x="580" y="292" width="24" height="44" fill="#e5d3b0" stroke="#6b4a1f" stroke-width="2"/>
+<text x="664" y="308" font-size="13" font-weight="bold" fill="#222">水车</text>
+<text x="664" y="326" font-size="12" fill="#555">和作坊</text>
+<!-- 尾水渠 -->
+<path d="M592,340 Q594,398 560,438" fill="none" stroke="#9cc3e6" stroke-width="12"/>
+<path d="M592,350 Q592,392 568,420" fill="none" stroke="#0b5cad" stroke-width="2" marker-end="url(#arB)"/>
+<text x="612" y="380" font-size="13" font-weight="bold" fill="#222">尾水渠</text>
+<text x="612" y="398" font-size="12" fill="#555">回到河里,要比</text>
+<text x="612" y="414" font-size="12" fill="#555">水车底部低</text>
+
+<rect x="20" y="420" width="330" height="66" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="34" y="442" font-size="13" fill="#333">修渠和筑堰往往要用掉总工作量的一大半</text>
+<text x="34" y="462" font-size="13" fill="#333">渠道流速约0.3-0.8 m/s:</text><text x="34" y="480" font-size="13" fill="#333">太慢会淤塞,太快会冲垮</text>
+</svg>

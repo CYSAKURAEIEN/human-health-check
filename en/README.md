@@ -328,7 +328,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 
 <!-- 示意图目录开始: 由 tools/build_figure_index.py 生成,不要手工编辑 -->
 
-176 diagrams in all (180 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
+178 diagrams in all (182 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
 
 ### I. First Aid and Family Health Handbook
 
@@ -474,7 +474,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 ### XI. Rebuilding the Industrial Revolution
 
 - **[总论与路线图](../docs/11-工业革命重建/00-总论与路线图.md)**: [第一次工业革命的正反馈循环](../docs/11-工业革命重建/00-总论与路线图.md#13-工业革命的本质-正反馈循环) · [工业化的六个阶段](../docs/11-工业革命重建/00-总论与路线图.md#41-总览) · [第11部分各章的依赖关系和阅读路线](../docs/11-工业革命重建/00-总论与路线图.md#52-推荐阅读顺序)
-- **[水车、风车与早期机械化](../docs/11-工业革命重建/01-水车风车与早期机械化.md)**: [浮标法和薄壁堰测流量](../docs/11-工业革命重建/01-水车风车与早期机械化.md#22-测流量) · [四种水轮的剖面对比](../docs/11-工业革命重建/01-水车风车与早期机械化.md#三水轮的类型和选择) · [上射式水车设计算例的尺寸图](../docs/11-工业革命重建/01-水车风车与早期机械化.md#41-设计计算完整算例)
+- **[水车、风车与早期机械化](../docs/11-工业革命重建/01-水车风车与早期机械化.md)**: [浮标法和薄壁堰测流量](../docs/11-工业革命重建/01-水车风车与早期机械化.md#22-测流量) · [四种水轮的剖面对比](../docs/11-工业革命重建/01-水车风车与早期机械化.md#三水轮的类型和选择) · [上射式水车设计算例的尺寸图](../docs/11-工业革命重建/01-水车风车与早期机械化.md#41-设计计算完整算例) · [水力作坊的总布局](../docs/11-工业革命重建/01-水车风车与早期机械化.md#51-布局) · [四种风车的外形对比](../docs/11-工业革命重建/01-水车风车与早期机械化.md#64-风车的类型)
 
 <!-- 示意图目录结束 -->
 

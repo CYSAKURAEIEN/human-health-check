@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="四种风车的外形对比。柱式风车: 整座木头磨房架在一根粗大的中柱上,人推后面的尾杆让整座房子转向迎风;全木结构,但大小受限,大风时容易被掀翻。塔式风车: 磨房是固定的砖石塔或木塔,只有顶上的帽子连同帆翼转动对风,可以做得很高大。中国立帆式风车: 竖轴周围装8面左右的帆,顺风一侧张开受风、逆风一侧转成和风平行,不需要对风,效率约10-15%,用于盐场提海水。多叶片抽水风车: 十几到二十几片叶片,直径约2-5 m,尾舵自动对风,通过曲柄带动井里的活塞泵,低风速就能起动" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>四种风车的外形对比</title>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">四种风车的外形对比</text>
+<g fill="none" stroke="#ccc" stroke-width="1.5">
+<rect x="8" y="44" width="170" height="416" rx="8"/><rect x="186" y="44" width="170" height="416" rx="8"/><rect x="364" y="44" width="170" height="416" rx="8"/><rect x="542" y="44" width="170" height="416" rx="8"/>
+</g>
+<g font-size="15" font-weight="bold" fill="#222" text-anchor="middle">
+<text x="93" y="68">柱式风车</text><text x="271" y="68">塔式风车</text><text x="449" y="68">中国立帆式(竖轴)</text><text x="627" y="68">多叶片抽水风车</text>
+</g>
+<path d="M14,330 H172 M192,330 H350 M370,330 H528 M548,330 H706" stroke="#8b6b3d" stroke-width="2"/>
+
+<!-- 柱式 -->
+<g stroke="#6b4a1f" stroke-width="2">
+<path d="M93,330 V250" stroke-width="8"/>
+<path d="M60,330 L93,280 L126,330" fill="none"/>
+<rect x="62" y="170" width="62" height="80" fill="#f3e6cf"/>
+<path d="M62,170 L93,150 L124,170" fill="#e5d3b0"/>
+<path d="M124,230 L165,320" stroke-width="4"/>
+</g>
+<g stroke="#555" stroke-width="2" fill="#fff">
+<path d="M70,180 L30,110 L42,104 L80,174 Z"/><path d="M70,180 L120,120 L130,130 L80,186 Z"/><path d="M70,180 L110,250 L98,256 L62,186 Z"/><path d="M70,180 L22,236 L14,226 L62,174 Z"/>
+</g>
+<circle cx="70" cy="180" r="5" fill="#333"/>
+<text x="150" y="315" font-size="12" text-anchor="end" fill="#222">尾杆</text>
+<text x="104" y="300" font-size="12" fill="#222">中柱</text>
+<g font-size="12.5" fill="#222"><text x="18" y="354">整座磨房绕中柱转;</text><text x="18" y="372">人推尾杆对风</text><text x="18" y="396" fill="#0b5cad">全木结构,不用砌塔</text><text x="18" y="414" fill="#c33">大小受限,大风</text><text x="18" y="432" fill="#c33">时容易被掀翻</text></g>
+
+<!-- 塔式 -->
+<g stroke="#6b4a1f" stroke-width="2">
+<path d="M240,330 L252,175 H290 L302,330 Z" fill="#e8e1d6"/>
+<path d="M248,175 Q271,145 294,175 Z" fill="#c8a165"/>
+<rect x="263" y="300" width="16" height="30" fill="#8b6b3d"/>
+</g>
+<g stroke="#555" stroke-width="2" fill="#fff" transform="translate(0,26)">
+<path d="M248,140 L200,76 L212,70 L256,134 Z"/><path d="M248,140 L310,82 L318,94 L256,146 Z"/><path d="M248,140 L300,206 L290,214 L240,146 Z"/><path d="M248,140 L196,200 L188,190 L240,134 Z"/>
+</g>
+<circle cx="248" cy="166" r="5" fill="#333"/>
+<text x="300" y="150" font-size="12" fill="#222">顶帽可转</text>
+<text x="306" y="250" font-size="12" fill="#222">砖石塔</text>
+<g font-size="12.5" fill="#222"><text x="196" y="354">塔固定,只转顶帽</text><text x="196" y="372">(绞盘转顶帽对风)</text><text x="196" y="396" fill="#0b5cad">能做得高大,塔内</text><text x="196" y="414" fill="#0b5cad">多层放机器</text><text x="196" y="432" fill="#c33">顶帽轨道要做精确</text></g>
+
+<!-- 中国立帆式 (俯视+侧视) -->
+<g stroke="#6b4a1f" stroke-width="2">
+<path d="M449,330 V120" stroke-width="5"/>
+<path d="M390,140 H508 M390,300 H508" stroke-width="3"/>
+</g>
+<g fill="#f6e7c4" stroke="#8b6b3d" stroke-width="1.5">
+<path d="M392,144 h22 v152 h-22 Z"/><path d="M420,144 h10 v152 h-10 Z" opacity="0.7"/><path d="M468,144 h6 v152 h-6 Z"/><path d="M484,144 h22 v152 h-22 Z"/>
+</g>
+<text x="449" y="112" font-size="12" text-anchor="middle" fill="#222">竖轴,约8面帆</text>
+<g font-size="12.5" fill="#222"><text x="374" y="354">顺风侧张开受风,</text><text x="374" y="372">逆风侧转成和风平行</text><text x="374" y="396" fill="#0b5cad">不用对风,结构简单</text><text x="374" y="414" fill="#c33">效率约10-15%,占地大</text><text x="374" y="432" fill="#555">盐场提海水</text></g>
+
+<!-- 多叶片 -->
+<g stroke="#555" stroke-width="2">
+<path d="M600,330 L622,160 L640,330 Z" fill="none"/>
+<path d="M606,280 H634 M612,230 H630" fill="none"/>
+<path d="M621,170 V330" stroke="#0b5cad" stroke-width="2"/>
+</g>
+<circle cx="612" cy="150" r="44" fill="none" stroke="#555" stroke-width="1.5"/>
+<g stroke="#555" stroke-width="2">
+<path d="M612,150 L612,106 M612,150 L643,119 M612,150 L656,150 M612,150 L643,181 M612,150 L612,194 M612,150 L581,181 M612,150 L568,150 M612,150 L581,119 M612,150 L629,109 M612,150 L653,133 M612,150 L653,167 M612,150 L629,191 M612,150 L595,191 M612,150 L571,167 M612,150 L571,133 M612,150 L595,109"/>
+</g>
+<path d="M620,150 H690 L700,130 L700,170 Z" fill="#e5d3b0" stroke="#6b4a1f" stroke-width="1.5"/>
+<text x="674" y="190" font-size="12" text-anchor="middle" fill="#222">尾舵</text>
+<rect x="612" y="330" width="18" height="30" fill="none" stroke="#0b5cad" stroke-dasharray="3 2"/>
+<text x="636" y="352" font-size="12" fill="#0b5cad">活塞泵</text>
+<text x="565" y="250" font-size="12" text-anchor="middle" fill="#0b5cad">泵杆</text>
+<g font-size="12.5" fill="#222"><text x="552" y="378">直径约2-5 m,十几到</text><text x="552" y="396">二十几片叶片</text><text x="552" y="414" fill="#0b5cad">低风速能起动,不用人管</text><text x="552" y="432" fill="#c33">转速低,不适合磨面</text><text x="552" y="450" fill="#c33">和发电</text></g>
+</svg>
