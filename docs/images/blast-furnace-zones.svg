@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" role="img" aria-label="高炉剖面。从上到下分为炉喉、炉身、炉腰、炉腹、炉缸。炉顶装入燃料、矿石、石灰石,一层一层交替,炉顶煤气出口约200-400°C;预热带约400-900°C,炉料被烘干预热,石灰石开始分解;还原带约900-1200°C,一氧化碳夺走矿石里的氧,大部分铁变成固体海绵铁;软熔带约1200-1400°C,铁吸收碳熔点降低,渣开始变软熔化;滴落带铁水和渣水从焦炭缝隙中滴落;风口回旋区热风吹进,焦炭剧烈燃烧,局部约1800-2000°C;炉缸里铁水沉在下面,渣浮在上面,分别从出铁口和出渣口放出。炉料向下,煤气向上,逆流" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>高炉剖面和炉内各带温度</title>
+<defs>
+<marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+<marker id="aK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker>
+</defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">高炉剖面: 炉料向下,煤气向上</text>
+<!-- 炉衬外形: 炉喉 y60-100, 炉身 100-300, 炉腰 300-340, 炉腹 340-410, 炉缸 410-500 -->
+<path d="M150,60 V100 L110,300 V340 L135,410 V500 H305 V410 L330,340 V300 L290,100 V60" fill="none" stroke="#6b4a1f" stroke-width="10" stroke-linejoin="round"/>
+<path d="M150,60 V100 L110,300 V340 L135,410 V500 H305 V410 L330,340 V300 L290,100 V60 Z" fill="#fbf4ea"/>
+<!-- 带 -->
+<clipPath id="fc"><path d="M150,60 V100 L110,300 V340 L135,410 V500 H305 V410 L330,340 V300 L290,100 V60 Z"/></clipPath>
+<g clip-path="url(#fc)" opacity="0.6">
+<rect x="100" y="60" width="240" height="45" fill="#f2e6c9"/>
+<rect x="100" y="105" width="240" height="75" fill="#f6d9a8"/>
+<rect x="100" y="180" width="240" height="90" fill="#f2bf7a"/>
+<rect x="100" y="270" width="240" height="75" fill="#ee9b53"/>
+<rect x="100" y="345" width="240" height="50" fill="#e57a3a"/>
+<rect x="100" y="395" width="240" height="35" fill="#f7c948"/>
+</g>
+<!-- 炉料层 -->
+<g stroke="#8a6d3b" stroke-width="1" fill="none">
+<path d="M160,78 Q220,72 280,78"/><path d="M158,92 Q220,86 282,92"/><path d="M155,112 Q220,106 285,112"/><path d="M152,128 Q220,122 288,128"/>
+</g>
+<!-- 软熔带倒V形 -->
+<path d="M130,330 L220,250 L310,330" fill="none" stroke="#a33" stroke-width="3" stroke-dasharray="7 4"/>
+<!-- 回旋区 -->
+<ellipse cx="160" cy="410" rx="28" ry="14" fill="#ffd35a" stroke="#e08a00"/>
+<ellipse cx="280" cy="410" rx="28" ry="14" fill="#ffd35a" stroke="#e08a00"/>
+<!-- 风口 -->
+<path d="M60,410 H128" stroke="#0b5cad" stroke-width="6"/><path d="M128,402 L140,410 L128,418 Z" fill="#0b5cad"/>
+<path d="M380,410 H312" stroke="#0b5cad" stroke-width="6"/><path d="M312,402 L300,410 L312,418 Z" fill="#0b5cad"/>
+<text x="60" y="432" font-size="12" fill="#0b5cad">热风→风口</text>
+<!-- 炉缸 渣和铁 -->
+<rect x="140" y="440" width="160" height="22" fill="#9c8b6b"/>
+<rect x="140" y="462" width="160" height="33" fill="#d64a1a"/>
+<text x="220" y="456" font-size="12" text-anchor="middle" fill="#fff">渣(约2.5-3 t/m³)</text>
+<text x="220" y="483" font-size="12" text-anchor="middle" fill="#fff">铁水(约7 t/m³)</text>
+<path d="M300,451 H350" stroke="#555" stroke-width="2" marker-end="url(#aK)"/>
+<text x="354" y="455" font-size="12" fill="#333">出渣口</text>
+<path d="M300,485 H350" stroke="#d64a1a" stroke-width="3" marker-end="url(#aK)"/>
+<text x="354" y="489" font-size="12" fill="#333">出铁口</text>
+<!-- 箭头: 炉料向下 煤气向上 -->
+<path d="M200,150 V205" stroke="#555" stroke-width="3" marker-end="url(#aK)"/>
+<text x="194" y="182" font-size="12" text-anchor="end" fill="#555">炉料</text>
+<path d="M245,380 V40" stroke="#c33" stroke-width="3" marker-end="url(#aR)"/>
+<text x="251" y="182" font-size="12" fill="#c33">煤气</text>
+<!-- 装料 -->
+<text x="300" y="52" font-size="12" fill="#333">装入: 燃料、矿石、石灰石,交替分层</text>
+<path d="M290,62 H330" stroke="#c33" stroke-width="2" marker-end="url(#aR)"/>
+<text x="334" y="74" font-size="12" fill="#c33">煤气出口</text>
+<!-- 左侧部位名 -->
+<g font-size="13" font-weight="bold" fill="#6b4a1f" text-anchor="end">
+<text x="138" y="85">炉喉</text><text x="118" y="200">炉身</text><text x="102" y="325">炉腰</text><text x="114" y="380">炉腹</text><text x="125" y="480">炉缸</text>
+</g>
+<!-- 右侧各带说明 -->
+<g stroke="#999" stroke-width="1">
+<path d="M292,82 H420"/><path d="M282,142 H420"/><path d="M262,225 H420"/><path d="M332,307 H420"/><path d="M322,370 H420"/><path d="M382,410 H420"/><path d="M305,470 H420" stroke="none"/>
+</g>
+<g font-size="12.5" fill="#222">
+<text x="424" y="78" font-weight="bold">炉顶 约200-400°C</text>
+<text x="424" y="94">煤气从这里出炉</text>
+<text x="424" y="138" font-weight="bold">预热带 约400-900°C</text>
+<text x="424" y="154">烘干、预热;石灰石开始分解</text>
+<text x="424" y="221" font-weight="bold">还原带 约900-1200°C</text>
+<text x="424" y="237">CO夺走矿石里的氧,大部分铁</text>
+<text x="424" y="253">变成固体海绵铁,炉料还是块状</text>
+<text x="424" y="303" font-weight="bold">软熔带 约1200-1400°C</text>
+<text x="424" y="319">铁吸收碳熔点降低;渣开始熔化</text>
+<text x="424" y="366" font-weight="bold">滴落带</text>
+<text x="424" y="382">铁水和渣水从焦炭缝隙中滴落</text>
+<text x="424" y="414" font-weight="bold">风口回旋区 约1800-2000°C</text>
+<text x="424" y="430">热风吹进来,焦炭剧烈燃烧</text>
+</g>
+<rect x="420" y="456" width="285" height="88" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12.5" fill="#333">
+<text x="432" y="476">燃料同时干三件事:</text>
+<text x="432" y="494">① 发热</text>
+<text x="432" y="512">② 产生还原剂一氧化碳</text>
+<text x="432" y="530">③ 在下部撑住料柱,让煤气穿过去</text>
+</g>
+</svg>

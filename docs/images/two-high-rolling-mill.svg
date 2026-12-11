@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-label="二辊轧机。正视图(从铁坯进出方向看): 从右到左依次是动力(水车或蒸汽机,经大齿轮减速)、飞轮、联轴器中间的破坏件(故意做得较弱的铸铁件,卡死时先断)、齿轮座(一对齿轮让上下辊反向转动)、两个铸铁机架,机架之间是上下叠放的两根冷硬铸铁轧辊,直径约0.3-0.5 m,辊身长约0.6-1.2 m,辊身上车出大小不同的孔型槽;机架顶上的压下螺丝调节上辊位置;轴颈放在青铜或硬木轴瓦里,大量浇水冷却和润滑。侧视图: 上辊和下辊反向转动,把红热的铁坯咬进辊缝压薄拉长。粗轧约30-80 r/min,小型轧机功率约10-50 kW" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>二辊轧机正视图和侧视图</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">二辊轧机</text>
+<text x="250" y="54" font-size="14" font-weight="bold" text-anchor="middle" fill="#555">正视图</text>
+<!-- 地基 -->
+<path d="M20,330 H500" stroke="#8a7a55" stroke-width="3"/>
+<!-- 机架 x60-90 和 260-290 -->
+<g fill="#cfd5dc" stroke="#333" stroke-width="2">
+<path d="M55,330 V90 H95 V330 Z"/><path d="M255,330 V90 H295 V330 Z"/>
+</g>
+<!-- 压下螺丝 -->
+<g stroke="#333" stroke-width="3"><path d="M75,90 V64 M275,90 V64 M60,64 H90 M260,64 H290"/></g>
+<text x="175" y="76" font-size="12.5" text-anchor="middle" fill="#222">压下螺丝: 调上辊位置</text>
+<!-- 轧辊 -->
+<g stroke="#333" stroke-width="2">
+<rect x="95" y="140" width="160" height="60" fill="#8f99a3"/>
+<rect x="95" y="200" width="160" height="60" fill="#8f99a3"/>
+</g>
+<!-- 孔型 -->
+<g fill="#fff" stroke="#333" stroke-width="1.5">
+<path d="M115,200 V188 H139 V200 M115,200 V212 H139 V200"/>
+<path d="M155,200 L167,184 L179,200 L167,216 Z"/>
+<path d="M195,200 V192 H213 V200 M195,200 V208 H213 V200"/>
+<path d="M228,200 V196 H244 V200 M228,200 V204 H244 V200"/>
+</g>
+<text x="175" y="128" font-size="12" text-anchor="middle" fill="#222">上辊</text>
+<text x="175" y="280" font-size="12" text-anchor="middle" fill="#222">下辊</text>
+<text x="175" y="298" font-size="11.5" text-anchor="middle" fill="#444">辊身上车出大小不同的孔型槽</text>
+<!-- 轴颈 轴瓦 -->
+<g fill="#c9a45a" stroke="#333"><rect x="58" y="160" width="34" height="20"/><rect x="58" y="220" width="34" height="20"/><rect x="258" y="160" width="34" height="20"/><rect x="258" y="220" width="34" height="20"/></g>
+<text x="20" y="396" font-size="12" fill="#222">两侧机架: 厚重铸铁框架,夹住轧辊轴颈</text>
+<!-- 浇水 -->
+<path d="M110,100 V132 M240,100 V132" stroke="#0b5cad" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="20" y="414" font-size="12" fill="#0b5cad">轴瓦(黄色): 青铜或硬木,大量浇水冷却和润滑</text>
+<!-- 齿轮座 -->
+<rect x="315" y="140" width="50" height="120" fill="#eee" stroke="#333" stroke-width="2"/>
+<circle cx="340" cy="170" r="22" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="4 2"/>
+<circle cx="340" cy="230" r="22" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="4 2"/>
+<path d="M292,170 H318 M292,230 H318" stroke="#333" stroke-width="6"/>
+<text x="340" y="132" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#222">齿轮座</text>
+<text x="340" y="282" font-size="11.5" text-anchor="middle" fill="#444">上下辊反向转</text>
+<!-- 联轴器+破坏件 -->
+<path d="M365,230 H390" stroke="#333" stroke-width="6"/>
+<rect x="390" y="218" width="22" height="24" fill="#f3a333" stroke="#333"/>
+<path d="M412,230 H440" stroke="#333" stroke-width="6"/>
+<text x="400" y="312" font-size="12" text-anchor="middle" fill="#a11" font-weight="bold">破坏件</text>
+<path d="M401,300 V244" stroke="#a11" stroke-width="1"/>
+<text x="400" y="326" font-size="11" text-anchor="middle" fill="#a11">卡死时先断</text>
+<!-- 飞轮 -->
+<rect x="440" y="150" width="18" height="160" fill="#666" stroke="#333"/>
+<text x="449" y="140" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#222">飞轮</text>
+<path d="M458,230 H490" stroke="#333" stroke-width="6"/>
+<text x="510" y="250" font-size="12" text-anchor="end" fill="#222">← 动力</text>
+<text x="510" y="362" font-size="12" text-anchor="end" fill="#222">动力: 水车或蒸汽机</text>
+<text x="510" y="378" font-size="12" text-anchor="end" fill="#222">经大齿轮减速</text>
+<path d="M490,230 H500" stroke="#333" stroke-width="6" />
+<!-- 尺寸 -->
+<path d="M95,350 H255" stroke="#555" stroke-width="1.2" marker-end="url(#k)"/>
+<path d="M255,350 H95" stroke="#555" stroke-width="1.2" marker-end="url(#k)"/>
+<text x="175" y="368" font-size="12" text-anchor="middle" fill="#222">辊身长约0.6-1.2 m</text>
+<!-- 侧视图 -->
+<path d="M520,40 V420" stroke="#ccc" stroke-width="1"/>
+<text x="620" y="54" font-size="14" font-weight="bold" text-anchor="middle" fill="#555">侧视图</text>
+<circle cx="620" cy="150" r="55" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+<circle cx="620" cy="262" r="55" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+<circle cx="620" cy="150" r="6" fill="#333"/><circle cx="620" cy="262" r="6" fill="#333"/>
+<path d="M650,105 A50,50 0 0,1 668,160" fill="none" stroke="#333" stroke-width="2" marker-end="url(#k)"/>
+<path d="M650,306 A50,50 0 0,0 668,252" fill="none" stroke="#333" stroke-width="2" marker-end="url(#k)"/>
+<path d="M530,198 H585 L610,203 V209 L585,214 H530 Z" fill="#e85a1a"/>
+<path d="M630,203 H712 V209 H630 Z" fill="#e85a1a"/>
+<path d="M528,190 H548" stroke="#c33" stroke-width="2" marker-end="url(#r)"/>
+<text x="528" y="334" font-size="12" fill="#a11">红热铁坯从左边咬入,压薄拉长</text>
+<path d="M560,95 V205" stroke="#555" stroke-width="1.2" marker-end="url(#k)"/>
+<path d="M560,205 V95" stroke="#555" stroke-width="1.2" marker-end="url(#k)"/>
+<text x="550" y="150" font-size="11.5" text-anchor="middle" fill="#222" transform="rotate(-90 550 150)">直径约0.3-0.5 m</text>
+<rect x="530" y="340" width="185" height="80" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12" fill="#333">
+<text x="540" y="360">轧辊: 铸铁,铁模激冷</text>
+<text x="540" y="376">表面成很硬的白口层</text>
+<text x="540" y="394">粗轧约30-80 r/min</text>
+<text x="540" y="410">小型轧机约10-50 kW</text>
+</g>
+</svg>

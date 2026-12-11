@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 440" width="720" height="440" role="img" aria-label="贝塞麦转炉。左边是吹炼时竖立的剖面: 梨形铁壳,里面是酸性炉衬(硅砖),炉口在上;炉体装在两侧的耳轴上,其中一根耳轴是空心的,风从这里经风管进入炉底下面的风箱,再从炉底一排耐火风嘴吹进铁水,空气穿过铁水把硅、锰、碳氧化掉,越吹越热,约10-20分钟一炉;风压约0.1-0.2 MPa,每 t铁水每分钟约20-30 m³。右边是三个位置: 装铁水时横卧,铁水不会淹到风嘴;吹炼时竖立并开风;出钢时倾倒,把钢水倒进钢水包。终点看炉口火焰: 先短而红、火花多(烧硅),再长而白亮(烧碳),突然变短变暗就立即停风" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>贝塞麦转炉剖面和三个工作位置</title>
+<defs>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker>
+<g id="cv">
+<path d="M-40,-70 L-25,-100 H25 L40,-70 Q70,-30 60,30 Q50,70 0,72 Q-50,70 -60,30 Q-70,-30 -40,-70 Z" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+<path d="M-28,-68 L-16,-92 H16 L28,-68 Q54,-30 46,26 Q40,58 0,60 Q-40,58 -46,26 Q-54,-30 -28,-68 Z" fill="#e8d7b5"/>
+</g>
+</defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">贝塞麦转炉(吹炼时剖面)</text>
+<!-- 主图 放大2倍 -->
+<g transform="translate(200,250) scale(1.4)">
+<path d="M-40,-70 L-25,-100 H25 L40,-70 Q70,-30 60,30 Q50,70 0,72 Q-50,70 -60,30 Q-70,-30 -40,-70 Z" fill="#8f99a3" stroke="#333" stroke-width="1.5"/>
+<path d="M-28,-68 L-16,-94 H16 L28,-68 Q54,-30 46,26 Q40,58 0,60 Q-40,58 -46,26 Q-54,-30 -28,-68 Z" fill="#e8d7b5"/>
+<path d="M-24,-60 Q-45,-25 -44,0 H44 Q45,-25 24,-60 Z" fill="#fff"/>
+<path d="M-45,0 H45 Q42,26 38,36 Q20,56 0,56 Q-20,56 -38,36 Q-42,26 -45,0 Z" fill="#e85a1a"/>
+<g fill="#ffd35a" opacity="0.9"><circle cx="-14" cy="20" r="3"/><circle cx="6" cy="10" r="2.5"/><circle cx="18" cy="28" r="3"/><circle cx="-4" cy="36" r="2.5"/><circle cx="-24" cy="6" r="2"/><circle cx="26" cy="4" r="2"/></g>
+<path d="M-24,72 V86 H24 V72" fill="#cfd8e3" stroke="#333" stroke-width="1.2"/>
+<g stroke="#333" stroke-width="2"><path d="M-14,60 V72 M-5,60 V72 M5,60 V72 M14,60 V72"/></g>
+<rect x="-66" y="-8" width="12" height="16" fill="#555"/><rect x="54" y="-8" width="12" height="16" fill="#555"/>
+<path d="M0,-100 Q-10,-125 4,-140 Q12,-122 18,-136 Q22,-115 8,-100 Z" fill="#f3a333" opacity="0.85"/>
+</g>
+<!-- 风管: 从右耳轴到风箱 -->
+<path d="M292,250 H340 V396 H200 V372" fill="none" stroke="#0b5cad" stroke-width="6" stroke-linejoin="round"/>
+<path d="M410,396 H348" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#b)"/>
+<text x="230" y="418" font-size="12" fill="#0b5cad">强风 约0.1-0.2 MPa</text>
+<text x="230" y="434" font-size="11.5" fill="#0b5cad">每 t铁水约20-30 m³/min</text>
+<!-- 标签 -->
+<g font-size="12.5" fill="#222">
+<text x="30" y="104">炉口</text><path d="M60,100 L176,110" stroke="#999"/>
+<text x="20" y="180" font-weight="bold">梨形铁壳</text><path d="M80,184 L118,200" stroke="#999"/>
+<text x="20" y="214">酸性炉衬(硅砖)</text><path d="M112,218 L136,224" stroke="#999"/>
+<text x="20" y="254" font-weight="bold">耳轴</text><path d="M50,250 H106" stroke="#999"/>
+<text x="20" y="300">铁水 → 钢水</text><path d="M95,296 L158,284" stroke="#999"/>
+<text x="20" y="344">炉底风嘴</text><path d="M78,340 L178,340" stroke="#999"/>
+<text x="20" y="376">风箱</text><path d="M50,372 L166,366" stroke="#999"/>
+</g>
+<text x="300" y="238" font-size="12" fill="#0b5cad">空心耳轴进风</text>
+<!-- 右侧三个位置 -->
+<path d="M430,48 V430" stroke="#ccc"/>
+<g transform="translate(500,130) rotate(-90) scale(0.55)"><use xlink:href="#cv" href="#cv"/></g>
+<path d="M474,140 H528 Q526,150 520,152 H480 Q474,150 474,140 Z" fill="#e85a1a"/>
+<text x="580" y="116" font-size="13" font-weight="bold" fill="#222">① 装铁水: 横卧</text>
+<text x="580" y="134" font-size="12" fill="#444">铁水淹不到风嘴,</text>
+<text x="580" y="150" font-size="12" fill="#444">不开风也不会漏进去</text>
+<g transform="translate(500,250) scale(0.55)"><use xlink:href="#cv" href="#cv"/></g>
+<path d="M478,250 H522 Q520,272 500,280 Q480,272 478,250 Z" fill="#e85a1a"/>
+<path d="M500,195 Q494,180 502,170 Q508,180 506,195 Z" fill="#f3a333"/>
+<text x="580" y="236" font-size="13" font-weight="bold" fill="#222">② 吹炼: 竖立,开风</text>
+<text x="580" y="254" font-size="12" fill="#444">约10-20分钟</text>
+<text x="580" y="270" font-size="12" fill="#444">看炉口火焰判断终点</text>
+<g transform="translate(490,370) rotate(115) scale(0.55)"><use xlink:href="#cv" href="#cv"/></g>
+<path d="M548,382 Q560,395 556,410" fill="none" stroke="#e85a1a" stroke-width="5"/>
+<path d="M538,410 H578 L572,432 H544 Z" fill="#999" stroke="#333"/>
+<text x="580" y="356" font-size="13" font-weight="bold" fill="#222">③ 出钢: 倾倒</text>
+<text x="586" y="374" font-size="12" fill="#444">倒进钢水包;出钢前</text>
+<text x="586" y="390" font-size="12" fill="#444">加镜铁脱氧、补碳</text>
+<rect x="252" y="64" width="172" height="90" rx="8" fill="#fff6e5" stroke="#d9a441" opacity="0.95"/>
+<g font-size="11.5" fill="#333">
+<text x="260" y="82">看炉口火焰:</text>
+<text x="260" y="98">短而红、火花多 → 烧硅</text>
+<text x="260" y="114">长而白亮 → 烧碳</text>
+<text x="260" y="130">突然变短变暗 → 停风</text>
+<text x="260" y="147" fill="#a11">只能用低磷、低硫生铁</text>
+</g>
+</svg>

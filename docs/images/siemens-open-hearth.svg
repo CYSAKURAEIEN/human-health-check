@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="西门子平炉剖面。中间上部是浅池形炉床,上面是硅砖炉顶,炉温约1650-1700°C;炉子两端下面各有两个砖砌格子砖蓄热室,一个预热空气,一个预热煤气。图中气流从左往右: 空气和煤气分别穿过左端已烧红的两个蓄热室,被预热到约1000°C以上,在左端炉头汇合燃烧,火焰越过炉床超过1700°C;高温废气从右端下去,穿过右端两个蓄热室把格子砖烧红,再经换向阀去烟囱。每约20-30分钟换一次方向。燃料是煤气发生炉产生的煤气,含CO约25-30%,检修蓄热室和换向阀前必须断气、通风" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>西门子平炉剖面</title>
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#777"/></marker>
+<pattern id="ck" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#e9d6c0"/><path d="M0,0 H10 M0,5 H10 M5,0 V10" stroke="#b5482d" stroke-width="1"/></pattern>
+<pattern id="ckh" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#f7b27a"/><path d="M0,0 H10 M0,5 H10 M5,0 V10" stroke="#b5482d" stroke-width="1"/></pattern>
+</defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">西门子平炉剖面(图示一个方向的气流)</text>
+<!-- 炉体 -->
+<path d="M120,70 Q360,40 600,70 V170 H120 Z" fill="#d8c7a8" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M150,90 Q360,66 570,90 V150 H150 Z" fill="#fff" stroke="#b5482d" stroke-width="4"/>
+<path d="M200,150 Q360,128 520,150 Z" fill="#e85a1a" stroke="#555"/>
+<rect x="200" y="150" width="320" height="8" fill="#888"/>
+<text x="470" y="52" font-size="12.5" fill="#222">硅砖炉顶</text>
+<text x="360" y="196" font-size="12.5" text-anchor="middle" fill="#222" font-weight="bold">浅池炉床(钢水) 约1650-1700°C</text>
+<!-- 火焰 -->
+<path d="M165,128 Q260,100 360,112 Q460,124 552,128" fill="none" stroke="#c33" stroke-width="3" marker-end="url(#r)"/>
+<text x="360" y="104" font-size="12" text-anchor="middle" fill="#a11">火焰超过1700°C</text>
+<!-- 炉头竖道 -->
+<rect x="150" y="150" width="30" height="80" fill="#fff" stroke="#b5482d" stroke-width="2"/>
+<rect x="540" y="150" width="30" height="80" fill="#fff" stroke="#b5482d" stroke-width="2"/>
+<!-- 蓄热室 -->
+<g stroke="#6b4a1f" stroke-width="2">
+<rect x="40" y="230" width="110" height="100" fill="url(#ckh)"/>
+<rect x="160" y="230" width="110" height="100" fill="url(#ckh)"/>
+<rect x="450" y="230" width="110" height="100" fill="url(#ck)"/>
+<rect x="570" y="230" width="110" height="100" fill="url(#ck)"/>
+</g>
+<g font-size="12" font-weight="bold" fill="#222" text-anchor="middle">
+<text x="95" y="348">空气蓄热室</text><text x="215" y="348">煤气蓄热室</text>
+<text x="505" y="348">煤气蓄热室</text><text x="625" y="348">空气蓄热室</text>
+</g>
+<text x="155" y="364" font-size="12" text-anchor="middle" fill="#a11">左端: 已烧红,给进来的气预热到约1000°C以上</text>
+<text x="565" y="364" font-size="12" text-anchor="middle" fill="#555">右端: 正被废气烧红</text>
+<!-- 进气 -->
+<path d="M95,390 V340" stroke="none"/>
+<path d="M20,320 H40" stroke="#0b5cad" stroke-width="3"/>
+<path d="M95,320 V240 Q95,210 150,205 H158" fill="none" stroke="#0b5cad" stroke-width="3" marker-end="url(#b)"/>
+<path d="M215,320 V240 Q215,215 175,210" fill="none" stroke="#777" stroke-width="3" marker-end="url(#g)"/>
+<path d="M165,225 V160" stroke="#c33" stroke-width="3" marker-end="url(#r)"/>
+<text x="20" y="214" font-size="12.5" font-weight="bold" fill="#0b5cad">空气进</text>
+<text x="240" y="214" font-size="12.5" font-weight="bold" fill="#555">煤气进</text>
+<text x="240" y="230" font-size="11.5" fill="#555">(煤气发生炉)</text>
+<!-- 出气 -->
+<path d="M555,160 V215 Q555,220 505,225 V320" fill="none" stroke="#c33" stroke-width="3" stroke-dasharray="6 3" marker-end="url(#r)"/>
+<path d="M560,212 Q625,215 625,240 V320" fill="none" stroke="#c33" stroke-width="3" stroke-dasharray="6 3" marker-end="url(#r)"/>
+<text x="586" y="198" font-size="12.5" font-weight="bold" fill="#c33">高温废气</text>
+<path d="M680,320 H712" stroke="#c33" stroke-width="2.5" stroke-dasharray="6 3" marker-end="url(#r)"/>
+<text x="712" y="388" font-size="11.5" text-anchor="end" fill="#555">→ 换向阀 → 烟囱</text>
+<rect x="250" y="378" width="220" height="20" rx="6" fill="#fff6e5" stroke="#d9a441"/>
+<text x="360" y="393" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#8a5a00">每约20-30分钟换一次方向</text>
+<text x="20" y="390" font-size="11" fill="#a11">⚠ 煤气含CO约25-30%</text>
+</svg>
