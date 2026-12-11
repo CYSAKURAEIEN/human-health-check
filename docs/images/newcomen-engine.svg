@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" role="img" aria-label="纽科门大气压机剖面。机房底层是锅炉,像一口带盖的大锅,只产生接近大气压的蒸汽;汽缸竖直装在锅炉上方,上端敞口,活塞用链条挂在大梁一端,活塞上面始终保持一层水(水封);大梁中间支在机房的墙上,像跷跷板,另一端挂泵杆伸进矿井带动井下的泵;高处的蓄水箱供喷水和水封用水。阀门: 进汽阀(锅炉通汽缸)、喷水阀(冷水喷进汽缸)、排水阀(排出冷凝水)、吸气阀(排出空气)。工作循环每分钟约10-15次: 泵杆一端较重把活塞拉到顶部,同时进汽;关进汽阀,喷冷水,蒸汽冷凝,压力骤降;大气压把活塞压下去,泵杆提水" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>纽科门大气压机剖面</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker>
+</defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">纽科门大气压机剖面</text>
+<!-- 机房墙 -->
+<rect x="330" y="120" width="40" height="300" fill="#d8c7a8" stroke="#6b4a1f"/>
+<path d="M20,420 H700" stroke="#8a7a55" stroke-width="3"/>
+<!-- 大梁 -->
+<path d="M150,108 L560,108" stroke="#8a5a2b" stroke-width="16" stroke-linecap="round"/>
+<path d="M335,120 L350,104 L365,120 Z" fill="#555"/>
+<!-- 弓头 -->
+<path d="M150,100 A20,20 0 0,0 150,140" fill="none" stroke="#8a5a2b" stroke-width="4"/>
+<path d="M560,100 A20,20 0 0,1 560,140" fill="none" stroke="#8a5a2b" stroke-width="4"/>
+<text x="350" y="94" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">大梁(摇杆),中间支在墙上</text>
+<!-- 链和活塞杆 -->
+<path d="M132,120 V196" stroke="#555" stroke-width="3" stroke-dasharray="4 2"/>
+<!-- 汽缸 -->
+<rect x="90" y="180" width="84" height="130" fill="#f5f5f5" stroke="#333" stroke-width="4"/>
+<rect x="94" y="196" width="76" height="14" fill="#9ec5e8"/>
+<rect x="94" y="210" width="76" height="14" fill="#666"/>
+<text x="132" y="260" font-size="12" text-anchor="middle" fill="#333">蒸汽</text>
+<text x="26" y="200" font-size="12" fill="#0b5cad">水封</text><path d="M52,198 H94" stroke="#0b5cad"/>
+<text x="26" y="222" font-size="12" fill="#222">活塞</text><path d="M52,218 H94" stroke="#999"/>
+<text x="26" y="160" font-size="12.5" font-weight="bold" fill="#222">汽缸(上端敞口)</text>
+<text x="210" y="160" font-size="12" fill="#222">链条</text><path d="M206,156 L136,150" stroke="#999"/>
+<!-- 锅炉 -->
+<path d="M70,370 V340 Q70,318 132,316 Q194,318 194,340 V370 Z" fill="#cfd8e3" stroke="#333" stroke-width="3"/>
+<rect x="74" y="350" width="116" height="20" fill="#9ec5e8"/>
+<rect x="60" y="370" width="144" height="50" fill="#b5482d" stroke="#6b4a1f"/>
+<path d="M90,410 Q100,385 110,410 Q120,380 132,410 Q144,385 156,410 Q166,388 176,410 Z" fill="#f3a333"/>
+<text x="132" y="400" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">炉膛</text>
+<text x="210" y="352" font-size="12.5" font-weight="bold" fill="#222">锅炉(接近大气压)</text>
+<!-- 进汽阀 -->
+<path d="M132,316 V310" stroke="#333" stroke-width="8"/>
+<rect x="122" y="306" width="20" height="8" fill="#c33"/>
+<text x="210" y="318" font-size="12" fill="#c33">进汽阀</text><path d="M206,314 L144,310" stroke="#c33"/>
+<!-- 蓄水箱 和喷水管 -->
+<rect x="200" y="180" width="70" height="40" fill="#9ec5e8" stroke="#333" stroke-width="2"/>
+<text x="235" y="204" font-size="12" text-anchor="middle" fill="#222">蓄水箱</text>
+<path d="M235,220 V290 H178" fill="none" stroke="#0b5cad" stroke-width="5"/>
+<rect x="220" y="250" width="30" height="10" fill="#0b5cad"/>
+<text x="258" y="260" font-size="12" fill="#0b5cad">喷水阀</text>
+<path d="M178,290 L160,284 M178,290 L158,296" stroke="#0b5cad" stroke-width="2"/>
+<path d="M210,190 H182 V196" fill="none" stroke="#0b5cad" stroke-width="2"/>
+<text x="275" y="196" font-size="11.5" fill="#0b5cad">也给水封补水</text>
+<!-- 排水阀和吸气阀 -->
+<path d="M90,300 H40 V440" fill="none" stroke="#555" stroke-width="4"/>
+<rect x="52" y="294" width="14" height="12" fill="#555"/>
+<text x="20" y="282" font-size="12" fill="#333">排水阀</text>
+<path d="M90,254 H62" stroke="#555" stroke-width="3"/>
+<path d="M62,246 L54,254 L62,262" fill="none" stroke="#555" stroke-width="2"/>
+<text x="20" y="250" font-size="12" fill="#333">吸气阀</text>
+<!-- 泵杆 -->
+<path d="M578,120 V420" stroke="#555" stroke-width="5"/>
+<rect x="566" y="380" width="24" height="70" fill="none" stroke="#333" stroke-width="2"/>
+<text x="596" y="200" font-size="12.5" font-weight="bold" fill="#222">泵杆</text>
+<text x="596" y="216" font-size="12" fill="#444">伸进矿井,</text>
+<text x="596" y="232" font-size="12" fill="#444">带动井下的泵</text>
+<text x="596" y="420" font-size="12" fill="#444">矿井</text>
+<!-- 运动箭头 -->
+<path d="M618,300 V250" stroke="#333" stroke-width="2.5" marker-end="url(#k)"/>
+<text x="626" y="280" font-size="12" fill="#333">提水</text>
+<!-- 循环框 -->
+<rect x="390" y="250" width="160" height="150" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12" fill="#333">
+<text x="400" y="270" font-weight="bold">每分钟约10-15次:</text>
+<text x="400" y="290">1. 泵杆重,活塞被拉到顶</text>
+<text x="400" y="306">    同时进汽,赶走空气</text>
+<text x="400" y="324">2. 关进汽阀,喷冷水</text>
+<text x="400" y="342">3. 蒸汽冷凝,压力骤降</text>
+<text x="400" y="360">4. 大气压压下活塞,</text>
+<text x="400" y="376">    泵杆提水</text>
+<text x="400" y="394">5. 排出冷凝水,再来</text>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 510" width="820" height="510" role="img" aria-label="同样送8 kW、单程300 m、允许压降5%,用铜线时: 110 V电流约73 A,截面约130 mm²,用铜约700 kg,根本做不起;220 V电流约36 A,截面35 mm²(直径约6.7 mm),用铜约190 kg;440 V电流约18 A,截面约9 mm²,用铜约50 kg。电压加倍,同样的压降比例下用铜量降到1/4;距离加倍,用铜量是4倍" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>电压与用铜量对比</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="17" fill="#222" font-weight="bold">同样送8 kW、单程300 m、压降5%: 电压越高,用铜越少</text>
+<text x="70" y="80" text-anchor="middle" font-size="12" fill="#555" font-weight="bold">电压</text>
+<text x="150" y="80" text-anchor="middle" font-size="12" fill="#555" font-weight="bold">导线截面(按比例)</text>
+<text x="330" y="80" text-anchor="middle" font-size="12" fill="#555" font-weight="bold">用铜量</text>
+<text x="70" y="145" text-anchor="middle" font-size="16" fill="#222" font-weight="bold">110 V</text>
+<text x="70" y="164" text-anchor="middle" font-size="11" fill="#555">约73 A</text>
+<circle cx="190" cy="140" r="36.5" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1.5"/>
+<text x="190" y="192.48561360317242" text-anchor="middle" font-size="11" fill="#333">约130 mm²</text>
+<rect x="330" y="124" width="434.0" height="32" rx="3" fill="#c33" stroke="none" stroke-width="0"/>
+<text x="756.0" y="145" text-anchor="end" font-size="13" fill="#fff" font-weight="bold">约700 kg —— 根本做不起</text>
+<text x="70" y="255" text-anchor="middle" font-size="16" fill="#222" font-weight="bold">220 V</text>
+<text x="70" y="274" text-anchor="middle" font-size="11" fill="#555">约36 A</text>
+<circle cx="190" cy="250" r="18.9" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1.5"/>
+<text x="190" y="284" text-anchor="middle" font-size="11" fill="#333">35 mm²(直径约6.7 mm)</text>
+<rect x="330" y="234" width="117.8" height="32" rx="3" fill="#e08a00" stroke="none" stroke-width="0"/>
+<text x="455.8" y="255" text-anchor="start" font-size="13" fill="#222" font-weight="bold">约190 kg</text>
+<text x="70" y="365" text-anchor="middle" font-size="16" fill="#222" font-weight="bold">440 V</text>
+<text x="70" y="384" text-anchor="middle" font-size="11" fill="#555">约18 A</text>
+<circle cx="190" cy="360" r="9.6" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1.5"/>
+<text x="190" y="394" text-anchor="middle" font-size="11" fill="#333">约9 mm²</text>
+<rect x="330" y="344" width="31.0" height="32" rx="3" fill="#2a7a3a" stroke="none" stroke-width="0"/>
+<text x="369.0" y="365" text-anchor="start" font-size="13" fill="#222" font-weight="bold">约50 kg</text>
+<text x="410" y="470" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">电压加倍,同样的压降比例下,用铜量降到1/4;距离加倍,用铜量是4倍</text>
+<text x="410" y="490" text-anchor="middle" font-size="12" fill="#555">电站要建在负荷中心附近;水车离村子远时,宁可提高电压远送</text>
+</svg>

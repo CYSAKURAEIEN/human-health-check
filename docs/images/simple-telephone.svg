@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" role="img" aria-label="最简单的电话,每端一套: 碳粒话筒(两片碳板夹一层碳粒,一片连着薄膜)和3-6 V电池、感应线圈的一次线圈串成一个回路;声音推动薄膜,碳粒时紧时松,电阻变化,电流随声音变化;感应线圈是小变压器,把变化的电流升压后经二次线圈送上线路;线路另一端接对方的感应线圈和听筒,听筒是一个小电磁铁加约0.2 mm的软铁片,铁片跟着电流振动发声。线路尽量用两根线,每隔几根杆交叉换位一次;铁线几千米到十几千米,铜线更远;另加手摇小发电机和电铃呼叫对方" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>最简单的电话</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="17" fill="#222" font-weight="bold">最简单的电话: 每端一套话筒、听筒、电池和感应线圈</text>
+<text x="90" y="56" text-anchor="middle" font-size="14" fill="#15a" font-weight="bold">甲端</text>
+<rect x="120" y="90" width="60" height="50" rx="4" fill="#eee" stroke="#333" stroke-width="1.5"/>
+<path d="M126,96 V134" fill="none" stroke="#333" stroke-width="3"/>
+<path d="M174,96 V134" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="136" cy="102" r="2.4" fill="#333"/>
+<circle cx="136" cy="110" r="2.4" fill="#333"/>
+<circle cx="136" cy="118" r="2.4" fill="#333"/>
+<circle cx="136" cy="126" r="2.4" fill="#333"/>
+<circle cx="142" cy="102" r="2.4" fill="#333"/>
+<circle cx="142" cy="110" r="2.4" fill="#333"/>
+<circle cx="142" cy="118" r="2.4" fill="#333"/>
+<circle cx="142" cy="126" r="2.4" fill="#333"/>
+<circle cx="148" cy="102" r="2.4" fill="#333"/>
+<circle cx="148" cy="110" r="2.4" fill="#333"/>
+<circle cx="148" cy="118" r="2.4" fill="#333"/>
+<circle cx="148" cy="126" r="2.4" fill="#333"/>
+<circle cx="154" cy="102" r="2.4" fill="#333"/>
+<circle cx="154" cy="110" r="2.4" fill="#333"/>
+<circle cx="154" cy="118" r="2.4" fill="#333"/>
+<circle cx="154" cy="126" r="2.4" fill="#333"/>
+<circle cx="160" cy="102" r="2.4" fill="#333"/>
+<circle cx="160" cy="110" r="2.4" fill="#333"/>
+<circle cx="160" cy="118" r="2.4" fill="#333"/>
+<circle cx="160" cy="126" r="2.4" fill="#333"/>
+<circle cx="166" cy="102" r="2.4" fill="#333"/>
+<circle cx="166" cy="110" r="2.4" fill="#333"/>
+<circle cx="166" cy="118" r="2.4" fill="#333"/>
+<circle cx="166" cy="126" r="2.4" fill="#333"/>
+<text x="150" y="72" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">碳粒话筒</text>
+<path d="M120,115 H90 V200" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M78,200 H102" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M84,208 H96" fill="none" stroke="#333" stroke-width="5"/>
+<text x="70" y="210" text-anchor="end" font-size="11" fill="#333">3-6 V</text>
+<path d="M90,208 V266 H160 V258" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M180,115 H190 V156 H160 V174" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="140" y="170" width="90" height="92" rx="4" fill="#fafafa" stroke="#888" stroke-width="1"/>
+<path d="M150,178 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M150,193 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M150,208 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M150,223 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M150,238 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M150,253 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M200,176 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,185 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,194 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,203 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,212 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,221 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,230 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,239 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,248 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,257 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M185,172 V260" fill="none" stroke="#666" stroke-width="4"/>
+<path d="M210,174 V156 H255 V213 H280" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="280" y="190" width="46" height="46" rx="23" fill="#d9dde3" stroke="#333" stroke-width="1.5"/>
+<path d="M288,190 V236" fill="none" stroke="#555" stroke-width="2"/>
+<text x="303" y="256" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">听筒</text>
+<text x="303" y="272" text-anchor="middle" font-size="10" fill="#555">电磁铁+约0.2 mm 软铁片</text>
+<text x="185" y="282" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">感应线圈</text>
+<text x="185" y="298" text-anchor="middle" font-size="10" fill="#555">(左一次、右二次;升压后送上线路)</text>
+<text x="500" y="56" text-anchor="middle" font-size="14" fill="#15a" font-weight="bold">乙端</text>
+<rect x="530" y="90" width="60" height="50" rx="4" fill="#eee" stroke="#333" stroke-width="1.5"/>
+<path d="M536,96 V134" fill="none" stroke="#333" stroke-width="3"/>
+<path d="M584,96 V134" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="546" cy="102" r="2.4" fill="#333"/>
+<circle cx="546" cy="110" r="2.4" fill="#333"/>
+<circle cx="546" cy="118" r="2.4" fill="#333"/>
+<circle cx="546" cy="126" r="2.4" fill="#333"/>
+<circle cx="552" cy="102" r="2.4" fill="#333"/>
+<circle cx="552" cy="110" r="2.4" fill="#333"/>
+<circle cx="552" cy="118" r="2.4" fill="#333"/>
+<circle cx="552" cy="126" r="2.4" fill="#333"/>
+<circle cx="558" cy="102" r="2.4" fill="#333"/>
+<circle cx="558" cy="110" r="2.4" fill="#333"/>
+<circle cx="558" cy="118" r="2.4" fill="#333"/>
+<circle cx="558" cy="126" r="2.4" fill="#333"/>
+<circle cx="564" cy="102" r="2.4" fill="#333"/>
+<circle cx="564" cy="110" r="2.4" fill="#333"/>
+<circle cx="564" cy="118" r="2.4" fill="#333"/>
+<circle cx="564" cy="126" r="2.4" fill="#333"/>
+<circle cx="570" cy="102" r="2.4" fill="#333"/>
+<circle cx="570" cy="110" r="2.4" fill="#333"/>
+<circle cx="570" cy="118" r="2.4" fill="#333"/>
+<circle cx="570" cy="126" r="2.4" fill="#333"/>
+<circle cx="576" cy="102" r="2.4" fill="#333"/>
+<circle cx="576" cy="110" r="2.4" fill="#333"/>
+<circle cx="576" cy="118" r="2.4" fill="#333"/>
+<circle cx="576" cy="126" r="2.4" fill="#333"/>
+<text x="560" y="72" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">碳粒话筒</text>
+<path d="M530,115 H500 V200" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M488,200 H512" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M494,208 H506" fill="none" stroke="#333" stroke-width="5"/>
+<text x="480" y="210" text-anchor="end" font-size="11" fill="#333">3-6 V</text>
+<path d="M500,208 V266 H570 V258" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M590,115 H600 V156 H570 V174" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="550" y="170" width="90" height="92" rx="4" fill="#fafafa" stroke="#888" stroke-width="1"/>
+<path d="M560,178 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M560,193 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M560,208 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M560,223 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M560,238 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M560,253 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M610,176 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,185 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,194 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,203 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,212 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,221 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,230 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,239 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,248 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,257 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M595,172 V260" fill="none" stroke="#666" stroke-width="4"/>
+<path d="M620,174 V156 H665 V213 H690" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="690" y="190" width="46" height="46" rx="23" fill="#d9dde3" stroke="#333" stroke-width="1.5"/>
+<path d="M698,190 V236" fill="none" stroke="#555" stroke-width="2"/>
+<text x="713" y="256" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">听筒</text>
+<text x="713" y="272" text-anchor="middle" font-size="10" fill="#555">电磁铁+约0.2 mm 软铁片</text>
+<text x="595" y="282" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">感应线圈</text>
+<text x="595" y="298" text-anchor="middle" font-size="10" fill="#555">(左一次、右二次;升压后送上线路)</text>
+<path d="M326,213 H350 V80 H760 V213 H736" fill="none" stroke="#c33" stroke-width="2.5"/>
+<path d="M210,258 V340 H620 V258" fill="none" stroke="#c33" stroke-width="2.5"/>
+<text x="420" y="104" text-anchor="middle" font-size="12" fill="#c33" font-weight="bold">线路(尽量用两根线,</text>
+<text x="420" y="120" text-anchor="middle" font-size="12" fill="#c33" font-weight="bold">每隔几根杆交叉换位一次)</text>
+<text x="410" y="360" text-anchor="middle" font-size="11" fill="#555">铁线几千米到十几千米;铜线更远</text>
+<text x="410" y="404" text-anchor="middle" font-size="12" fill="#333">声音推动薄膜 → 碳粒时紧时松,电阻变化 → 电流随声音变化 → 听筒的铁片跟着振动</text>
+<text x="410" y="424" text-anchor="middle" font-size="11" fill="#555">另加一个手摇小发电机和电铃,用来呼叫对方(图中未画)</text>
+</svg>

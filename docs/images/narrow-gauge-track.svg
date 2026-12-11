@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="窄轨铁路的轨道断面。路基顶面做成中间高两边低的路拱,两侧挖排水沟;上面铺碎石道砟,厚约150-250 mm,排水、分散压力、固定枕木;硬木枕木长约1.2-1.5 m(窄轨),间距约0.7-0.9 m;熟铁或钢轧制的工字形或丁字形轨条用道钉或螺栓固定在枕木上;两条铁轨内侧之间的距离是轨距,窄轨600-1000 mm,社区内部线路600-760 mm足够;标准轨距1435 mm。轨条每米质量: 马拉线路约7-10 kg/m,小机车约12-20 kg/m;接头留约3-6 mm伸缩缝,用鱼尾板和螺栓连接" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>窄轨铁路的轨道断面</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="380" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">窄轨铁路的轨道断面</text>
+<!-- 路基 路拱 -->
+<path d="M20,300 L90,300 L110,330 L130,330 L150,280 Q380,256 610,280 L630,330 L650,330 L670,300 L740,300 V390 H20 Z" fill="#d9c9a3" stroke="#8a7a55" stroke-width="2"/>
+<!-- 道砟 -->
+<path d="M190,274 Q380,252 570,274 L520,214 H240 Z" fill="#b8b2a6" stroke="#666" stroke-width="1.5"/>
+<g fill="#888"><circle cx="260" cy="250" r="4"/><circle cx="300" cy="262" r="5"/><circle cx="350" cy="248" r="4"/><circle cx="420" cy="258" r="5"/><circle cx="470" cy="246" r="4"/><circle cx="510" cy="260" r="4"/><circle cx="380" cy="264" r="4"/></g>
+<!-- 枕木 -->
+<rect x="230" y="200" width="300" height="22" fill="#a0784a" stroke="#6b4a1f" stroke-width="2"/>
+<!-- 轨条 (工字形) 左 x=300 右 x=460 -->
+<g fill="#666" stroke="#333">
+<path d="M282,200 H318 V194 H304 V170 H312 V160 H288 V170 H296 V194 H282 Z"/>
+<path d="M442,200 H478 V194 H464 V170 H472 V160 H448 V170 H456 V194 H442 Z"/>
+</g>
+<g fill="#333"><rect x="276" y="192" width="5" height="14"/><rect x="319" y="192" width="5" height="14"/><rect x="436" y="192" width="5" height="14"/><rect x="479" y="192" width="5" height="14"/></g>
+<!-- 轨距 -->
+<path d="M312,140 H448" stroke="#c33" stroke-width="1.5" marker-start="url(#k)" marker-end="url(#k)"/>
+<path d="M312,145 V160 M448,145 V160" stroke="#c33" stroke-dasharray="2 2"/>
+<text x="380" y="132" font-size="13" font-weight="bold" text-anchor="middle" fill="#c33">轨距(两轨内侧): 窄轨600-1000 mm</text>
+<text x="380" y="112" font-size="11.5" text-anchor="middle" fill="#555">社区内部线路600-760 mm足够;标准轨距1435 mm</text>
+<!-- 枕木长 -->
+<path d="M230,234 H530" stroke="#555" stroke-width="1" marker-start="url(#k)" marker-end="url(#k)" opacity="0"/>
+<!-- 排水沟 -->
+<path d="M120,340 V310 M640,340 V310" stroke="#0b5cad" stroke-width="0"/>
+<text x="120" y="356" font-size="12" text-anchor="middle" fill="#0b5cad">排水沟</text>
+<text x="640" y="356" font-size="12" text-anchor="middle" fill="#0b5cad">排水沟</text>
+<!-- 标签 -->
+<g font-size="12.5" fill="#222">
+<text x="40" y="170" font-weight="bold">轨条(工字形或丁字形)</text><path d="M180,174 L286,180" stroke="#999"/>
+<text x="40" y="186" font-size="11.5" fill="#444">熟铁或钢轧制,每节约4-6 m</text>
+<text x="40" y="206" font-weight="bold">道钉或螺栓</text><path d="M110,210 L274,200" stroke="#999"/>
+<text x="560" y="196" font-weight="bold">枕木(硬木)</text><path d="M556,200 L532,210" stroke="#999"/>
+<text x="560" y="212" font-size="11.5" fill="#444">长约1.2-1.5 m(窄轨)</text>
+<text x="560" y="228" font-size="11.5" fill="#444">间距约0.7-0.9 m</text>
+<text x="590" y="256" font-weight="bold">道砟(碎石)</text><path d="M586,252 L540,250" stroke="#999"/>
+<text x="590" y="272" font-size="11.5" fill="#444">厚约150-250 mm</text>
+<text x="300" y="322" font-weight="bold">路基: 路拱(中间高、两边低)</text>
+</g>
+<path d="M232,226 V262" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<rect x="20" y="40" width="200" height="60" rx="6" fill="#fff6e5" stroke="#d9a441"/>
+<text x="30" y="58" font-size="11.5" fill="#333">轨条每米质量:</text>
+<text x="30" y="74" font-size="11.5" fill="#333">马拉线路约7-10 kg/m</text>
+<text x="30" y="90" font-size="11.5" fill="#333">小机车(5-10 t)约12-20 kg/m</text>
+<rect x="540" y="40" width="200" height="60" rx="6" fill="#fff6e5" stroke="#d9a441"/>
+<text x="550" y="58" font-size="11.5" fill="#333">接头: 留约3-6 mm伸缩缝,</text>
+<text x="550" y="74" font-size="11.5" fill="#333">鱼尾板和螺栓连接</text>
+<text x="550" y="90" font-size="11.5" fill="#a11">不要用铸铁做轨条</text>
+</svg>

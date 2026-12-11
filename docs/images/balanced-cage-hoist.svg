@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" width="760" height="480" role="img" aria-label="平衡式双罐笼提升系统。左边卷扬机房: 回转式蒸汽机每分钟约100转,经两级齿轮减速约1:8,带动直径约1.2 m的卷筒每分钟约13转;卷筒上反向绕两根绳,卷筒旁有带式制动器(司机一脚或一手就能刹住,最好再加重锤自动刹车),深度指示器和卷筒联动,告诉司机罐笼在哪里。两根绳向右上绕过井架顶上的两个天轮,垂进竖井,各挂一个罐笼,一个在上、一个在下,重量互相抵消;罐笼沿木制罐道上下,罐笼顶上装防坠器。井架上正常停车位置以上留出几 m的过卷高度,装挡块,碰到就自动关汽、刹车。井口有栅栏和活动门。算例: 井深50 m,每次提煤400 kg,提升速度0.8 m/s,约4.8 kW" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>平衡式双罐笼提升系统</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+<marker id="d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="380" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">平衡式双罐笼提升系统</text>
+<path d="M20,250 H540 M620,250 H740" stroke="#8a7a55" stroke-width="3"/>
+<rect x="20" y="252" width="520" height="220" fill="#efe4c8"/><rect x="620" y="252" width="120" height="220" fill="#efe4c8"/>
+<!-- 机房 -->
+<rect x="30" y="150" width="270" height="100" fill="none" stroke="#999" stroke-dasharray="5 4"/>
+<text x="40" y="168" font-size="12.5" font-weight="bold" fill="#555">卷扬机房</text>
+<rect x="40" y="200" width="70" height="40" fill="#dfe3e8" stroke="#333" stroke-width="2"/>
+<text x="75" y="225" font-size="12" text-anchor="middle" fill="#222">蒸汽机</text>
+<circle cx="135" cy="215" r="12" fill="#cfd5dc" stroke="#333" stroke-width="2"/>
+<circle cx="168" cy="205" r="24" fill="#cfd5dc" stroke="#333" stroke-width="2"/>
+<path d="M110,220 H123" stroke="#333" stroke-width="4"/>
+<text x="150" y="246" font-size="11.5" text-anchor="middle" fill="#222">齿轮减速约1:8</text>
+<!-- 卷筒 -->
+<circle cx="240" cy="205" r="30" fill="#c9a45a" stroke="#333" stroke-width="3"/>
+<circle cx="240" cy="205" r="5" fill="#333"/>
+<path d="M240,169 A36,36 0 0,1 276,205" fill="none" stroke="#2a7a3a" stroke-width="4"/>
+<text x="240" y="140" font-size="12" text-anchor="middle" fill="#222">卷筒 约1.2 m</text>
+<text x="310" y="216" font-size="11.5" fill="#2a7a3a">带式制动器</text>
+<!-- 深度指示器 -->
+<rect x="190" y="160" width="20" height="44" fill="#fff" stroke="#333"/>
+<path d="M200,164 V200" stroke="#999"/><rect x="193" y="184" width="14" height="5" fill="#c33"/>
+<text x="148" y="166" font-size="11.5" text-anchor="end" fill="#222">深度指示器</text>
+<path d="M150,162 L190,170" stroke="#999"/>
+<!-- 绳 -->
+<path d="M240,175 L554,66" stroke="#333" stroke-width="2"/>
+<path d="M240,235 L590,66" stroke="#333" stroke-width="2"/>
+<!-- 井架 -->
+<path d="M540,250 L575,60 M640,250 L605,60 M545,220 L635,220 M552,180 L628,180 M560,140 L620,140 M568,100 L612,100 M548,250 L632,100" stroke="#6b4a1f" stroke-width="3" fill="none"/>
+<circle cx="554" cy="82" r="16" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="590" cy="82" r="16" fill="none" stroke="#333" stroke-width="3"/>
+<text x="650" y="76" font-size="12.5" font-weight="bold" fill="#222">天轮</text>
+<text x="650" y="150" font-size="12.5" font-weight="bold" fill="#222">井架</text>
+<!-- 过卷高度 -->
+<rect x="550" y="118" width="80" height="6" fill="#c33"/>
+<text x="650" y="114" font-size="11.5" fill="#c33">过卷挡块</text>
+<text x="650" y="128" font-size="11" fill="#c33">(碰到自动关汽、刹车)</text>
+<path d="M535,124 V196" stroke="#c33" stroke-width="1.2" marker-start="url(#d)" marker-end="url(#d)"/>
+<text x="528" y="164" font-size="11" text-anchor="end" fill="#c33">过卷高度约几 m</text>
+<!-- 竖井 -->
+<rect x="540" y="250" width="80" height="220" fill="#fff" stroke="#8a7a55" stroke-width="2"/>
+<path d="M548,250 V470 M612,250 V470" stroke="#a0784a" stroke-width="3"/>
+<!-- 罐笼 -->
+<path d="M570,82 V200" stroke="#333" stroke-width="2"/>
+<rect x="556" y="200" width="28" height="40" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+<path d="M606,82 V400" stroke="#333" stroke-width="2"/>
+<rect x="592" y="400" width="28" height="40" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+<!-- 井口门 -->
+<path d="M520,250 V226 M640,250 V226" stroke="#2a7a3a" stroke-width="3"/>
+<text x="452" y="242" font-size="11.5" fill="#2a7a3a">井口栅栏和门</text>
+<!-- 运动 -->
+<path d="M530,232 V202" stroke="#c33" stroke-width="2" marker-end="url(#k)"/>
+<path d="M650,380 V420" stroke="#c33" stroke-width="2" marker-end="url(#k)"/>
+<g font-size="12" fill="#222">
+<text x="430" y="300" font-weight="bold">罐笼①(上行,到井口)</text>
+<text x="650" y="370" font-weight="bold">罐笼②</text><text x="650" y="440">(下行)</text>
+<text x="430" y="330">木制罐道,罐笼不摆动</text>
+<text x="430" y="348">罐笼顶上装防坠器</text>
+</g>
+<text x="380" y="122" font-size="11.5" fill="#333">两根绳在卷筒上反向绕</text>
+<rect x="30" y="300" width="380" height="166" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12" fill="#333">
+<text x="42" y="322" font-weight="bold">一上一下,罐笼和空车的重量互相抵消</text>
+<text x="42" y="340">→ 只提煤本身和绳子,功率减少一半以上</text>
+<text x="42" y="362">例: 井深50 m,每次提煤400 kg,0.8 m/s</text>
+<text x="42" y="380">   P = 400 × 9.8 × 0.8 ÷ 0.65 ≈ 4.8 kW</text>
+<text x="42" y="398">卷筒1.2 m → 每分钟约13转;机器每分钟100转</text>
+<text x="42" y="420">卷筒直径至少为钢丝绳直径的约60倍、</text>
+<text x="42" y="438">麻绳直径的约30倍</text>
+<text x="42" y="458" fill="#a11">制动器、深度指示、防过卷、防坠器缺一不许提人</text>
+</g>
+</svg>

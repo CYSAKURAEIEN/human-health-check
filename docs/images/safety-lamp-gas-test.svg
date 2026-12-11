@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-label="安全灯的结构和瓦斯检测。戴维安全灯: 油灯外面罩一个细密的铁丝网圆筒(约每厘米10-11根铁丝),瓦斯可以穿过网进来在网里燃烧,但火焰穿过网眼时热量被铁丝迅速吸走,火出不去。网破洞、网烧红、积满油垢就失效;风速约2 m/s以上时火焰可能被吹穿网眼;不能在井下打开灯罩。检测瓦斯: 在新鲜空气里把灯芯调低,火焰只剩一小点,慢慢把灯从底板举向顶板;没有变化说明瓦斯很少;火焰上方出现淡蓝色的帽子说明有瓦斯,约1.5-2%开始能看出,约3-4%帽很明显;火焰变长、灯罩里充满蓝色火焰说明已进入爆炸范围,把灯慢慢放低、从风流里撤出、迅速离开。绝不能用明火找瓦斯" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>安全灯和火焰帽</title>
+<defs><pattern id="mesh" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0,0 L6,6 M6,0 L0,6" stroke="#888" stroke-width="0.7"/></pattern></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">安全灯的结构和火焰帽</text>
+<!-- 灯 -->
+<g stroke="#333" stroke-width="1.5">
+<path d="M110,60 H150 L156,76 H104 Z" fill="#999"/>
+<rect x="114" y="40" width="32" height="20" rx="6" fill="none"/>
+<rect x="100" y="76" width="60" height="180" fill="url(#mesh)"/>
+<path d="M96,76 V256 M164,76 V256" stroke-width="3"/>
+<rect x="96" y="256" width="68" height="44" fill="#c9a35b"/>
+<rect x="104" y="300" width="52" height="10" fill="#777"/>
+</g>
+<path d="M130,250 V236" stroke="#555" stroke-width="3"/>
+<path d="M130,236 Q124,226 130,214 Q136,226 130,236 Z" fill="#f3a333"/>
+<g font-size="13" fill="#222">
+<text x="176" y="72">顶盖</text>
+<text x="176" y="140">细铁丝网圆筒</text>
+<text x="176" y="156" font-size="12" fill="#555">约每厘米10-11根</text>
+<text x="176" y="230">火焰(灯芯调低)</text>
+<text x="176" y="282">油壶</text>
+<text x="176" y="306">锁(井下不许打开)</text>
+</g>
+<text x="40" y="340" font-size="12.5" fill="#333">原理: 瓦斯能穿网进来在网里烧,</text>
+<text x="40" y="358" font-size="12.5" fill="#333">火焰穿过网眼时热量被铁丝吸走,火出不去</text>
+<line x1="360" y1="44" x2="360" y2="370" stroke="#ccc" stroke-width="1.5"/>
+<!-- 火焰帽 -->
+<text x="540" y="56" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">从底板慢慢举向顶板,看火焰上方</text>
+<g>
+<path d="M380,300 H700" stroke="#999"/>
+<!-- 1 -->
+<path d="M420,300 Q412,284 420,270 Q428,284 420,300 Z" fill="#f3a333"/>
+<text x="420" y="324" font-size="13" text-anchor="middle" fill="#222">没有变化</text>
+<text x="420" y="342" font-size="12" text-anchor="middle" fill="#2a6b2a">瓦斯很少</text>
+<!-- 2 -->
+<path d="M500,300 Q492,284 500,270 Q508,284 500,300 Z" fill="#f3a333"/>
+<path d="M500,270 Q488,256 500,240 Q512,256 500,270 Z" fill="#9ec3ff" opacity="0.8"/>
+<text x="500" y="324" font-size="13" text-anchor="middle" fill="#222">淡蓝小帽</text>
+<text x="500" y="342" font-size="12" text-anchor="middle" fill="#b08900">约1.5-2%</text>
+<!-- 3 -->
+<path d="M580,300 Q572,284 580,270 Q588,284 580,300 Z" fill="#f3a333"/>
+<path d="M580,270 Q562,240 580,200 Q598,240 580,270 Z" fill="#6fa8ff" opacity="0.85"/>
+<text x="580" y="324" font-size="13" text-anchor="middle" fill="#222">帽很明显</text>
+<text x="580" y="342" font-size="12" text-anchor="middle" fill="#c60">约3-4%</text>
+<!-- 4 -->
+<rect x="640" y="110" width="44" height="190" fill="url(#mesh)" stroke="#333"/>
+<rect x="642" y="112" width="40" height="186" fill="#3b7ddd" opacity="0.55"/>
+<text x="662" y="324" font-size="13" text-anchor="middle" fill="#c33" font-weight="bold">罩里满是</text>
+<text x="662" y="342" font-size="13" text-anchor="middle" fill="#c33" font-weight="bold">蓝火</text>
+</g>
+<text x="420" y="110" font-size="12.5" fill="#555">帽越高,</text>
+<text x="420" y="128" font-size="12.5" fill="#555">浓度越高</text>
+<text x="390" y="160" font-size="12.5" fill="#555">在暗处看,眼睛先适应黑暗</text>
+<rect x="20" y="376" width="680" height="54" rx="8" fill="#fdecec" stroke="#c33"/>
+<text x="36" y="398" font-size="13" fill="#a00">⚠ 罩里满是蓝火 = 已进入爆炸范围: 不要动作过猛,把灯慢慢放低,撤出风流,迅速离开</text>
+<text x="36" y="418" font-size="13" fill="#a00">⚠ 网破、烧红、积满油垢就失效;绝不能用蜡烛、油灯等明火找瓦斯</text>
+</svg>

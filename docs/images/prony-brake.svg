@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" role="img" aria-label="普罗尼制动器。在飞轮或皮带轮上下各夹一块木闸瓦,用两根螺栓夹紧制造摩擦;闸瓦上连一根水平的长杆,杆的另一端压在一台秤上。轴心到秤的距离是杆长R。功率P = 2π × n × F × R ÷ 60,n是每分钟转数,F是秤上读到的力。例: R = 1.0 m,秤读到50 kg(约490 N),每分钟100转,P ≈ 5.1 kW。闸瓦会发热冒烟,要浇水冷却,测量时间不要太长" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>普罗尼制动器的结构和读数方法</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+</defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">普罗尼制动器: 测实际输出功率</text>
+<!-- 轮 -->
+<circle cx="170" cy="180" r="80" fill="#e5e8ec" stroke="#333" stroke-width="4"/>
+<circle cx="170" cy="180" r="10" fill="#333"/>
+<path d="M170,80 A100,100 0 0,1 270,180" fill="none" stroke="#333" stroke-width="2" marker-end="url(#k)"/>
+<text x="262" y="110" font-size="12" fill="#333">转向</text>
+<!-- 闸瓦 -->
+<path d="M110,128 A80,80 0 0,1 230,128 L240,112 A98,98 0 0,0 100,112 Z" fill="#c9a45a" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M110,232 A80,80 0 0,0 230,232 L240,248 A98,98 0 0,1 100,248 Z" fill="#c9a45a" stroke="#6b4a1f" stroke-width="2"/>
+<!-- 螺栓 -->
+<path d="M96,100 V262 M244,100 V262" stroke="#555" stroke-width="5"/>
+<path d="M86,100 H106 M86,262 H106 M234,100 H254 M234,262 H254" stroke="#333" stroke-width="5"/>
+<!-- 长杆 连在上闸瓦 -->
+<path d="M170,96 H600" stroke="#8a5a2b" stroke-width="10"/>
+<path d="M170,96 V112" stroke="#8a5a2b" stroke-width="6"/>
+<!-- 秤 -->
+<path d="M600,96 V250" stroke="#8a5a2b" stroke-width="5"/>
+<rect x="560" y="250" width="80" height="50" fill="#cfd8e3" stroke="#333" stroke-width="2"/>
+<rect x="545" y="300" width="110" height="10" fill="#777"/>
+<text x="600" y="280" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">台秤</text>
+<text x="630" y="200" font-size="13" fill="#c33" font-weight="bold">F</text>
+<path d="M620,170 V220" stroke="#c33" stroke-width="2.5" marker-end="url(#r)"/>
+<!-- R 尺寸 -->
+<path d="M170,330 H600" stroke="#555" stroke-width="1.5" marker-start="url(#k)" marker-end="url(#k)"/>
+<path d="M170,190 V340 M600,310 V340" stroke="#999" stroke-dasharray="3 3"/>
+<text x="385" y="324" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">R: 轴心到秤的距离</text>
+<!-- 标签 -->
+<g font-size="12.5" fill="#222">
+<text x="20" y="66" font-weight="bold">木闸瓦(上下各一块)</text><path d="M80,72 L128,118" stroke="#999"/>
+<text x="20" y="300" font-weight="bold">夹紧螺栓</text><path d="M60,288 L94,262" stroke="#999"/>
+<text x="140" y="186" text-anchor="end">飞轮或</text><text x="140" y="202" text-anchor="end">皮带轮</text>
+<text x="300" y="86" font-weight="bold">水平长杆</text>
+</g>
+<path d="M280,150 Q290,130 278,118 M296,150 Q306,128 294,116" stroke="#888" fill="none" stroke-width="1.5"/>
+<text x="304" y="150" font-size="12" fill="#a11">发热冒烟 → 浇水冷却</text>
+<rect x="320" y="170" width="220" height="118" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12.5" fill="#333">
+<text x="332" y="192" font-weight="bold">P = 2π × n × F × R ÷ 60</text>
+<text x="332" y="212">n: 每分钟转数</text>
+<text x="332" y="230">F: 秤上读到的力(N)</text>
+<text x="332" y="250">例: R = 1.0 m,秤读50 kg(约490 N),</text>
+<text x="332" y="268">每分钟100转 → P ≈ 5.1 kW</text>
+</g>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 530" width="800" height="530" role="img" aria-label="伏打电堆: 在木头或玻璃棒做的框子里,从下往上依次叠铜片、泡过浓盐水并挤到不滴水的湿布、锌片,每一组铜-湿布-锌是一节,方向必须全部一致;最底下的铜片和最上面的锌片各接一根导线;湿布的水流到别层会短路。每节0.8-1.0 V,20节约16-20 V(空载),内阻很大,只能给出几十 mA;30节以上接近36 V,不要叠得更高。杯式电池: 一排杯子装稀盐水或稀硫酸,每杯插一片锌、一片铜,用导线把前一杯的铜连到后一杯的锌,比电堆好维护,不会漏液短路" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>伏打电堆与杯式电池</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="400" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">伏打电堆的叠法和杯式电池的串联</text>
+<rect x="70" y="400" width="180" height="12" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="2"/>
+<rect x="90" y="391" width="140" height="8" rx="0" fill="#d08a4a" stroke="#555" stroke-width="1"/>
+<rect x="96" y="384" width="128" height="6" rx="0" fill="#dfeefa" stroke="#555" stroke-width="1"/>
+<rect x="90" y="375" width="140" height="8" rx="0" fill="#a9b0b6" stroke="#555" stroke-width="1"/>
+<rect x="90" y="366" width="140" height="8" rx="0" fill="#d08a4a" stroke="#555" stroke-width="1"/>
+<rect x="96" y="359" width="128" height="6" rx="0" fill="#dfeefa" stroke="#555" stroke-width="1"/>
+<rect x="90" y="350" width="140" height="8" rx="0" fill="#a9b0b6" stroke="#555" stroke-width="1"/>
+<rect x="90" y="341" width="140" height="8" rx="0" fill="#d08a4a" stroke="#555" stroke-width="1"/>
+<rect x="96" y="334" width="128" height="6" rx="0" fill="#dfeefa" stroke="#555" stroke-width="1"/>
+<rect x="90" y="325" width="140" height="8" rx="0" fill="#a9b0b6" stroke="#555" stroke-width="1"/>
+<rect x="90" y="316" width="140" height="8" rx="0" fill="#d08a4a" stroke="#555" stroke-width="1"/>
+<rect x="96" y="309" width="128" height="6" rx="0" fill="#dfeefa" stroke="#555" stroke-width="1"/>
+<rect x="90" y="300" width="140" height="8" rx="0" fill="#a9b0b6" stroke="#555" stroke-width="1"/>
+<rect x="90" y="291" width="140" height="8" rx="0" fill="#d08a4a" stroke="#555" stroke-width="1"/>
+<rect x="96" y="284" width="128" height="6" rx="0" fill="#dfeefa" stroke="#555" stroke-width="1"/>
+<rect x="90" y="275" width="140" height="8" rx="0" fill="#a9b0b6" stroke="#555" stroke-width="1"/>
+<rect x="90" y="266" width="140" height="8" rx="0" fill="#d08a4a" stroke="#555" stroke-width="1"/>
+<rect x="96" y="259" width="128" height="6" rx="0" fill="#dfeefa" stroke="#555" stroke-width="1"/>
+<rect x="90" y="250" width="140" height="8" rx="0" fill="#a9b0b6" stroke="#555" stroke-width="1"/>
+<rect x="90" y="241" width="140" height="8" rx="0" fill="#d08a4a" stroke="#555" stroke-width="1"/>
+<rect x="96" y="234" width="128" height="6" rx="0" fill="#dfeefa" stroke="#555" stroke-width="1"/>
+<rect x="90" y="225" width="140" height="8" rx="0" fill="#a9b0b6" stroke="#555" stroke-width="1"/>
+<path d="M80,400 V205 M240,400 V205" fill="none" stroke="#7a5a30" stroke-width="4"/>
+<text x="160" y="197" text-anchor="middle" font-size="11" fill="#555">木或玻璃棒框子</text>
+<path d="M90,395 H40 V430" fill="none" stroke="#c33" stroke-width="2"/>
+<text x="20" y="446" text-anchor="start" font-size="11" fill="#c33">接最底下的铜片</text>
+<path d="M230,229 H290" fill="none" stroke="#333" stroke-width="2"/>
+<text x="296" y="233" text-anchor="start" font-size="11" fill="#333">接最上面的锌片</text>
+<path d="M250,399 h10 V375 h-10" fill="none" stroke="#15a" stroke-width="1.5"/>
+<text x="266" y="381" text-anchor="start" font-size="12" fill="#15a" font-weight="bold">一节 = 铜-湿布-锌</text>
+<text x="266" y="397" text-anchor="start" font-size="11" fill="#15a">每节方向必须一致</text>
+<text x="266" y="305" text-anchor="start" font-size="11" fill="#555">湿布挤到不滴水,</text>
+<text x="266" y="320" text-anchor="start" font-size="11" fill="#555">水流到别层会短路</text>
+<rect x="40" y="68" width="18" height="10" rx="0" fill="#d08a4a" stroke="#555" stroke-width="1"/>
+<text x="62" y="77" text-anchor="start" font-size="11" fill="#333">铜片</text>
+<rect x="135" y="68" width="18" height="10" rx="0" fill="#dfeefa" stroke="#555" stroke-width="1"/>
+<text x="157" y="77" text-anchor="start" font-size="11" fill="#333">湿布(浓盐水)</text>
+<rect x="230" y="68" width="18" height="10" rx="0" fill="#a9b0b6" stroke="#555" stroke-width="1"/>
+<text x="252" y="77" text-anchor="start" font-size="11" fill="#333">锌片</text>
+<text x="160" y="464" text-anchor="middle" font-size="12" fill="#222">每节0.8-1.0 V,20节约16-20 V(空载)</text>
+<text x="160" y="482" text-anchor="middle" font-size="11" fill="#555">内阻很大,只有几十 mA</text>
+<text x="160" y="500" text-anchor="middle" font-size="11" fill="#c33">30节以上接近36 V,不要叠得更高</text>
+<text x="565" y="80" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">杯式电池: 前一杯的铜连到后一杯的锌</text>
+<path d="M383,200 L387,300 H443 L447,200" fill="#eef6fb" stroke="#555" stroke-width="2"/>
+<path d="M386,225 H444" fill="none" stroke="#9bc" stroke-width="1"/>
+<rect x="395" y="170" width="8" height="115" rx="0" fill="#a9b0b6" stroke="#555" stroke-width="1"/>
+<rect x="427" y="170" width="8" height="115" rx="0" fill="#d08a4a" stroke="#555" stroke-width="1"/>
+<text x="399" y="318" text-anchor="middle" font-size="11" fill="#555">锌</text>
+<text x="431" y="318" text-anchor="middle" font-size="11" fill="#a05a20">铜</text>
+<path d="M431,170 V150 H494 V170" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M478,200 L482,300 H538 L542,200" fill="#eef6fb" stroke="#555" stroke-width="2"/>
+<path d="M481,225 H539" fill="none" stroke="#9bc" stroke-width="1"/>
+<rect x="490" y="170" width="8" height="115" rx="0" fill="#a9b0b6" stroke="#555" stroke-width="1"/>
+<rect x="522" y="170" width="8" height="115" rx="0" fill="#d08a4a" stroke="#555" stroke-width="1"/>
+<text x="494" y="318" text-anchor="middle" font-size="11" fill="#555">锌</text>
+<text x="526" y="318" text-anchor="middle" font-size="11" fill="#a05a20">铜</text>
+<path d="M526,170 V150 H589 V170" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M573,200 L577,300 H633 L637,200" fill="#eef6fb" stroke="#555" stroke-width="2"/>
+<path d="M576,225 H634" fill="none" stroke="#9bc" stroke-width="1"/>
+<rect x="585" y="170" width="8" height="115" rx="0" fill="#a9b0b6" stroke="#555" stroke-width="1"/>
+<rect x="617" y="170" width="8" height="115" rx="0" fill="#d08a4a" stroke="#555" stroke-width="1"/>
+<text x="589" y="318" text-anchor="middle" font-size="11" fill="#555">锌</text>
+<text x="621" y="318" text-anchor="middle" font-size="11" fill="#a05a20">铜</text>
+<path d="M621,170 V150 H684 V170" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M668,200 L672,300 H728 L732,200" fill="#eef6fb" stroke="#555" stroke-width="2"/>
+<path d="M671,225 H729" fill="none" stroke="#9bc" stroke-width="1"/>
+<rect x="680" y="170" width="8" height="115" rx="0" fill="#a9b0b6" stroke="#555" stroke-width="1"/>
+<rect x="712" y="170" width="8" height="115" rx="0" fill="#d08a4a" stroke="#555" stroke-width="1"/>
+<text x="684" y="318" text-anchor="middle" font-size="11" fill="#555">锌</text>
+<text x="716" y="318" text-anchor="middle" font-size="11" fill="#a05a20">铜</text>
+<path d="M399,170 V130 H365" fill="none" stroke="#333" stroke-width="2"/>
+<text x="361" y="134" text-anchor="end" font-size="11" fill="#333">引线</text>
+<path d="M716,170 V130 H750" fill="none" stroke="#333" stroke-width="2"/>
+<text x="754" y="134" text-anchor="start" font-size="11" fill="#333">引线</text>
+<text x="565" y="345" text-anchor="middle" font-size="12" fill="#555">每杯装稀盐水或稀硫酸,插一片锌、一片铜</text>
+<text x="565" y="363" text-anchor="middle" font-size="12" fill="#555">比电堆好维护,不会漏液短路</text>
+</svg>

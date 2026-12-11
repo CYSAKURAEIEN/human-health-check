@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" aria-label="滑线电桥: 1 m均匀电阻丝两端分别接待测电阻Rx和标准电阻Rs,Rs和Rx的另一端连在一起;电池接在电阻丝两端;检流计一端接Rs和Rx的连接点,另一端接滑动接头。移动滑动接头到检流计不偏转,读出到Rx一端的长度a(cm),Rx = Rs × a ÷ (100 - a);例: Rs = 10 Ω,a = 60.0 cm,Rx = 15 Ω;a在30-70 cm之间最准,不在就换一个Rs" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>滑线电桥</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#15a"/></marker></defs>
+<text x="400" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">滑线电桥: Rx = Rs × a ÷ (100 - a)</text>
+<rect x="120" y="248" width="560" height="60" rx="4" fill="#f3e6cc" stroke="#a07a40" stroke-width="1.5"/>
+<path d="M140,260 H660" fill="none" stroke="#777" stroke-width="3"/>
+<rect x="140" y="274" width="520" height="14" rx="0" fill="#fff" stroke="#888" stroke-width="1"/>
+<path d="M140.0,274 V282" fill="none" stroke="#555" stroke-width="1"/>
+<text x="140.0" y="300" text-anchor="middle" font-size="10" fill="#555">0</text>
+<path d="M192.0,274 V282" fill="none" stroke="#555" stroke-width="1"/>
+<text x="192.0" y="300" text-anchor="middle" font-size="10" fill="#555">10</text>
+<path d="M244.0,274 V282" fill="none" stroke="#555" stroke-width="1"/>
+<text x="244.0" y="300" text-anchor="middle" font-size="10" fill="#555">20</text>
+<path d="M296.0,274 V282" fill="none" stroke="#555" stroke-width="1"/>
+<text x="296.0" y="300" text-anchor="middle" font-size="10" fill="#555">30</text>
+<path d="M348.0,274 V282" fill="none" stroke="#555" stroke-width="1"/>
+<text x="348.0" y="300" text-anchor="middle" font-size="10" fill="#555">40</text>
+<path d="M400.0,274 V282" fill="none" stroke="#555" stroke-width="1"/>
+<text x="400.0" y="300" text-anchor="middle" font-size="10" fill="#555">50</text>
+<path d="M452.0,274 V282" fill="none" stroke="#555" stroke-width="1"/>
+<text x="452.0" y="300" text-anchor="middle" font-size="10" fill="#555">60</text>
+<path d="M504.0,274 V282" fill="none" stroke="#555" stroke-width="1"/>
+<text x="504.0" y="300" text-anchor="middle" font-size="10" fill="#555">70</text>
+<path d="M556.0,274 V282" fill="none" stroke="#555" stroke-width="1"/>
+<text x="556.0" y="300" text-anchor="middle" font-size="10" fill="#555">80</text>
+<path d="M608.0,274 V282" fill="none" stroke="#555" stroke-width="1"/>
+<text x="608.0" y="300" text-anchor="middle" font-size="10" fill="#555">90</text>
+<path d="M660.0,274 V282" fill="none" stroke="#555" stroke-width="1"/>
+<text x="660.0" y="300" text-anchor="middle" font-size="10" fill="#555">100</text>
+<text x="684" y="300" text-anchor="start" font-size="10" fill="#555">cm</text>
+<text x="560" y="240" text-anchor="middle" font-size="12" fill="#555">1 m 均匀电阻丝</text>
+<rect x="240.0" y="101" width="60" height="18" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="270.0" y="94" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">待测电阻 Rx</text>
+<path d="M140,110 H240.0 M300.0,110 H400" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="500.0" y="101" width="60" height="18" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="530.0" y="94" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">标准电阻 Rs</text>
+<path d="M400,110 H500.0 M560.0,110 H660" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M140,110 V260" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M660,110 V260" fill="none" stroke="#333" stroke-width="2"/>
+<circle cx="400" cy="110" r="4" fill="#333"/>
+<path d="M452.0,258 l-7,-14 h14 Z" fill="#333" stroke="#333" stroke-width="1"/>
+<path d="M400,110 V170" fill="none" stroke="#333" stroke-width="2"/>
+<circle cx="400" cy="186" r="16" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="400" y="191" text-anchor="middle" font-size="13" fill="#333" font-weight="bold">G</text>
+<path d="M400,202 V218 H452.0 V244" fill="none" stroke="#333" stroke-width="2"/>
+<text x="420" y="190" text-anchor="start" font-size="11" fill="#333">检流计</text>
+<text x="462.0" y="238" text-anchor="start" font-size="11" fill="#333">滑动接头</text>
+<path d="M120,260 H100 V360 H394 M406,360 H700 V260 H680" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M120,260 H140  M660,260 H680" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M394,344 V376" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M406,352 V368" fill="none" stroke="#333" stroke-width="5"/>
+<text x="400" y="394" text-anchor="middle" font-size="12" fill="#333" font-weight="bold">电池</text>
+<path d="M140,326 H452.0" fill="none" stroke="#15a" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="296.0" y="344" text-anchor="middle" font-size="11" fill="#15a">a(从 Rx 一端量起)</text>
+<text x="400" y="424" text-anchor="middle" font-size="12" fill="#555">例: Rs = 10 Ω,a = 60.0 cm → Rx = 10 × 60 ÷ 40 = 15 Ω;a 在30-70 cm 之间最准,不在就换一个 Rs</text>
+</svg>

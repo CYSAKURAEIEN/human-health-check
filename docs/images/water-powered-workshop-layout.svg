@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 490" width="820" height="490" role="img" aria-label="水力机修车间平面布局: 车间一端是水车房,水车经天轴(加防护罩)沿车间长边送出动力;沿天轴按工艺分区排车床区、钻床区、刨床区,钳工区和精密测量靠窗,精密测量放在光线最好、温度最稳的地方;原料和毛坯这类重物放在离门近处;通道至少约1 m,不堆东西;车间两个出口,原料进、成品出走不同的路;锻工房(铸工房、锅炉房同样)单独建在外面,离开至少约10 m防火距离,不和木工房、油料库、粮仓相邻" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>水力机修车间平面布局</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">水力机修车间平面布局(按工艺分区)</text>
+<rect x="150" y="70" width="520" height="240" rx="0" fill="#fafafa" stroke="#333" stroke-width="3"/>
+<rect x="180" y="67" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<rect x="180" y="307" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<rect x="242" y="67" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<rect x="242" y="307" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<rect x="304" y="67" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<rect x="304" y="307" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<rect x="366" y="67" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<rect x="366" y="307" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<rect x="428" y="67" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<rect x="428" y="307" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<rect x="490" y="67" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<rect x="490" y="307" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<rect x="552" y="67" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<rect x="552" y="307" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<rect x="614" y="67" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<rect x="614" y="307" width="36" height="6" rx="0" fill="#cfe3f7" stroke="#5a7a8a" stroke-width="1"/>
+<text x="410.0" y="60" text-anchor="middle" font-size="11" fill="#5a7a8a">窗</text>
+<rect x="30" y="120" width="100" height="140" rx="0" fill="#e6eef7" stroke="#333" stroke-width="2"/>
+<text x="80" y="180" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">水车房</text>
+<circle cx="80" cy="215" r="28" fill="none" stroke="#6b4a1f" stroke-width="3"/>
+<path d="M10,290 C40,282 100,298 140,290" fill="none" stroke="#4a8ac8" stroke-width="3"/>
+<text x="75" y="312" text-anchor="middle" font-size="11" fill="#4a8ac8">水渠</text>
+<path d="M108,190 H650" fill="none" stroke="#555" stroke-width="4" stroke-dasharray="12 4"/>
+<text x="646" y="184" text-anchor="end" font-size="11" fill="#555">天轴(加防护罩)</text>
+<rect x="170" y="95" width="150" height="70" rx="4" fill="#f3e6cc" stroke="#888" stroke-width="1"/>
+<text x="245.0" y="115" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">车床区</text>
+<rect x="180" y="129" width="28" height="24" rx="2" fill="#bbb" stroke="#555" stroke-width="1"/>
+<rect x="220" y="129" width="28" height="24" rx="2" fill="#bbb" stroke="#555" stroke-width="1"/>
+<rect x="260" y="129" width="28" height="24" rx="2" fill="#bbb" stroke="#555" stroke-width="1"/>
+<rect x="340" y="95" width="110" height="70" rx="4" fill="#e8f0e0" stroke="#888" stroke-width="1"/>
+<text x="395.0" y="115" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">钻床区</text>
+<rect x="350" y="129" width="28" height="24" rx="2" fill="#bbb" stroke="#555" stroke-width="1"/>
+<rect x="390" y="129" width="28" height="24" rx="2" fill="#bbb" stroke="#555" stroke-width="1"/>
+<rect x="470" y="95" width="110" height="70" rx="4" fill="#e8e4f3" stroke="#888" stroke-width="1"/>
+<text x="525.0" y="115" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">刨床区</text>
+<rect x="480" y="129" width="28" height="24" rx="2" fill="#bbb" stroke="#555" stroke-width="1"/>
+<rect x="520" y="129" width="28" height="24" rx="2" fill="#bbb" stroke="#555" stroke-width="1"/>
+<rect x="170" y="215" width="180" height="70" rx="4" fill="#f7ecd9" stroke="#888" stroke-width="1"/>
+<text x="260" y="240" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">钳工区(靠窗)</text>
+<rect x="180" y="255" width="32" height="18" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="1"/>
+<rect x="222" y="255" width="32" height="18" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="1"/>
+<rect x="264" y="255" width="32" height="18" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="1"/>
+<rect x="306" y="255" width="32" height="18" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="1"/>
+<rect x="370" y="215" width="110" height="70" rx="4" fill="#eef6fb" stroke="#888" stroke-width="1"/>
+<text x="425" y="240" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">精密测量</text>
+<text x="425" y="256" text-anchor="middle" font-size="10" fill="#555">光线最好、温度最稳</text>
+<rect x="500" y="215" width="150" height="70" rx="4" fill="#eee" stroke="#888" stroke-width="1"/>
+<text x="575" y="240" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">原料和毛坯</text>
+<text x="575" y="256" text-anchor="middle" font-size="10" fill="#555">(重物离门近)</text>
+<path d="M160,200 H660" fill="none" stroke="#2a7a3a" stroke-width="0"/>
+<text x="420.0" y="207" text-anchor="middle" font-size="10" fill="#2a7a3a">通道至少约1 m,不堆东西</text>
+<rect x="667" y="250" width="6" height="40" rx="0" fill="#fff" stroke="#2a7a3a" stroke-width="2"/>
+<text x="680" y="262" text-anchor="start" font-size="11" fill="#2a7a3a" font-weight="bold">出口1</text>
+<text x="680" y="278" text-anchor="start" font-size="10" fill="#555">原料进</text>
+<rect x="667" y="100" width="6" height="40" rx="0" fill="#fff" stroke="#2a7a3a" stroke-width="2"/>
+<text x="680" y="112" text-anchor="start" font-size="11" fill="#2a7a3a" font-weight="bold">出口2</text>
+<text x="680" y="128" text-anchor="start" font-size="10" fill="#555">成品出</text>
+<rect x="320" y="380" width="180" height="70" rx="0" fill="#f3d9cc" stroke="#c33" stroke-width="2"/>
+<text x="410" y="410" text-anchor="middle" font-size="13" fill="#c33" font-weight="bold">锻工房</text>
+<text x="410" y="428" text-anchor="middle" font-size="10" fill="#555">(铸工房、锅炉房同样分开)</text>
+<path d="M410,314 V376" fill="none" stroke="#c33" stroke-width="1.5"/>
+<path d="M403,314 H417 M403,376 H417" fill="none" stroke="#c33" stroke-width="1.5"/>
+<text x="420" y="345" text-anchor="start" font-size="12" fill="#c33" font-weight="bold">防火距离至少约10 m</text>
+<text x="420" y="361" text-anchor="start" font-size="10" fill="#555">不和木工房、油料库、粮仓相邻</text>
+<text x="410" y="474" text-anchor="middle" font-size="12" fill="#333">天轴、皮带、齿轮全部加防护罩;每个车间至少两个出口;原料进、成品出走不同的路</text>
+</svg>

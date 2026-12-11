@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" width="760" height="460" role="img" aria-label="侧明轮和尾明轮的布置。左上侧视: 轮子装在船中部舷侧,桨板中心所在圆直径D(算例2.4 m),桨板高约为轮径的1/8-1/6,浸入水中约为一块桨板的高度,不要埋得太深;船底到水线的深度是吃水,明轮船吃水浅。右上俯视: 侧明轮两侧各一个,装在同一根轴上,两个轮分开驱动能帮助转向;桨板宽(沿轮轴方向)约为轮径的1/3-1/2。下方: 尾明轮是一个宽轮装在船尾,适合浅而窄的河道,船体可以做得很窄。算例: 船速3 m/s,滑失20%,桨板中心速度3.75 m/s,直径2.4 m时每分钟约30转" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>侧明轮和尾明轮的布置</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="380" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">侧明轮和尾明轮</text>
+<!-- 侧视 侧明轮 -->
+<text x="380" y="70" font-size="14" font-weight="bold" text-anchor="end" fill="#555">侧明轮(侧视)</text>
+<rect x="20" y="170" width="380" height="70" fill="#cfe3f3"/>
+<path d="M20,170 H400" stroke="#0b5cad" stroke-width="2"/>
+<path d="M40,150 H360 L380,165 L360,190 H60 L40,180 Z" fill="#e8d7b5" stroke="#333" stroke-width="2"/>
+<!-- 轮 D=2.4 m: 半径 60 px (25 px/m) -->
+<circle cx="210" cy="118" r="60" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="210" cy="118" r="70" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="210" cy="118" r="6" fill="#333"/>
+<g stroke="#8a5a2b" stroke-width="7">
+<path d="M210,48 V58"/><path d="M210,178 V188"/><path d="M140,118 H150"/><path d="M270,118 H280"/>
+<path d="M161,69 L168,76"/><path d="M259,69 L252,76"/><path d="M161,167 L168,160"/><path d="M259,167 L252,160"/>
+</g>
+<path d="M210,118 L210,58" stroke="#555"/>
+<path d="M150,30 H270" stroke="none"/>
+<!-- D 标注 -->
+<path d="M150,118 H270" stroke="#c33" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="240" y="112" font-size="12" fill="#c33" font-weight="bold">D</text>
+<!-- 浸水深度 -->
+<path d="M300,170 V188" stroke="#0b5cad" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<path d="M216,188 H310" stroke="#0b5cad" stroke-dasharray="3 3"/>
+<text x="314" y="184" font-size="11.5" fill="#0b5cad">浸水约一块桨板高</text>
+<!-- 吃水 -->
+<path d="M70,170 V190" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="66" y="210" font-size="12" fill="#222">吃水(浅)</text>
+<text x="20" y="80" font-size="12" fill="#222">桨板高: 约D的1/8-1/6</text>
+<path d="M120,76 L206,52" stroke="#999"/>
+<text x="20" y="262" font-size="12" fill="#333">D: 桨板中心所在圆的直径(算例2.4 m,每分钟约30转)</text>
+<text x="20" y="280" font-size="12" fill="#333">滑失约15%-25%: 桨板中心速度 = 船速 ÷ (1 − 滑失)</text>
+<!-- 俯视 -->
+<text x="590" y="56" font-size="14" font-weight="bold" text-anchor="middle" fill="#555">侧明轮(俯视)</text>
+<path d="M590,70 Q640,90 640,140 V250 H540 V140 Q540,90 590,70 Z" fill="#e8d7b5" stroke="#333" stroke-width="2"/>
+<rect x="500" y="150" width="34" height="60" fill="#c9a45a" stroke="#333" stroke-width="2"/>
+<rect x="646" y="150" width="34" height="60" fill="#c9a45a" stroke="#333" stroke-width="2"/>
+<path d="M500,180 H680" stroke="#333" stroke-width="3" stroke-dasharray="6 3"/>
+<path d="M500,140 H534" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="490" y="134" font-size="11.5" text-anchor="end" fill="#222">桨板宽约D的1/3-1/2</text>
+<text x="590" y="274" font-size="12" text-anchor="middle" fill="#222">两侧各一个,装在同一根轴上</text>
+<text x="590" y="290" font-size="12" text-anchor="middle" fill="#222">分开驱动能帮助转向</text>
+<text x="700" y="186" font-size="11" fill="#555">轴</text>
+<!-- 尾明轮 -->
+<path d="M20,310 H740" stroke="#ccc"/>
+<text x="380" y="334" font-size="14" font-weight="bold" text-anchor="middle" fill="#555">尾明轮(侧视)</text>
+<rect x="20" y="400" width="720" height="50" fill="#cfe3f3"/>
+<path d="M20,400 H740" stroke="#0b5cad" stroke-width="2"/>
+<path d="M120,382 H540 L560,396 V412 H140 L110,398 Z" fill="#e8d7b5" stroke="#333" stroke-width="2"/>
+<circle cx="610" cy="370" r="50" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="610" cy="370" r="5" fill="#333"/>
+<g stroke="#8a5a2b" stroke-width="7"><path d="M610,320 V330"/><path d="M610,410 V420"/><path d="M560,370 H570"/><path d="M650,370 H660"/><path d="M575,335 L582,342"/><path d="M645,335 L638,342"/><path d="M575,405 L582,398"/><path d="M645,405 L638,398"/></g>
+<path d="M550,374 L600,368" stroke="#555" stroke-width="3"/>
+<text x="140" y="372" font-size="12" fill="#222">一个宽轮装在船尾 → 船体可以很窄,适合浅而窄的河道</text>
+</svg>

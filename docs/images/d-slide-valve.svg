@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" role="img" aria-label="D形滑阀的三个位置。阀座上开三个口: 两端两个汽口通往汽缸两端,中间一个排汽口;滑阀是倒扣的盒子,在阀座上来回滑动,罩在充满锅炉蒸汽的阀箱里,由曲轴上的偏心轮带动。中间位置: 两个汽口都被盖住,滑阀外缘比汽口外缘多盖住的一段就是外余面,有了它进汽才能在行程中途关闭,蒸汽才能膨胀做功。滑阀移向右侧: 左汽口露出,蒸汽进入汽缸左端推活塞向右;右汽口经滑阀内腔接通排汽口排汽。滑阀移向左侧: 反过来。导程是活塞到达行程端点时汽口已经打开的一点点,约1-3 mm;偏心距等于汽口宽度加外余面,例如1.3 cm + 1.0 cm ≈ 2.3 cm" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>D形滑阀的三个位置</title>
+<defs><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#222"/></marker></defs>
+<text x="480" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">D形滑阀的三个位置</text>
+<rect x="45" y="80" width="240" height="70" fill="#fde3d8" stroke="#333" stroke-width="2"/>
+<rect x="45" y="150" width="240" height="30" fill="#cfd5dc" stroke="#333" stroke-width="2"/>
+<rect x="99.0" y="150" width="26" height="30" fill="#fff" stroke="#333"/>
+<rect x="205.0" y="150" width="26" height="30" fill="#fff" stroke="#333"/>
+<rect x="145.0" y="150" width="40" height="30" fill="#eee" stroke="#333"/>
+<path d="M99.0,180 L99.0,188 L19,188 L19,212 L41,212 L41,202 L125.0,202 L125.0,180 Z" fill="#fff" stroke="#333"/>
+<path d="M231.0,180 L231.0,188 L311,188 L311,212 L289,212 L289,202 L205.0,202 L205.0,180 Z" fill="#fff" stroke="#333"/>
+<path d="M145.0,180 L145.0,196 L185.0,196 L185.0,180 Z" fill="#fff" stroke="#333"/>
+<rect x="15" y="212" width="300" height="58" fill="#fff" stroke="#333" stroke-width="3"/>
+<rect x="43" y="212" width="16" height="56" fill="#666"/>
+<path d="M79.0,150 V116 H251.0 V150 H205.0 V134 H125.0 V150 Z" fill="#a0784a" stroke="#333" stroke-width="2"/>
+<path d="M251.0,130 H315" stroke="#555" stroke-width="3"/>
+<text x="165" y="66" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">① 中间位置</text>
+<text x="165" y="290" font-size="12" text-anchor="middle" fill="#444">两个汽口都被盖住</text>
+<path d="M231.0,110 H251.0" stroke="#222" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<path d="M231.0,104 V154" stroke="#222" stroke-width="0.8" stroke-dasharray="2 2"/>
+<text x="255.0" y="106" font-size="12" fill="#222">外余面</text>
+<text x="112.0" y="169" font-size="10" text-anchor="middle" fill="#555">汽口</text>
+<text x="165" y="169" font-size="10" text-anchor="middle" fill="#555">排汽口</text>
+<rect x="360" y="80" width="240" height="70" fill="#fde3d8" stroke="#333" stroke-width="2"/>
+<rect x="360" y="150" width="240" height="30" fill="#cfd5dc" stroke="#333" stroke-width="2"/>
+<rect x="414.0" y="150" width="26" height="30" fill="#fff" stroke="#333"/>
+<rect x="520.0" y="150" width="26" height="30" fill="#fff" stroke="#333"/>
+<rect x="460.0" y="150" width="40" height="30" fill="#eee" stroke="#333"/>
+<path d="M414.0,180 L414.0,188 L334,188 L334,212 L356,212 L356,202 L440.0,202 L440.0,180 Z" fill="#fff" stroke="#333"/>
+<path d="M546.0,180 L546.0,188 L626,188 L626,212 L604,212 L604,202 L520.0,202 L520.0,180 Z" fill="#fff" stroke="#333"/>
+<path d="M460.0,180 L460.0,196 L500.0,196 L500.0,180 Z" fill="#fff" stroke="#333"/>
+<rect x="330" y="212" width="300" height="58" fill="#fff" stroke="#333" stroke-width="3"/>
+<rect x="370" y="212" width="16" height="56" fill="#666"/>
+<path d="M440.0,150 V116 H612.0 V150 H566.0 V134 H486.0 V150 Z" fill="#a0784a" stroke="#333" stroke-width="2"/>
+<path d="M612.0,130 H630" stroke="#555" stroke-width="3"/>
+<text x="480" y="66" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">② 滑阀移到最右</text>
+<text x="480" y="290" font-size="12" text-anchor="middle" fill="#444">左端进汽,右端排汽,活塞向右</text>
+<path d="M427.0,100 L427.0,195 L345,195 L345,240" fill="none" stroke="#c33" stroke-width="2.5" marker-end="url(#r)"/>
+<path d="M615,240 L615,195 L533.0,195 L533.0,158 L510,142 L480,158 L480,194" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-dasharray="5 3" marker-end="url(#b)"/>
+<text x="480" y="208" font-size="11" text-anchor="middle" fill="#0b5cad">排汽</text>
+<rect x="675" y="80" width="240" height="70" fill="#fde3d8" stroke="#333" stroke-width="2"/>
+<rect x="675" y="150" width="240" height="30" fill="#cfd5dc" stroke="#333" stroke-width="2"/>
+<rect x="729.0" y="150" width="26" height="30" fill="#fff" stroke="#333"/>
+<rect x="835.0" y="150" width="26" height="30" fill="#fff" stroke="#333"/>
+<rect x="775.0" y="150" width="40" height="30" fill="#eee" stroke="#333"/>
+<path d="M729.0,180 L729.0,188 L649,188 L649,212 L671,212 L671,202 L755.0,202 L755.0,180 Z" fill="#fff" stroke="#333"/>
+<path d="M861.0,180 L861.0,188 L941,188 L941,212 L919,212 L919,202 L835.0,202 L835.0,180 Z" fill="#fff" stroke="#333"/>
+<path d="M775.0,180 L775.0,196 L815.0,196 L815.0,180 Z" fill="#fff" stroke="#333"/>
+<rect x="645" y="212" width="300" height="58" fill="#fff" stroke="#333" stroke-width="3"/>
+<rect x="889" y="212" width="16" height="56" fill="#666"/>
+<path d="M663.0,150 V116 H835.0 V150 H789.0 V134 H709.0 V150 Z" fill="#a0784a" stroke="#333" stroke-width="2"/>
+<path d="M835.0,130 H945" stroke="#555" stroke-width="3"/>
+<text x="795" y="66" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">③ 滑阀移到最左</text>
+<text x="795" y="290" font-size="12" text-anchor="middle" fill="#444">右端进汽,左端排汽,活塞向左</text>
+<path d="M848.0,100 L848.0,195 L930,195 L930,240" fill="none" stroke="#c33" stroke-width="2.5" marker-end="url(#r)"/>
+<path d="M660,240 L660,195 L742.0,195 L742.0,158 L765,142 L795,158 L795,194" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-dasharray="5 3" marker-end="url(#b)"/>
+<text x="795" y="208" font-size="11" text-anchor="middle" fill="#0b5cad">排汽</text>
+<text x="165" y="96" font-size="11.5" text-anchor="middle" fill="#a33">阀箱: 充满锅炉蒸汽</text>
+<rect x="20" y="320" width="920" height="138" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12.5" fill="#333">
+<text x="34" y="342"><tspan font-weight="bold">外余面:</tspan> 中间位置时滑阀外缘多盖住汽口的一段 → 进汽在行程中途提前关闭,蒸汽膨胀做功;约为汽口宽度的0.6-0.8倍时,进汽比约65%-75%</text>
+<text x="34" y="364"><tspan font-weight="bold">导程:</tspan> 活塞到达行程端点时,汽口已经打开的一点点(约1-3 mm),给活塞一个"垫子",平稳换向</text>
+<text x="34" y="386"><tspan font-weight="bold">偏心距</tspan> = 汽口宽度 + 外余面(滑阀离开中间的最大距离),例: 1.3 cm + 1.0 cm ≈ 2.3 cm</text>
+<text x="34" y="408"><tspan font-weight="bold">偏心轮安装角:</tspan> 比曲柄超前90°,再加约20°-35°的超前角,装机时调整到两端导程相等</text>
+<text x="34" y="430"><tspan font-weight="bold">汽口尺寸</tspan>(5 kW例): 面积约21 cm²,长约16 cm、宽约1.3 cm;阀座和滑阀接触面要刮研平整</text>
+<text x="34" y="450" fill="#c33">红实线: 进汽</text><text x="140" y="450" fill="#0b5cad">蓝虚线: 排汽</text>
+</g>
+</svg>

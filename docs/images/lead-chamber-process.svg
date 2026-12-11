@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 440" width="780" height="440" role="img" aria-label="铅室法流程。焙烧炉燃烧硫磺或焙烧黄铁矿,得到含二氧化硫的热气体,从下面进入格洛弗塔(脱硝塔);塔顶淋下含氮氧化物的酸和稀酸,热气体从下往上,把酸里的氮氧化物吹出来送回系统,同时把稀酸浓缩,自己被冷却;气体接着依次通过三间串联的铅室(铅板焊成、木架支撑),室里喷入水汽,二氧化硫、氧气、氮氧化物和水反应,硫酸像雨一样落到室底流出,浓度约62-70%,叫室酸;尾气再从下面进入盖-吕萨克塔(吸硝塔),塔顶淋下浓硫酸吸收氮氧化物,这股含氮氧化物的酸送到格洛弗塔顶,把氮氧化物还给系统;最后尾气从烟囱排出,主要是氮气,有红棕色烟说明氮氧化物在大量流失。橙色线是气体,蓝色线是酸" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>铅室法流程</title>
+<defs>
+<marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c60"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#15a"/></marker>
+</defs>
+<text x="390" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">铅室法: 氮氧化物当"氧的搬运工",在系统里循环</text>
+<!-- burner -->
+<rect x="35" y="290" width="80" height="70" fill="#f3e6d8" stroke="#333" stroke-width="2"/>
+<path d="M55,345 q8,-20 15,-5 q6,-22 15,0 q6,-15 12,5" fill="none" stroke="#d33" stroke-width="2"/>
+<text x="75" y="380" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">焙烧炉</text>
+<text x="75" y="398" text-anchor="middle" font-size="12" fill="#444">烧硫磺/黄铁矿</text>
+<text x="75" y="282" text-anchor="middle" font-size="12" fill="#c60">SO₂ 热气</text>
+<path d="M115,310 H158" fill="none" stroke="#c60" stroke-width="4" marker-end="url(#g)"/>
+<!-- Glover -->
+<rect x="160" y="120" width="50" height="220" fill="#eee" stroke="#333" stroke-width="2"/>
+<line x1="200" y1="315" x2="200" y2="140" stroke="#c60" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#g)"/>
+<text transform="translate(180,230) rotate(-90)" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">格洛弗塔(脱硝塔)</text>
+<text x="230" y="350" font-size="12" fill="#444">吹出氮氧化物、</text>
+<text x="230" y="366" font-size="12" fill="#444">浓缩稀酸、冷却气体</text>
+<path d="M185,340 V372" fill="none" stroke="#15a" stroke-width="3" marker-end="url(#b)"/>
+<text x="185" y="390" text-anchor="middle" font-size="12" fill="#15a">浓缩后的酸</text>
+<!-- gas Glover -> chamber1 -->
+<path d="M210,140 H222 V205 H233" fill="none" stroke="#c60" stroke-width="4" marker-end="url(#g)"/>
+<!-- steam header -->
+<line x1="255" y1="158" x2="575" y2="158" stroke="#888" stroke-width="3"/>
+<text x="415" y="150" text-anchor="middle" font-size="12" fill="#555">喷入水汽(或水雾)</text>
+<g stroke="#888" stroke-width="2">
+<line x1="290" y1="158" x2="290" y2="180"/><line x1="410" y1="158" x2="410" y2="180"/><line x1="530" y1="158" x2="530" y2="180"/>
+</g>
+<!-- chambers -->
+<g fill="#f4f4f4" stroke="#555" stroke-width="2">
+<rect x="235" y="180" width="110" height="110"/><rect x="355" y="180" width="110" height="110"/><rect x="475" y="180" width="110" height="110"/>
+</g>
+<g stroke="#9bc" stroke-width="1.5" stroke-dasharray="3 5">
+<line x1="260" y1="200" x2="260" y2="282"/><line x1="290" y1="195" x2="290" y2="282"/><line x1="320" y1="200" x2="320" y2="282"/>
+<line x1="380" y1="200" x2="380" y2="282"/><line x1="410" y1="195" x2="410" y2="282"/><line x1="440" y1="200" x2="440" y2="282"/>
+<line x1="500" y1="200" x2="500" y2="282"/><line x1="530" y1="195" x2="530" y2="282"/><line x1="560" y1="200" x2="560" y2="282"/>
+</g>
+<g font-size="13" text-anchor="middle" fill="#222" font-weight="bold">
+<text x="290" y="240">铅室 1</text><text x="410" y="240">铅室 2</text><text x="530" y="240">铅室 3</text>
+</g>
+<path d="M345,205 H353" fill="none" stroke="#c60" stroke-width="4" marker-end="url(#g)"/>
+<path d="M465,205 H473" fill="none" stroke="#c60" stroke-width="4" marker-end="url(#g)"/>
+<!-- acid out of chambers -->
+<g stroke="#15a" stroke-width="3" fill="none">
+<path d="M290,290 V302"/><path d="M410,290 V302"/><path d="M530,290 V302"/>
+<path d="M290,302 H555" marker-end="url(#b)"/>
+</g>
+<text x="410" y="322" text-anchor="middle" font-size="12" fill="#15a">室酸 约62-70%(落在室底流出)</text>
+<text x="410" y="338" text-anchor="middle" font-size="12" fill="#555">铅板焊成,外面木架支撑;一般三四间串联</text>
+<!-- chamber3 -> GL -->
+<path d="M585,270 H603" fill="none" stroke="#c60" stroke-width="4"/>
+<path d="M603,270 V320 H618" fill="none" stroke="#c60" stroke-width="4" marker-end="url(#g)"/>
+<!-- Gay-Lussac -->
+<rect x="620" y="120" width="50" height="220" fill="#eee" stroke="#333" stroke-width="2"/>
+<line x1="660" y1="315" x2="660" y2="140" stroke="#c60" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#g)"/>
+<text transform="translate(640,230) rotate(-90)" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">盖-吕萨克塔(吸硝塔)</text>
+<path d="M600,90 H640 V118" fill="none" stroke="#15a" stroke-width="3" marker-end="url(#b)"/>
+<text x="598" y="86" text-anchor="end" font-size="12" fill="#15a">浓硫酸淋下</text>
+<text x="598" y="102" text-anchor="end" font-size="12" fill="#15a">吸收氮氧化物</text>
+<!-- chimney -->
+<path d="M670,135 H712 V122" fill="none" stroke="#c60" stroke-width="4"/>
+<rect x="705" y="60" width="30" height="280" fill="#ddd" stroke="#333" stroke-width="2"/>
+<path d="M720,58 V40" fill="none" stroke="#c60" stroke-width="3" marker-end="url(#g)"/>
+<text x="720" y="358" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">烟囱</text>
+<text x="698" y="44" text-anchor="end" font-size="12" fill="#444">排出主要是氮气;</text>
+<text x="698" y="60" text-anchor="end" font-size="12" fill="#c33">冒红棕色烟 = 氮氧化物在流失</text>
+<!-- return acid GL bottom -> Glover top -->
+<path d="M645,340 V420 H18 V60 H178 V118" fill="none" stroke="#15a" stroke-width="3" stroke-dasharray="8 4" marker-end="url(#b)"/>
+<text x="330" y="414" text-anchor="middle" font-size="12" fill="#15a">含氮氧化物的酸,送回格洛弗塔顶 → 把氮氧化物还给系统</text>
+<path d="M230,80 H196 V118" fill="none" stroke="#15a" stroke-width="3" marker-end="url(#b)"/>
+<text x="234" y="84" font-size="12" fill="#15a">稀酸淋下</text>
+<!-- legend -->
+<line x1="300" y1="56" x2="330" y2="56" stroke="#c60" stroke-width="4"/><text x="336" y="60" font-size="12" fill="#444">气体</text>
+<line x1="380" y1="56" x2="410" y2="56" stroke="#15a" stroke-width="3"/><text x="416" y="60" font-size="12" fill="#444">酸</text>
+</svg>

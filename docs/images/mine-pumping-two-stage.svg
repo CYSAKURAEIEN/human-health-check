@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" role="img" aria-label="井口蒸汽机分两级提水。井口机房里的蒸汽机带动大梁,大梁另一端挂泵杆伸进竖井;井口旁的平衡梁一端连泵杆,另一端挂配重,抵消一部分泵杆的重量(30 m长的木泵杆约0.5-1 t)。同一根泵杆带动井底和中间两台柱塞泵: 井底水仓的水被下级泵吸起,吸程不超过约6-7 m(大气压最多托起约10.3 m水柱),再压到中间水仓;上级泵从中间水仓接着把水压到井口排水沟。每级约30-60 m扬程。泵行程约1.5 m,每分钟往复约10次" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>井口蒸汽机通过泵杆带动井底泵分两级提水</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">井口蒸汽机带动井底泵,分两级提水</text>
+<!-- 地面 -->
+<path d="M20,110 H330 M390,110 H700" stroke="#8a7a55" stroke-width="3"/>
+<rect x="20" y="110" width="310" height="360" fill="#efe4c8"/>
+<rect x="390" y="110" width="310" height="360" fill="#efe4c8"/>
+<!-- 竖井 x 330-390 -->
+<rect x="330" y="110" width="60" height="360" fill="#fff" stroke="#8a7a55" stroke-width="2"/>
+<!-- 机房和大梁 -->
+<rect x="40" y="60" width="120" height="50" fill="#dfe3e8" stroke="#333" stroke-width="2"/>
+<text x="100" y="90" font-size="12.5" text-anchor="middle" fill="#222">蒸汽机</text>
+<path d="M120,58 L360,48" stroke="#8a5a2b" stroke-width="10"/>
+<path d="M220,110 L232,54 L244,110" fill="none" stroke="#555" stroke-width="3"/>
+<text x="200" y="46" font-size="12" fill="#222">大梁</text>
+<!-- 平衡梁 -->
+<path d="M360,70 L560,90" stroke="#8a5a2b" stroke-width="8"/>
+<path d="M450,110 L460,80 L470,110" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M560,90 V100" stroke="#555" stroke-width="3"/>
+<rect x="540" y="96" width="40" height="28" fill="#555"/>
+<text x="590" y="112" font-size="12.5" font-weight="bold" fill="#222">配重</text>
+<text x="470" y="70" font-size="12.5" font-weight="bold" fill="#222">平衡梁</text>
+<text x="590" y="128" font-size="11.5" fill="#444">抵消一部分泵杆重</text>
+<!-- 泵杆 -->
+<path d="M360,48 V440" stroke="#8a5a2b" stroke-width="8"/>
+<text x="404" y="150" font-size="12.5" font-weight="bold" fill="#222">泵杆</text>
+<text x="404" y="166" font-size="11.5" fill="#444">30 m木杆约0.5-1 t</text>
+<!-- 排水沟 -->
+<path d="M376,118 H420" stroke="#0b5cad" stroke-width="5"/>
+<path d="M420,118 H470" stroke="#0b5cad" stroke-width="2" marker-end="url(#b)"/>
+<text x="476" y="146" font-size="12" fill="#0b5cad">井口排水沟</text>
+<!-- 上级泵 和 中间水仓 -->
+<rect x="364" y="250" width="20" height="40" fill="#cfd5dc" stroke="#333" stroke-width="2"/>
+<path d="M374,250 V120" stroke="#0b5cad" stroke-width="4"/>
+<path d="M374,290 V310" stroke="#0b5cad" stroke-width="3"/>
+<rect x="340" y="300" width="80" height="28" fill="#9ec5e8" stroke="#333"/>
+<text x="430" y="314" font-size="12.5" font-weight="bold" fill="#0b5cad">中间水仓</text>
+<text x="430" y="270" font-size="12.5" font-weight="bold" fill="#222">上级柱塞泵</text>
+<!-- 下级泵 和 井底水仓 -->
+<rect x="364" y="390" width="20" height="36" fill="#cfd5dc" stroke="#333" stroke-width="2"/>
+<path d="M374,390 V318" stroke="#0b5cad" stroke-width="4"/>
+<path d="M374,426 V446" stroke="#0b5cad" stroke-width="3"/>
+<rect x="336" y="438" width="88" height="28" fill="#9ec5e8" stroke="#333"/>
+<text x="430" y="456" font-size="12.5" font-weight="bold" fill="#0b5cad">井底水仓</text>
+<text x="430" y="408" font-size="12.5" font-weight="bold" fill="#222">下级柱塞泵</text>
+<path d="M360,256 H370 M360,396 H370" stroke="#8a5a2b" stroke-width="4"/>
+<!-- 尺寸 -->
+<path d="M300,118 V300" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="292" y="210" font-size="12" text-anchor="middle" fill="#222" transform="rotate(-90 292 210)">上级扬程 约30-60 m</text>
+<path d="M300,318 V438" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="292" y="378" font-size="12" text-anchor="middle" fill="#222" transform="rotate(-90 292 378)">下级扬程</text>
+<path d="M260,426 V452" stroke="#c33" stroke-width="1.5" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="252" y="440" font-size="11.5" text-anchor="end" fill="#c33">吸程不超过约6-7 m</text>
+<rect x="30" y="140" width="240" height="140" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12" fill="#333">
+<text x="40" y="160">大气压最多托起约10.3 m水柱</text>
+<text x="40" y="178">→ 实际吸程不要超过约6-7 m</text>
+<text x="40" y="196">→ 不能在井口往上吸</text>
+<text x="40" y="214">→ 泵放在井底,往上压水</text>
+<text x="40" y="236">同一根泵杆带动各级的泵</text>
+<text x="40" y="254">泵行程约1.5 m</text>
+<text x="40" y="272">每分钟往复约10次</text>
+</g>
+</svg>

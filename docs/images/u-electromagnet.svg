@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" width="820" height="460" role="img" aria-label="U形电磁铁: 软铁芯(熟铁或低碳钢,必须退火,不能用钢)直径约2 cm、两腿长约10 cm;两腿上各绕约250匝直径约1 mm的绝缘铜线,层间垫蜡纸;绕向要像把U形拉直成一根棒那样一致,使两端一个北极、一个南极;两腿端面锉平,下面是能盖住两个端面的软铁衔铁,挂钩吊重物;两端引线接1格铅酸蓄电池。500匝、约1 Ω、通2 A约1000安匝,衔铁贴紧时能吊起几十 kg,中间隔一张纸吸力就降一半以上" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>U形电磁铁</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="380" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">U形电磁铁</text>
+<path d="M230,300 V130 A80,80 0 0 1 390,130 V300 H358 V130 A48,48 0 0 0 262,130 V300 Z" fill="#8d8f93" stroke="#444" stroke-width="2"/>
+<path d="M226,156 L266,150" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M226,165 L266,159" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M226,174 L266,168" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M226,183 L266,177" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M226,192 L266,186" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M226,201 L266,195" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M226,210 L266,204" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M226,219 L266,213" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M226,228 L266,222" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M226,237 L266,231" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M226,246 L266,240" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M226,255 L266,249" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M226,264 L266,258" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M226,273 L266,267" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M226,282 L266,276" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M354,150 L394,156" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M354,159 L394,165" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M354,168 L394,174" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M354,177 L394,183" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M354,186 L394,192" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M354,195 L394,201" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M354,204 L394,210" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M354,213 L394,219" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M354,222 L394,228" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M354,231 L394,237" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M354,240 L394,246" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M354,249 L394,255" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M354,258 L394,264" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M354,267 L394,273" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M354,276 L394,282" fill="none" stroke="#b5651d" stroke-width="3"/>
+<text x="212" y="220" text-anchor="end" font-size="12" fill="#b5651d">约250匝</text>
+<text x="408" y="220" text-anchor="start" font-size="12" fill="#b5651d">约250匝</text>
+<text x="246" y="318" text-anchor="middle" font-size="16" fill="#c33" font-weight="bold">N</text>
+<text x="374" y="318" text-anchor="middle" font-size="16" fill="#15a" font-weight="bold">S</text>
+<rect x="222" y="326" width="176" height="22" rx="0" fill="#8d8f93" stroke="#444" stroke-width="2"/>
+<text x="310" y="341" text-anchor="middle" font-size="12" fill="#fff">衔铁(软铁条)</text>
+<path d="M310,348 V368 a10,10 0 1 1 -10,10" fill="none" stroke="#444" stroke-width="3"/>
+<rect x="285" y="392" width="50" height="36" rx="3" fill="#666" stroke="#333" stroke-width="1"/>
+<text x="310" y="415" text-anchor="middle" font-size="12" fill="#fff">重物</text>
+<path d="M226,160 H120 V284 M120,300 V446 H500 V160 H394" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M104,284 H136" fill="none" stroke="#333" stroke-width="3"/>
+<path d="M112,300 H128" fill="none" stroke="#333" stroke-width="5"/>
+<text x="98" y="280" text-anchor="end" font-size="13" fill="#c33" font-weight="bold">+</text>
+<text x="98" y="330" text-anchor="end" font-size="12" fill="#333">电源:</text>
+<text x="98" y="346" text-anchor="end" font-size="12" fill="#333">1格铅酸</text>
+<text x="98" y="362" text-anchor="end" font-size="12" fill="#333">蓄电池</text>
+<path d="M340,58 L360,70 H470" fill="none" stroke="#888" stroke-width="1"/>
+<text x="474" y="74" text-anchor="start" font-size="12" fill="#333">软铁芯(熟铁或低碳钢),必须退火</text>
+<text x="474" y="90" text-anchor="start" font-size="11" fill="#555">直径约2 cm,两腿长约10 cm;不能用钢</text>
+<text x="560" y="150" text-anchor="start" font-size="12" fill="#333">绕向: 想象把U形拉直成一根棒,</text>
+<text x="560" y="166" text-anchor="start" font-size="12" fill="#333">整根棒上的绕向应一致 →</text>
+<text x="560" y="182" text-anchor="start" font-size="12" fill="#333">两端一个北极、一个南极</text>
+<text x="560" y="210" text-anchor="start" font-size="12" fill="#555">直径约1 mm 绝缘铜线,约50 m;</text>
+<text x="560" y="226" text-anchor="start" font-size="12" fill="#555">层间垫蜡纸,铁芯先包浸蜡纸</text>
+<text x="560" y="262" text-anchor="start" font-size="12" fill="#333">端面锉平,和衔铁贴得越紧越好</text>
+<text x="560" y="278" text-anchor="start" font-size="12" fill="#c33">隔一张纸,吸力就降一半以上</text>
+<text x="560" y="314" text-anchor="start" font-size="12" fill="#222" font-weight="bold">500匝、约1 Ω、通2 A ≈ 1000安匝</text>
+<text x="560" y="330" text-anchor="start" font-size="12" fill="#222">衔铁贴紧时能吊起几十 kg</text>
+</svg>
