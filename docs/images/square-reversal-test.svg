@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" role="img" aria-label="角尺翻转法检验直角。在平板上放一根直尺作靠边,把角尺靠上去,沿长边划一条细线;把角尺翻过来(转180°),靠在同一根直尺上,在同一位置再划一条线。如果角尺正好90°,两条线重合;如果差一点,两条线会张开,张开量是实际误差的两倍。修刮长边,直到两条线重合" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>角尺翻转法</title>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">角尺翻转法: 张开量等于误差的两倍</text>
+<rect x="40" y="290" width="640" height="22" fill="#bbb" stroke="#555"/>
+<text x="360" y="306" font-size="13" text-anchor="middle" fill="#222">靠边直尺(放在平板上)</text>
+<!-- 第一次: 角尺在左,长边稍向右倾 (误差e) -->
+<path d="M150,290 H250 V272 H178 L190,70 H172 Z" fill="#fde7d4" stroke="#333" stroke-width="1.5"/>
+<text x="120" y="190" font-size="13" text-anchor="end" fill="#222">① 角尺靠上去,</text>
+<text x="120" y="208" font-size="13" text-anchor="end" fill="#222">沿长边划线</text>
+<!-- 第二次: 翻过来在右 -->
+<path d="M470,290 H370 V272 H442 L430,70 H448 Z" fill="#dfe9f5" stroke="#333" stroke-width="1.5"/>
+<text x="560" y="190" font-size="13" fill="#222">② 翻过来(转180°),</text>
+<text x="560" y="208" font-size="13" fill="#222">在同一位置再划线</text>
+<!-- 两条线 -->
+<path d="M310,290 L322,70" stroke="#c33" stroke-width="2"/>
+<path d="M310,290 L298,70" stroke="#0b5cad" stroke-width="2"/>
+<path d="M310,290 V60" stroke="#999" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="310" y="54" font-size="12" text-anchor="middle" fill="#555">真正的垂线</text>
+<path d="M298,82 H322" stroke="#222" stroke-width="1.5"/>
+<text x="330" y="86" font-size="13" fill="#222">两条线张开 = 2 × 误差</text>
+<text x="326" y="200" font-size="12" fill="#c33">第一次划的线</text>
+<text x="294" y="200" font-size="12" fill="#0b5cad" text-anchor="end">翻过来划的线</text>
+<rect x="20" y="326" width="680" height="44" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="36" y="346" font-size="13" fill="#333">角尺正好90°时两条线重合;不重合就修刮长边,直到重合</text>
+<text x="36" y="364" font-size="13" fill="#555">更准、更好做: 车床一次装夹车出圆柱的外圆和端面,端面朝下立在平板上就是圆柱角尺</text>
+</svg>

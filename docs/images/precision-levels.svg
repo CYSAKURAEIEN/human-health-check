@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="精度等级阶梯。等级0 手工: 约±0.5 mm,靠尺子、划针、锉刀、目测,做农具、木器、简单铁件。等级1 钳工加平板: 约±0.1 mm,平面0.02 mm/300 mm,靠刮研平板、直尺、角尺、卡钳,做水车齿轮、泵、风箱阀门。等级2 车床: 约±0.05 mm,靠带滑动刀架和丝杠的车床、游标卡尺,做轴、轴承、螺栓、活塞杆。等级3 机床车间: 约±0.02 mm,靠镗床、刨床、铣床、千分尺、量规,做蒸汽机、互换零件、齿轮,这是本部分的目标。等级4 精密: 约±0.002 mm,靠磨床、量块、恒温间、研磨,做精密轴承、量具、发电机精密件,不是第一次工业革命的必需品。每往上走一级,精度约提高3-10倍,花的时间和人力也约翻几倍" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>精度等级阶梯</title>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">精度等级阶梯</text>
+<text x="360" y="50" font-size="13" text-anchor="middle" fill="#555">每往上走一级,精度约提高3-10倍,花的时间和人力也约翻几倍</text>
+<g stroke="#333" stroke-width="1.5">
+<rect x="20" y="346" width="136" height="104" fill="#eee"/>
+<rect x="156" y="292" width="136" height="158" fill="#dff0f7"/>
+<rect x="292" y="230" width="136" height="220" fill="#cfe3f3"/>
+<rect x="428" y="160" width="136" height="290" fill="#fde7d4" stroke="#c33" stroke-width="2.5"/>
+<rect x="564" y="90" width="136" height="360" fill="#e8e1f3"/>
+</g>
+<g font-size="14" fill="#222">
+<text x="30" y="368" font-weight="bold">0 手工</text><text x="30" y="388" font-size="16" font-weight="bold" fill="#0b5cad">±0.5 mm</text>
+<text x="30" y="408" font-size="12">尺子、划针、锉刀</text>
+<text x="166" y="322" font-weight="bold">1 钳工+平板</text><text x="166" y="342" font-size="16" font-weight="bold" fill="#0b5cad">±0.1 mm</text>
+<text x="166" y="362" font-size="12">刮研平板、直尺、</text><text x="166" y="378" font-size="12">角尺、卡钳</text>
+<text x="302" y="252" font-weight="bold">2 车床</text><text x="302" y="272" font-size="16" font-weight="bold" fill="#0b5cad">±0.05 mm</text>
+<text x="302" y="292" font-size="12">滑动刀架、丝杠、</text><text x="302" y="308" font-size="12">游标卡尺</text>
+<text x="438" y="182" font-weight="bold">3 机床车间</text><text x="438" y="202" font-size="16" font-weight="bold" fill="#0b5cad">±0.02 mm</text>
+<text x="438" y="222" font-size="12">镗床、刨床、铣床、</text><text x="438" y="238" font-size="12">千分尺、量规</text>
+<text x="574" y="112" font-weight="bold">4 精密</text><text x="574" y="132" font-size="16" font-weight="bold" fill="#0b5cad">±0.002 mm</text>
+<text x="574" y="152" font-size="12">磨床、量块、</text><text x="574" y="168" font-size="12">恒温间、研磨</text>
+</g>
+<g font-size="12" fill="#444">
+<text x="30" y="428" fill="#2a6b2a">能做: 农具、木器、</text><text x="30" y="444" fill="#2a6b2a">简单铁件</text>
+</g>
+<g font-size="12.5" fill="#2a6b2a">
+<text x="166" y="410">能做: 水车齿轮、</text><text x="166" y="426">泵、风箱阀门</text>
+<text x="302" y="340">能做: 轴、轴承、</text><text x="302" y="356">螺栓、活塞杆</text>
+<text x="438" y="270">能做: 蒸汽机、</text><text x="438" y="286">互换零件、齿轮</text>
+<text x="438" y="316" fill="#c33" font-weight="bold">本部分的目标</text>
+<text x="574" y="200">能做: 精密轴承、</text><text x="574" y="216">量具、发电机精密件</text>
+<text x="574" y="246" fill="#555">不是第一次工业</text><text x="574" y="262" fill="#555">革命的必需品</text>
+</g>
+<text x="40" y="200" font-size="13" fill="#555">总论按阶段只取四个数:</text>
+<text x="40" y="220" font-size="13" fill="#555">约 0.5 / 0.1 / 0.02 / 0.002 mm;</text>
+<text x="40" y="240" font-size="13" fill="#555">车床(约0.05 mm)是中间台阶</text>
+</svg>
