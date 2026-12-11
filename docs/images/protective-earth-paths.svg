@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" width="820" height="500" role="img" aria-label="直流220 V,一台电动机外壳碰到火线,回路熔丝额定20 A(约40 A才熔断)。情况A: 外壳只接到旁边的接地极(约4 Ω),电站接地极也约4 Ω,故障电流经过大地,约220 ÷ (4 + 4) ≈ 27 A,达不到40 A,熔丝不熔,外壳对地电压约27 × 4 ≈ 110 V,长时间带着致命电压。情况B: 外壳用保护线连回电站的零线,线路电阻约0.5 Ω,故障电流约220 ÷ 0.5 ≈ 440 A,熔丝一瞬间熔断,外壳断电;保护线要和火线一起拉,就地接地极是第二道保险,不能代替保护线" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>保护线与接地极的故障电流对比</title>
+<defs><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#e90"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">电动机外壳碰到火线时,故障电流走哪条路</text>
+<text x="210" y="62" text-anchor="middle" font-size="14" fill="#c33" font-weight="bold">情况A: 只靠两根接地极 ✗</text>
+<rect x="20" y="330" width="380" height="100" rx="0" fill="#efe6d6" stroke="none" stroke-width="0"/>
+<path d="M20,330 H400" fill="none" stroke="#8a6a40" stroke-width="2"/>
+<rect x="40" y="120" width="80" height="70" rx="6" fill="#d9dde3" stroke="#333" stroke-width="2"/>
+<text x="80" y="150" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">电站</text>
+<text x="80" y="168" text-anchor="middle" font-size="11" fill="#555">直流220 V</text>
+<path d="M120,135 H310 V160" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="180" y="128" width="26" height="14" rx="2" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="193" y="120" text-anchor="middle" font-size="11" fill="#333">熔丝20 A</text>
+<text x="193" y="104" text-anchor="middle" font-size="10" fill="#555">(约40 A 才熔断)</text>
+<path d="M120,175 H340 V200" fill="none" stroke="#15a" stroke-width="3"/>
+<text x="250" y="170" text-anchor="middle" font-size="11" fill="#15a">零线</text>
+<path d="M80,190 V360" fill="none" stroke="#2a7a3a" stroke-width="2"/>
+<rect x="68" y="360" width="24" height="8" rx="0" fill="#777" stroke="#333" stroke-width="1"/>
+<text x="80" y="380" text-anchor="middle" font-size="11" fill="#333">电站接地极 约4 Ω</text>
+<rect x="280" y="200" width="90" height="70" rx="8" fill="#ccc" stroke="#333" stroke-width="2"/>
+<text x="325" y="240" text-anchor="middle" font-size="11" fill="#222">电动机外壳</text>
+<path d="M310,160 L304,200" fill="none" stroke="#c33" stroke-width="3"/>
+<path d="M300,196 l8,-6 l-2,10 l8,-6" fill="none" stroke="#e90" stroke-width="2"/>
+<text x="270" y="190" text-anchor="end" font-size="11" fill="#e90" font-weight="bold">碰壳</text>
+<path d="M325,270 V360" fill="none" stroke="#2a7a3a" stroke-width="2"/>
+<rect x="313" y="360" width="24" height="8" rx="0" fill="#777" stroke="#333" stroke-width="1"/>
+<text x="325" y="380" text-anchor="middle" font-size="11" fill="#333">就地接地极 约4 Ω</text>
+<path d="M320,366 Q210,440 90,366" fill="none" stroke="#e90" stroke-width="2.5" marker-end="url(#o)" stroke-dasharray="6 4"/>
+<text x="210" y="420" text-anchor="middle" font-size="11" fill="#e90" font-weight="bold">故障电流经过大地</text>
+<text x="210" y="452" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">故障电流 ≈ 220 ÷ (4 + 4) ≈ 27 A</text>
+<text x="210" y="470" text-anchor="middle" font-size="12" fill="#c33" font-weight="bold">达不到40 A,熔丝不熔!</text>
+<text x="210" y="488" text-anchor="middle" font-size="11" fill="#c33">外壳对地电压 ≈ 27 × 4 ≈ 110 V,长时间带着致命电压</text>
+<text x="610" y="62" text-anchor="middle" font-size="14" fill="#2a7a3a" font-weight="bold">情况B: 保护线连回电站零线 ✓</text>
+<rect x="420" y="330" width="380" height="100" rx="0" fill="#efe6d6" stroke="none" stroke-width="0"/>
+<path d="M420,330 H800" fill="none" stroke="#8a6a40" stroke-width="2"/>
+<rect x="440" y="120" width="80" height="70" rx="6" fill="#d9dde3" stroke="#333" stroke-width="2"/>
+<text x="480" y="150" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">电站</text>
+<text x="480" y="168" text-anchor="middle" font-size="11" fill="#555">直流220 V</text>
+<path d="M520,135 H710 V160" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="580" y="128" width="26" height="14" rx="2" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="593" y="120" text-anchor="middle" font-size="11" fill="#333">熔丝20 A</text>
+<text x="593" y="104" text-anchor="middle" font-size="10" fill="#555">(约40 A 才熔断)</text>
+<path d="M520,175 H740 V200" fill="none" stroke="#15a" stroke-width="3"/>
+<text x="650" y="170" text-anchor="middle" font-size="11" fill="#15a">零线</text>
+<path d="M480,190 V360" fill="none" stroke="#2a7a3a" stroke-width="2"/>
+<rect x="468" y="360" width="24" height="8" rx="0" fill="#777" stroke="#333" stroke-width="1"/>
+<text x="480" y="380" text-anchor="middle" font-size="11" fill="#333">电站接地极 约4 Ω</text>
+<rect x="680" y="200" width="90" height="70" rx="8" fill="#ccc" stroke="#333" stroke-width="2"/>
+<text x="725" y="240" text-anchor="middle" font-size="11" fill="#222">电动机外壳</text>
+<path d="M710,160 L704,200" fill="none" stroke="#c33" stroke-width="3"/>
+<path d="M700,196 l8,-6 l-2,10 l8,-6" fill="none" stroke="#e90" stroke-width="2"/>
+<text x="670" y="190" text-anchor="end" font-size="11" fill="#e90" font-weight="bold">碰壳</text>
+<path d="M770,250 H785 V300 H540 V175" fill="none" stroke="#2a7a3a" stroke-width="3" stroke-dasharray="8 4"/>
+<circle cx="540" cy="175" r="4" fill="#2a7a3a"/>
+<text x="660" y="292" text-anchor="middle" font-size="11" fill="#2a7a3a">保护线(和火线一起拉,约0.5 Ω)</text>
+<path d="M725,270 V360" fill="none" stroke="#2a7a3a" stroke-width="2"/>
+<rect x="713" y="360" width="24" height="8" rx="0" fill="#777" stroke="#333" stroke-width="1"/>
+<text x="725" y="380" text-anchor="middle" font-size="11" fill="#333">就地接地极: 第二道保险</text>
+<text x="610" y="452" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">故障电流 ≈ 220 ÷ 0.5 ≈ 440 A</text>
+<text x="610" y="470" text-anchor="middle" font-size="12" fill="#2a7a3a" font-weight="bold">熔丝一瞬间熔断,外壳断电</text>
+<text x="610" y="488" text-anchor="middle" font-size="11" fill="#555">接地极不能代替保护线</text>
+</svg>
