@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" aria-label="电位差计: 木板上拉直一根1 m长、粗细均匀的裸电阻丝,旁边钉米尺;工作电池(1-2格铅酸蓄电池)接在电阻丝两端;标准电池(丹尼尔电池,约1.10 V)的正极接电阻丝起点,和工作电池正极在同一端,负极经检流计接滑动接头;移动滑动接头,找到检流计不偏转的位置读出长度Ls,换上待测电池同样读出Lx,待测电压Ux = 1.10 × Lx ÷ Ls;例: Ls = 55.0 cm,Lx = 95.5 cm,Ux约1.91 V;平衡时被测电池不取电流,测到的正是电动势" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>电位差计</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#15a"/></marker></defs>
+<text x="400" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">电位差计: 找到检流计不偏转的位置</text>
+<rect x="120" y="238" width="560" height="60" rx="4" fill="#f3e6cc" stroke="#a07a40" stroke-width="1.5"/>
+<path d="M140,250 H660" fill="none" stroke="#777" stroke-width="3"/>
+<rect x="140" y="264" width="520" height="14" rx="0" fill="#fff" stroke="#888" stroke-width="1"/>
+<path d="M140.0,264 V272" fill="none" stroke="#555" stroke-width="1"/>
+<text x="140.0" y="290" text-anchor="middle" font-size="10" fill="#555">0</text>
+<path d="M192.0,264 V272" fill="none" stroke="#555" stroke-width="1"/>
+<text x="192.0" y="290" text-anchor="middle" font-size="10" fill="#555">10</text>
+<path d="M244.0,264 V272" fill="none" stroke="#555" stroke-width="1"/>
+<text x="244.0" y="290" text-anchor="middle" font-size="10" fill="#555">20</text>
+<path d="M296.0,264 V272" fill="none" stroke="#555" stroke-width="1"/>
+<text x="296.0" y="290" text-anchor="middle" font-size="10" fill="#555">30</text>
+<path d="M348.0,264 V272" fill="none" stroke="#555" stroke-width="1"/>
+<text x="348.0" y="290" text-anchor="middle" font-size="10" fill="#555">40</text>
+<path d="M400.0,264 V272" fill="none" stroke="#555" stroke-width="1"/>
+<text x="400.0" y="290" text-anchor="middle" font-size="10" fill="#555">50</text>
+<path d="M452.0,264 V272" fill="none" stroke="#555" stroke-width="1"/>
+<text x="452.0" y="290" text-anchor="middle" font-size="10" fill="#555">60</text>
+<path d="M504.0,264 V272" fill="none" stroke="#555" stroke-width="1"/>
+<text x="504.0" y="290" text-anchor="middle" font-size="10" fill="#555">70</text>
+<path d="M556.0,264 V272" fill="none" stroke="#555" stroke-width="1"/>
+<text x="556.0" y="290" text-anchor="middle" font-size="10" fill="#555">80</text>
+<path d="M608.0,264 V272" fill="none" stroke="#555" stroke-width="1"/>
+<text x="608.0" y="290" text-anchor="middle" font-size="10" fill="#555">90</text>
+<path d="M660.0,264 V272" fill="none" stroke="#555" stroke-width="1"/>
+<text x="660.0" y="290" text-anchor="middle" font-size="10" fill="#555">100</text>
+<text x="684" y="290" text-anchor="start" font-size="10" fill="#555">cm</text>
+<text x="140" y="228" text-anchor="middle" font-size="11" fill="#555">起点</text>
+<text x="400" y="312" text-anchor="middle" font-size="12" fill="#555">1 m 粗细均匀的裸电阻丝,旁边钉米尺</text>
+<path d="M386,80 V66 M386,80 V94" fill="none" stroke="#333" stroke-width="0"/>
+<path d="M394,64 V96" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M406,72 V88" fill="none" stroke="#333" stroke-width="5"/>
+<text x="388" y="60" text-anchor="middle" font-size="12" fill="#c33" font-weight="bold">+</text>
+<text x="400" y="114" text-anchor="middle" font-size="12" fill="#333" font-weight="bold">工作电池</text>
+<text x="400" y="130" text-anchor="middle" font-size="11" fill="#555">1-2格铅酸蓄电池</text>
+<path d="M394,80 H140 V250" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M406,80 H660 V250" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M426.0,248 l-7,-14 h14 Z" fill="#333" stroke="#333" stroke-width="1"/>
+<path d="M426.0,234 V221" fill="none" stroke="#333" stroke-width="2"/>
+<circle cx="426.0" cy="205" r="16" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="426.0" y="210" text-anchor="middle" font-size="13" fill="#333" font-weight="bold">G</text>
+<path d="M426.0,189 V175 H246" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M234,159 V191" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M246,167 V183" fill="none" stroke="#333" stroke-width="5"/>
+<text x="228" y="165" text-anchor="middle" font-size="12" fill="#c33" font-weight="bold">+</text>
+<text x="310" y="200" text-anchor="middle" font-size="12" fill="#333" font-weight="bold">标准电池</text>
+<text x="310" y="216" text-anchor="middle" font-size="11" fill="#555">丹尼尔电池,约1.10 V</text>
+<path d="M234,175 H160 V250" fill="none" stroke="#c33" stroke-width="2"/>
+<path d="M160,250 H140" fill="none" stroke="#c33" stroke-width="2"/>
+<text x="166" y="140" text-anchor="start" font-size="11" fill="#c33">标准电池正极接起点</text>
+<text x="166" y="154" text-anchor="start" font-size="11" fill="#c33">(和工作电池正极同一端)</text>
+<text x="448.0" y="209" text-anchor="start" font-size="11" fill="#333">检流计(只要能指零)</text>
+<text x="436.0" y="230" text-anchor="start" font-size="11" fill="#333">滑动接头</text>
+<path d="M140,330 H426.0" fill="none" stroke="#15a" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="283.0" y="326" text-anchor="middle" font-size="11" fill="#15a">Ls(标准电池平衡长度)</text>
+<text x="400" y="362" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">换上待测电池,同样找平衡点读 Lx: Ux = 1.10 × Lx ÷ Ls</text>
+<text x="400" y="382" text-anchor="middle" font-size="12" fill="#555">例: Ls = 55.0 cm,Lx = 95.5 cm → Ux ≈ 1.91 V;平衡时被测电池不取电流,测到的正是电动势</text>
+</svg>
