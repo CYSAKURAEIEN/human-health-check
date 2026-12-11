@@ -50,10 +50,10 @@
 <line x1="598.7" y1="143.0" x2="610.8" y2="136.0" stroke="#6b4a1f" stroke-width="3"/>
 <path d="M380,174 H462" stroke="#0b5cad" stroke-width="3" marker-end="url(#arB)"/><path d="M490,210 Q505,240 540,248" fill="none" stroke="#0b5cad" stroke-width="3" marker-end="url(#arB)"/>
 <path d="M545,256 H700" stroke="#0b5cad" stroke-width="2"/>
-<text x="420" y="235" font-size="13" fill="#555" text-anchor="end">胸墙</text><text x="420" y="251" font-size="12" fill="#555" text-anchor="end">间隙约1-2 cm</text>
+<text x="377" y="214" font-size="13" fill="#555">胸墙(灰色弧)</text><text x="377" y="231" font-size="12" fill="#555">间隙约1-2 cm</text>
 <text x="377" y="280" font-size="13" fill="#222">约在轴的高度进水,胸墙兜住水靠重量压</text><text x="377" y="300" font-size="13" fill="#0b5cad">效率约45-65%;直径约为落差的2倍</text>
 <text x="22" y="350" font-size="16" font-weight="bold" fill="#222">上射式</text><text x="22" y="370" font-size="13" fill="#444">落差约3-10 m,流量较小</text>
-<path d="M20,382 H200 V392 H20 Z" fill="#c8a165" stroke="#6b4a1f"/><path d="M20,376 H196" stroke="#0b5cad" stroke-width="5"/>
+<path d="M20,386 H200 V394 H20 Z" fill="#c8a165" stroke="#6b4a1f"/><path d="M20,382 H196" stroke="#0b5cad" stroke-width="4"/>
 <circle cx="180" cy="466" r="66" fill="none" stroke="#6b4a1f" stroke-width="2.5"/>
 <circle cx="180" cy="466" r="6" fill="#6b4a1f"/>
 <line x1="180" y1="466" x2="246.0" y2="466.0" stroke="#8b6b3d" stroke-width="2"/>
@@ -72,8 +72,8 @@
 <path d="M180.0,400.0 L180.0,416.0 L192.4,417.6" fill="none" stroke="#6b4a1f" stroke-width="2"/>
 <path d="M213.0,408.8 L205.0,422.7 L214.9,430.2" fill="none" stroke="#6b4a1f" stroke-width="2"/>
 <path d="M237.2,433.0 L223.3,441.0 L228.1,452.5" fill="none" stroke="#6b4a1f" stroke-width="2"/>
-<path d="M200,384 Q214,392 222,410" fill="none" stroke="#0b5cad" stroke-width="3" marker-end="url(#arB)"/><path d="M252,470 Q256,500 240,526" fill="none" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#arB)"/>
-<text x="205" y="370" font-size="12" fill="#555">水槽</text><text x="262" y="480" font-size="12" fill="#0b5cad">水斗装满水</text><text x="262" y="496" font-size="12" fill="#0b5cad">靠重量下压</text>
+<path d="M200,386 Q214,392 222,410" fill="none" stroke="#0b5cad" stroke-width="3" marker-end="url(#arB)"/><path d="M252,470 Q256,500 240,526" fill="none" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#arB)"/>
+<text x="205" y="378" font-size="12" fill="#555">水槽</text><text x="262" y="480" font-size="12" fill="#0b5cad">水斗装满水</text><text x="262" y="496" font-size="12" fill="#0b5cad">靠重量下压</text>
 <text x="22" y="560" font-size="13" fill="#222">轮顶稍过一点进水;每分钟4-12转</text><text x="22" y="580" font-size="13" fill="#0b5cad">效率约60-80%,木水车里最高</text>
 <text x="377" y="350" font-size="16" font-weight="bold" fill="#222">卧式水轮(平轮)</text><text x="377" y="370" font-size="13" fill="#444">山区小溪,落差约1.5-4 m</text>
 <rect x="500" y="388" width="110" height="14" fill="#bbb" stroke="#555"/><rect x="500" y="404" width="110" height="14" fill="#999" stroke="#555"/><text x="618" y="402" font-size="12" fill="#222">磨盘</text>
@@ -87,5 +87,5 @@
 <path d="M590,514 l8,16" stroke="#6b4a1f" stroke-width="2"/>
 <text x="618" y="545" font-size="12" fill="#222">水平叶轮</text>
 <path d="M385,456 L488,508" stroke="#c8a165" stroke-width="12"/><path d="M392,452 L490,502" stroke="#0b5cad" stroke-width="3" marker-end="url(#arB)"/><text x="385" y="445" font-size="12" fill="#555">斜槽</text>
-<text x="377" y="575" font-size="13" fill="#222">不用齿轮,竖轴直接带磨;每分钟约60-120转</text><text x="377" y="592" font-size="13" fill="#0b5cad">效率约15-30%</text>
+<text x="377" y="568" font-size="13" fill="#222">不用齿轮,竖轴直接带磨;每分钟约60-120转</text><text x="377" y="584" font-size="13" fill="#0b5cad">效率约15-30%</text>
 </svg>
