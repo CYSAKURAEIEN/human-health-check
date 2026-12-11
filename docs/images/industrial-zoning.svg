@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" role="img" aria-label="沿河流方向从上游到下游依次是: 水源取水口(取水口上游一段河道和水源周围不建任何工业、不倒任何东西)、住宅区、一般车间(木工、机修)、冶炼炼焦铸造、化工制革、废渣场(不堆在河滩上);垂直于常年风向时,住宅区放上风向,炼焦炉、化工车间、石灰窑放下风向;炼焦、化工、制革离住处和水源至少几百 m;锻工房、铸工房、锅炉房离木结构房屋和粮仓至少约10 m防火" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>沿河流和风向的工业区分区</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a5fb4"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#888"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">沿河流和风向的工业区分区</text>
+<path d="M0,300 C150,285 300,315 450,300 C600,285 700,312 820,300" fill="none" stroke="#4a8ac8" stroke-width="28"/>
+<text x="30" y="340" text-anchor="start" font-size="13" fill="#1a5fb4" font-weight="bold">上游</text>
+<text x="790" y="340" text-anchor="end" font-size="13" fill="#1a5fb4" font-weight="bold">下游</text>
+<path d="M360,330 H460" fill="none" stroke="#1a5fb4" stroke-width="2" marker-end="url(#a)"/>
+<text x="410" y="350" text-anchor="middle" font-size="11" fill="#1a5fb4">水流方向</text>
+<path d="M60,70 H200" fill="none" stroke="#888" stroke-width="3" marker-end="url(#g)"/>
+<text x="210" y="74" text-anchor="start" font-size="11" fill="#555">常年风向(示意;风向不一定和水流同向,另按风向布置)</text>
+<rect x="20" y="110" width="115" height="140" rx="6" fill="#dff0ff" stroke="#666" stroke-width="1.5"/>
+<text x="77" y="160" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">水源取水口</text>
+<text x="77" y="182" text-anchor="middle" font-size="10" fill="#555">上游一段不建工业</text>
+<text x="77" y="197" text-anchor="middle" font-size="10" fill="#555">不倒任何东西</text>
+<rect x="150" y="110" width="115" height="140" rx="6" fill="#e8f5e0" stroke="#666" stroke-width="1.5"/>
+<text x="207" y="160" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">住宅区</text>
+<text x="207" y="182" text-anchor="middle" font-size="10" fill="#555">上风向</text>
+<rect x="280" y="110" width="115" height="140" rx="6" fill="#f4f4f4" stroke="#666" stroke-width="1.5"/>
+<text x="337" y="160" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">一般车间</text>
+<text x="337" y="182" text-anchor="middle" font-size="10" fill="#555">木工、机修</text>
+<rect x="410" y="110" width="115" height="140" rx="6" fill="#f3e0cc" stroke="#666" stroke-width="1.5"/>
+<text x="467" y="160" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">冶炼、炼焦</text>
+<text x="467" y="178" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">铸造</text>
+<text x="467" y="200" text-anchor="middle" font-size="10" fill="#555">离住处几百 m</text>
+<rect x="560" y="110" width="115" height="140" rx="6" fill="#f3d9d9" stroke="#666" stroke-width="1.5"/>
+<text x="617" y="160" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">化工、制革</text>
+<text x="617" y="182" text-anchor="middle" font-size="10" fill="#555">离住处、水源几百 m</text>
+<rect x="690" y="110" width="115" height="140" rx="6" fill="#e0d8cc" stroke="#666" stroke-width="1.5"/>
+<text x="747" y="160" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">废渣场</text>
+<text x="747" y="182" text-anchor="middle" font-size="10" fill="#555">不堆在河滩上</text>
+<path d="M77,250 V286" fill="none" stroke="#1a5fb4" stroke-width="3"/>
+<rect x="65" y="280" width="24" height="10" rx="0" fill="#fff" stroke="#1a5fb4" stroke-width="1.5"/>
+<path d="M460,110 q10,-14 25,-10 q14,-16 30,-6" fill="none" stroke="#999" stroke-width="2"/>
+<path d="M610,110 q10,-14 25,-10 q14,-16 30,-6" fill="none" stroke="#999" stroke-width="2"/>
+<text x="410" y="390" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">住宅放上风向和上游;炼焦炉、化工车间、石灰窑放下风向和下游</text>
+<text x="410" y="410" text-anchor="middle" font-size="12" fill="#555">锻工房、铸工房、锅炉房离木结构房屋和粮仓至少约10 m(防火)</text>
+</svg>
