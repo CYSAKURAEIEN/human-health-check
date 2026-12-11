@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="木棚子支护。一架棚子等于一根顶梁加两根柱腿,像门字。顶梁直径约18-22 cm,长度等于巷道宽加约0.3 m;柱腿直径约16-20 cm,稍向内斜约80°,下端挖进底板约10-20 cm;梁柱接口砍凹口或亲口榫;顶梁上面和两帮铺背板,塞满空隙;顶梁和顶板之间用木楔打紧。巷道净宽约1.8-2.4 m,净高约1.8-2.0 m。棚距每架约0.8-1.0 m,顶板差时约0.5-0.6 m。松木受压前会噼啪作响,是天然的报警器" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>木棚子支护</title>
+<defs><marker id="d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">木棚子支护</text>
+<text x="200" y="56" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">横断面</text>
+<!-- 岩石 -->
+<path d="M20,70 H380 V380 H20 Z" fill="#cfc6b4"/>
+<path d="M80,110 H320 L330,350 H70 Z" fill="#fff"/>
+<!-- 背板 -->
+<path d="M84,102 H316" stroke="#a07a43" stroke-width="6"/>
+<g stroke="#a07a43" stroke-width="5"><path d="M74,140 V330"/><path d="M326,140 V330"/></g>
+<!-- 顶梁 -->
+<rect x="80" y="110" width="240" height="20" rx="8" fill="#c8a165" stroke="#6b4a1f" stroke-width="2"/>
+<!-- 柱腿 稍内斜 -->
+<path d="M96,130 L80,356" stroke="#c8a165" stroke-width="18"/>
+<path d="M304,130 L320,356" stroke="#c8a165" stroke-width="18"/>
+<path d="M96,130 L80,356 M304,130 L320,356" stroke="#6b4a1f" stroke-width="1"/>
+<!-- 底板 -->
+<path d="M60,350 H340" stroke="#555" stroke-width="2"/>
+<!-- 木楔 -->
+<g fill="#8b4513"><path d="M140,102 l18,0 l-18,8 Z"/><path d="M240,102 l18,0 l-18,8 Z"/></g>
+<g font-size="12.5" fill="#222">
+<text x="200" y="90" text-anchor="middle">背板 + 木楔打紧</text>
+<text x="200" y="124" text-anchor="middle" font-weight="bold">顶梁 Φ约18-22 cm</text>
+<text x="110" y="250">柱腿 Φ约16-20 cm</text>
+<text x="110" y="266">稍向内斜约80°</text>
+<text x="200" y="372" text-anchor="middle">下端挖进底板约10-20 cm</text>
+</g>
+<path d="M104,300 H296" stroke="#c33" stroke-width="1.5" marker-start="url(#d)" marker-end="url(#d)"/>
+<text x="200" y="294" font-size="12.5" text-anchor="middle" fill="#c33">净宽约1.8-2.4 m</text>
+<path d="M226,132 V348" stroke="#c33" stroke-width="1.5" marker-start="url(#d)" marker-end="url(#d)"/>
+<text x="232" y="200" font-size="12.5" fill="#c33">净高约</text><text x="232" y="216" font-size="12.5" fill="#c33">1.8-2.0 m</text>
+<text x="200" y="400" font-size="12" text-anchor="middle" fill="#555">顶梁长度 = 巷道宽 + 约0.3 m</text>
+
+<!-- 纵断面 -->
+<text x="560" y="56" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">纵断面(沿巷道看)</text>
+<path d="M410,90 H710 V110 H410 Z" fill="#cfc6b4"/>
+<path d="M410,110 H710" stroke="#a07a43" stroke-width="5"/>
+<g fill="#c8a165" stroke="#6b4a1f"><rect x="440" y="114" width="16" height="170"/><rect x="530" y="114" width="16" height="170"/><rect x="620" y="114" width="16" height="170"/></g>
+<path d="M410,286 H710" stroke="#555" stroke-width="2"/>
+<path d="M448,304 H538" stroke="#c33" stroke-width="1.5" marker-start="url(#d)" marker-end="url(#d)"/>
+<text x="493" y="322" font-size="12.5" text-anchor="middle" fill="#c33">棚距约0.8-1.0 m</text>
+<text x="420" y="346" font-size="12.5" fill="#555">顶板差时缩到约0.5-0.6 m</text>
+<rect x="410" y="358" width="300" height="50" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="422" y="378" font-size="12.5" fill="#333">松木受压前会噼啪作响,是天然的报警器;</text>
+<text x="422" y="396" font-size="12.5" fill="#333">腐朽、虫蛀、大节疤的木头不要用</text>
+</svg>

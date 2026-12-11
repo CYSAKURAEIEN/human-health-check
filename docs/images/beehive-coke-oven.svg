@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-label="蜂窝炼焦炉剖面。砖砌圆顶炉,内径约3.5 m,圆顶高约2.2 m;顶部中央一个装煤口,直径约0.3-0.4 m,兼作烟口;正面一个炉门,宽约0.6-0.7 m,出焦和调节进风,封砖时上部留一条缝进风;炉底和炉墙内衬耐火砖,外面用普通砖或石头加厚,多座炉子背靠背砌在一起保温。一次装煤约5-7 t,铺平厚约0.6-0.9 m。炉壁余热点着煤表面挥发出的煤气,在圆顶下燃烧,热量往下辐射,把煤从上往下一层层炼成焦;结焦往下推进时逐步把炉门的缝封小。约48小时(高炉用焦)或约72小时(铸造用焦),顶部不再冒火苗时结束,喷水熄焦后用长耙拖出;产率约55-65%" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>蜂窝炼焦炉剖面</title>
+<defs>
+<marker id="d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker>
+<marker id="arR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+<marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker>
+</defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">蜂窝炼焦炉剖面</text>
+<!-- 外砌体 -->
+<path d="M60,360 V230 Q60,70 260,64 Q460,70 460,230 V360 Z" fill="#d8c7a8" stroke="#6b4a1f" stroke-width="2"/>
+<!-- 内腔 内径 3.5 m = 350 px? use 1 m = 100px: 内径 350 → x 85-435; 高 2.2 m from floor y=340 → top y=120 -->
+<path d="M85,340 V250 Q85,120 260,120 Q435,120 435,250 V340 Z" fill="#fff" stroke="#b5482d" stroke-width="6"/>
+<!-- 装煤口 -->
+<rect x="243" y="62" width="34" height="62" fill="#fff"/>
+<path d="M243,62 V124 M277,62 V124" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M260,108 V48" stroke="#777" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arB)"/>
+<text x="290" y="56" font-size="13" fill="#222">装煤口,兼作烟口(Φ约0.3-0.4 m)</text>
+<!-- 煤层 -->
+<rect x="91" y="262" width="338" height="75" fill="#333"/>
+<rect x="91" y="262" width="338" height="30" fill="#777"/>
+<text x="260" y="284" font-size="13" text-anchor="middle" fill="#fff">已结焦(从上往下推进)</text>
+<text x="260" y="320" font-size="13" text-anchor="middle" fill="#fff">煤 约5-7 t,厚约0.6-0.9 m</text>
+<path d="M150,296 V330" stroke="#f3a333" stroke-width="2.5" marker-end="url(#arR)"/>
+<path d="M370,296 V330" stroke="#f3a333" stroke-width="2.5" marker-end="url(#arR)"/>
+<!-- 燃烧的煤气 -->
+<path d="M120,250 Q160,200 200,240 Q240,190 280,240 Q320,195 360,242 Q390,210 410,250" fill="none" stroke="#f3a333" stroke-width="3"/>
+<text x="260" y="180" font-size="13" text-anchor="middle" fill="#c60">煤气在圆顶下燃烧,热量往下辐射</text>
+<!-- 炉门 右侧 -->
+<rect x="429" y="262" width="37" height="78" fill="#b5482d" stroke="#6b4a1f"/>
+<rect x="429" y="262" width="37" height="8" fill="#fff"/>
+<path d="M500,266 H470" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#arB)"/>
+<text x="506" y="262" font-size="13" fill="#222">炉门(宽约0.6-0.7 m)</text>
+<text x="506" y="280" font-size="12" fill="#0b5cad">上部留缝进风,结焦往下</text>
+<text x="506" y="296" font-size="12" fill="#0b5cad">推进时逐步封小</text>
+<!-- 底 -->
+<path d="M40,360 H480" stroke="#555" stroke-width="3"/>
+<!-- 尺寸 -->
+<path d="M85,380 H435" stroke="#555" stroke-width="1.2" marker-start="url(#d)" marker-end="url(#d)"/>
+<text x="260" y="398" font-size="13" text-anchor="middle" fill="#222">内径约3.5 m</text>
+<path d="M30,340 V120" stroke="#555" stroke-width="1.2" marker-start="url(#d)" marker-end="url(#d)"/>
+<text x="24" y="230" font-size="13" text-anchor="middle" fill="#222" transform="rotate(-90 24 230)">圆顶高约2.2 m</text>
+<text x="470" y="120" font-size="12.5" fill="#555">内衬耐火砖,外面普通砖</text>
+<text x="470" y="136" font-size="12.5" fill="#555">或石头加厚;多座炉背靠背</text>
+<text x="470" y="152" font-size="12.5" fill="#555">砌在一起保温</text>
+<rect x="500" y="320" width="200" height="100" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12.5" fill="#333">
+<text x="512" y="340">约48小时: 高炉用焦</text>
+<text x="512" y="358">约72小时: 铸造用焦</text>
+<text x="512" y="376">顶上不再冒火苗时结束</text>
+<text x="512" y="394">喷水熄焦,长耙拖出</text>
+<text x="512" y="412">产率约55-65%</text>
+</g>
+</svg>
