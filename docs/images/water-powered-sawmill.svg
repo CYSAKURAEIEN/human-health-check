@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" role="img" aria-label="水力锯木机(侧立面示意)。水车带动的主轴上装曲柄,曲柄经连杆带动装着锯条的木框(锯框)在两根竖直导轨里上下往复;锯条长约1.2-1.5 m,行程约0.5-0.6 m,每分钟往复约80-120次,功率约2-4 kW。原木放在一辆送料小车上,锯框每往复一次,由连在锯框上的杠杆和棘爪拨动棘轮,把小车向前推几毫米。锯框导轨要直、要平行;锯条要有料度。送料小车走到头时要自动脱开棘爪,否则会把锯框顶坏;锯条断了会弹出,锯框侧面不站人" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>水力锯木机</title>
+<defs>
+<marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker>
+<marker id="d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+</defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">水力锯木机(侧立面示意)</text>
+
+<!-- 导轨 -->
+<g fill="#c8a165" stroke="#6b4a1f" stroke-width="2"><rect x="196" y="60" width="16" height="330"/><rect x="348" y="60" width="16" height="330"/></g>
+<text x="190" y="76" font-size="13" text-anchor="end" fill="#222">竖直导轨</text>
+<!-- 锯框 -->
+<rect x="214" y="96" width="132" height="230" fill="none" stroke="#8b4513" stroke-width="5"/>
+<path d="M280,100 V322" stroke="#666" stroke-width="3"/>
+<path d="M280,110 l-5,6 l5,6 l-5,6 l5,6 l-5,6 l5,6 l-5,6 l5,6 l-5,6 l5,6 l-5,6 l5,6 l-5,6 l5,6 l-5,6 l5,6 l-5,6 l5,6 l-5,6 l5,6 l-5,6 l5,6 l-5,6 l5,6 l-5,6 l5,6 l-5,6 l5,6 l-5,6 l5,6 l-5,6 l5,6 l-5,6 l5,6 l-5,6" fill="none" stroke="#666" stroke-width="1.2"/>
+<text x="378" y="112" font-size="13" fill="#222">锯框</text>
+<text x="378" y="130" font-size="13" fill="#222">锯条长约1.2-1.5 m</text>
+<path d="M376,140 L290,170" stroke="#999" stroke-width="1"/>
+<!-- 行程 -->
+<path d="M170,100 V160" stroke="#0b5cad" stroke-width="2.5" marker-start="url(#arB)" marker-end="url(#arB)"/>
+<text x="164" y="128" font-size="13" text-anchor="end" fill="#0b5cad">上下往复</text>
+<text x="164" y="146" font-size="13" text-anchor="end" fill="#0b5cad">行程约0.5-0.6 m</text>
+<text x="164" y="164" font-size="13" text-anchor="end" fill="#0b5cad">每分钟约80-120次</text>
+
+<!-- 原木和小车 (穿过锯框) -->
+<rect x="40" y="226" width="460" height="40" rx="16" fill="#d9b77e" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M280,226 V266" stroke="#fff" stroke-width="3"/>
+<text x="90" y="252" font-size="13" fill="#222">原木</text>
+<rect x="40" y="268" width="460" height="14" fill="#a07a43" stroke="#6b4a1f"/>
+<g fill="#555"><circle cx="70" cy="290" r="8"/><circle cx="470" cy="290" r="8"/></g>
+<path d="M30,298 H560" stroke="#555" stroke-width="3"/>
+<text x="40" y="318" font-size="13" fill="#222">送料小车在轨道上</text>
+<path d="M488,246 H436" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#arB)"/>
+<text x="300" y="251" font-size="13" fill="#0b5cad">每往复一次进几毫米</text>
+
+<!-- 棘轮 -->
+<circle cx="530" cy="300" r="24" fill="#eee" stroke="#333" stroke-width="2"/>
+<path d="M530,276 l6,6 h-6 M554,300 l-6,6 v-6 M530,324 l-6,-6 h6 M506,300 l6,-6 v6 M547,283 l0,8 l-6,-6 M547,317 l-8,0 l6,-6 M513,317 l0,-8 l6,6 M513,283 l8,0 l-6,6" fill="none" stroke="#333" stroke-width="1.5"/>
+<path d="M346,180 L500,180 L540,262" fill="none" stroke="#8b4513" stroke-width="3"/>
+<path d="M540,262 L534,278" stroke="#c33" stroke-width="3"/>
+<text x="560" y="250" font-size="13" fill="#222">棘爪</text>
+<text x="560" y="330" font-size="13" fill="#222">棘轮(带动</text>
+<text x="560" y="346" font-size="13" fill="#222">小车的齿条)</text>
+<text x="430" y="172" font-size="12" fill="#555">锯框带动的杠杆</text>
+
+<!-- 连杆和曲柄 -->
+<path d="M280,326 L316,440" stroke="#8b4513" stroke-width="7"/>
+<text x="306" y="384" font-size="13" fill="#222">连杆</text>
+<circle cx="280" cy="440" r="44" fill="none" stroke="#6b4a1f" stroke-width="3"/>
+<path d="M280,440 L316,440" stroke="#6b4a1f" stroke-width="6"/>
+<circle cx="280" cy="440" r="7" fill="#333"/><circle cx="316" cy="440" r="5" fill="#333"/>
+<text x="338" y="460" font-size="13" fill="#222">曲柄(装在水车带动的主轴上)</text>
+<path d="M60,440 H236" stroke="#8b6b3d" stroke-width="12"/>
+<text x="60" y="470" font-size="13" fill="#222">主轴 ← 水车,功率约2-4 kW</text>
+
+<rect x="400" y="380" width="306" height="64" rx="8" fill="#fdecec" stroke="#c33"/>
+<text x="414" y="402" font-size="13" fill="#a00">⚠ 小车走到头要自动脱开棘爪,</text>
+<text x="414" y="420" font-size="13" fill="#a00">  否则会把锯框顶坏</text>
+<text x="414" y="438" font-size="13" fill="#a00">⚠ 锯条断了会弹出: 锯框侧面不站人</text>
+<text x="360" y="506" font-size="12.5" text-anchor="middle" fill="#555">导轨要直、要平行;锯框里并排装几根锯条(排锯),一次锯出几块板</text>
+</svg>
