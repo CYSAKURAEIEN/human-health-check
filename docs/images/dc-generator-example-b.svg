@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 640" width="820" height="640" role="img" aria-label="算例B: 10 kW、110 V两极并励直流发电机的主要尺寸。电枢直径D = 0.25 m,铁芯长度L = 0.25 m;极弧系数0.65,极弧长约0.255 m;每极磁通约0.032 Wb,加漏磁约0.038 Wb;极身宽约0.13 m;励磁每极约1100匝、约2 A;单边气隙3 mm;38槽,槽宽约9 mm、深约19 mm,每槽2层线圈边 × 3根;槽底以下铁厚约0.053 m,中间约0.1 m放轴和支架;机座截面软钢约0.019 m²或铸铁约0.027 m²;换向器38片,直径约0.15 m;每分钟1000转,电枢表面线速度约13 m/s,用铜合计约35-40 kg" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>算例B发电机主要尺寸</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">算例B: 10 kW、110 V 两极发电机的主要尺寸</text>
+<circle cx="260" cy="320" r="236.0" fill="#9a9a9a" stroke="#333" stroke-width="2"/>
+<circle cx="260" cy="320" r="180.0" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="208.0" y="140.0" width="104.0" height="60.0" rx="0" fill="#c8c8c8" stroke="#333" stroke-width="1.5"/>
+<path d="M167.9,263.6 A108.0,108.0 0 0 1 352.1,263.6 L364.0,256.3 A122.0,122.0 0 0 0 156.0,256.3 Z" fill="#c8c8c8" stroke="#333" stroke-width="1.5"/>
+<rect x="182.0" y="146.0" width="24" height="38.0" rx="3" fill="#b5651d" stroke="#7a4a1a" stroke-width="1"/>
+<rect x="314.0" y="146.0" width="24" height="38.0" rx="3" fill="#b5651d" stroke="#7a4a1a" stroke-width="1"/>
+<text x="260" y="174.0" text-anchor="middle" font-size="16" fill="#222" font-weight="bold">N</text>
+<rect x="208.0" y="440.0" width="104.0" height="60.0" rx="0" fill="#c8c8c8" stroke="#333" stroke-width="1.5"/>
+<path d="M352.1,376.4 A108.0,108.0 0 0 1 167.9,376.4 L156.0,383.7 A122.0,122.0 0 0 0 364.0,383.7 Z" fill="#c8c8c8" stroke="#333" stroke-width="1.5"/>
+<rect x="182.0" y="454.0" width="24" height="38.0" rx="3" fill="#b5651d" stroke="#7a4a1a" stroke-width="1"/>
+<rect x="314.0" y="454.0" width="24" height="38.0" rx="3" fill="#b5651d" stroke="#7a4a1a" stroke-width="1"/>
+<text x="260" y="476.0" text-anchor="middle" font-size="16" fill="#222" font-weight="bold">S</text>
+<circle cx="260" cy="320" r="100.0" fill="#d9dde3" stroke="#333" stroke-width="2"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(0.00)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(9.47)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(18.95)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(28.42)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(37.89)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(47.37)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(56.84)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(66.32)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(75.79)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(85.26)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(94.74)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(104.21)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(113.68)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(123.16)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(132.63)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(142.11)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(151.58)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(161.05)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(170.53)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(180.00)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(189.47)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(198.95)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(208.42)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(217.89)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(227.37)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(236.84)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(246.32)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(255.79)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(265.26)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(274.74)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(284.21)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(293.68)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(303.16)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(312.63)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(322.11)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(331.58)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(341.05)"/>
+<rect x="-3.6" y="-100.0" width="7.2" height="15.2" fill="#d08a4a" stroke="#7a4a1a" stroke-width="0.6" transform="translate(260,320) rotate(350.53)"/>
+<circle cx="260" cy="320" r="40.0" fill="#fff" stroke="#555" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="260" cy="320" r="16.0" fill="#666" stroke="#333"/>
+<path d="M208.0,134.0 H312.0" fill="none" stroke="#15a" stroke-width="1.2"/>
+<text x="260" y="170.0" text-anchor="middle" font-size="1" fill="#333"></text>
+<text x="260" y="128.0" text-anchor="middle" font-size="12" fill="#15a">极身宽约0.13 m</text>
+<text x="520" y="120" text-anchor="start" font-size="12" fill="#222">极弧系数0.65: 极弧长约0.255 m</text>
+<text x="520" y="140" text-anchor="start" font-size="12" fill="#222">每极磁通约0.032 Wb(加漏磁约0.038 Wb)</text>
+<text x="520" y="160" text-anchor="start" font-size="12" fill="#222">励磁: 每极约1100匝,约2 A</text>
+<text x="520" y="180" text-anchor="start" font-size="12" fill="#222">单边气隙3 mm(图中放大)</text>
+<text x="520" y="200" text-anchor="start" font-size="12" fill="#222">38槽: 槽宽约9 mm、深约19 mm</text>
+<text x="520" y="220" text-anchor="start" font-size="12" fill="#222">每槽2层线圈边 × 3根</text>
+<text x="520" y="240" text-anchor="start" font-size="12" fill="#222">槽底以下铁厚约0.053 m</text>
+<text x="520" y="260" text-anchor="start" font-size="12" fill="#222">中间约0.1 m 放轴和支架</text>
+<text x="520" y="280" text-anchor="start" font-size="12" fill="#222">机座截面: 软钢约0.019 m²</text>
+<text x="520" y="300" text-anchor="start" font-size="12" fill="#222">或铸铁约0.027 m²</text>
+<path d="M520,450 H735" fill="none" stroke="#555" stroke-width="6"/>
+<rect x="560" y="400" width="100" height="100" rx="0" fill="#d9dde3" stroke="#333" stroke-width="2"/>
+<rect x="680" y="420" width="50" height="60" rx="0" fill="#e8a868" stroke="#7a4a1a" stroke-width="1.5"/>
+<path d="M560,512 H660" fill="none" stroke="#15a" stroke-width="1.2"/>
+<text x="610" y="528" text-anchor="middle" font-size="12" fill="#15a">L = 0.25 m</text>
+<path d="M548,400 V500" fill="none" stroke="#15a" stroke-width="1.2"/>
+<text x="544" y="426" text-anchor="end" font-size="12" fill="#15a">D = 0.25 m</text>
+<path d="M742,420 V480" fill="none" stroke="#15a" stroke-width="1.2"/>
+<text x="748" y="454" text-anchor="start" font-size="12" fill="#15a">换向器</text>
+<text x="748" y="470" text-anchor="start" font-size="12" fill="#15a">约0.15 m</text>
+<text x="610" y="390" text-anchor="middle" font-size="11" fill="#555">电枢</text>
+<text x="705" y="410" text-anchor="middle" font-size="11" fill="#555">38片</text>
+<text x="410" y="620" text-anchor="middle" font-size="12" fill="#555">每分钟1000转,电枢表面线速度约13 m/s;并励;用铜合计约35-40 kg</text>
+</svg>
