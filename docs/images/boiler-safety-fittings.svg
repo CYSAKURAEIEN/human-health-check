@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-label="一台卧式锅炉上全部安全附件的位置。筒体顶部汽空间: 两个安全阀(直接装在最高处的汽空间上,中间不能有截止阀,其中一个设定高约3-5%并锁起来)、主汽阀(通往蒸汽管道,慢慢开关)、人孔(开孔边缘加厚补强,椭圆盖板从里向外压紧)。前端: 玻璃管水位计,上端接汽空间、下端接水空间,外加护罩;旁边三个试水旋塞,分别在最低水位处、正常水位处和正常水位上方;压力表经U形或圈形存水弯和三通旋塞接到汽空间,最高工作压力处画红线。炉胆顶部装易熔塞。给水管在最低水位以下进锅炉,紧挨锅炉是截止阀,外面是止回阀。最低处是排污阀。最低水位线用红漆标出,比炉胆顶高约75-100 mm" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>锅炉全部安全附件的位置</title>
+<text x="380" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">一台锅炉上的全部安全附件</text>
+<!-- 筒体 -->
+<rect x="200" y="130" width="420" height="200" rx="40" fill="#cfe3f3" stroke="#333" stroke-width="4"/>
+<path d="M204,180 H616" stroke="#0b5cad" stroke-width="2"/>
+<path d="M240,134 H580 Q614,136 616,170 V180 H204 V170 Q206,136 240,134 Z" fill="#fff"/>
+<path d="M190,214 H640" stroke="#c33" stroke-width="2.5" stroke-dasharray="8 4"/>
+<!-- 炉胆 -->
+<rect x="200" y="240" width="420" height="60" rx="28" fill="#fff3e8" stroke="#333" stroke-width="3"/>
+<rect x="430" y="234" width="10" height="8" fill="#c9a45a" stroke="#333"/>
+<!-- 安全阀两个 -->
+<g>
+<path d="M300,132 V100" stroke="#333" stroke-width="7"/><rect x="292" y="92" width="16" height="10" fill="#c33"/><path d="M300,94 L350,90" stroke="#333" stroke-width="3"/><rect x="342" y="92" width="12" height="16" fill="#555"/>
+<path d="M380,132 V100" stroke="#333" stroke-width="7"/><rect x="372" y="92" width="16" height="10" fill="#c33"/><path d="M380,94 L430,90" stroke="#333" stroke-width="3"/><rect x="422" y="92" width="12" height="16" fill="#555"/>
+</g>
+<!-- 主汽阀 -->
+<path d="M500,132 V96 H680" fill="none" stroke="#555" stroke-width="7"/>
+<circle cx="500" cy="110" r="9" fill="#fff" stroke="#333" stroke-width="2"/>
+<!-- 人孔 -->
+<ellipse cx="560" cy="132" rx="22" ry="6" fill="#999" stroke="#333"/>
+<!-- 前端: 水位计 -->
+<path d="M200,160 H170 M200,240 H170" stroke="#333" stroke-width="4"/>
+<rect x="162" y="154" width="10" height="94" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="164" y="180" width="6" height="66" fill="#9ec5e8"/>
+<rect x="156" y="150" width="22" height="102" fill="none" stroke="#777" stroke-dasharray="3 2"/>
+<!-- 试水旋塞 -->
+<g fill="#555"><rect x="186" y="164" width="14" height="6"/><rect x="186" y="186" width="14" height="6"/><rect x="186" y="211" width="14" height="6"/></g>
+<!-- 压力表 -->
+<path d="M240,132 V116 Q240,100 228,100 Q214,100 214,112 Q214,124 226,124 V84" fill="none" stroke="#555" stroke-width="3"/>
+<circle cx="226" cy="70" r="16" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M226,70 L236,62" stroke="#333" stroke-width="2"/>
+<path d="M238,58 A16,16 0 0,1 241,66" stroke="#c33" stroke-width="3" fill="none"/>
+<rect x="222" y="86" width="8" height="6" fill="#c9a45a"/>
+<!-- 给水 -->
+<path d="M620,240 H700" stroke="#0b5cad" stroke-width="7"/>
+<rect x="632" y="232" width="14" height="16" fill="#555"/>
+<path d="M672,232 L686,240 L672,248 Z" fill="#0b5cad"/>
+<!-- 排污 -->
+<path d="M410,330 V370 H470" fill="none" stroke="#555" stroke-width="7"/>
+<rect x="430" y="362" width="14" height="16" fill="#555"/>
+<!-- 标签 -->
+<g font-size="12.5" fill="#222">
+<text x="300" y="56" font-weight="bold" fill="#c33">两个安全阀</text>
+<text x="300" y="72" font-size="11.5" fill="#444">直接装在汽空间,中间不能有截止阀</text>
+<text x="300" y="86" font-size="11.5" fill="#444">其中一个设高约3-5%并锁起来</text>
+<text x="520" y="84" font-weight="bold">主汽阀 → 蒸汽管道</text>
+<text x="590" y="126" font-weight="bold">人孔</text>
+<text x="20" y="56" font-weight="bold">压力表</text>
+<text x="20" y="72" font-size="11.5" fill="#444">最高工作压力画红线</text>
+<text x="20" y="112" font-weight="bold">存水弯+三通旋塞</text><path d="M126,108 L212,112" stroke="#999"/>
+<text x="20" y="150" font-weight="bold">玻璃管水位计(加护罩)</text>
+<text x="20" y="196" font-weight="bold">三个试水旋塞</text><path d="M104,192 L184,190" stroke="#999"/>
+<text x="20" y="212" font-size="11.5" fill="#444">正常水位上方 / 正常水位 /</text>
+<text x="20" y="226" font-size="11.5" fill="#444">最低水位处</text>
+<text x="646" y="218" font-weight="bold" fill="#c33">最低水位线</text>
+<text x="646" y="268" font-weight="bold" fill="#0b5cad">给水</text>
+<text x="628" y="286" font-size="11" fill="#444">紧挨锅炉: 截止阀</text>
+<text x="660" y="284" font-size="11.5" fill="#444"></text>
+<text x="628" y="301" font-size="11" fill="#444">外面: 止回阀(只进不出)</text>
+<text x="628" y="316" font-size="11" fill="#444">在最低水位以下进锅炉</text>
+<text x="420" y="226" font-weight="bold">易熔塞(炉胆顶)</text>
+<text x="480" y="372" font-weight="bold">排污阀(最低处)</text>
+<text x="300" y="274" font-size="12" fill="#c33" text-anchor="middle">炉胆</text>
+<text x="300" y="160" font-size="12" fill="#555" text-anchor="middle">汽空间</text>
+<text x="300" y="200" font-size="12" fill="#0b5cad" text-anchor="middle">水</text>
+</g>
+<rect x="20" y="392" width="720" height="40" rx="8" fill="#fde8e8" stroke="#c33"/>
+<text x="380" y="417" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#a11">两个安全阀、两套水位指示、一块压力表、两套给水装置、给水止回阀、主汽阀、排污阀、易熔塞: 少一样都不许点火</text>
+</svg>

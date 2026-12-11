@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-label="锅炉水压试验的连接。锅炉灌满冷水(水温不低于约15°C),安全阀拆下用盲板封住,其他开口全部封好;最高处留一个放气旋塞,灌水到只出水不出气泡再关上。一台小手压泵接到锅炉下部,泵上装一块校验过的压力表和一个设定在试验压力略高一点的小安全阀,锅炉上再装第二块压力表。在筒体两端和中间三个位置用钢卷尺量周长,试验前后各量一次。试验压力为最高工作压力的1.5倍,保持10-30分钟,压力不应下降;此时所有人离开锅炉正面和两端,只在侧面远处观察;降到工作压力后检验员才靠近检查" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>水压试验的连接和人员站位</title>
+<defs><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker></defs>
+<text x="380" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">水压试验: 灌满冷水,用手压泵加压</text>
+<!-- 锅炉(俯视站位图在右下, 这里侧视) -->
+<rect x="140" y="110" width="380" height="160" rx="40" fill="#9ec5e8" stroke="#333" stroke-width="4"/>
+<text x="330" y="196" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b5cad">灌满冷水(不低于约15°C)</text>
+<!-- 周长测量 -->
+<g stroke="#c33" stroke-width="2.5" stroke-dasharray="5 3"><path d="M190,106 V274 M330,106 V274 M470,106 V274"/></g>
+<text x="330" y="292" font-size="12" text-anchor="middle" fill="#c33">三个位置量周长(试验前后各一次)</text>
+<!-- 放气旋塞 -->
+<path d="M420,110 V80" stroke="#333" stroke-width="5"/>
+<rect x="412" y="74" width="16" height="10" fill="#555"/>
+<text x="436" y="70" font-size="12.5" font-weight="bold" fill="#222">最高处放气旋塞</text>
+<text x="436" y="86" font-size="11.5" fill="#444">只出水、不出气泡时关上</text>
+<!-- 安全阀盲板 -->
+<rect x="250" y="98" width="40" height="12" fill="#555"/>
+<text x="230" y="70" font-size="12.5" font-weight="bold" fill="#222">安全阀拆下,盲板封住</text>
+<path d="M270,74 V96" stroke="#999"/>
+<!-- 锅炉上的压力表 -->
+<path d="M170,118 V84" stroke="#333" stroke-width="3"/>
+<circle cx="170" cy="70" r="14" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M170,70 L178,62" stroke="#333" stroke-width="2"/>
+<text x="20" y="66" font-size="12.5" font-weight="bold" fill="#222">压力表②</text>
+<text x="20" y="82" font-size="11.5" fill="#444">(装在锅炉上)</text>
+<!-- 手压泵 -->
+<path d="M150,250 H70 V330" fill="none" stroke="#0b5cad" stroke-width="5"/>
+<path d="M110,250 H146" stroke="#0b5cad" stroke-width="2" marker-end="url(#b)"/>
+<rect x="40" y="330" width="60" height="50" fill="#cfd5dc" stroke="#333" stroke-width="2"/>
+<path d="M70,330 V300 L120,290" fill="none" stroke="#333" stroke-width="4"/>
+<text x="70" y="398" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#222">手压泵</text>
+<circle cx="125" cy="345" r="14" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M100,345 H111" stroke="#333" stroke-width="3"/>
+<path d="M125,345 L131,336" stroke="#333" stroke-width="2"/>
+<text x="146" y="342" font-size="12" fill="#222">压力表①(校验过)</text>
+<path d="M70,380 V392" stroke="none"/>
+<rect x="22" y="338" width="18" height="10" fill="#c33"/>
+<text x="146" y="372" font-size="12" fill="#c33">泵上的小安全阀</text>
+<text x="146" y="388" font-size="11.5" fill="#444">设定在试验压力略高一点</text>
+<path d="M144,368 L40,344" stroke="#c33" stroke-width="1"/>
+<!-- 站位 俯视 -->
+<rect x="560" y="110" width="180" height="250" rx="8" fill="#f7f7f7" stroke="#999"/>
+<text x="650" y="130" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">人员站位(俯视)</text>
+<rect x="610" y="190" width="80" height="110" rx="20" fill="#9ec5e8" stroke="#333" stroke-width="2"/>
+<text x="650" y="250" font-size="11.5" text-anchor="middle" fill="#0b5cad">锅炉</text>
+<path d="M590,150 L710,150 L690,190 H610 Z M590,340 L710,340 L690,300 H610 Z" fill="#fde8e8" stroke="#c33" stroke-dasharray="4 3"/>
+<text x="650" y="170" font-size="11.5" text-anchor="middle" fill="#a11">正面: 不站人</text>
+<text x="650" y="328" font-size="11.5" text-anchor="middle" fill="#a11">后端: 不站人</text>
+<circle cx="580" cy="245" r="8" fill="#2a7a3a"/>
+<circle cx="722" cy="245" r="8" fill="#2a7a3a"/>
+<text x="650" y="380" font-size="11.5" text-anchor="middle" fill="#2a7a3a">绿点: 侧面远处观察</text>
+<rect x="304" y="310" width="250" height="96" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12" fill="#333">
+<text x="312" y="330">试验压力: 最高工作压力的1.5倍</text>
+<text x="312" y="348">先升到工作压力检查,再慢慢升到试验压力</text>
+<text x="312" y="366">保持10-30分钟,压力表读数不应下降</text>
+<text x="312" y="384">降到工作压力后,检验员才靠近检查</text>
+<text x="312" y="400" fill="#a11" font-weight="bold">绝不用压缩空气或蒸汽试压</text>
+</g>
+</svg>
