@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-label="Section of a line-shaft workshop: the engine in the engine house drives, through the main drive belt, the main line shaft about 2.5–3.5 m above the floor, hung from hangers; belts drive the fast and loose pulleys and cone pulleys on the countershaft, which drive a lathe; all moving parts below 2.5 m are guarded, the flywheel is fenced and the pit is covered" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Section of a line-shaft workshop</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="380" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Section of a line-shaft workshop</text>
+<path d="M20,390 H740" stroke="#8a7a55" stroke-width="3"/>
+<path d="M20,70 H740" stroke="#6b4a1f" stroke-width="10"/>
+<rect x="230" y="70" width="14" height="320" fill="#d8c7a8" stroke="#6b4a1f"/>
+<text x="120" y="92" font-size="13" font-weight="bold" text-anchor="middle" fill="#555">Engine house</text>
+<text x="330" y="300" font-size="13" font-weight="bold" text-anchor="middle" fill="#555">Workshop</text>
+<rect x="40" y="320" width="120" height="40" fill="#dfe3e8" stroke="#333" stroke-width="2"/>
+<text x="100" y="345" font-size="12" text-anchor="middle" fill="#222">Engine</text>
+<circle cx="170" cy="310" r="50" fill="none" stroke="#555" stroke-width="10"/>
+<circle cx="170" cy="310" r="6" fill="#333"/>
+<path d="M120,365 V395 H220 V365" fill="#555" opacity="0.15"/>
+<rect x="125" y="386" width="90" height="8" fill="#8a5a2b"/>
+<text x="170" y="410" font-size="11.5" text-anchor="middle" fill="#444">Pit covered</text>
+<path d="M90,250 V390 M90,260 H140 M240,250 V260" stroke="#2a7a3a" stroke-width="2.5"/>
+<text x="30" y="240" font-size="11.5" fill="#2a7a3a">Rail (about 1 m away)</text>
+<path d="M213,284 L345,118 M127,286 L318,104" stroke="#8a5a2b" stroke-width="5"/>
+<rect x="246" y="168" width="10" height="60" fill="none" stroke="#2a7a3a" stroke-width="2"/>
+<text x="262" y="198" font-size="11" fill="#2a7a3a">Fence at wall opening</text>
+<path d="M260,110 H730" stroke="#333" stroke-width="7"/>
+<circle cx="330" cy="110" r="22" fill="none" stroke="#555" stroke-width="6"/>
+<g stroke="#555" stroke-width="3" fill="none">
+<path d="M400,74 V104 M388,74 L400,104 L412,74"/><path d="M620,74 V104 M608,74 L620,104 L632,74"/>
+</g>
+<rect x="394" y="104" width="12" height="12" fill="#c9a45a" stroke="#333"/>
+<rect x="614" y="104" width="12" height="12" fill="#c9a45a" stroke="#333"/>
+<text x="400" y="60" font-size="12" fill="#222">Hanger + bearing (one per about 2.5 m on a 50 mm shaft)</text>
+<text x="660" y="132" font-size="12.5" font-weight="bold" fill="#222">Main line shaft</text>
+<circle cx="520" cy="110" r="16" fill="none" stroke="#555" stroke-width="5"/>
+<path d="M504,112 L504,214 M536,112 L536,214" stroke="#8a5a2b" stroke-width="3"/>
+<path d="M440,220 H640" stroke="#333" stroke-width="6"/>
+<rect x="496" y="206" width="20" height="28" fill="#8f99a3" stroke="#333"/>
+<rect x="518" y="206" width="20" height="28" fill="#eee" stroke="#333"/>
+<text x="506" y="250" font-size="11" text-anchor="middle" fill="#222">Fast</text>
+<text x="530" y="262" font-size="11" text-anchor="middle" fill="#222">Loose</text>
+<g fill="#cfd5dc" stroke="#333"><rect x="590" y="200" width="12" height="40"/><rect x="602" y="206" width="12" height="28"/><rect x="614" y="211" width="12" height="18"/></g>
+<text x="608" y="196" font-size="11.5" text-anchor="middle" fill="#222">Cone pulley</text>
+<text x="660" y="214" font-size="12.5" font-weight="bold" fill="#222">Countershaft</text>
+<path d="M596,240 L596,322 M620,229 L620,322" stroke="#8a5a2b" stroke-width="3"/>
+<rect x="460" y="340" width="230" height="16" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+<path d="M480,356 V390 M670,356 V390" stroke="#333" stroke-width="6"/>
+<g fill="#cfd5dc" stroke="#333"><rect x="590" y="314" width="12" height="26"/><rect x="602" y="318" width="12" height="20"/><rect x="614" y="322" width="12" height="14"/></g>
+<rect x="560" y="300" width="70" height="40" fill="none" stroke="#333"/>
+<rect x="470" y="318" width="40" height="22" fill="#dfe3e8" stroke="#333"/>
+<text x="520" y="378" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#222">Lathe</text>
+<rect x="486" y="160" width="152" height="158" fill="none" stroke="#2a7a3a" stroke-width="2.5" stroke-dasharray="6 3"/>
+<text x="642" y="290" font-size="11.5" fill="#2a7a3a">Guard</text>
+<path d="M720,390 V110" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="752" y="268" font-size="12" text-anchor="middle" fill="#222" transform="rotate(-90 752 268)">Line shaft 2.5-3.5 m above floor</text>
+<path d="M260,157 H700" stroke="#2a7a3a" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="268" y="153" font-size="11.5" fill="#2a7a3a">2.5 m: all moving parts below are guarded</text>
+<text x="300" y="214" font-size="11.5" fill="#8a5a2b">Main drive belt</text>
+<rect x="250" y="400" width="490" height="34" rx="6" fill="#fff6e5" stroke="#d9a441"/>
+<text x="260" y="422" font-size="12" fill="#333">Guards: gaps no more than about 12 mm, at least about 100 mm from moving parts</text>
+</svg>

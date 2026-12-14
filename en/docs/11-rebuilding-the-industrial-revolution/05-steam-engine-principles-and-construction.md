@@ -1262,7 +1262,7 @@ The commonest causes of failure:
 
 - ⏮️ [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md) - large iron castings for cylinders, flywheels and bedplates; wrought-iron crankshafts
 - ⏭️ [Boilers and High-Pressure Steam](06-boilers-and-high-pressure-steam.md) - **boiler design, safety fittings, hydraulic testing and operating rules; read before lighting up**
-- 🔗 [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md) - line shafts, belts, pumping, locomotives and ships
+- 🔗 [Applications of Steam Power](07-applications-of-steam-power.md) - line shafts, belts, pumping, locomotives and ships
 - 🔗 [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md) - boring mills, lathes, planers and gauges
 - 🔗 [Coal and Coke](03-coal-and-coke.md) - fuel for the steam engine, and the place that first needed steam engines for drainage
 - 🔗 [Water Wheels, Windmills and Early Mechanisation](01-water-wheels-windmills-and-early-mechanisation.md) - power before steam; where there is water power, use it first

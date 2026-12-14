@@ -556,7 +556,7 @@ If you cannot, start honestly with a low-pressure pumping engine. There is no
 shame in it.
 ```
 
-See [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md), [Boilers and High-Pressure Steam](06-boilers-and-high-pressure-steam.md) and [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md); for an overview of the principles, see [Thermodynamics and Engines - History](../09-advanced-science-and-engineering/03-thermodynamics-and-engines.md#41-how-they-developed).
+See [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md), [Boilers and High-Pressure Steam](06-boilers-and-high-pressure-steam.md) and [Applications of Steam Power](07-applications-of-steam-power.md); for an overview of the principles, see [Thermodynamics and Engines - History](../09-advanced-science-and-engineering/03-thermodynamics-and-engines.md#41-how-they-developed).
 
 ### 4.6 Stage 5: basic chemical industry
 
@@ -692,7 +692,7 @@ bearings, books):
 | 04 | [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md) | 3 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️ | Blast furnace, puddling, rolling mill, converter and open hearth |
 | 05 | [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md) | 4 | ⭐⭐⭐⭐ | ☠️☠️☠️ | Atmospheric engine, Watt engine, design calculations, construction |
 | 06 | [Boilers and High-Pressure Steam](06-boilers-and-high-pressure-steam.md) | 4 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️☠️ | Boiler types, wall-thickness calculation, safety fittings, inspection |
-| 07 | [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md) | 4 | ⭐⭐⭐ | ☠️☠️☠️ | Line shafts and belts, textiles, mines, ships, railways |
+| 07 | [Applications of Steam Power](07-applications-of-steam-power.md) | 4 | ⭐⭐⭐ | ☠️☠️☠️ | Line shafts and belts, textiles, mines, ships, railways |
 | 08 | [Basic Chemical Industry](../../../docs/11-工业革命重建/08-基础化学工业.md) | 5 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️ | Sulphuric acid, soda ash, bleaching powder, fertiliser, glass |
 | 09 | [Batteries and Electromagnetism](../../../docs/11-工业革命重建/09-电池与电磁学.md) | 6 | ⭐⭐ | ☠️☠️ | Batteries, electromagnetic experiments, home-made instruments, wire, telegraph |
 | 10 | [Generators and Motors](../../../docs/11-工业革命重建/10-发电机与电动机.md) | 6 | ⭐⭐⭐ | ☠️☠️☠️ | Magnets, generators, motors, transformers |

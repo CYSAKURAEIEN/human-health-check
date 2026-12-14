@@ -1155,7 +1155,7 @@ When one water wheel drives several machines:
   diameters; belt slip protects the machine but also wastes power
 ```
 
-For belts, cranks and other elements, see [Engineering Mechanics and Materials - Belts and chains](../09-advanced-science-and-engineering/01-engineering-mechanics-and-materials.md#113-belts-and-chains); for line-shaft and pulley calculations, see [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md).
+For belts, cranks and other elements, see [Engineering Mechanics and Materials - Belts and chains](../09-advanced-science-and-engineering/01-engineering-mechanics-and-materials.md#113-belts-and-chains); for line-shaft and pulley calculations, see [Applications of Steam Power](07-applications-of-steam-power.md).
 
 ### 7.8 Turning rotation into reciprocating motion
 
@@ -1359,7 +1359,7 @@ A Chinese precedent: the large water-driven spinning frame of the Yuan dynasty
 drove dozens of spindles by water power, spinning ramie and hemp yarn
 ```
 
-For spinning by hand, see [Textiles, Mending and Tanning - Spinning](../07-everyday-living-skills/07-textiles-sewing-and-tanning.md#spinning); for more on mechanising textiles, see [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md).
+For spinning by hand, see [Textiles, Mending and Tanning - Spinning](../07-everyday-living-skills/07-textiles-sewing-and-tanning.md#spinning); for more on mechanising textiles, see [Applications of Steam Power](07-applications-of-steam-power.md).
 
 ### 8.7 Other uses
 
@@ -1450,7 +1450,7 @@ the side of a saw sash, or the area swept by windmill sails:
 
 - ⏮️ [Overview and Roadmap](00-overview-and-roadmap.md) - where this chapter stands in the two industrial revolutions
 - ⏭️ [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md) - driving lathes by water power to make more accurate shafts and gears
-- 🔗 [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md) - line shafts and pulley calculations, mechanising textiles
+- 🔗 [Applications of Steam Power](07-applications-of-steam-power.md) - line shafts and pulley calculations, mechanising textiles
 - 🔗 [Generators and Motors](../../../docs/11-工业革命重建/10-发电机与电动机.md) - generating electricity with water wheels and windmills
 - 🔗 [Thermodynamics and Engines](../09-advanced-science-and-engineering/03-thermodynamics-and-engines.md) - the basic formulas of water and wind power
 - 🔗 [Engineering Mechanics and Materials](../09-advanced-science-and-engineering/01-engineering-mechanics-and-materials.md) - shafts, gears, timber strength, factors of safety

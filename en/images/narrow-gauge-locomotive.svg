@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-label="Small narrow-gauge steam locomotive: square firebox, fire-tube boiler, smokebox and blast nozzle, cylinder, crosshead and slide bars, connecting rod, two pairs of driving wheels joined by coupling rods, sandbox, brake blocks; the cranks on the two sides are at 90°" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>General arrangement of a small narrow-gauge steam locomotive</title>
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#777"/></marker></defs>
+<text x="380" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Small narrow-gauge steam locomotive (side view, schematic)</text>
+<path d="M20,330 H740" stroke="#555" stroke-width="5"/>
+<rect x="110" y="250" width="500" height="16" fill="#555"/>
+<rect x="470" y="130" width="120" height="120" fill="#dfe3e8" stroke="#333" stroke-width="3"/>
+<rect x="484" y="150" width="92" height="90" fill="#fff3e8" stroke="#333" stroke-width="2"/>
+<path d="M492,230 Q510,195 528,230 Q546,190 564,230 Z" fill="#f3a333"/>
+<path d="M486,238 H574" stroke="#333" stroke-width="3" stroke-dasharray="8 4"/>
+<rect x="590" y="190" width="8" height="40" fill="#555"/>
+<path d="M590,250 V100 H680 V250" fill="none" stroke="#333" stroke-width="3"/>
+<path d="M584,100 H690" stroke="#333" stroke-width="5"/>
+<rect x="180" y="140" width="290" height="90" rx="10" fill="#cfe3f3" stroke="#333" stroke-width="3"/>
+<g stroke="#888" stroke-width="3"><path d="M200,165 H484 M200,185 H484 M200,205 H484"/></g>
+<rect x="120" y="140" width="60" height="110" fill="#666" stroke="#333" stroke-width="3"/>
+<rect x="132" y="80" width="26" height="60" fill="#555" stroke="#333" stroke-width="2"/>
+<path d="M145,230 V160" stroke="#fff" stroke-width="3"/>
+<path d="M138,170 L145,156 L152,170" fill="#fff"/>
+<path d="M145,78 Q140,60 150,46 M150,76 Q160,58 152,40" stroke="#999" fill="none" stroke-width="2"/>
+<path d="M330,140 V118 Q330,108 345,108 Q360,108 360,118 V140" fill="#e8d7b5" stroke="#333" stroke-width="2"/>
+<path d="M345,140 L345,250 L300,318" stroke="#a0784a" stroke-width="2" fill="none"/>
+<rect x="70" y="270" width="80" height="34" fill="#8f99a3" stroke="#333" stroke-width="3"/>
+<path d="M150,287 H200" stroke="#333" stroke-width="5"/>
+<path d="M190,276 H250 M190,298 H250" stroke="#333" stroke-width="3"/>
+<rect x="205" y="279" width="22" height="16" fill="#cfd5dc" stroke="#333"/>
+<circle cx="300" cy="295" r="35" fill="none" stroke="#333" stroke-width="5"/>
+<circle cx="440" cy="295" r="35" fill="none" stroke="#333" stroke-width="5"/>
+<circle cx="300" cy="295" r="5" fill="#333"/><circle cx="440" cy="295" r="5" fill="#333"/>
+<circle cx="300" cy="275" r="5" fill="#c33"/><circle cx="440" cy="275" r="5" fill="#c33"/>
+<path d="M216,287 L300,275" stroke="#555" stroke-width="6" stroke-linecap="round"/>
+<path d="M300,275 H440" stroke="#2a7a3a" stroke-width="6" stroke-linecap="round"/>
+<path d="M352,280 Q358,295 352,310" stroke="#a0784a" stroke-width="7" fill="none"/>
+<g font-size="12.5" fill="#222">
+<text x="20" y="96" font-weight="bold">Chimney</text>
+<text x="20" y="128" font-weight="bold">Smokebox</text><path d="M48,124 L122,150" stroke="#999"/>
+<text x="20" y="202" font-weight="bold" fill="#555">Blast nozzle</text><path d="M78,198 L140,200" stroke="#999"/>
+<text x="20" y="218" font-size="11.5" fill="#444">exhaust blasts up,</text><text x="20" y="232" font-size="11.5" fill="#444">drawing the fire</text>
+<text x="20" y="364" font-weight="bold">Cylinder</text><path d="M40,352 L80,304" stroke="#999"/>
+<text x="20" y="380" font-size="11.5" fill="#444">about 150-200 mm dia.</text>
+<text x="20" y="396" font-size="11.5" fill="#444">stroke about 250-300 mm</text>
+<text x="140" y="316" font-size="11.5">Crosshead, slide bars</text>
+<text x="226" y="356" font-weight="bold">Connecting rod</text><path d="M246,344 L256,282" stroke="#999"/>
+<text x="336" y="356" font-weight="bold" fill="#2a7a3a">Coupling rod</text><text x="336" y="372" font-size="11.5" fill="#444">joins two pairs of drivers</text>
+<text x="336" y="388" font-size="11.5" fill="#444">Driving wheels 0.6-0.8 m</text>
+<text x="370" y="100" font-weight="bold">Sandbox</text>
+<text x="370" y="116" font-size="11.5" fill="#444">sand pipe to the rail</text>
+<text x="190" y="134" font-weight="bold">Boiler: dozens of fire tubes</text>
+<text x="490" y="124" font-weight="bold">Firebox (square)</text>
+<text x="600" y="90" font-weight="bold">Cab</text>
+<text x="360" y="246" font-size="11.5" fill="#444" text-anchor="end">Brake blocks →</text>
+</g>
+<rect x="490" y="346" width="250" height="88" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12" fill="#333">
+<text x="498" y="366" font-weight="bold" fill="#c33">Cranks at 90° (other side below)</text>
+<text x="498" y="384">→ starts wherever it stops</text>
+<text x="498" y="402">Total about 5-8 t, all on driving wheels</text>
+<text x="498" y="420">0.6-0.8 MPa, 15-30 kW, 10-20 km/h</text>
+</g>
+</svg>

@@ -1289,7 +1289,7 @@ Pass the saturated steam from the boiler through a set of tubes in the flue to h
 ## Related chapters
 
 - ⏮️ [Steam engine principles and construction](05-steam-engine-principles-and-construction.md) - what the boiler supplies: cylinders, valve gear and the engine's steam consumption
-- ⏭️ [Applications of steam power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md) - boilers and engines in factories, mines, ships and railways
+- ⏭️ [Applications of steam power](07-applications-of-steam-power.md) - boilers and engines in factories, mines, ships and railways
 - 🔗 [Scaling up iron and steel](04-scaling-up-iron-and-steel.md) - where boiler plate, rivets and tubes come from
 - 🔗 [Coal and coke](03-coal-and-coke.md) - boiler fuel
 - 🔗 [Precision machine tools and measurement](02-precision-machine-tools-and-measurement.md) - drilling machines, lathes, gauges and tensile testing

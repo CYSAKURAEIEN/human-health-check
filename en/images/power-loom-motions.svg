@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-label="The five motions of a power loom: ① heald shafts shedding, ② shuttle picking, ③ reed beating up, ④ warp beam letting off, ⑤ cloth roller taking up; one pick per turn of the main shaft, cranks drive the sley, cams drive the heald shafts and the picking" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>The five motions of a power loom</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker></defs>
+<text x="380" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">The five motions of a power loom (side view)</text>
+<circle cx="660" cy="200" r="34" fill="#c9a45a" stroke="#333" stroke-width="2"/>
+<circle cx="660" cy="200" r="8" fill="#333"/>
+<circle cx="90" cy="200" r="28" fill="#e8e0cc" stroke="#333" stroke-width="2"/>
+<circle cx="90" cy="200" r="7" fill="#333"/>
+<path d="M650,166 L520,170 L420,140 L300,170" fill="none" stroke="#6a9fd4" stroke-width="2"/>
+<path d="M650,166 L520,170 L420,200 L300,170" fill="none" stroke="#2a7a3a" stroke-width="2"/>
+<path d="M300,170 L240,171 L118,174" stroke="#8a7a55" stroke-width="6"/>
+<rect x="412" y="100" width="16" height="60" fill="none" stroke="#333" stroke-width="2.5"/>
+<rect x="440" y="160" width="16" height="60" fill="none" stroke="#333" stroke-width="2.5"/>
+<path d="M412,140 H428" stroke="#6a9fd4" stroke-width="2"/>
+<ellipse cx="360" cy="170" rx="22" ry="8" fill="#a0784a" stroke="#333"/>
+<text x="360" y="198" font-size="11.5" text-anchor="middle" fill="#222">Shuttle</text>
+<rect x="296" y="120" width="10" height="100" fill="#8f99a3" stroke="#333"/>
+<path d="M301,220 L330,330" stroke="#555" stroke-width="6"/>
+<circle cx="380" cy="350" r="10" fill="#333"/>
+<path d="M380,350 L410,330" stroke="#333" stroke-width="6"/>
+<path d="M410,330 L330,330" stroke="#555" stroke-width="5"/>
+<path d="M140,350 H640" stroke="#333" stroke-width="4" stroke-dasharray="10 4"/>
+<text x="560" y="372" font-size="12.5" font-weight="bold" fill="#222">Main shaft (1 turn = 1 pick)</text>
+<ellipse cx="480" cy="350" rx="20" ry="13" fill="#e8d7b5" stroke="#333" stroke-width="2"/>
+<path d="M480,337 V260 H448 V222" fill="none" stroke="#555" stroke-width="2"/>
+<ellipse cx="230" cy="350" rx="18" ry="12" fill="#e8d7b5" stroke="#333" stroke-width="2"/>
+<path d="M230,338 V250" stroke="#555" stroke-width="2"/>
+<path d="M60,390 H700" stroke="#8a7a55" stroke-width="3"/>
+<path d="M396,104 V136" stroke="#c33" stroke-width="2.5" marker-start="url(#k)" marker-end="url(#k)"/>
+<path d="M330,110 H285" stroke="#c33" stroke-width="2.5" marker-start="url(#k)" marker-end="url(#k)"/>
+<path d="M690,240 A40,40 0 0,1 650,240" fill="none" stroke="#c33" stroke-width="2" marker-end="url(#k)"/>
+<path d="M60,226 A36,36 0 0,0 120,226" fill="none" stroke="#c33" stroke-width="2" marker-end="url(#k)"/>
+<g font-size="13" font-weight="bold" fill="#222">
+<text x="480" y="96">① Shedding</text>
+<text x="150" y="80">③ Beating up</text>
+<text x="330" y="236">② Picking</text>
+<text x="620" y="130">④ Let-off</text>
+<text x="40" y="128">⑤ Take-up</text>
+</g>
+<g font-size="12" fill="#444">
+<text x="480" y="114">Heald shafts up and down open the shed (cams)</text>
+<text x="160" y="114" text-anchor="end"></text>
+<text x="150" y="96">Reed pushes weft tight</text>
+<text x="150" y="112">(cranks drive the sley)</text>
+<text x="330" y="252">Shuttle carries weft through shed</text>
+<text x="330" y="268">(cams and pickers throw it)</text>
+<text x="620" y="146">Warp beam lets out warp</text>
+<text x="620" y="162">keeping tension</text>
+<text x="40" y="144">Cloth wound onto roller</text>
+<text x="40" y="159">keeping weft density</text>
+<text x="500" y="230">Healds</text>
+<text x="246" y="310">Sley</text>
+<text x="420" y="320">Crank</text>
+<text x="500" y="340">Shedding cam</text><text x="150" y="374">Picking cam</text>
+</g>
+<text x="180" y="196" font-size="12" fill="#6b5a3a">Cloth</text>
+<text x="560" y="190" font-size="12" fill="#2a5a9a">Warp</text>
+<rect x="20" y="400" width="720" height="34" rx="6" fill="#fde8e8" stroke="#c33"/>
+<text x="380" y="414" font-size="11.5" text-anchor="middle" fill="#a11">Early looms about 100-120 picks/min; must stop by themselves on broken weft or warp;</text><text x="380" y="429" font-size="11.5" text-anchor="middle" fill="#a11">flying shuttles injure: fit shuttle guards, never stand in their line</text>
+</svg>
