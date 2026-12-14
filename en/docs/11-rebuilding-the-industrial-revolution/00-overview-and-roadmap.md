@@ -585,7 +585,7 @@ Graduation standard:
   ✓ There is a fixed yearly output of sulphuric acid and soda ash for other trades
 ```
 
-**The chemical industry in this part is described only at the level of industrial principles and process flow.** See [Basic Chemical Industry](../../../docs/11-工业革命重建/08-基础化学工业.md); for chemistry at the laboratory level, see [Chemistry](../08-basic-science/03-chemistry.md) and [Advanced Chemistry](../09-advanced-science-and-engineering/05-advanced-chemistry.md).
+**The chemical industry in this part is described only at the level of industrial principles and process flow.** See [Basic Chemical Industry](08-basic-chemical-industry.md); for chemistry at the laboratory level, see [Chemistry](../08-basic-science/03-chemistry.md) and [Advanced Chemistry](../09-advanced-science-and-engineering/05-advanced-chemistry.md).
 
 ### 4.7 Stage 6: electricity
 
@@ -693,7 +693,7 @@ bearings, books):
 | 05 | [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md) | 4 | ⭐⭐⭐⭐ | ☠️☠️☠️ | Atmospheric engine, Watt engine, design calculations, construction |
 | 06 | [Boilers and High-Pressure Steam](06-boilers-and-high-pressure-steam.md) | 4 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️☠️ | Boiler types, wall-thickness calculation, safety fittings, inspection |
 | 07 | [Applications of Steam Power](07-applications-of-steam-power.md) | 4 | ⭐⭐⭐ | ☠️☠️☠️ | Line shafts and belts, textiles, mines, ships, railways |
-| 08 | [Basic Chemical Industry](../../../docs/11-工业革命重建/08-基础化学工业.md) | 5 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️ | Sulphuric acid, soda ash, bleaching powder, fertiliser, glass |
+| 08 | [Basic Chemical Industry](08-basic-chemical-industry.md) | 5 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️ | Sulphuric acid, soda ash, bleaching powder, fertiliser, glass |
 | 09 | [Batteries and Electromagnetism](../../../docs/11-工业革命重建/09-电池与电磁学.md) | 6 | ⭐⭐ | ☠️☠️ | Batteries, electromagnetic experiments, home-made instruments, wire, telegraph |
 | 10 | [Generators and Motors](../../../docs/11-工业革命重建/10-发电机与电动机.md) | 6 | ⭐⭐⭐ | ☠️☠️☠️ | Magnets, generators, motors, transformers |
 | 11 | [Power Systems and Applications](../../../docs/11-工业革命重建/11-电力系统与应用.md) | 6 | ⭐⭐⭐ | ☠️☠️☠️☠️ | Small grid, electric lighting, electrolysis, electrical safety |

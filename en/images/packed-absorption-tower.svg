@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" role="img" aria-label="Packed absorption tower. A vertical tower with a packed bed in the middle (lumps of coke, broken stoneware, broken stone) of very large surface area, on a support grid below; gas carrying a useful but toxic gas (hydrogen chloride, sulphur dioxide, ammonia, nitrogen oxides) enters at the side of the tower bottom and rises; absorbing liquid (water, dilute acid, alkali solution) is sprayed evenly from the distributor at the top, flows down and forms a film on the packing; gas and liquid flow counter-current: at the top the cleanest liquid meets the weakest gas, at the bottom the strongest liquid meets the strongest gas; strong solution (product) leaves the bottom, almost clean gas leaves the top to the chimney, whose draught keeps a slight negative pressure so that leaks draw air in. The taller the tower, the finer the packing and the more even the liquid distribution, the more complete the absorption; absorption gives off heat, and absorption worsens when hot" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Packed absorption tower</title>
+<defs>
+<marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c60"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker>
+</defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Packed absorption tower: gas up, liquid down, counter-current</text>
+<rect x="260" y="70" width="140" height="340" fill="#fff" stroke="#333" stroke-width="4"/>
+<rect x="264" y="130" width="132" height="210" fill="#e9e3d6"/>
+<g fill="#8a8070" stroke="#555" stroke-width="0.8">
+<circle cx="280" cy="145" r="8"/><circle cx="305" cy="150" r="9"/><circle cx="332" cy="142" r="8"/><circle cx="358" cy="150" r="9"/><circle cx="382" cy="144" r="8"/>
+<circle cx="290" cy="175" r="9"/><circle cx="318" cy="172" r="8"/><circle cx="345" cy="178" r="9"/><circle cx="372" cy="172" r="8"/>
+<circle cx="280" cy="205" r="8"/><circle cx="305" cy="200" r="9"/><circle cx="332" cy="208" r="8"/><circle cx="358" cy="200" r="9"/><circle cx="384" cy="206" r="8"/>
+<circle cx="292" cy="235" r="9"/><circle cx="320" cy="232" r="8"/><circle cx="346" cy="238" r="9"/><circle cx="372" cy="232" r="8"/>
+<circle cx="280" cy="265" r="8"/><circle cx="306" cy="262" r="9"/><circle cx="333" cy="268" r="8"/><circle cx="358" cy="262" r="9"/><circle cx="384" cy="268" r="8"/>
+<circle cx="292" cy="295" r="9"/><circle cx="320" cy="292" r="8"/><circle cx="346" cy="298" r="9"/><circle cx="372" cy="292" r="8"/>
+<circle cx="280" cy="325" r="8"/><circle cx="306" cy="322" r="9"/><circle cx="333" cy="328" r="8"/><circle cx="358" cy="322" r="9"/><circle cx="384" cy="326" r="8"/>
+</g>
+<path d="M264,340 H396" stroke="#333" stroke-width="3" stroke-dasharray="6 4"/>
+<path d="M200,96 H330 V110" fill="none" stroke="#0b5cad" stroke-width="5"/>
+<path d="M280,112 H380" stroke="#0b5cad" stroke-width="4"/>
+<g stroke="#0b5cad" stroke-width="1.5"><path d="M286,116 V126 M302,116 V126 M318,116 V126 M334,116 V126 M350,116 V126 M366,116 V126"/></g>
+<path d="M150,96 H196" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#b)"/>
+<g stroke="#0b5cad" stroke-width="2.5"><path d="M272,150 V320" marker-end="url(#b)"/><path d="M392,150 V320" marker-end="url(#b)"/></g>
+<g stroke="#c60" stroke-width="3"><path d="M330,370 V80" marker-end="url(#g)" stroke-dasharray="8 4"/></g>
+<path d="M150,370 H258" stroke="#c60" stroke-width="10"/>
+<path d="M100,370 H150" stroke="#c60" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M400,84 H500 V40" fill="none" stroke="#999" stroke-width="10"/>
+<path d="M500,40 V24" stroke="#777" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="264" y="384" width="132" height="24" fill="#6a9fd4"/>
+<path d="M330,410 V440 H460" fill="none" stroke="#0b5cad" stroke-width="6"/>
+<path d="M460,440 H500" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#b)"/>
+<g font-size="13" fill="#222">
+<text x="20" y="92" font-weight="bold" fill="#0b5cad">Spray (absorbing liquid)</text>
+<text x="20" y="110" font-size="12" fill="#444">water, dilute acid, alkali</text>
+<text x="20" y="130" font-size="12" fill="#444">sprayed evenly from the top</text>
+<text x="20" y="360" font-weight="bold" fill="#c60">Gas in (bottom)</text>
+<text x="20" y="390" font-size="12" fill="#444">with hydrogen chloride, SO₂,</text>
+<text x="20" y="406" font-size="12" fill="#444">ammonia, nitrogen oxides</text>
+<text x="510" y="60" font-weight="bold" fill="#555">Gas out (top) → chimney</text>
+<text x="510" y="78" font-size="12" fill="#444">almost clean; draught keeps</text><text x="510" y="94" font-size="12" fill="#444">negative pressure</text>
+<text x="420" y="200" font-weight="bold">Packed bed</text>
+<text x="420" y="218" font-size="12" fill="#444">coke lumps, broken stoneware, stone</text>
+<text x="420" y="236" font-size="12" fill="#444">liquid forms a film on the surface</text>
+<text x="420" y="350" font-size="12" fill="#444">Support grid</text>
+<text x="510" y="436" font-weight="bold" fill="#0b5cad">Strong liquor out (product)</text>
+</g>
+<rect x="420" y="262" width="290" height="64" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12" fill="#333">
+<text x="430" y="282">Top: cleanest liquid meets weakest gas</text>
+<text x="430" y="300">Bottom: strongest liquid meets strongest gas</text>
+<text x="430" y="318">Taller tower, finer packing, more even spray = better</text>
+</g>
+</svg>

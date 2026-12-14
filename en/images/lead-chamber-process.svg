@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 440" width="780" height="440" role="img" aria-label="Lead-chamber process flow. A burner burns sulphur or roasts pyrite, giving hot gas containing sulphur dioxide, which enters the Glover tower (denitrating tower) from below; acid containing nitrogen oxides and dilute acid are sprayed from the top, and the hot gas rising through it blows the nitrogen oxides out of the acid and back into the system, concentrates the dilute acid and is itself cooled; the gas then passes in turn through three lead chambers in series (lead sheet burned together, held up by a timber frame), into which steam is sprayed; sulphur dioxide, oxygen, nitrogen oxides and water react, and sulphuric acid falls like rain to the chamber floor and runs out at about 62-70%, called chamber acid; the tail gas then enters the Gay-Lussac tower (nitrogen-absorbing tower) from below, where strong sulphuric acid sprayed from the top absorbs the nitrogen oxides, and this acid containing nitrogen oxides is sent to the top of the Glover tower, returning the nitrogen oxides to the system; finally the tail gas leaves by the chimney, mostly nitrogen; red-brown fumes mean nitrogen oxides are being lost in quantity. Orange lines are gas, blue lines are acid" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Lead-chamber process flow</title>
+<defs>
+<marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c60"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#15a"/></marker>
+</defs>
+<text x="390" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">Lead-chamber process: nitrogen oxides carry the oxygen and circulate in the system</text>
+<!-- burner -->
+<rect x="35" y="290" width="80" height="70" fill="#f3e6d8" stroke="#333" stroke-width="2"/>
+<path d="M55,345 q8,-20 15,-5 q6,-22 15,0 q6,-15 12,5" fill="none" stroke="#d33" stroke-width="2"/>
+<text x="75" y="380" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">Burner</text>
+<text x="75" y="398" text-anchor="middle" font-size="12" fill="#444">sulphur/pyrite</text>
+<text x="75" y="282" text-anchor="middle" font-size="12" fill="#c60">hot SO₂ gas</text>
+<path d="M115,310 H158" fill="none" stroke="#c60" stroke-width="4" marker-end="url(#g)"/>
+<!-- Glover -->
+<rect x="160" y="120" width="50" height="220" fill="#eee" stroke="#333" stroke-width="2"/>
+<line x1="200" y1="315" x2="200" y2="140" stroke="#c60" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#g)"/>
+<text transform="translate(180,230) rotate(-90)" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Glover tower (denitrating)</text>
+<text x="218" y="352" font-size="12" fill="#444">blows out nitrogen oxides,</text>
+<text x="218" y="368" font-size="12" fill="#444">concentrates acid, cools gas</text>
+<path d="M185,340 V372" fill="none" stroke="#15a" stroke-width="3" marker-end="url(#b)"/>
+<text x="185" y="390" text-anchor="middle" font-size="12" fill="#15a">concentrated acid</text>
+<!-- gas Glover -> chamber1 -->
+<path d="M210,140 H222 V205 H233" fill="none" stroke="#c60" stroke-width="4" marker-end="url(#g)"/>
+<!-- steam header -->
+<line x1="255" y1="158" x2="575" y2="158" stroke="#888" stroke-width="3"/>
+<text x="415" y="150" text-anchor="middle" font-size="12" fill="#555">steam (or water mist) sprayed in</text>
+<g stroke="#888" stroke-width="2">
+<line x1="290" y1="158" x2="290" y2="180"/><line x1="410" y1="158" x2="410" y2="180"/><line x1="530" y1="158" x2="530" y2="180"/>
+</g>
+<!-- chambers -->
+<g fill="#f4f4f4" stroke="#555" stroke-width="2">
+<rect x="235" y="180" width="110" height="110"/><rect x="355" y="180" width="110" height="110"/><rect x="475" y="180" width="110" height="110"/>
+</g>
+<g stroke="#9bc" stroke-width="1.5" stroke-dasharray="3 5">
+<line x1="260" y1="200" x2="260" y2="282"/><line x1="290" y1="195" x2="290" y2="282"/><line x1="320" y1="200" x2="320" y2="282"/>
+<line x1="380" y1="200" x2="380" y2="282"/><line x1="410" y1="195" x2="410" y2="282"/><line x1="440" y1="200" x2="440" y2="282"/>
+<line x1="500" y1="200" x2="500" y2="282"/><line x1="530" y1="195" x2="530" y2="282"/><line x1="560" y1="200" x2="560" y2="282"/>
+</g>
+<g font-size="13" text-anchor="middle" fill="#222" font-weight="bold">
+<text x="290" y="240">Chamber 1</text><text x="410" y="240">Chamber 2</text><text x="530" y="240">Chamber 3</text>
+</g>
+<path d="M345,205 H353" fill="none" stroke="#c60" stroke-width="4" marker-end="url(#g)"/>
+<path d="M465,205 H473" fill="none" stroke="#c60" stroke-width="4" marker-end="url(#g)"/>
+<!-- acid out of chambers -->
+<g stroke="#15a" stroke-width="3" fill="none">
+<path d="M290,290 V302"/><path d="M410,290 V302"/><path d="M530,290 V302"/>
+<path d="M290,302 H555" marker-end="url(#b)"/>
+</g>
+<text x="410" y="322" text-anchor="middle" font-size="12" fill="#15a">Chamber acid about 62-70% (falls to the floor and runs out)</text>
+<text x="410" y="338" text-anchor="middle" font-size="12" fill="#555">Burned lead sheet, timber frame; usually 3-4 in series</text>
+<!-- chamber3 -> GL -->
+<path d="M585,270 H603" fill="none" stroke="#c60" stroke-width="4"/>
+<path d="M603,270 V320 H618" fill="none" stroke="#c60" stroke-width="4" marker-end="url(#g)"/>
+<!-- Gay-Lussac -->
+<rect x="620" y="120" width="50" height="220" fill="#eee" stroke="#333" stroke-width="2"/>
+<line x1="660" y1="315" x2="660" y2="140" stroke="#c60" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#g)"/>
+<text transform="translate(640,230) rotate(-90)" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Gay-Lussac tower (absorbing)</text>
+<path d="M600,90 H640 V118" fill="none" stroke="#15a" stroke-width="3" marker-end="url(#b)"/>
+<text x="598" y="86" text-anchor="end" font-size="12" fill="#15a">strong sulphuric acid sprayed</text>
+<text x="598" y="102" text-anchor="end" font-size="12" fill="#15a">absorbs nitrogen oxides</text>
+<!-- chimney -->
+<path d="M670,135 H712 V122" fill="none" stroke="#c60" stroke-width="4"/>
+<rect x="705" y="60" width="30" height="280" fill="#ddd" stroke="#333" stroke-width="2"/>
+<path d="M720,58 V40" fill="none" stroke="#c60" stroke-width="3" marker-end="url(#g)"/>
+<text x="720" y="358" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Chimney</text>
+<text x="698" y="44" text-anchor="end" font-size="12" fill="#444">exhaust mostly nitrogen;</text>
+<text x="698" y="60" text-anchor="end" font-size="12" fill="#c33">red-brown fumes = nitrogen oxides being lost</text>
+<!-- return acid GL bottom -> Glover top -->
+<path d="M645,340 V420 H18 V60 H178 V118" fill="none" stroke="#15a" stroke-width="3" stroke-dasharray="8 4" marker-end="url(#b)"/>
+<text x="330" y="414" text-anchor="middle" font-size="12" fill="#15a">Acid with nitrogen oxides, back to the Glover tower top → nitrogen oxides returned to the system</text>
+<path d="M230,80 H196 V118" fill="none" stroke="#15a" stroke-width="3" marker-end="url(#b)"/>
+<text x="234" y="84" font-size="12" fill="#15a">dilute acid sprayed</text>
+<!-- legend -->
+<line x1="300" y1="56" x2="330" y2="56" stroke="#c60" stroke-width="4"/><text x="336" y="60" font-size="12" fill="#444">Gas</text>
+<line x1="380" y1="56" x2="410" y2="56" stroke="#15a" stroke-width="3"/><text x="416" y="60" font-size="12" fill="#444">Acid</text>
+</svg>

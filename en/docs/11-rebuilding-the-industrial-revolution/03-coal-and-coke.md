@@ -1357,7 +1357,7 @@ Uses (from simple to complex):
   for a long time
 ```
 
-For the principle of fractional distillation and distillation, see [Chemistry - Separation and purification](../08-basic-science/03-chemistry.md#8-separation-and-purification); for further chemical industry, see [Basic Chemical Industry](../../../docs/11-工业革命重建/08-基础化学工业.md).
+For the principle of fractional distillation and distillation, see [Chemistry - Separation and purification](../08-basic-science/03-chemistry.md#8-separation-and-purification); for further chemical industry, see [Basic Chemical Industry](08-basic-chemical-industry.md).
 
 ### 7.3 Ammonia liquor
 
@@ -1592,7 +1592,7 @@ Stage 6: By-product coke ovens and a small gasworks; coal tar and ammonia liquor
 - ⏭️ [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md) - coke blast furnaces, puddling and rolling; the biggest user of coke
 - 🔗 [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md) - the Newcomen engine was built to drain mines
 - 🔗 [Applications of Steam Power](07-applications-of-steam-power.md) - mine drainage and hoisting
-- 🔗 [Basic Chemical Industry](../../../docs/11-工业革命重建/08-基础化学工业.md) - using coal tar and ammonia liquor
+- 🔗 [Basic Chemical Industry](08-basic-chemical-industry.md) - using coal tar and ammonia liquor
 - 🔗 [Metallurgy Basics](../05-metallurgy/00-metallurgy-basics.md) - making charcoal; comparing coal and charcoal
 - 🔗 [Geology, Minerals and Soil](../08-basic-science/06-geology-minerals-and-soil.md) - sedimentary rocks and strata
 - 🔗 [Technology Rebuilding Roadmap](../09-advanced-science-and-engineering/00-technology-rebuilding-roadmap.md) - fuel and energy in the technology tree

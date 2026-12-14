@@ -1356,7 +1356,7 @@ The commonest causes of failure:
 
 - ⏮️ [Boilers and high-pressure steam](06-boilers-and-high-pressure-steam.md) - **the boiler behind every machine in this chapter: design, safety fittings, inspection and operating rules**
 - ⏮️ [Steam engine principles and construction](05-steam-engine-principles-and-construction.md) - the 5 kW rotative engine and coal consumption used in this chapter's examples
-- ⏭️ [Basic chemical industry](../../../docs/11-工业革命重建/08-基础化学工业.md) - the other half once you have power and iron: acids, alkalis and fertilisers
+- ⏭️ [Basic chemical industry](08-basic-chemical-industry.md) - the other half once you have power and iron: acids, alkalis and fertilisers
 - 🔗 [Water wheels, windmills and early mechanisation](01-water-wheels-windmills-and-early-mechanisation.md) - gears, the forerunners of line shafts, water-powered spinning mills and forge hammers
 - 🔗 [Precision machine tools and measurement](02-precision-machine-tools-and-measurement.md) - lathes, cone pulleys, back gears and interchangeable parts
 - 🔗 [Coal and coke](03-coal-and-coke.md) - opening up mines, ventilation and firedamp protection
