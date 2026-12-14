@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-label="By-product coking and gasworks flow: retort → condenser (separating coal tar and ammonia liquor) → washer → purifier → gasholder → users; 1 t of coal gives about 0.65-0.75 t of coke, 30-50 kg of coal tar, 100-150 kg of ammonia liquor and about 300 m³ of gas" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>By-product coking and gasworks flow</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">By-product coking and gasworks flow</text>
+<g stroke="#333" stroke-width="1.5">
+<rect x="20" y="80" width="110" height="80" rx="6" fill="#d8c7a8"/>
+<rect x="170" y="80" width="100" height="80" rx="6" fill="#dfe9f5"/>
+<rect x="310" y="80" width="90" height="80" rx="6" fill="#eee"/>
+<rect x="440" y="80" width="90" height="88" rx="6" fill="#eee"/>
+<rect x="570" y="70" width="130" height="100" rx="6" fill="#e2f1e0"/>
+</g>
+<g font-size="14" font-weight="bold" fill="#222" text-anchor="middle">
+<text x="75" y="112">Retort</text><text x="220" y="112">Condenser</text><text x="355" y="112">Washer</text><text x="485" y="110">Purifier</text><text x="635" y="108">Gasholder</text>
+</g>
+<g font-size="12" fill="#444" text-anchor="middle">
+<text x="75" y="132">Closed chamber,</text><text x="75" y="148">heated outside</text>
+<text x="220" y="132">Water-cooled</text>
+<text x="355" y="132">Water or acid</text><text x="355" y="148">washes out NH₃</text>
+<text x="485" y="130">Slaked lime or</text><text x="485" y="144">iron oxide</text><text x="485" y="158">absorbs H₂S</text>
+<text x="635" y="128">→ Users</text><text x="635" y="146">(lighting, heating)</text>
+</g>
+<g stroke="#444" stroke-width="2.5" fill="none" marker-end="url(#a)">
+<path d="M130,120 H166"/><path d="M270,120 H306"/><path d="M400,120 H436"/><path d="M530,120 H566"/>
+<path d="M75,160 V200"/><path d="M220,160 V200"/>
+</g>
+<text x="148" y="112" font-size="11" text-anchor="middle" fill="#555">Hot gas</text>
+<text x="420" y="112" font-size="11" text-anchor="middle" fill="#555">Gas</text>
+<g stroke="#333" stroke-width="1.5">
+<rect x="20" y="204" width="110" height="46" rx="6" fill="#555"/>
+<rect x="170" y="204" width="100" height="70" rx="6" fill="#fff"/>
+<rect x="172" y="244" width="96" height="28" fill="#222"/>
+<rect x="172" y="216" width="96" height="28" fill="#cfe3f3" stroke="none"/>
+</g>
+<text x="75" y="232" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">Coke</text>
+<text x="220" y="234" font-size="12" text-anchor="middle" fill="#222">Ammonia liquor</text>
+<text x="220" y="263" font-size="12" text-anchor="middle" fill="#fff">Coal tar (settles)</text>
+<text x="290" y="244" font-size="12" fill="#555">Tar well</text>
+<rect x="20" y="290" width="680" height="60" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="36" y="314" font-size="14" font-weight="bold" fill="#8a5a00">1 t of coal gives roughly:</text>
+<text x="36" y="336" font-size="13.5" fill="#333">Coke 0.65-0.75 t · coal tar 30-50 kg · ammonia liquor 100-150 kg · gas about 300 m³</text>
+</svg>

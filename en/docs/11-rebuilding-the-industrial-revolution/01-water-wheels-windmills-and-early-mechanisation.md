@@ -1318,7 +1318,7 @@ Piston pump: driven by crank and connecting rod; the lift can be large (tens of
    for children
 ```
 
-For other ways of lifting water, see [Water Supply Engineering - Lifting water](../07-everyday-living-skills/10-water-supply.md#lifting-water) and [Hydraulic ram](../07-everyday-living-skills/10-water-supply.md#hydraulic-ram-pump-sending-water-uphill-without-fuel); for draining coal mines, see [Coal and Coke](../../../docs/11-工业革命重建/03-煤与焦炭.md).
+For other ways of lifting water, see [Water Supply Engineering - Lifting water](../07-everyday-living-skills/10-water-supply.md#lifting-water) and [Hydraulic ram](../07-everyday-living-skills/10-water-supply.md#hydraulic-ram-pump-sending-water-uphill-without-fuel); for draining coal mines, see [Coal and Coke](03-coal-and-coke.md).
 
 ### 8.6 Water-powered spinning mills
 

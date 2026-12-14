@@ -1323,7 +1323,7 @@ For apprenticeship, technical records and workshop organisation, see [From Techn
 ## Related chapters
 
 - ⏮️ [Water Wheels, Windmills and Early Mechanisation](01-water-wheels-windmills-and-early-mechanisation.md) - the power source for machine tools
-- ⏭️ [Coal and Coke](../../../docs/11-工业革命重建/03-煤与焦炭.md)
+- ⏭️ [Coal and Coke](03-coal-and-coke.md)
 - 🔗 [Overview and Roadmap](00-overview-and-roadmap.md) - where machine tools stand in the two industrial revolutions
 - 🔗 [Fitting and Machining](../05-metallurgy/09-bench-work-and-machining.md) - sawing, filing, drilling, tapping, scraping, an introduction to the lathe
 - 🔗 [Advanced Casting](../05-metallurgy/07-advanced-casting.md) - casting surface plates, beds and cylinders
