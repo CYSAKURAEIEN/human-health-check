@@ -6,7 +6,7 @@
 
 **This chapter is written only for the case where civilisation has collapsed and there is no ready-made power at all.** While you can find ready-made engines, electric motors and pumps, use them first; the steam engine is worth putting dozens of people and a year or two into rebuilding only after all of these are used up.
 
-- 💥 **Boiler explosion is the deadliest danger of the steam engine**, and this chapter does not cover boilers. Boiler design, wall-thickness calculations, safety valves, water gauges, hydraulic testing and operating rules are all in [Boilers and High-Pressure Steam](../../../docs/11-工业革命重建/06-锅炉与高压蒸汽.md). **No boiler may be fired that has not been hydraulically tested according to that chapter and fitted with a safety valve and a water gauge.** The Newcomen atmospheric engine in the first half of this chapter needs steam only just above atmospheric pressure, which is one of the reasons to build it first
+- 💥 **Boiler explosion is the deadliest danger of the steam engine**, and this chapter does not cover boilers. Boiler design, wall-thickness calculations, safety valves, water gauges, hydraulic testing and operating rules are all in [Boilers and High-Pressure Steam](06-boilers-and-high-pressure-steam.md). **No boiler may be fired that has not been hydraulically tested according to that chapter and fitted with a safety valve and a water gauge.** The Newcomen atmospheric engine in the first half of this chapter needs steam only just above atmospheric pressure, which is one of the reasons to build it first
 - 💥 **Water hammer and "hydraulic lock"**: condensate collects in a cold cylinder; the piston strikes the incompressible water and can blow off the cylinder cover or bend the connecting rod. Open the drain cocks before every start and warm the engine slowly
 - 🔥 **Steam burns** are worse than scalds from boiling water; an invisible jet of high-pressure steam can cut skin directly. When steam leaks, shut the valve and wait for the pressure to fall; never feel for it or try to block it by hand. For burns, see [Wound Care - Scalds and burns](../01-first-aid-and-family-health/02-wounds-and-injuries.md#scalds-and-burns)
 - 💥 **Flywheel bursts**: a cast-iron flywheel turning too fast flies apart, and the pieces can go through walls. A governor is a must, and the rim speed of the flywheel must not exceed about 25 m/s
@@ -1227,7 +1227,7 @@ The commonest causes of failure:
 - [ ] Use and power needed decided, engine type chosen (Newcomen, Watt, rotative)
 - [ ] Fuel supply reliable: daily coal or wood worked out, someone responsible for hauling
 - [ ] Cooling water and boiler feed water reliable (condensing engines use a lot of water)
-- [ ] Boiler designed and built according to [Boilers and High-Pressure Steam](../../../docs/11-工业革命重建/06-锅炉与高压蒸汽.md)
+- [ ] Boiler designed and built according to [Boilers and High-Pressure Steam](06-boilers-and-high-pressure-steam.md)
 
 ### During construction
 
@@ -1261,7 +1261,7 @@ The commonest causes of failure:
 ## Related chapters
 
 - ⏮️ [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md) - large iron castings for cylinders, flywheels and bedplates; wrought-iron crankshafts
-- ⏭️ [Boilers and High-Pressure Steam](../../../docs/11-工业革命重建/06-锅炉与高压蒸汽.md) - **boiler design, safety fittings, hydraulic testing and operating rules; read before lighting up**
+- ⏭️ [Boilers and High-Pressure Steam](06-boilers-and-high-pressure-steam.md) - **boiler design, safety fittings, hydraulic testing and operating rules; read before lighting up**
 - 🔗 [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md) - line shafts, belts, pumping, locomotives and ships
 - 🔗 [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md) - boring mills, lathes, planers and gauges
 - 🔗 [Coal and Coke](03-coal-and-coke.md) - fuel for the steam engine, and the place that first needed steam engines for drainage

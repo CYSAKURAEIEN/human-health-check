@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" role="img" aria-label="Section of a vertical cross-tube boiler: shell, firebox, cross tubes, flue tube, grate; normal water level and the red-painted lowest water line (about 75–100 mm above the firebox crown); safety valve, water gauge, feed inlet, blowdown valve, and the fusible plug in the firebox crown" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Section of a vertical cross-tube boiler</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Section of a vertical cross-tube boiler</text>
+<path d="M220,450 V110 Q220,80 330,78 Q440,80 440,110 V450" fill="#cfe3f3" stroke="#333" stroke-width="5"/>
+<path d="M222,180 V110 Q222,82 330,80 Q438,82 438,110 V180 Z" fill="#fff"/>
+<path d="M222,180 H438" stroke="#0b5cad" stroke-width="2"/>
+<path d="M250,450 V300 Q250,270 330,268 Q410,270 410,300 V450" fill="#fff3e8" stroke="#333" stroke-width="4"/>
+<rect x="312" y="40" width="36" height="232" fill="#eee" stroke="#333" stroke-width="3"/>
+<path d="M330,250 V60" stroke="#888" stroke-width="2" stroke-dasharray="5 4"/>
+<g fill="#9ec5e8" stroke="#333" stroke-width="2.5">
+<rect x="250" y="310" width="160" height="16"/><rect x="250" y="345" width="160" height="16"/>
+</g>
+<path d="M254,420 H406" stroke="#333" stroke-width="4" stroke-dasharray="10 5"/>
+<path d="M265,418 Q280,385 295,418 Q310,378 325,418 Q340,382 355,418 Q370,388 385,418 Q395,398 402,418 Z" fill="#f3a333"/>
+<rect x="356" y="268" width="10" height="10" fill="#c9a45a" stroke="#333"/>
+<path d="M222,232 H500" stroke="#c33" stroke-width="2.5" stroke-dasharray="8 4"/>
+<path d="M222,196 H438" stroke="#0b5cad" stroke-width="0"/>
+<path d="M470,232 V268" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<path d="M410,268 H480" stroke="#999" stroke-dasharray="3 3"/>
+<path d="M400,90 V64" stroke="#333" stroke-width="6"/>
+<rect x="392" y="56" width="16" height="10" fill="#c33"/>
+<path d="M400,58 L470,54" stroke="#333" stroke-width="3"/>
+<rect x="462" y="56" width="14" height="18" fill="#555"/>
+<path d="M220,150 H190 M220,260 H190" stroke="#333" stroke-width="4"/>
+<rect x="182" y="146" width="10" height="118" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="184" y="180" width="6" height="82" fill="#9ec5e8"/>
+<path d="M440,300 H500" stroke="#0b5cad" stroke-width="6"/>
+<path d="M230,440 H180" stroke="#555" stroke-width="6"/>
+<rect x="190" y="432" width="14" height="16" fill="#555"/>
+<path d="M200,452 H460" stroke="#555" stroke-width="5"/>
+<rect x="255" y="380" width="8" height="40" fill="#555"/>
+<g font-size="12.5" fill="#222">
+<text x="20" y="56" font-weight="bold">Flue tube (chimney)</text><path d="M162,52 L310,52" stroke="#999"/>
+<text x="20" y="150" font-weight="bold">Gauge glass</text>
+<text x="20" y="166" font-size="11.5" fill="#444">bottom below lowest water line</text>
+<text x="20" y="200" fill="#0b5cad">Normal water level</text><path d="M80,190 L180,180" stroke="#0b5cad" stroke-dasharray="2 2"/>
+<text x="20" y="246" fill="#c33" font-weight="bold">Lowest water line</text>
+<text x="20" y="300" font-weight="bold">Shell</text><path d="M50,296 L218,300" stroke="#999"/>
+<text x="20" y="340" font-weight="bold">Firebox</text><path d="M90,336 L252,380" stroke="#999"/>
+<text x="20" y="400" font-weight="bold">Fire door, grate</text><path d="M90,396 L254,420" stroke="#999"/>
+<text x="20" y="432" font-weight="bold">Blowdown valve</text><text x="20" y="448" font-size="12">(lowest point)</text>
+</g>
+<text x="300" y="130" font-size="12" text-anchor="end" fill="#555">Steam space</text>
+<text x="235" y="296" font-size="11.5" fill="#0b5cad">Water</text>
+<g font-size="12.5" fill="#222">
+<text x="484" y="60" font-weight="bold" fill="#c33">Safety valve</text>
+<text x="484" y="76" font-size="11.5" fill="#444">top of steam space, no stop valve</text>
+<text x="484" y="246" font-size="12" fill="#222">about 75-100 mm above firebox crown</text>
+<text x="484" y="284" font-weight="bold">Fusible plug (firebox crown)</text><path d="M480,280 L368,272" stroke="#999"/>
+<text x="508" y="304" font-weight="bold" fill="#0b5cad">Feed inlet</text>
+<text x="508" y="320" font-size="11.5" fill="#444">below lowest water level</text>
+<text x="484" y="352" font-weight="bold">Cross tubes (2-3)</text><path d="M480,348 L410,352" stroke="#999"/>
+<text x="484" y="368" font-size="11.5" fill="#444">more heating surface, circulation</text>
+</g>
+<rect x="470" y="396" width="244" height="88" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12" fill="#333">
+<text x="478" y="416">Dia. about 0.6-1.2 m, height 1.5-3 m</text>
+<text x="478" y="434">Pressure about 0.3-0.7 MPa</text>
+<text x="478" y="452">Evaporation about 50-500 kg/h</text>
+<text x="478" y="470">Small water space: watch level often</text>
+</g>
+</svg>

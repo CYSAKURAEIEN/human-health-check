@@ -1565,7 +1565,7 @@ More ⭐ means harder; more ☠️ means more dangerous.
 - ⏮️ [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md) - boring cylinders, planing beds
 - ⏮️ [Water Wheels, Windmills and Early Mechanisation](01-water-wheels-windmills-and-early-mechanisation.md) - power for blowing, water-powered hammers and rolling mills
 - ⏭️ [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md) - what the cylinder castings are for
-- ⏭️ [Boilers and High-Pressure Steam](../../../docs/11-工业革命重建/06-锅炉与高压蒸汽.md) - boiler plate and riveting
+- ⏭️ [Boilers and High-Pressure Steam](06-boilers-and-high-pressure-steam.md) - boiler plate and riveting
 - 🔗 [Iron Smelting](../05-metallurgy/01-iron-smelting.md) - small-scale ironmaking, fining, carburising
 - 🔗 [Advanced Casting](../05-metallurgy/07-advanced-casting.md) - sand-casting basics, getting started with the cupola
 - 🔗 [Blowers and Forges](../05-metallurgy/08-bellows-and-forges.md) - bellows and the shuipai

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-label="Positions of all the safety fittings on a boiler: two safety valves, main stop valve and manhole on top; water gauge with three test cocks, and pressure gauge with siphon, at the front; fusible plug in the furnace crown; feed stop valve and check valve below the lowest water level; blowdown valve at the lowest point" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Positions of all the safety fittings on a boiler</title>
+<text x="380" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">All the safety fittings on one boiler</text>
+<rect x="200" y="130" width="420" height="200" rx="40" fill="#cfe3f3" stroke="#333" stroke-width="4"/>
+<path d="M204,180 H616" stroke="#0b5cad" stroke-width="2"/>
+<path d="M240,134 H580 Q614,136 616,170 V180 H204 V170 Q206,136 240,134 Z" fill="#fff"/>
+<path d="M190,214 H640" stroke="#c33" stroke-width="2.5" stroke-dasharray="8 4"/>
+<rect x="200" y="240" width="420" height="60" rx="28" fill="#fff3e8" stroke="#333" stroke-width="3"/>
+<rect x="430" y="234" width="10" height="8" fill="#c9a45a" stroke="#333"/>
+<g>
+<path d="M300,132 V100" stroke="#333" stroke-width="7"/><rect x="292" y="92" width="16" height="10" fill="#c33"/><path d="M300,94 L350,90" stroke="#333" stroke-width="3"/><rect x="342" y="92" width="12" height="16" fill="#555"/>
+<path d="M380,132 V100" stroke="#333" stroke-width="7"/><rect x="372" y="92" width="16" height="10" fill="#c33"/><path d="M380,94 L430,90" stroke="#333" stroke-width="3"/><rect x="422" y="92" width="12" height="16" fill="#555"/>
+</g>
+<path d="M500,132 V96 H680" fill="none" stroke="#555" stroke-width="7"/>
+<circle cx="500" cy="110" r="9" fill="#fff" stroke="#333" stroke-width="2"/>
+<ellipse cx="560" cy="132" rx="22" ry="6" fill="#999" stroke="#333"/>
+<path d="M200,160 H170 M200,240 H170" stroke="#333" stroke-width="4"/>
+<rect x="162" y="154" width="10" height="94" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="164" y="180" width="6" height="66" fill="#9ec5e8"/>
+<rect x="156" y="150" width="22" height="102" fill="none" stroke="#777" stroke-dasharray="3 2"/>
+<g fill="#555"><rect x="186" y="164" width="14" height="6"/><rect x="186" y="186" width="14" height="6"/><rect x="186" y="211" width="14" height="6"/></g>
+<path d="M240,132 V116 Q240,100 228,100 Q214,100 214,112 Q214,124 226,124 V84" fill="none" stroke="#555" stroke-width="3"/>
+<circle cx="226" cy="70" r="16" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M226,70 L236,62" stroke="#333" stroke-width="2"/>
+<path d="M238,58 A16,16 0 0,1 241,66" stroke="#c33" stroke-width="3" fill="none"/>
+<rect x="222" y="86" width="8" height="6" fill="#c9a45a"/>
+<path d="M620,240 H700" stroke="#0b5cad" stroke-width="7"/>
+<rect x="632" y="232" width="14" height="16" fill="#555"/>
+<path d="M672,232 L686,240 L672,248 Z" fill="#0b5cad"/>
+<path d="M410,330 V370 H470" fill="none" stroke="#555" stroke-width="7"/>
+<rect x="430" y="362" width="14" height="16" fill="#555"/>
+<g font-size="12.5" fill="#222">
+<text x="300" y="56" font-weight="bold" fill="#c33">Two safety valves</text>
+<text x="300" y="72" font-size="11.5" fill="#444">Directly on steam space, no stop valve between</text>
+<text x="300" y="86" font-size="11.5" fill="#444">one set about 3-5% higher and locked</text>
+<text x="520" y="84" font-weight="bold">Main stop valve → steam pipe</text>
+<text x="590" y="126" font-weight="bold">Manhole</text>
+<text x="20" y="56" font-weight="bold">Pressure gauge</text>
+<text x="20" y="72" font-size="11.5" fill="#444">red line at max. working pressure</text>
+<text x="20" y="112" font-weight="bold">Siphon + 3-way cock</text><path d="M170,108 L212,112" stroke="#999"/>
+<text x="20" y="150" font-weight="bold">Gauge glass (guarded)</text>
+<text x="20" y="196" font-weight="bold">Three test cocks</text><path d="M126,192 L184,190" stroke="#999"/>
+<text x="20" y="212" font-size="11.5" fill="#444">above normal / normal /</text>
+<text x="20" y="226" font-size="11.5" fill="#444">lowest water level</text>
+<text x="646" y="218" font-weight="bold" fill="#c33">Lowest water line</text>
+<text x="646" y="268" font-weight="bold" fill="#0b5cad">Feed</text>
+<text x="628" y="286" font-size="11" fill="#444">By boiler: stop valve</text>
+<text x="660" y="284" font-size="11.5" fill="#444"></text>
+<text x="628" y="301" font-size="11" fill="#444">Outside: check valve</text>
+<text x="628" y="316" font-size="11" fill="#444">enters below lowest level</text>
+<text x="420" y="226" font-weight="bold">Fusible plug (furnace crown)</text>
+<text x="480" y="372" font-weight="bold">Blowdown valve (lowest point)</text>
+<text x="300" y="274" font-size="12" fill="#c33" text-anchor="middle">Furnace tube</text>
+<text x="300" y="160" font-size="12" fill="#555" text-anchor="middle">Steam space</text>
+<text x="300" y="200" font-size="12" fill="#0b5cad" text-anchor="middle">Water</text>
+</g>
+<rect x="20" y="392" width="720" height="40" rx="8" fill="#fde8e8" stroke="#c33"/>
+<text x="380" y="408" font-size="12" font-weight="bold" text-anchor="middle" fill="#a11">2 safety valves, 2 water-level indicators, 1 pressure gauge, 2 feed devices, feed check valve,</text><text x="380" y="424" font-size="12" font-weight="bold" text-anchor="middle" fill="#a11">main stop valve, blowdown valve, fusible plug: do not light up if any is missing</text>
+</svg>
