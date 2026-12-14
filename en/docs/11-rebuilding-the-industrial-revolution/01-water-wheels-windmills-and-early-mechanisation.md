@@ -1289,7 +1289,7 @@ The larger the ironmaking furnace, the more it depends on water-powered
 blowing: the blast a blast furnace needs is far beyond human strength
 ```
 
-For how to make bellows, see [Blowing Equipment and Forges - Water-powered blowing (shuipai)](../05-metallurgy/08-bellows-and-forges.md#34-water-powered-blowing-shuipai); for the blast volume of a blast furnace, see [Scaling Up Iron and Steel](../../../docs/11-工业革命重建/04-钢铁的规模化.md).
+For how to make bellows, see [Blowing Equipment and Forges - Water-powered blowing (shuipai)](../05-metallurgy/08-bellows-and-forges.md#34-water-powered-blowing-shuipai); for the blast volume of a blast furnace, see [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md).
 
 ### 8.5 Pumping and lifting water
 

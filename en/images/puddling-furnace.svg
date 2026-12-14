@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="Long section of a puddling (reverberatory) furnace: coal burns on the firebox grate, the flame passes over the fire bridge, is pressed down onto the hearth by the low arched roof, then enters the chimney through the flue opening; a working door at the side of the hearth" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Long section of a puddling furnace</title>
+<defs><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Long section of a puddling furnace</text>
+<path d="M40,330 V170 Q40,120 120,118 L560,118 V60 H620 V330 Z" fill="#d8c7a8" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M60,270 V185 Q60,150 120,148 Q300,140 470,160 L560,190 V270 H470 V240 H230 V200 H180 V270 Z" fill="#fff" stroke="#b5482d" stroke-width="5"/>
+<rect x="575" y="60" width="30" height="210" fill="#fff" stroke="#b5482d" stroke-width="3"/>
+<path d="M560,200 H575" stroke="#fff" stroke-width="40"/>
+<path d="M570,70 L610,62" stroke="#333" stroke-width="3"/>
+<text x="628" y="76" font-size="12" fill="#333">Damper</text>
+<text x="628" y="130" font-size="12.5" font-weight="bold" fill="#222">Chimney</text>
+<text x="628" y="148" font-size="12" fill="#333">10-15 m high</text>
+<text x="628" y="166" font-size="12" fill="#333">Draught is</text><text x="628" y="182" font-size="12" fill="#333">the bellows</text>
+<path d="M66,255 H176" stroke="#333" stroke-width="3" stroke-dasharray="6 4"/>
+<path d="M70,253 Q90,232 110,250 Q130,228 150,250 Q165,236 174,253 Z" fill="#333"/>
+<path d="M90,236 Q100,200 112,232 Q122,190 134,232 Q146,205 156,236" fill="#f3a333" opacity="0.8"/>
+<path d="M100,285 V262" stroke="#0b5cad" stroke-width="2" marker-end="url(#r)"/>
+<text x="70" y="300" font-size="12" fill="#0b5cad">Air enters under the grate</text>
+<rect x="234" y="226" width="232" height="12" fill="#d64a1a"/>
+<rect x="230" y="238" width="240" height="6" fill="#555"/>
+<text x="350" y="262" font-size="12" text-anchor="middle" fill="#333">Hearth: cast-iron tray lined with iron oxide</text>
+<text x="350" y="278" font-size="12" text-anchor="middle" fill="#333">About 1.8 × 1.2 m; 200-250 kg of pig iron</text>
+<path d="M130,200 Q190,150 260,170 Q320,190 360,215" fill="none" stroke="#c33" stroke-width="3" marker-end="url(#r)"/>
+<path d="M360,215 Q430,200 520,205 Q560,210 590,180 V90" fill="none" stroke="#c33" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<text x="240" y="137" font-size="12" fill="#a11">Flame passes the bridge, roof presses it onto the hearth</text>
+<g font-size="13" font-weight="bold" fill="#222">
+<text x="70" y="140">Firebox</text>
+<text x="205" y="192" text-anchor="middle">Fire bridge</text>
+<text x="300" y="108">Arched roof (firebrick)</text>
+<text x="482" y="300">Flue opening</text>
+</g>
+<text x="70" y="320" font-size="12" fill="#222">Grate about 0.6 × 1 m</text>
+<path d="M220,240 V200" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="70" y="346" font-size="12" fill="#222">Fire bridge: 0.2-0.3 m above hearth, about 0.5 m thick</text>
+<path d="M440,226 V162" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="446" y="200" font-size="11.5" fill="#222">About 0.5-0.6 m</text>
+<rect x="300" y="352" width="120" height="40" fill="#eee" stroke="#555"/>
+<rect x="340" y="358" width="40" height="28" fill="#fff" stroke="#b5482d" stroke-width="2"/>
+<circle cx="360" cy="382" r="3" fill="#333"/>
+<text x="430" y="370" font-size="12" fill="#222">Working door (side of hearth) about 0.3 × 0.3 m</text>
+<text x="430" y="386" font-size="12" fill="#222">hole in its sill for the rabble</text>
+<text x="20" y="376" font-size="12.5" fill="#a11" font-weight="bold">Iron never touches fuel → coal can be burned</text>
+</svg>

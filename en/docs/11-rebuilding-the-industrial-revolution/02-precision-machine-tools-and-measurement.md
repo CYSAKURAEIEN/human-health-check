@@ -634,7 +634,7 @@ Coolant: soapy water or oil-and-water when turning steel, dripped on the tool
 point; cast iron is turned dry
 ```
 
-For heat treatment of tool steel, see [Metalworking Techniques - Tempering](../05-metallurgy/04-metalworking.md#3-tempering); for where crucible steel and other tool steels come from, see [Scaling Up Iron and Steel](../../../docs/11-工业革命重建/04-钢铁的规模化.md).
+For heat treatment of tool steel, see [Metalworking Techniques - Tempering](../05-metallurgy/04-metalworking.md#3-tempering); for where crucible steel and other tool steels come from, see [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md).
 
 ### 4.8 Lathe trials and inspection
 
@@ -777,7 +777,7 @@ For water-wheel power and transmission, see [Water Wheels, Windmills and Early M
   tapped, plugged with cast iron and bored flush
 ```
 
-For the design dimensions of the cylinder, the piston and the packing, see [Steam Engine Principles and Construction](../../../docs/11-工业革命重建/05-蒸汽机原理与制造.md); for casting large pieces, see [Scaling Up Iron and Steel](../../../docs/11-工业革命重建/04-钢铁的规模化.md).
+For the design dimensions of the cylinder, the piston and the packing, see [Steam Engine Principles and Construction](../../../docs/11-工业革命重建/05-蒸汽机原理与制造.md); for casting large pieces, see [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md).
 
 ### 5.7 Horizontal boring machines, and boring on the lathe
 
@@ -1327,7 +1327,7 @@ For apprenticeship, technical records and workshop organisation, see [From Techn
 - 🔗 [Overview and Roadmap](00-overview-and-roadmap.md) - where machine tools stand in the two industrial revolutions
 - 🔗 [Fitting and Machining](../05-metallurgy/09-bench-work-and-machining.md) - sawing, filing, drilling, tapping, scraping, an introduction to the lathe
 - 🔗 [Advanced Casting](../05-metallurgy/07-advanced-casting.md) - casting surface plates, beds and cylinders
-- 🔗 [Scaling Up Iron and Steel](../../../docs/11-工业革命重建/04-钢铁的规模化.md) - large castings and tool steel
+- 🔗 [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md) - large castings and tool steel
 - 🔗 [Steam Engine Principles and Construction](../../../docs/11-工业革命重建/05-蒸汽机原理与制造.md) - machining requirements for cylinders, pistons and slide valves
 - 🔗 [From Technology to Industry](../../../docs/11-工业革命重建/12-从技术到工业.md) - organising standardisation, drawings and interchangeable parts
 - 🔗 [Engineering Mechanics and Materials - Machine elements](../09-advanced-science-and-engineering/01-engineering-mechanics-and-materials.md#11-machine-elements) - bearings, gears, threads

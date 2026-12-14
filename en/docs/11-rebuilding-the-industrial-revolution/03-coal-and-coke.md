@@ -1326,7 +1326,7 @@ Coal → closed chamber or iron retort (heated by a fire outside) → coke stays
 
 *Figure: collecting the volatiles that the beehive oven burns off*
 
-Closed coke ovens need refractories that withstand long periods at high temperature, and cast-iron pipework; they usually come after the beehive oven, once there are iron castings. For castings, see [Scaling Up Iron and Steel](../../../docs/11-工业革命重建/04-钢铁的规模化.md).
+Closed coke ovens need refractories that withstand long periods at high temperature, and cast-iron pipework; they usually come after the beehive oven, once there are iron castings. For castings, see [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md).
 
 ### 7.2 Coal tar
 
@@ -1589,7 +1589,7 @@ Stage 6: By-product coke ovens and a small gasworks; coal tar and ammonia liquor
 ## Related chapters
 
 - ⏮️ [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md) - machine tools for boring cylinders and making pumps
-- ⏭️ [Scaling Up Iron and Steel](../../../docs/11-工业革命重建/04-钢铁的规模化.md) - coke blast furnaces, puddling and rolling; the biggest user of coke
+- ⏭️ [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md) - coke blast furnaces, puddling and rolling; the biggest user of coke
 - 🔗 [Steam Engine Principles and Construction](../../../docs/11-工业革命重建/05-蒸汽机原理与制造.md) - the Newcomen engine was built to drain mines
 - 🔗 [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md) - mine drainage and hoisting
 - 🔗 [Basic Chemical Industry](../../../docs/11-工业革命重建/08-基础化学工业.md) - using coal tar and ammonia liquor

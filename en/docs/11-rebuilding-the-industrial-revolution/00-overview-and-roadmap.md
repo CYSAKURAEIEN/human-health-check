@@ -511,7 +511,7 @@ Why must you change from charcoal to coke?
   deposits; it is the precondition for scaling up iron and steel
 ```
 
-See [Coal and Coke](03-coal-and-coke.md) and [Scaling Up Iron and Steel](../../../docs/11-工业革命重建/04-钢铁的规模化.md); for small-scale ironmaking, see [Smelting Iron](../05-metallurgy/01-iron-smelting.md); for blowing, see [Blowing Equipment and Forges](../05-metallurgy/08-bellows-and-forges.md).
+See [Coal and Coke](03-coal-and-coke.md) and [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md); for small-scale ironmaking, see [Smelting Iron](../05-metallurgy/01-iron-smelting.md); for blowing, see [Blowing Equipment and Forges](../05-metallurgy/08-bellows-and-forges.md).
 
 ### 4.5 Stage 4: steam power
 
@@ -689,7 +689,7 @@ bearings, books):
 | 01 | [Water Wheels, Windmills and Early Mechanisation](01-water-wheels-windmills-and-early-mechanisation.md) | 1 | ⭐⭐⭐ | ☠️☠️ | Designing water wheels and windmills, transmission, mills, sawing, tilt hammers |
 | 02 | [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md) | 2 | ⭐⭐⭐⭐ | ☠️☠️ | Three plates, lathe, lead screw, boring mill, gauges |
 | 03 | [Coal and Coke](03-coal-and-coke.md) | 3 | ⭐⭐⭐ | ☠️☠️☠️☠️☠️ | Finding coal, small coal pits, firedamp and flooding, coking |
-| 04 | [Scaling Up Iron and Steel](../../../docs/11-工业革命重建/04-钢铁的规模化.md) | 3 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️ | Blast furnace, puddling, rolling mill, converter and open hearth |
+| 04 | [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md) | 3 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️ | Blast furnace, puddling, rolling mill, converter and open hearth |
 | 05 | [Steam Engine Principles and Construction](../../../docs/11-工业革命重建/05-蒸汽机原理与制造.md) | 4 | ⭐⭐⭐⭐ | ☠️☠️☠️ | Atmospheric engine, Watt engine, design calculations, construction |
 | 06 | [Boilers and High-Pressure Steam](../../../docs/11-工业革命重建/06-锅炉与高压蒸汽.md) | 4 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️☠️ | Boiler types, wall-thickness calculation, safety fittings, inspection |
 | 07 | [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md) | 4 | ⭐⭐⭐ | ☠️☠️☠️ | Line shafts and belts, textiles, mines, ships, railways |
