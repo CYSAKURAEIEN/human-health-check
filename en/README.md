@@ -186,9 +186,9 @@ A field guide to common Chinese medicinal herbs: how to recognise them, where to
 - **Toxic Chinese herbs and poisonous look-alikes**: the 28 toxic Chinese medicines, highly toxic herbs, herbs containing aristolochic acid, telling apart easily confused poisonous plants such as *Gouwen* (Gelsemium elegans, heartbreak grass)
 - **Herb name index**: all herbs in Pinyin order with common alternative names; click to go straight to the entry
 
-### [XI. Rebuilding the Industrial Revolution](../docs/11-工业革命重建/README.md)
+### [XI. Rebuilding the Industrial Revolution](docs/11-rebuilding-the-industrial-revolution/README.md)
 
-A theory-and-practice route for recreating the two industrial revolutions (steam; electricity and chemicals) from scratch. *Not yet translated: the link goes to the Chinese original.*
+A theory-and-practice route for recreating the two industrial revolutions (steam; electricity and chemicals) from scratch.
 
 - **Overview and roadmap**, **water wheels and windmills**, **precision machine tools and measurement**, **coal and coke**, **scaling up iron and steel**
 - **Steam engines**, **boilers and high-pressure steam**, **applications of steam power** (line shafts, textiles, mine pumping, ships, railways)
@@ -473,7 +473,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 
 ### XI. Rebuilding the Industrial Revolution
 
-- **[总论与路线图](../docs/11-工业革命重建/00-总论与路线图.md)**: [第一次工业革命的正反馈循环](../docs/11-工业革命重建/00-总论与路线图.md#13-工业革命的本质-正反馈循环) · [工业化的六个阶段](../docs/11-工业革命重建/00-总论与路线图.md#41-总览) · [第11部分各章的依赖关系和阅读路线](../docs/11-工业革命重建/00-总论与路线图.md#52-推荐阅读顺序)
+- **[Overview and Roadmap](docs/11-rebuilding-the-industrial-revolution/00-overview-and-roadmap.md)**: [The positive feedback loop of the first industrial revolution](docs/11-rebuilding-the-industrial-revolution/00-overview-and-roadmap.md#13-the-essence-of-the-industrial-revolution-a-positive-feedback-loop) · [The six stages of industrialisation](docs/11-rebuilding-the-industrial-revolution/00-overview-and-roadmap.md#41-overview) · [Dependencies between the chapters of part 11 and reading routes](docs/11-rebuilding-the-industrial-revolution/00-overview-and-roadmap.md#52-recommended-reading-order)
 - **[水车、风车与早期机械化](../docs/11-工业革命重建/01-水车风车与早期机械化.md)**: [浮标法和薄壁堰测流量](../docs/11-工业革命重建/01-水车风车与早期机械化.md#22-测流量) · [四种水轮的剖面对比](../docs/11-工业革命重建/01-水车风车与早期机械化.md#三水轮的类型和选择) · [上射式水车设计算例的尺寸图](../docs/11-工业革命重建/01-水车风车与早期机械化.md#41-设计计算完整算例) · [水力作坊的总布局](../docs/11-工业革命重建/01-水车风车与早期机械化.md#51-布局) · [四种风车的外形对比](../docs/11-工业革命重建/01-水车风车与早期机械化.md#64-风车的类型) · [水磨的两级齿轮传动](../docs/11-工业革命重建/01-水车风车与早期机械化.md#72-传统水磨的两级传动算例) · [水力锯木机](../docs/11-工业革命重建/01-水车风车与早期机械化.md#82-锯木机)
 - **[精密机床与测量](../docs/11-工业革命重建/02-精密机床与测量.md)**: [精度等级阶梯](../docs/11-工业革命重建/02-精密机床与测量.md#14-精度等级路线) · [三平板对研的原理](../docs/11-工业革命重建/02-精密机床与测量.md#21-为什么必须是三块) · [角尺翻转法](../docs/11-工业革命重建/02-精密机床与测量.md#32-角尺-翻转法) · [蜗轮分度头和孔圈](../docs/11-工业革命重建/02-精密机床与测量.md#34-分度-把圆等分) · [纸三角缠绕法和斜刀自进法](../docs/11-工业革命重建/02-精密机床与测量.md#44-丝杠的自举-第一根准螺纹从哪里来) · [威尔金森式镗床](../docs/11-工业革命重建/02-精密机床与测量.md#53-镗床的结构) · [龙门刨床和牛头刨床](../docs/11-工业革命重建/02-精密机床与测量.md#61-刨床-用机器代替锉刀做平面) · [千分尺的结构和读数](../docs/11-工业革命重建/02-精密机床与测量.md#74-千分尺) · [三种配合的公差带](../docs/11-工业革命重建/02-精密机床与测量.md#82-配合-轴和孔)
 - **[煤与焦炭](../docs/11-工业革命重建/03-煤与焦炭.md)**: [煤层露头和井巷](../docs/11-工业革命重建/03-煤与焦炭.md#32-追踪露头) · [小煤窑双巷布置和风流](../docs/11-工业革命重建/03-煤与焦炭.md#42-井巷布置的铁律-两个出口) · [木棚子支护](../docs/11-工业革命重建/03-煤与焦炭.md#木棚子最常用) · [安全灯和火焰帽](../docs/11-工业革命重建/03-煤与焦炭.md#检测瓦斯) · [蜂窝炼焦炉剖面](../docs/11-工业革命重建/03-煤与焦炭.md#64-蜂窝炉18-19世纪的主力) · [回收式炼焦和煤气厂流程](../docs/11-工业革命重建/03-煤与焦炭.md#71-回收式炼焦)
