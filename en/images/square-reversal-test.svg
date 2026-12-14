@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" role="img" aria-label="The reversal test for squares: set the square against a straightedge on the surface plate and scribe a line along the long side; turn it over and scribe another at the same place; the gap between the two lines is twice the error of the square" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>The reversal test for squares</title>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Reversal test: the gap equals twice the error</text>
+<rect x="40" y="290" width="640" height="22" fill="#bbb" stroke="#555"/>
+<text x="360" y="306" font-size="13" text-anchor="middle" fill="#222">Straightedge fence (on the surface plate)</text>
+<path d="M150,290 H250 V272 H178 L190,70 H172 Z" fill="#fde7d4" stroke="#333" stroke-width="1.5"/>
+<text x="120" y="190" font-size="13" text-anchor="end" fill="#222">① On the fence,</text>
+<text x="120" y="208" font-size="13" text-anchor="end" fill="#222">scribe long side</text>
+<path d="M470,290 H370 V272 H442 L430,70 H448 Z" fill="#dfe9f5" stroke="#333" stroke-width="1.5"/>
+<text x="560" y="190" font-size="13" fill="#222">② Turn over (180°),</text>
+<text x="560" y="208" font-size="13" fill="#222">scribe at same place</text>
+<path d="M310,290 L322,70" stroke="#c33" stroke-width="2"/>
+<path d="M310,290 L298,70" stroke="#0b5cad" stroke-width="2"/>
+<path d="M310,290 V60" stroke="#999" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="310" y="54" font-size="12" text-anchor="middle" fill="#555">True perpendicular</text>
+<path d="M298,82 H322" stroke="#222" stroke-width="1.5"/>
+<text x="330" y="86" font-size="13" fill="#222">Gap between lines = 2 × error</text>
+<text x="326" y="200" font-size="12" fill="#c33">First line</text>
+<text x="294" y="200" font-size="12" fill="#0b5cad" text-anchor="end">Line after turning over</text>
+<rect x="20" y="326" width="680" height="44" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="36" y="346" font-size="13" fill="#333">At exactly 90° the lines coincide; if not, scrape the long side until they do</text>
+<text x="36" y="364" font-size="13" fill="#555">Better still: a cylinder turned in one setting, stood on its end, is a cylindrical square</text>
+</svg>

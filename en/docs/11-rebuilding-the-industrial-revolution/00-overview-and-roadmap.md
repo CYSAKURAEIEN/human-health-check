@@ -474,7 +474,7 @@ Graduation standard:
   ✓ A cylinder of 300 mm diameter can be bored with an error under 1 mm
 ```
 
-See [Precision Machine Tools and Measurement](../../../docs/11-工业革命重建/02-精密机床与测量.md); for basic hand fitting, see [Fitting and Machining](../05-metallurgy/09-bench-work-and-machining.md).
+See [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md); for basic hand fitting, see [Fitting and Machining](../05-metallurgy/09-bench-work-and-machining.md).
 
 ### 4.4 Stage 3: coal, coke and iron
 
@@ -687,7 +687,7 @@ bearings, books):
 |----|------|------|------|------|---------|
 | 00 | Overview and Roadmap (this chapter) | All | ⭐ | — | Four elements, history, prerequisites, stages, reading order |
 | 01 | [Water Wheels, Windmills and Early Mechanisation](01-water-wheels-windmills-and-early-mechanisation.md) | 1 | ⭐⭐⭐ | ☠️☠️ | Designing water wheels and windmills, transmission, mills, sawing, tilt hammers |
-| 02 | [Precision Machine Tools and Measurement](../../../docs/11-工业革命重建/02-精密机床与测量.md) | 2 | ⭐⭐⭐⭐ | ☠️☠️ | Three plates, lathe, lead screw, boring mill, gauges |
+| 02 | [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md) | 2 | ⭐⭐⭐⭐ | ☠️☠️ | Three plates, lathe, lead screw, boring mill, gauges |
 | 03 | [Coal and Coke](../../../docs/11-工业革命重建/03-煤与焦炭.md) | 3 | ⭐⭐⭐ | ☠️☠️☠️☠️☠️ | Finding coal, small coal pits, firedamp and flooding, coking |
 | 04 | [Scaling Up Iron and Steel](../../../docs/11-工业革命重建/04-钢铁的规模化.md) | 3 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️ | Blast furnace, puddling, rolling mill, converter and open hearth |
 | 05 | [Steam Engine Principles and Construction](../../../docs/11-工业革命重建/05-蒸汽机原理与制造.md) | 4 | ⭐⭐⭐⭐ | ☠️☠️☠️ | Atmospheric engine, Watt engine, design calculations, construction |

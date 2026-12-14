@@ -1449,7 +1449,7 @@ the side of a saw sash, or the area swept by windmill sails:
 ## Related chapters
 
 - ⏮️ [Overview and Roadmap](00-overview-and-roadmap.md) - where this chapter stands in the two industrial revolutions
-- ⏭️ [Precision Machine Tools and Measurement](../../../docs/11-工业革命重建/02-精密机床与测量.md) - driving lathes by water power to make more accurate shafts and gears
+- ⏭️ [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md) - driving lathes by water power to make more accurate shafts and gears
 - 🔗 [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md) - line shafts and pulley calculations, mechanising textiles
 - 🔗 [Generators and Motors](../../../docs/11-工业革命重建/10-发电机与电动机.md) - generating electricity with water wheels and windmills
 - 🔗 [Thermodynamics and Engines](../09-advanced-science-and-engineering/03-thermodynamics-and-engines.md) - the basic formulas of water and wind power

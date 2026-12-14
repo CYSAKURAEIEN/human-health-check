@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="The motions of the planing machine and the shaping machine compared: in the planer the table carries the work back and forth while the tool box stays put and feeds across at each stroke; in the shaper the work stays still and the tool moves with the ram, slow on the cutting stroke and fast on the return" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Planing machine and shaping machine</title>
+<defs>
+<marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker>
+<marker id="arR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+</defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Planer and shaper: what moves</text>
+<text x="180" y="60" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">Planing machine (large surfaces)</text>
+<g stroke="#333" stroke-width="1.5">
+<rect x="70" y="100" width="14" height="150" fill="#aaa"/><rect x="276" y="100" width="14" height="150" fill="#aaa"/>
+<rect x="70" y="100" width="220" height="16" fill="#bbb"/>
+<rect x="166" y="116" width="28" height="28" fill="#d9a441"/>
+<path d="M180,144 V164" stroke="#555" stroke-width="5"/>
+<rect x="30" y="200" width="300" height="20" fill="#cfe3f3"/>
+<rect x="100" y="166" width="140" height="34" fill="#e8e1d6"/>
+<rect x="20" y="220" width="320" height="30" fill="#ccc"/>
+</g>
+<text x="300" y="110" font-size="12" fill="#222">Cross-rail</text>
+<text x="200" y="134" font-size="12" fill="#222">Tool box (fixed)</text>
+<text x="170" y="188" font-size="12" text-anchor="middle" fill="#222">Work</text>
+<text x="180" y="240" font-size="12" text-anchor="middle" fill="#222">Bed ways</text>
+<path d="M60,270 H300" stroke="#0b5cad" stroke-width="3" marker-start="url(#arB)" marker-end="url(#arB)"/>
+<text x="180" y="290" font-size="13" text-anchor="middle" fill="#0b5cad">Table carries the work to and fro</text>
+<path d="M200,92 H250" stroke="#c33" stroke-width="2.5" marker-end="url(#arR)"/>
+<text x="200" y="86" font-size="12" fill="#c33">Small cross feed each stroke</text>
+<g font-size="12.5" fill="#333"><text x="20" y="318">Clapper box lifts the tool on the return</text><text x="20" y="336">Drive: rack and pinion or long screw, reversed by belts</text></g>
+
+<line x1="362" y1="46" x2="362" y2="345" stroke="#ccc" stroke-width="1.5"/>
+<text x="540" y="60" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">Shaping machine (small parts)</text>
+<g stroke="#333" stroke-width="1.5">
+<rect x="560" y="110" width="120" height="140" fill="#bbb"/>
+<rect x="430" y="100" width="190" height="22" fill="#cfe3f3"/>
+<rect x="430" y="122" width="22" height="24" fill="#d9a441"/>
+<path d="M441,146 V160" stroke="#555" stroke-width="5"/>
+<rect x="400" y="162" width="90" height="30" fill="#e8e1d6"/>
+<rect x="390" y="192" width="120" height="58" fill="#ccc"/>
+<rect x="380" y="250" width="310" height="14" fill="#999"/>
+</g>
+<text x="620" y="96" font-size="12" fill="#222">Ram</text>
+<text x="445" y="182" font-size="12" text-anchor="middle" fill="#222">Work (fixed)</text>
+<text x="450" y="226" font-size="12" text-anchor="middle" fill="#222">Table</text>
+<text x="620" y="180" font-size="12" text-anchor="middle" fill="#222">Body</text>
+<text x="620" y="196" font-size="12" text-anchor="middle" fill="#222">slotted lever</text>
+<path d="M410,86 H590" stroke="#0b5cad" stroke-width="3" marker-start="url(#arB)" marker-end="url(#arB)"/>
+<g font-size="12.5" fill="#333"><text x="380" y="284" fill="#0b5cad">Tool moves with the ram, stroke about 300-600 mm</text><text x="380" y="302">Slow cutting stroke, fast return, ratio about 1.5-2</text><text x="380" y="320">Table feeds across a little each stroke</text><text x="380" y="338">For small parts, keyways, dovetails</text></g>
+<rect x="20" y="352" width="680" height="38" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="360" y="376" font-size="13" text-anchor="middle" fill="#333">Cast iron, carbon tool steel: cutting speed about 6-10 m/min, depth 1-3 mm, cross feed 0.3-1 mm per stroke</text>
+</svg>
