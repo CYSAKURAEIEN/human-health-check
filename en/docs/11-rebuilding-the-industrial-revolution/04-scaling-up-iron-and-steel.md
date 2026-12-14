@@ -1340,7 +1340,7 @@ Pouring time ≈ 300 ÷ 10 ≈ 30 s
    ladle, holding the iron in its well
 ```
 
-**The pass mark for boring**: for a cylinder of about 300 mm bore, the bore's diameter must be within 1 mm along its whole length and all round. Achieve this and the first low-pressure steam engine with a separate condenser becomes possible; if you cannot, first build low-pressure atmospheric pumping engines, and do not rush into high pressure and double action. For boring mills, see [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md); for steam-engine design and valve gear, see [Steam Engine Principles and Construction](../../../docs/11-工业革命重建/05-蒸汽机原理与制造.md).
+**The pass mark for boring**: for a cylinder of about 300 mm bore, the bore's diameter must be within 1 mm along its whole length and all round. Achieve this and the first low-pressure steam engine with a separate condenser becomes possible; if you cannot, first build low-pressure atmospheric pumping engines, and do not rush into high pressure and double action. For boring mills, see [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md); for steam-engine design and valve gear, see [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md).
 
 ![Section of a loam mould for a cylinder cast upright: the cylinder wall lies between the loam outer mould in the pit and the sand core with its core-iron; the downgate brings iron in at the bottom; the extended head at the top is sawn off after casting; the bore keeps a boring allowance](../../images/cylinder-loam-mould.svg)
 
@@ -1564,7 +1564,7 @@ More ⭐ means harder; more ☠️ means more dangerous.
 - ⏮️ [Coal and Coke](03-coal-and-coke.md) - finding coal, mining, coking
 - ⏮️ [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md) - boring cylinders, planing beds
 - ⏮️ [Water Wheels, Windmills and Early Mechanisation](01-water-wheels-windmills-and-early-mechanisation.md) - power for blowing, water-powered hammers and rolling mills
-- ⏭️ [Steam Engine Principles and Construction](../../../docs/11-工业革命重建/05-蒸汽机原理与制造.md) - what the cylinder castings are for
+- ⏭️ [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md) - what the cylinder castings are for
 - ⏭️ [Boilers and High-Pressure Steam](../../../docs/11-工业革命重建/06-锅炉与高压蒸汽.md) - boiler plate and riveting
 - 🔗 [Iron Smelting](../05-metallurgy/01-iron-smelting.md) - small-scale ironmaking, fining, carburising
 - 🔗 [Advanced Casting](../05-metallurgy/07-advanced-casting.md) - sand-casting basics, getting started with the cupola

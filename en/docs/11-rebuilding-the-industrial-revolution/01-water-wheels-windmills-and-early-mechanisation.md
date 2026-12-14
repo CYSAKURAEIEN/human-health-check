@@ -1196,7 +1196,7 @@ Flywheel: on machines with jerky loads, such as tilt hammers and saws, add a
   heavy wheel to the shaft to even out the speed
 ```
 
-For the principle of the flywheel, see [Engineering Mechanics and Materials - Flywheels](../09-advanced-science-and-engineering/01-engineering-mechanics-and-materials.md#115-flywheels); for the centrifugal governor on the steam engine, see [Steam Engine Principles and Construction](../../../docs/11-工业革命重建/05-蒸汽机原理与制造.md).
+For the principle of the flywheel, see [Engineering Mechanics and Materials - Flywheels](../09-advanced-science-and-engineering/01-engineering-mechanics-and-materials.md#115-flywheels); for the centrifugal governor on the steam engine, see [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md).
 
 ---
 

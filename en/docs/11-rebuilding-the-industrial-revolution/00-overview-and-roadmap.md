@@ -556,7 +556,7 @@ If you cannot, start honestly with a low-pressure pumping engine. There is no
 shame in it.
 ```
 
-See [Steam Engine Principles and Construction](../../../docs/11-工业革命重建/05-蒸汽机原理与制造.md), [Boilers and High-Pressure Steam](../../../docs/11-工业革命重建/06-锅炉与高压蒸汽.md) and [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md); for an overview of the principles, see [Thermodynamics and Engines - History](../09-advanced-science-and-engineering/03-thermodynamics-and-engines.md#41-how-they-developed).
+See [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md), [Boilers and High-Pressure Steam](../../../docs/11-工业革命重建/06-锅炉与高压蒸汽.md) and [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md); for an overview of the principles, see [Thermodynamics and Engines - History](../09-advanced-science-and-engineering/03-thermodynamics-and-engines.md#41-how-they-developed).
 
 ### 4.6 Stage 5: basic chemical industry
 
@@ -690,7 +690,7 @@ bearings, books):
 | 02 | [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md) | 2 | ⭐⭐⭐⭐ | ☠️☠️ | Three plates, lathe, lead screw, boring mill, gauges |
 | 03 | [Coal and Coke](03-coal-and-coke.md) | 3 | ⭐⭐⭐ | ☠️☠️☠️☠️☠️ | Finding coal, small coal pits, firedamp and flooding, coking |
 | 04 | [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md) | 3 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️ | Blast furnace, puddling, rolling mill, converter and open hearth |
-| 05 | [Steam Engine Principles and Construction](../../../docs/11-工业革命重建/05-蒸汽机原理与制造.md) | 4 | ⭐⭐⭐⭐ | ☠️☠️☠️ | Atmospheric engine, Watt engine, design calculations, construction |
+| 05 | [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md) | 4 | ⭐⭐⭐⭐ | ☠️☠️☠️ | Atmospheric engine, Watt engine, design calculations, construction |
 | 06 | [Boilers and High-Pressure Steam](../../../docs/11-工业革命重建/06-锅炉与高压蒸汽.md) | 4 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️☠️ | Boiler types, wall-thickness calculation, safety fittings, inspection |
 | 07 | [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md) | 4 | ⭐⭐⭐ | ☠️☠️☠️ | Line shafts and belts, textiles, mines, ships, railways |
 | 08 | [Basic Chemical Industry](../../../docs/11-工业革命重建/08-基础化学工业.md) | 5 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️ | Sulphuric acid, soda ash, bleaching powder, fertiliser, glass |

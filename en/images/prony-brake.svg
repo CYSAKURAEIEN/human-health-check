@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" role="img" aria-label="Prony brake: two wooden brake blocks clamped above and below the flywheel, tightened with bolts; a long horizontal arm from the blocks bears on a platform scale, P = 2π × n × F × R ÷ 60" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Construction and reading of a Prony brake</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+</defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Prony brake: measuring actual output power</text>
+<circle cx="170" cy="180" r="80" fill="#e5e8ec" stroke="#333" stroke-width="4"/>
+<circle cx="170" cy="180" r="10" fill="#333"/>
+<path d="M170,80 A100,100 0 0,1 270,180" fill="none" stroke="#333" stroke-width="2" marker-end="url(#k)"/>
+<text x="262" y="110" font-size="12" fill="#333">Rotation</text>
+<path d="M110,128 A80,80 0 0,1 230,128 L240,112 A98,98 0 0,0 100,112 Z" fill="#c9a45a" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M110,232 A80,80 0 0,0 230,232 L240,248 A98,98 0 0,1 100,248 Z" fill="#c9a45a" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M96,100 V262 M244,100 V262" stroke="#555" stroke-width="5"/>
+<path d="M86,100 H106 M86,262 H106 M234,100 H254 M234,262 H254" stroke="#333" stroke-width="5"/>
+<path d="M170,96 H600" stroke="#8a5a2b" stroke-width="10"/>
+<path d="M170,96 V112" stroke="#8a5a2b" stroke-width="6"/>
+<path d="M600,96 V250" stroke="#8a5a2b" stroke-width="5"/>
+<rect x="560" y="250" width="80" height="50" fill="#cfd8e3" stroke="#333" stroke-width="2"/>
+<rect x="545" y="300" width="110" height="10" fill="#777"/>
+<text x="600" y="280" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">Scale</text>
+<text x="630" y="200" font-size="13" fill="#c33" font-weight="bold">F</text>
+<path d="M620,170 V220" stroke="#c33" stroke-width="2.5" marker-end="url(#r)"/>
+<path d="M170,330 H600" stroke="#555" stroke-width="1.5" marker-start="url(#k)" marker-end="url(#k)"/>
+<path d="M170,190 V340 M600,310 V340" stroke="#999" stroke-dasharray="3 3"/>
+<text x="385" y="324" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">R: shaft centre to scale</text>
+<g font-size="12.5" fill="#222">
+<text x="20" y="66" font-weight="bold">Wooden blocks (one above, one below)</text><path d="M80,72 L128,118" stroke="#999"/>
+<text x="20" y="300" font-weight="bold">Clamping bolts</text><path d="M60,288 L94,262" stroke="#999"/>
+<text x="155" y="186" text-anchor="end">Wheel or</text><text x="155" y="202" text-anchor="end">pulley</text>
+<text x="300" y="86" font-weight="bold">Long horizontal arm</text>
+</g>
+<path d="M280,150 Q290,130 278,118 M296,150 Q306,128 294,116" stroke="#888" fill="none" stroke-width="1.5"/>
+<text x="304" y="150" font-size="12" fill="#a11">Hot and smoking → cool with water</text>
+<rect x="320" y="170" width="220" height="118" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12.5" fill="#333">
+<text x="332" y="192" font-weight="bold">P = 2π × n × F × R ÷ 60</text>
+<text x="332" y="212">n: r/min</text>
+<text x="332" y="230">F: force read on the scale (N)</text>
+<text x="332" y="250">e.g. R = 1.0 m, 50 kg (about 490 N),</text>
+<text x="332" y="268">100 r/min → P ≈ 5.1 kW</text>
+</g>
+</svg>

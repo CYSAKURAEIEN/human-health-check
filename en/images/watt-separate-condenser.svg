@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="Watt pumping engine: the cylinder with steam jacket and lagging stays hot; steam passes through the connecting valve into a condenser standing in cold water and is condensed by a spray; the air pump pumps condensate, cooling water and air into the hot well, and the warm water becomes boiler feed" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>The separate condenser of Watt's pumping engine</title>
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker>
+</defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Watt pumping engine: cylinder kept hot, condensing moved outside</text>
+<rect x="60" y="80" width="150" height="230" fill="#e9dfc8" stroke="#8a7a55" stroke-width="2"/>
+<rect x="74" y="90" width="122" height="214" fill="#f7c6b8" stroke="#c33" stroke-width="2"/>
+<rect x="90" y="96" width="90" height="202" fill="#fff" stroke="#333" stroke-width="4"/>
+<rect x="94" y="140" width="82" height="16" fill="#666"/>
+<path d="M135,140 V50" stroke="#333" stroke-width="5"/>
+<text x="135" y="44" font-size="12" text-anchor="middle" fill="#333">Piston rod → beam</text>
+<text x="135" y="230" font-size="12" text-anchor="middle" fill="#c33">Hot steam</text>
+<text x="20" y="72" font-size="12" fill="#6b5a3a">Lagging</text>
+<text x="224" y="110" font-size="12" fill="#c33" font-weight="bold">Steam jacket</text>
+<path d="M220,106 L198,112" stroke="#c33"/>
+<text x="224" y="150" font-size="12" fill="#222">Piston: hemp-and-grease packing,</text>
+<text x="224" y="166" font-size="12" fill="#222">no water seal</text>
+<path d="M220,146 L178,148" stroke="#999"/>
+<text x="20" y="336" font-size="13" font-weight="bold" fill="#222">Cylinder (always hot)</text>
+<rect x="280" y="170" width="250" height="210" fill="#cfe3f3" stroke="#333" stroke-width="2"/>
+<text x="520" y="190" font-size="12" text-anchor="end" fill="#0b5cad">Cold-water tank</text>
+<path d="M135,298 V360 H330 V304" fill="none" stroke="#555" stroke-width="10" stroke-linejoin="round"/>
+<rect x="220" y="350" width="22" height="20" fill="#c33"/>
+<text x="231" y="392" font-size="12" text-anchor="middle" fill="#c33">Connecting valve</text>
+<path d="M160,360 H300" stroke="#c33" stroke-width="2" marker-end="url(#r)"/>
+
+<rect x="294" y="210" width="72" height="95" fill="#fff" stroke="#333" stroke-width="3"/>
+<g stroke="#0b5cad" stroke-width="1.5"><path d="M320,222 l-6,16 M330,222 v18 M340,222 l6,16"/></g>
+<path d="M330,170 V214" stroke="#0b5cad" stroke-width="3"/>
+<text x="300" y="164" font-size="12" fill="#0b5cad">Cold spray</text>
+<text x="330" y="262" font-size="12" text-anchor="middle" fill="#a11">Vacuum</text>
+<text x="330" y="278" font-size="11" text-anchor="middle" fill="#a11">about 15-25 kPa</text><text x="330" y="292" font-size="10.5" text-anchor="middle" fill="#a11">(absolute)</text>
+<text x="300" y="404" font-size="13" font-weight="bold" fill="#222">Condenser (in cold water)</text>
+<path d="M366,290 H420" stroke="#555" stroke-width="8"/>
+<rect x="420" y="200" width="44" height="110" fill="#fff" stroke="#333" stroke-width="3"/>
+<rect x="424" y="250" width="36" height="12" fill="#666"/>
+<path d="M442,250 V80" stroke="#333" stroke-width="4"/>
+<text x="452" y="96" font-size="12" fill="#333">worked by the beam</text>
+<text x="442" y="330" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">Air pump</text>
+<text x="442" y="346" font-size="11.5" text-anchor="middle" fill="#444">Pumps out condensate,</text>
+<text x="442" y="360" font-size="11.5" text-anchor="middle" fill="#444">cooling water and air</text>
+<path d="M464,215 H580 V240" fill="none" stroke="#555" stroke-width="6"/>
+<rect x="560" y="240" width="90" height="60" fill="#f6d9a8" stroke="#333" stroke-width="2"/>
+<text x="605" y="268" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">Hot well</text>
+<text x="605" y="286" font-size="11.5" text-anchor="middle" fill="#444">Warm water</text>
+<path d="M650,270 H700 V140 H560" fill="none" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#b)"/>
+<text x="712" y="128" font-size="12" text-anchor="end" fill="#0b5cad">Boiler feed (saves fuel, soft water)</text>
+<rect x="550" y="320" width="166" height="80" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12" fill="#333">
+<text x="558" y="340">No reheating the cylinder</text>
+<text x="558" y="358">Coal to about 1/4-1/3</text>
+<text x="558" y="376">Needs bore round, straight</text>
+<text x="558" y="392">(boring mill, 1774)</text>
+</g>
+</svg>

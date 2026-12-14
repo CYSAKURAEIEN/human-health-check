@@ -602,7 +602,7 @@ In 18th-century Britain many coal mines were flooded beyond working — this is
 why the Newcomen steam engine appeared.
 ```
 
-For the principle of pumps, see [Physics - Atmospheric pressure: pumps and siphons](../08-basic-science/02-physics.md#44-air-pressure-pumps-and-siphons); for pumping by water power, see [Water Wheels, Windmills and Early Mechanisation](01-water-wheels-windmills-and-early-mechanisation.md); for pumping with steam engines, see [Steam Engine Principles and Construction](../../../docs/11-工业革命重建/05-蒸汽机原理与制造.md) and [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md).
+For the principle of pumps, see [Physics - Atmospheric pressure: pumps and siphons](../08-basic-science/02-physics.md#44-air-pressure-pumps-and-siphons); for pumping by water power, see [Water Wheels, Windmills and Early Mechanisation](01-water-wheels-windmills-and-early-mechanisation.md); for pumping with steam engines, see [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md) and [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md).
 
 ### 4.6 Hoisting and haulage
 
@@ -1590,7 +1590,7 @@ Stage 6: By-product coke ovens and a small gasworks; coal tar and ammonia liquor
 
 - ⏮️ [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md) - machine tools for boring cylinders and making pumps
 - ⏭️ [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md) - coke blast furnaces, puddling and rolling; the biggest user of coke
-- 🔗 [Steam Engine Principles and Construction](../../../docs/11-工业革命重建/05-蒸汽机原理与制造.md) - the Newcomen engine was built to drain mines
+- 🔗 [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md) - the Newcomen engine was built to drain mines
 - 🔗 [Applications of Steam Power](../../../docs/11-工业革命重建/07-蒸汽动力的应用.md) - mine drainage and hoisting
 - 🔗 [Basic Chemical Industry](../../../docs/11-工业革命重建/08-基础化学工业.md) - using coal tar and ammonia liquor
 - 🔗 [Metallurgy Basics](../05-metallurgy/00-metallurgy-basics.md) - making charcoal; comparing coal and charcoal

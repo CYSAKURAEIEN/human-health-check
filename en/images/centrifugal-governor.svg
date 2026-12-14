@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="Centrifugal governor: two flyballs hang from a pivot at the top of the vertical spindle; links from the balls move the sleeve, and the sleeve works the throttle valve through a lever; conical-pendulum height h = g ÷ ω², about 0.25 m at 60 r/min and about 0.16 m at 75 r/min" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Centrifugal governor and conical-pendulum height</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+</defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Centrifugal governor</text>
+<path d="M200,60 V370" stroke="#333" stroke-width="6"/>
+<circle cx="200" cy="70" r="6" fill="#333"/>
+<path d="M200,70 L130,150 M200,70 L270,150" stroke="#333" stroke-width="4"/>
+<circle cx="125" cy="156" r="20" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+<circle cx="275" cy="156" r="20" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+<path d="M145,140 L196,200 M255,140 L204,200" stroke="#333" stroke-width="3"/>
+<rect x="188" y="196" width="24" height="34" fill="#c9a45a" stroke="#333" stroke-width="2"/>
+<path d="M200,70 L160,170 M200,70 L240,170" stroke="#aaa" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="158" cy="178" r="20" fill="none" stroke="#aaa" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="242" cy="178" r="20" fill="none" stroke="#aaa" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M60,70 H190" stroke="#c33" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M60,156 H104" stroke="#c33" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M70,70 V156" stroke="#c33" stroke-width="1.5" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="58" y="118" font-size="16" font-weight="bold" text-anchor="end" fill="#c33">h</text>
+<path d="M212,213 H330" stroke="#333" stroke-width="4"/>
+<circle cx="330" cy="213" r="5" fill="#333"/>
+<path d="M330,213 L400,213" stroke="#333" stroke-width="4"/>
+<path d="M320,232 L330,216 L340,232 Z" fill="#555"/>
+<text x="330" y="250" font-size="12" text-anchor="middle" fill="#444">Fulcrum</text>
+<path d="M400,213 V300" stroke="#333" stroke-width="3"/>
+<path d="M350,320 H560" stroke="#c33" stroke-width="18"/>
+<circle cx="400" cy="320" r="14" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M390,330 L410,310" stroke="#333" stroke-width="4"/>
+<path d="M400,300 V306" stroke="#333" stroke-width="3"/>
+<path d="M480,320 H540" stroke="#fff" stroke-width="2" marker-end="url(#r)"/>
+<text x="450" y="352" font-size="12.5" font-weight="bold" fill="#c33">Steam pipe → cylinder</text>
+<text x="420" y="300" font-size="12.5" font-weight="bold" fill="#222">Throttle valve</text>
+<rect x="170" y="370" width="60" height="16" fill="#777"/>
+<text x="240" y="392" font-size="12" fill="#444">Belt or gears from main shaft</text>
+<text x="240" y="408" font-size="12" fill="#444">(spindle usually about 40-80 r/min)</text>
+<g font-size="12.5" fill="#222">
+<text x="215" y="56" font-weight="bold">Pivot</text>
+<text x="40" y="200" font-weight="bold">Flyball</text><path d="M66,196 L104,166" stroke="#999"/>
+<text x="140" y="270" font-weight="bold">Sleeve</text><path d="M168,266 L190,228" stroke="#999"/>
+<text x="140" y="330" font-weight="bold">Spindle</text><path d="M168,326 L196,320" stroke="#999"/>
+<text x="240" y="205">Lever</text>
+<text x="302" y="172" font-size="11.5" fill="#888">Dashed: slower,</text><text x="302" y="187" font-size="11.5" fill="#888">balls drop, h larger</text>
+</g>
+<rect x="430" y="56" width="280" height="200" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12.5" fill="#333">
+<text x="442" y="78" font-weight="bold">Faster → balls fly out and up → sleeve rises</text>
+<text x="442" y="96">→ throttle closes (opens as load rises)</text>
+<text x="442" y="124" font-weight="bold" fill="#c33">h = g ÷ ω²</text>
+<text x="442" y="142">ω = 2π × r/min ÷ 60</text>
+<text x="442" y="164">60 r/min: h ≈ 0.25 m</text>
+<text x="442" y="182">75 r/min: h ≈ 0.16 m</text>
+<text x="442" y="200">25% speed → about 9 cm height change</text>
+<text x="442" y="228" fill="#a11" font-weight="bold">⚠ A broken belt means “runaway”</text>
+<text x="442" y="246" fill="#a11">Reliable drive; overspeed trip on key engines</text>
+</g>
+</svg>

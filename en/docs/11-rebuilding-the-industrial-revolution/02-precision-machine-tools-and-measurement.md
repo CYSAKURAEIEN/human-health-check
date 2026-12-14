@@ -777,7 +777,7 @@ For water-wheel power and transmission, see [Water Wheels, Windmills and Early M
   tapped, plugged with cast iron and bored flush
 ```
 
-For the design dimensions of the cylinder, the piston and the packing, see [Steam Engine Principles and Construction](../../../docs/11-工业革命重建/05-蒸汽机原理与制造.md); for casting large pieces, see [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md).
+For the design dimensions of the cylinder, the piston and the packing, see [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md); for casting large pieces, see [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md).
 
 ### 5.7 Horizontal boring machines, and boring on the lathe
 
@@ -1328,7 +1328,7 @@ For apprenticeship, technical records and workshop organisation, see [From Techn
 - 🔗 [Fitting and Machining](../05-metallurgy/09-bench-work-and-machining.md) - sawing, filing, drilling, tapping, scraping, an introduction to the lathe
 - 🔗 [Advanced Casting](../05-metallurgy/07-advanced-casting.md) - casting surface plates, beds and cylinders
 - 🔗 [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md) - large castings and tool steel
-- 🔗 [Steam Engine Principles and Construction](../../../docs/11-工业革命重建/05-蒸汽机原理与制造.md) - machining requirements for cylinders, pistons and slide valves
+- 🔗 [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md) - machining requirements for cylinders, pistons and slide valves
 - 🔗 [From Technology to Industry](../../../docs/11-工业革命重建/12-从技术到工业.md) - organising standardisation, drawings and interchangeable parts
 - 🔗 [Engineering Mechanics and Materials - Machine elements](../09-advanced-science-and-engineering/01-engineering-mechanics-and-materials.md#11-machine-elements) - bearings, gears, threads
 - 🔗 [Technology Rebuilding Roadmap - Precision machining](../09-advanced-science-and-engineering/00-technology-rebuilding-roadmap.md#32-precision-machining-the-mother-machine-of-machines) - why precision machining is the bottleneck
