@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img" aria-label="法拉第环: 一个外径约15 cm、截面直径约2 cm的软铁环,一边绕线圈A约50-100匝,接电池和开关;另一边绕线圈B约200-500匝,接检流计,两组线圈之间没有任何电的连接。接通开关的一瞬间检流计猛偏一下马上回零,保持接通时检流计不动,断开的一瞬间向反方向偏一下;只有电流在变化时另一个线圈里才有电,这就是变压器的原理,两组线圈匝数之比决定电压之比" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>法拉第环</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="400" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">法拉第环: 两组线圈之间没有电的连接</text>
+<circle cx="400" cy="210" r="100" fill="none" stroke="#8d8f93" stroke-width="36"/>
+<circle cx="400" cy="210" r="118" fill="none" stroke="#444" stroke-width="1.5"/><circle cx="400" cy="210" r="82" fill="none" stroke="#444" stroke-width="1.5"/>
+<path d="M344.8,265.2 L313.7,296.3" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M335.1,253.3 L298.6,277.8" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M327.9,239.8 L287.3,256.7" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M323.5,225.2 L280.3,233.8" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M322.0,210.0 L278.0,210.0" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M323.5,194.8 L280.3,186.2" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M327.9,180.2 L287.3,163.3" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M335.1,166.7 L298.6,142.2" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M344.8,154.8 L313.7,123.7" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M444.7,146.1 L470.0,110.1" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M452.5,152.3 L482.2,119.8" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M459.5,159.5 L493.0,131.0" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M465.4,167.5 L502.3,143.6" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M470.3,176.2 L510.0,157.2" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M474.0,185.5 L515.8,171.6" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M476.6,195.1 L519.8,186.7" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M477.8,205.0 L521.8,202.2" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M477.8,215.0 L521.8,217.8" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M476.6,224.9 L519.8,233.3" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M474.0,234.5 L515.8,248.4" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M470.3,243.8 L510.0,262.8" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M465.4,252.5 L502.3,276.4" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M459.5,260.5 L493.0,289.0" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M452.5,267.7 L482.2,300.2" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M444.7,273.9 L470.0,309.9" fill="none" stroke="#b5651d" stroke-width="3"/>
+<text x="400" y="206" text-anchor="middle" font-size="13" fill="#333" font-weight="bold">软铁环</text>
+<text x="400" y="224" text-anchor="middle" font-size="11" fill="#555">外径约15 cm</text>
+<text x="400" y="238" text-anchor="middle" font-size="11" fill="#555">截面直径约2 cm</text>
+<path d="M314,127 H150 V170" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M314,293 H150 V250" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M135,170 H165" fill="none" stroke="#333" stroke-width="3"/>
+<path d="M142,184 H158" fill="none" stroke="#333" stroke-width="5"/>
+<path d="M150,184 V205" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M150,205 L168,228" fill="none" stroke="#333" stroke-width="2"/>
+<circle cx="150" cy="205" r="3" fill="#333"/><circle cx="150" cy="232" r="3" fill="#333"/>
+<path d="M150,232 V250" fill="none" stroke="#333" stroke-width="2"/>
+<text x="130" y="180" text-anchor="end" font-size="12" fill="#333">电池</text>
+<text x="130" y="224" text-anchor="end" font-size="12" fill="#333">开关</text>
+<text x="240" y="110" text-anchor="end" font-size="13" fill="#b5651d" font-weight="bold">线圈A 约50-100匝</text>
+<path d="M478,118 H650 V178" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M478,302 H650 V242" fill="none" stroke="#333" stroke-width="2"/>
+<circle cx="650" cy="210" r="32" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M628,218 A26,26 0 0 1 672,218" fill="none" stroke="#999" stroke-width="1"/>
+<path d="M650,224 L662,196" fill="none" stroke="#c33" stroke-width="2"/>
+<text x="650" y="236" text-anchor="middle" font-size="11" fill="#333">G</text>
+<text x="692" y="214" text-anchor="start" font-size="12" fill="#333">检流计</text>
+<text x="560" y="104" text-anchor="start" font-size="13" fill="#b5651d" font-weight="bold">线圈B 约200-500匝</text>
+<rect x="140" y="336" width="520" height="100" rx="4" fill="#fff8e8" stroke="#d9b36a" stroke-width="1"/>
+<text x="160" y="360" text-anchor="start" font-size="12" fill="#222" font-weight="bold">接通开关的一瞬间</text>
+<text x="330" y="360" text-anchor="start" font-size="12" fill="#333">检流计猛偏一下,马上回零</text>
+<text x="160" y="382" text-anchor="start" font-size="12" fill="#222" font-weight="bold">保持接通</text>
+<text x="330" y="382" text-anchor="start" font-size="12" fill="#333">检流计不动</text>
+<text x="160" y="404" text-anchor="start" font-size="12" fill="#222" font-weight="bold">断开的一瞬间</text>
+<text x="330" y="404" text-anchor="start" font-size="12" fill="#333">向反方向偏一下</text>
+<text x="400" y="426" text-anchor="middle" font-size="12" fill="#c60">只有电流在变化时,另一个线圈里才有电 → 变压器的原理;匝数之比决定电压之比</text>
+</svg>

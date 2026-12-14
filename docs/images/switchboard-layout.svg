@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 480" width="840" height="480" role="img" aria-label="小电站配电盘的布置: 盘面用石板、大理石或厚瓷板,不能用木板;发电机进线自上而下依次经过电流表、总开关(刀闸)、总熔断器(装在火线上),接到母线;电压表接在母线上;母线下面分出各回路(照明一路、照明二路、车间电动机),每路各有开关和熔断器,开关下面写清楚管哪一条线。直流电弧不会自己熄灭,先断开分支最后才拉总闸;直流刀闸装弹簧快速弹开,220 V时刀片和夹片之间至少约5 cm,开关外加挡弧板或罩子,人站在侧面操作;盘前铺干木板或橡胶垫,盘后留检修通道" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>小电站配电盘布置</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">小电站配电盘的布置(石板或大理石板)</text>
+<rect x="200" y="50" width="420" height="420" rx="6" fill="#e6e2da" stroke="#666" stroke-width="3"/>
+<text x="410" y="72" text-anchor="middle" font-size="12" fill="#555">发电机进线</text>
+<path d="M410,78 V100" fill="none" stroke="#c33" stroke-width="3"/>
+<circle cx="410" cy="118" r="18" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="410" y="123" text-anchor="middle" font-size="13" fill="#333" font-weight="bold">A</text>
+<text x="436" y="122" text-anchor="start" font-size="12" fill="#333">电流表</text>
+<path d="M410,136 V156" fill="none" stroke="#c33" stroke-width="3"/>
+<circle cx="410" cy="184" r="3" fill="#333"/>
+<rect x="405" y="156" width="10" height="8" rx="0" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1"/>
+<path d="M410,184 L424,162" fill="none" stroke="#d08a4a" stroke-width="4"/>
+<path d="M424,162 l6,-8" fill="none" stroke="#333" stroke-width="3"/>
+<text x="440" y="178" text-anchor="start" font-size="12" fill="#333">总开关(刀闸)</text>
+<path d="M410,184 V200" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="403" y="200" width="14" height="26" rx="2" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<path d="M410,200 V226" fill="none" stroke="#c60" stroke-width="1"/>
+<text x="426" y="218" text-anchor="start" font-size="12" fill="#333">总熔断器(装在火线上)</text>
+<path d="M410,226 V250" fill="none" stroke="#c33" stroke-width="3"/>
+<path d="M250,250 H570" fill="none" stroke="#c33" stroke-width="5"/>
+<text x="580" y="254" text-anchor="start" font-size="11" fill="#555">母线</text>
+<circle cx="260" cy="200" r="18" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="260" y="205" text-anchor="middle" font-size="13" fill="#333" font-weight="bold">V</text>
+<path d="M260,218 V250" fill="none" stroke="#333" stroke-width="1.5"/>
+<text x="260" y="172" text-anchor="middle" font-size="12" fill="#333">电压表</text>
+<path d="M290,250 V296" fill="none" stroke="#c33" stroke-width="3"/>
+<circle cx="290" cy="324" r="3" fill="#333"/>
+<rect x="285" y="296" width="10" height="8" rx="0" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1"/>
+<path d="M290,324 L304,302" fill="none" stroke="#d08a4a" stroke-width="4"/>
+<path d="M304,302 l6,-8" fill="none" stroke="#333" stroke-width="3"/>
+<path d="M290,324 V340" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="283" y="340" width="14" height="26" rx="2" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<path d="M290,340 V366" fill="none" stroke="#c60" stroke-width="1"/>
+<path d="M290,366 V420" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="246" y="392" width="88" height="22" rx="3" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="290" y="408" text-anchor="middle" font-size="12" fill="#222">照明一路</text>
+<path d="M410,250 V296" fill="none" stroke="#c33" stroke-width="3"/>
+<circle cx="410" cy="324" r="3" fill="#333"/>
+<rect x="405" y="296" width="10" height="8" rx="0" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1"/>
+<path d="M410,324 L424,302" fill="none" stroke="#d08a4a" stroke-width="4"/>
+<path d="M424,302 l6,-8" fill="none" stroke="#333" stroke-width="3"/>
+<path d="M410,324 V340" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="403" y="340" width="14" height="26" rx="2" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<path d="M410,340 V366" fill="none" stroke="#c60" stroke-width="1"/>
+<path d="M410,366 V420" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="366" y="392" width="88" height="22" rx="3" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="410" y="408" text-anchor="middle" font-size="12" fill="#222">照明二路</text>
+<path d="M530,250 V296" fill="none" stroke="#c33" stroke-width="3"/>
+<circle cx="530" cy="324" r="3" fill="#333"/>
+<rect x="525" y="296" width="10" height="8" rx="0" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1"/>
+<path d="M530,324 L544,302" fill="none" stroke="#d08a4a" stroke-width="4"/>
+<path d="M544,302 l6,-8" fill="none" stroke="#333" stroke-width="3"/>
+<path d="M530,324 V340" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="523" y="340" width="14" height="26" rx="2" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<path d="M530,340 V366" fill="none" stroke="#c60" stroke-width="1"/>
+<path d="M530,366 V420" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="486" y="392" width="88" height="22" rx="3" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="530" y="408" text-anchor="middle" font-size="12" fill="#222">车间电动机</text>
+<text x="410" y="440" text-anchor="middle" font-size="12" fill="#555">各回路开关和熔断器;每个开关下面写清楚管哪一条线</text>
+<text x="410" y="456" text-anchor="middle" font-size="11" fill="#555">(图中只画火线;熔断器必须装在火线上)</text>
+<text x="640" y="100" text-anchor="start" font-size="12" fill="#222" font-weight="bold">盘面: 石板、大理石或厚瓷板</text>
+<text x="640" y="116" text-anchor="start" font-size="11" fill="#555">不能用木板(受潮漏电、遇电弧起火)</text>
+<text x="640" y="180" text-anchor="start" font-size="12" fill="#222" font-weight="bold">直流电弧不会自己熄灭:</text>
+<text x="640" y="196" text-anchor="start" font-size="11" fill="#555">先断开分支,最后才拉总闸</text>
+<text x="640" y="260" text-anchor="start" font-size="12" fill="#222" font-weight="bold">直流刀闸装弹簧快速弹开,</text>
+<text x="640" y="276" text-anchor="start" font-size="11" fill="#555">220 V 时刀片和夹片至少约5 cm</text>
+<text x="640" y="340" text-anchor="start" font-size="12" fill="#222" font-weight="bold">盘前铺干木板或橡胶垫,</text>
+<text x="640" y="356" text-anchor="start" font-size="11" fill="#555">盘后留检修通道</text>
+<text x="30" y="120" text-anchor="start" font-size="12" fill="#c33" font-weight="bold">人站在侧面操作,</text>
+<text x="30" y="136" text-anchor="start" font-size="11" fill="#555">开关外加挡弧板或罩子</text>
+</svg>

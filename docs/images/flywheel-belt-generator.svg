@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 530" width="820" height="530" role="img" aria-label="蒸汽机飞轮经皮带带动发电机(例1): 蒸汽机每分钟100转,直径2.0 m的飞轮当皮带轮,经开口皮带带动发电机上直径0.2 m的皮带轮,发电机每分钟1000转;主动轮直径 × 主动轮转速 = 从动轮直径 × 从动轮转速;皮带线速度 = 3.14 × 2.0 × 100 ÷ 60,约10.5 m/s,宜取约10-25 m/s;一级增速比不宜超过约1:5-1:6;飞轮和整条皮带都要罩在防护罩里" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>飞轮皮带带动发电机</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">蒸汽机飞轮经皮带带动发电机(例1)</text>
+<circle cx="220" cy="250" r="150" fill="#eee" stroke="#333" stroke-width="5"/>
+<path d="M78,250 L362,250" fill="none" stroke="#666" stroke-width="4"/>
+<path d="M97,179 L343,321" fill="none" stroke="#666" stroke-width="4"/>
+<path d="M149,127 L291,373" fill="none" stroke="#666" stroke-width="4"/>
+<path d="M220,108 L220,392" fill="none" stroke="#666" stroke-width="4"/>
+<path d="M291,127 L149,373" fill="none" stroke="#666" stroke-width="4"/>
+<path d="M343,179 L97,321" fill="none" stroke="#666" stroke-width="4"/>
+<circle cx="220" cy="250" r="18" fill="#888" stroke="#333" stroke-width="2"/>
+<path d="M239.4,398.7 L651.9,344.9" fill="none" stroke="#6b4a1f" stroke-width="4"/>
+<path d="M291.6,118.2 L657.2,316.8" fill="none" stroke="#6b4a1f" stroke-width="4"/>
+<circle cx="220" cy="250" r="152" fill="none" stroke="#6b4a1f" stroke-width="3"/>
+<rect x="660" y="275" width="130" height="110" rx="10" fill="#d9dde3" stroke="#333" stroke-width="2"/>
+<text x="725" y="335" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">发电机</text>
+<path d="M650,330 H660" fill="none" stroke="#333" stroke-width="4"/>
+<circle cx="650" cy="330" r="15.0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="3"/>
+<rect x="630" y="385" width="180" height="14" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M50,80 H690 V416 H50 Z" fill="none" stroke="#c33" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="690" y="72" text-anchor="end" font-size="12" fill="#c33" font-weight="bold">防护罩: 罩住飞轮和整条皮带</text>
+<text x="220" y="446" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">飞轮兼皮带轮: 直径2.0 m</text>
+<text x="220" y="464" text-anchor="middle" font-size="12" fill="#555">蒸汽机每分钟100转</text>
+<text x="725" y="420" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">皮带轮直径0.2 m</text>
+<text x="725" y="438" text-anchor="middle" font-size="12" fill="#555">每分钟1000转</text>
+<path d="M160,94 A156,156 0 0 1 280,94" fill="none" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="390" y="296" text-anchor="start" font-size="12" fill="#6b4a1f" font-weight="bold">皮带线速度约10.5 m/s</text>
+<text x="390" y="314" text-anchor="start" font-size="12" fill="#6b4a1f">= 3.14 × 2.0 × 100 ÷ 60</text>
+<text x="390" y="332" text-anchor="start" font-size="11" fill="#555">(宜取约10-25 m/s)</text>
+<text x="410" y="490" text-anchor="middle" font-size="13" fill="#222">主动轮直径 × 主动轮转速 = 从动轮直径 × 从动轮转速: 2.0 × 100 = 0.2 × 1000</text>
+<text x="410" y="510" text-anchor="middle" font-size="12" fill="#555">一级增速比不宜超过约1:5-1:6;每一级都要加防护罩</text>
+</svg>

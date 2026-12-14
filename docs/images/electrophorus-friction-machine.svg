@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" width="820" height="500" role="img" aria-label="起电盘的四个步骤: ①用毛皮用力擦金属盘里的松香树脂饼,使它带负电;②拿着绝缘柄把金属板放到树脂饼上;③用手指碰一下金属板放走负电,手指移开;④提起金属板,它带了正电,靠近接地物体打出几 mm 的火花;第③④步可以重复几百次,树脂饼的电荷几乎不减少。摩擦起电机: 木架上装一个手柄转动的玻璃圆筒,垫皮革的摩擦垫压在玻璃上(可抹一点石墨粉,不要用汞齐),一排金属尖针靠近玻璃,把电荷收集到玻璃腿绝缘支起的金属导体上,干燥天气能打出几 cm 的火花,相当于几万 V" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>起电盘与摩擦起电机</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">起电盘的四个步骤和摩擦起电机</text>
+<rect x="7" y="45" width="196" height="190" rx="6" fill="#fff" stroke="#ccc" stroke-width="1"/>
+<text x="105" y="66" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">① 毛皮擦树脂饼</text>
+<text x="105" y="224" text-anchor="middle" font-size="12" fill="#555">树脂饼带负电</text>
+<rect x="35" y="170" width="140" height="14" rx="0" fill="#bbb" stroke="#333" stroke-width="2"/>
+<rect x="41" y="164" width="128" height="8" rx="0" fill="#e3b55a" stroke="#8a6a20" stroke-width="1"/>
+<text x="57" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="81" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="105" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="129" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="153" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<ellipse cx="105" cy="148" rx="34" ry="12" fill="#a0784a" stroke="#5a3e1f"/>
+<path d="M55,125 H155" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M155,118 H55" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="105" y="108" text-anchor="middle" font-size="12" fill="#5a3e1f">毛皮</text>
+<rect x="212" y="45" width="196" height="190" rx="6" fill="#fff" stroke="#ccc" stroke-width="1"/>
+<text x="310" y="66" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">② 金属板放到饼上</text>
+<text x="310" y="224" text-anchor="middle" font-size="12" fill="#555">(绝缘柄拿着)</text>
+<rect x="240" y="170" width="140" height="14" rx="0" fill="#bbb" stroke="#333" stroke-width="2"/>
+<rect x="246" y="164" width="128" height="8" rx="0" fill="#e3b55a" stroke="#8a6a20" stroke-width="1"/>
+<text x="262" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="286" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="310" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="334" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="358" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<rect x="252" y="157" width="116" height="7" rx="0" fill="#999" stroke="#333" stroke-width="2"/>
+<path d="M310,157 V112" fill="none" stroke="#7ab" stroke-width="6"/>
+<rect x="417" y="45" width="196" height="190" rx="6" fill="#fff" stroke="#ccc" stroke-width="1"/>
+<text x="515" y="66" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">③ 手指碰一下金属板</text>
+<text x="515" y="224" text-anchor="middle" font-size="12" fill="#555">放走负电,手指移开</text>
+<rect x="445" y="170" width="140" height="14" rx="0" fill="#bbb" stroke="#333" stroke-width="2"/>
+<rect x="451" y="164" width="128" height="8" rx="0" fill="#e3b55a" stroke="#8a6a20" stroke-width="1"/>
+<text x="467" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="491" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="515" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="539" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="563" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<rect x="457" y="157" width="116" height="7" rx="0" fill="#999" stroke="#333" stroke-width="2"/>
+<path d="M515,157 V112" fill="none" stroke="#7ab" stroke-width="6"/>
+<path d="M567,157 q12,-12 34,-16" fill="none" stroke="#b77" stroke-width="7"/>
+<text x="585" y="132" text-anchor="middle" font-size="12" fill="#955">手指</text>
+<path d="M585,160 V196" fill="none" stroke="#15a" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="3 3"/>
+<text x="589" y="206" text-anchor="start" font-size="11" fill="#15a">接地</text>
+<rect x="622" y="45" width="196" height="190" rx="6" fill="#fff" stroke="#ccc" stroke-width="1"/>
+<text x="720" y="66" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">④ 提起金属板</text>
+<text x="720" y="224" text-anchor="middle" font-size="12" fill="#555">板带正电,打出几 mm 火花</text>
+<rect x="650" y="170" width="140" height="14" rx="0" fill="#bbb" stroke="#333" stroke-width="2"/>
+<rect x="656" y="164" width="128" height="8" rx="0" fill="#e3b55a" stroke="#8a6a20" stroke-width="1"/>
+<text x="672" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="696" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="720" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="744" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<text x="768" y="181" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">−</text>
+<rect x="662" y="112" width="116" height="7" rx="0" fill="#999" stroke="#333" stroke-width="2"/>
+<path d="M720,112 V67" fill="none" stroke="#7ab" stroke-width="6"/>
+<text x="684" y="108" text-anchor="middle" font-size="12" fill="#c33" font-weight="bold">+</text>
+<text x="708" y="108" text-anchor="middle" font-size="12" fill="#c33" font-weight="bold">+</text>
+<text x="732" y="108" text-anchor="middle" font-size="12" fill="#c33" font-weight="bold">+</text>
+<text x="756" y="108" text-anchor="middle" font-size="12" fill="#c33" font-weight="bold">+</text>
+<circle cx="798" cy="100" r="8" fill="#ccc" stroke="#333"/>
+<path d="M798,108 V150" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M778,114 l6,-6 l2,4 l6,-7" fill="none" stroke="#e90" stroke-width="2"/>
+<text x="410" y="256" text-anchor="middle" font-size="12" fill="#555">第④步可以和第③步反复几百次,树脂饼的电荷几乎不减少</text>
+<text x="110" y="292" text-anchor="middle" font-size="15" fill="#222" font-weight="bold">摩擦起电机</text>
+<rect x="120" y="420" width="300" height="14" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M150,420 V340 M390,420 V340" fill="none" stroke="#6b4a1f" stroke-width="8"/>
+<rect x="190" y="325" width="160" height="70" rx="30" fill="#e6f0f5" stroke="#5a7a8a" stroke-width="2"/>
+<text x="270" y="364" text-anchor="middle" font-size="12" fill="#355">玻璃圆筒</text>
+<path d="M150,360 H190 M350,360 H390 H415 V330 H435" fill="none" stroke="#333" stroke-width="3"/>
+<text x="440" y="326" text-anchor="start" font-size="12" fill="#333">手柄</text>
+<path d="M430,350 a24,24 0 0 1 0,30" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="230" y="395" width="80" height="10" rx="0" fill="#8a5a2a" stroke="#4a2a10" stroke-width="1"/>
+<path d="M270,405 V420" fill="none" stroke="#4a2a10" stroke-width="3"/>
+<text x="140" y="460" text-anchor="start" font-size="12" fill="#555">皮革摩擦垫压在玻璃上(可抹一点石墨粉;不要用汞齐)</text>
+<path d="M228,405 L180,445" fill="none" stroke="#888" stroke-width="1"/>
+<path d="M220,324 V310" fill="none" stroke="#333" stroke-width="1.5"/>
+<path d="M245,324 V310" fill="none" stroke="#333" stroke-width="1.5"/>
+<path d="M270,324 V310" fill="none" stroke="#333" stroke-width="1.5"/>
+<path d="M295,324 V310" fill="none" stroke="#333" stroke-width="1.5"/>
+<path d="M320,324 V310" fill="none" stroke="#333" stroke-width="1.5"/>
+<path d="M215,310 H520" fill="none" stroke="#333" stroke-width="2"/>
+<text x="200" y="308" text-anchor="end" font-size="11" fill="#555">一排金属尖针</text>
+<rect x="520" y="288" width="130" height="32" rx="16" fill="#ddd" stroke="#333" stroke-width="2"/>
+<text x="585" y="309" text-anchor="middle" font-size="12" fill="#222">绝缘支起的导体</text>
+<path d="M560,320 V430 M610,320 V430" fill="none" stroke="#7ab" stroke-width="5"/>
+<text x="640" y="390" text-anchor="start" font-size="11" fill="#355">玻璃腿绝缘</text>
+<circle cx="672" cy="304" r="9" fill="#ccc" stroke="#333"/>
+<path d="M650,304 H663" fill="none" stroke="#333" stroke-width="2"/>
+<circle cx="720" cy="304" r="9" fill="#ccc" stroke="#333"/>
+<path d="M681,304 l8,-6 l6,10 l8,-8 l6,4" fill="none" stroke="#e90" stroke-width="2"/>
+<path d="M720,313 V430" fill="none" stroke="#333" stroke-width="2"/>
+<text x="728" y="340" text-anchor="start" font-size="12" fill="#c60" font-weight="bold">几 cm 火花</text>
+<text x="728" y="356" text-anchor="start" font-size="11" fill="#c60">相当于几万 V</text>
+<text x="720" y="448" text-anchor="middle" font-size="11" fill="#555">接地</text>
+<text x="410" y="480" text-anchor="middle" font-size="12" fill="#555">静电电压很高、电荷极少: 火花吓人,几乎做不了功;干燥天气才好做</text>
+</svg>

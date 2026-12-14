@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="为什么平板必须是三块。左: 两块板对研,A可能是微凹的球面,B是同样曲率的微凸球面,两块都不平却完全吻合。右: 三块板轮流对研A-B、B-C、C-A。如果A凹,B就凸;B凸,C就凹;C凹,A就要凸,和A凹矛盾,能让三对都吻合的唯一形状是平面。还要防扭曲: 三块板也可能都是同样的马鞍面,对研时除了正对,还要把板转90°、转对角线方向推研" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>三平板对研的原理</title>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">为什么平板必须是三块</text>
+<!-- 左 -->
+<text x="170" y="64" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">两块: 一凹一凸也能完全吻合</text>
+<path d="M50,110 Q170,140 290,110 L290,130 Q170,160 50,130 Z" fill="#dfe9f5" stroke="#333" stroke-width="1.5"/>
+<text x="300" y="128" font-size="15" font-weight="bold" fill="#222">A 凹</text>
+<path d="M50,146 Q170,176 290,146 L290,178 H50 Z" fill="#fde7d4" stroke="#333" stroke-width="1.5"/>
+<text x="300" y="168" font-size="15" font-weight="bold" fill="#222">B 凸</text>
+<text x="50" y="208" font-size="13" fill="#c33">接触得很好,但两块都不平</text>
+<text x="50" y="226" font-size="12" fill="#555">(弯曲画得夸张了,实际只差几微米)</text>
+
+<line x1="362" y1="50" x2="362" y2="250" stroke="#ccc" stroke-width="1.5"/>
+<!-- 右 -->
+<text x="540" y="64" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">三块轮流对研: A-B、B-C、C-A</text>
+<g font-size="14" fill="#222">
+<text x="390" y="104">A 凹 → B 就凸</text>
+<text x="390" y="130">B 凸 → C 就凹</text>
+<text x="390" y="156">C 凹 → A 就要凸</text>
+<text x="390" y="182" fill="#c33" font-weight="bold">和"A 凹"矛盾!</text>
+</g>
+<g stroke="#333" stroke-width="1.5">
+<rect x="560" y="92" width="130" height="16" fill="#dfe9f5"/><rect x="560" y="110" width="130" height="16" fill="#fde7d4"/>
+<rect x="560" y="140" width="130" height="16" fill="#fde7d4"/><rect x="560" y="158" width="130" height="16" fill="#e2f1e0"/>
+<rect x="560" y="188" width="130" height="16" fill="#e2f1e0"/><rect x="560" y="206" width="130" height="16" fill="#dfe9f5"/>
+</g>
+<g font-size="12" fill="#222"><text x="696" y="104">A</text><text x="696" y="122">B</text><text x="696" y="152">B</text><text x="696" y="170">C</text><text x="696" y="200">C</text><text x="696" y="218">A</text></g>
+<text x="390" y="230" font-size="14" font-weight="bold" fill="#2a6b2a">三对都吻合 → 只能是平面</text>
+
+<!-- 防扭曲 -->
+<rect x="20" y="262" width="680" height="126" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="36" y="288" font-size="15" font-weight="bold" fill="#8a5a00">还要防扭曲(马鞍面)</text>
+<text x="36" y="312" font-size="13" fill="#333">三块板也可能都是同样的马鞍面 → 对研时除了正对推,还要转90°、沿对角线推</text>
+<g stroke="#8a5a00" stroke-width="2.5" fill="none" marker-end="url(#a)">
+<path d="M100,360 H200"/><path d="M300,340 V384"/><path d="M420,384 L500,336"/>
+</g>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#8a5a00"/></marker></defs>
+<g font-size="12.5" fill="#333"><text x="96" y="352">正对推</text><text x="312" y="366">转90°推</text><text x="510" y="360">沿对角线推</text></g>
+</svg>

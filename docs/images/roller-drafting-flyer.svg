@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-label="罗拉牵伸和锭翼加捻。棉条从右边进入,依次穿过后、中、前三对罗拉,每对是上面包皮革的压辊和下面有细槽的铁辊;后罗拉最慢,中罗拉较快,前罗拉最快,纤维彼此滑开,棉条变长变细;两对罗拉夹持点之间的距离略大于纤维长度,棉花纤维约25-35 mm,罗拉间距约30-40 mm;两段牵伸每段约3倍,总牵伸约9倍;牵伸倍数 = 前罗拉表面速度 ÷ 后罗拉表面速度,转速比用齿轮固定。前罗拉送出的须条向下进入锭翼,锭子高速旋转加捻并卷绕到筒管上;捻度 = 锭子转速 ÷ 前罗拉输出速度,例如锭子每分钟3000转、输出6.0 m/min,捻度500捻/m" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>罗拉牵伸和锭翼加捻</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker></defs>
+<text x="380" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">罗拉牵伸: 后慢前快,把棉条拉细</text>
+<!-- 棉条: 从右(粗)到左(细) y=150 -->
+<path d="M740,138 L600,140 L560,144 L420,146 L380,148 L230,149 L230,151 L380,152 L420,154 L560,156 L600,160 L740,162 Z" fill="#f3ead5" stroke="#b9a678"/>
+<!-- 罗拉对: 后 x=600, 中 x=420, 前 x=230 -->
+<g>
+<circle cx="600" cy="133" r="16" fill="#c9a45a" stroke="#333" stroke-width="2"/><circle cx="600" cy="167" r="16" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+<circle cx="420" cy="133" r="16" fill="#c9a45a" stroke="#333" stroke-width="2"/><circle cx="420" cy="167" r="16" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+<circle cx="230" cy="133" r="16" fill="#c9a45a" stroke="#333" stroke-width="2"/><circle cx="230" cy="167" r="16" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+</g>
+<g font-size="13" font-weight="bold" text-anchor="middle" fill="#222">
+<text x="600" y="90">后罗拉</text><text x="420" y="90">中罗拉</text><text x="230" y="90">前罗拉</text>
+</g>
+<g font-size="12" text-anchor="middle">
+<text x="600" y="214" fill="#0b5cad">最慢</text><text x="420" y="214" fill="#c60">较快</text><text x="230" y="214" fill="#c33">最快</text>
+</g>
+<g stroke="#555" stroke-width="2" fill="none"><path d="M610,200 A26,26 0 0,1 626,180" marker-end="url(#k)"/><path d="M430,200 A26,26 0 0,1 446,180" marker-end="url(#k)"/><path d="M240,200 A26,26 0 0,1 256,180" marker-end="url(#k)"/></g>
+<text x="752" y="116" font-size="12" text-anchor="end" fill="#444">上: 包皮革压辊</text>
+<text x="752" y="196" font-size="12" text-anchor="end" fill="#444">下: 有细槽铁辊</text>
+<text x="700" y="156" font-size="12" text-anchor="middle" fill="#6b5a3a">棉条进 ←</text>
+<!-- 间距 -->
+<path d="M420,236 H600" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="510" y="252" font-size="12" text-anchor="middle" fill="#222">约3倍牵伸</text>
+<path d="M230,236 H420" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="325" y="252" font-size="12" text-anchor="middle" fill="#222">约3倍牵伸</text>
+<text x="420" y="272" font-size="12.5" text-anchor="middle" fill="#222" font-weight="bold">总牵伸约9倍(两段比一段均匀)</text>
+<!-- 纤维 和 间距说明 -->
+<path d="M440,148 H470" stroke="#c33" stroke-width="2.5"/>
+<text x="500" y="139" font-size="11.5" text-anchor="middle" fill="#c33">一根纤维</text>
+<rect x="230" y="284" width="520" height="54" rx="6" fill="#fff6e5" stroke="#d9a441"/>
+<text x="240" y="304" font-size="12" fill="#333">罗拉间距略大于纤维长度: 棉约25-35 mm,间距约30-40 mm(太小纤维会被两对罗拉夹住拉断)</text>
+<text x="240" y="324" font-size="12" fill="#333">牵伸倍数 = 前罗拉表面速度 ÷ 后罗拉表面速度;转速比用齿轮固定,换齿轮就能改牵伸倍数</text>
+<!-- 锭翼 -->
+<path d="M214,150 Q160,160 140,180 V210" fill="none" stroke="#b9a678" stroke-width="2"/>
+<g transform="translate(140,210)">
+<path d="M0,0 V140" stroke="#333" stroke-width="4"/>
+<path d="M0,6 Q-32,10 -34,40 V120 M0,6 Q32,10 34,40 V120" fill="none" stroke="#555" stroke-width="3"/>
+<rect x="-14" y="40" width="28" height="80" rx="4" fill="#c9a45a" stroke="#333"/>
+<path d="M-12,50 H12 M-12,60 H12 M-12,70 H12 M-12,80 H12 M-12,90 H12 M-12,100 H12" stroke="#f3ead5" stroke-width="3"/>
+<path d="M-40,135 A40,10 0 0,0 40,135" fill="none" stroke="#c33" stroke-width="2" marker-end="url(#r)"/>
+</g>
+<text x="70" y="214" font-size="13" font-weight="bold" text-anchor="end" fill="#222">锭翼</text>
+<text x="70" y="230" font-size="12" text-anchor="end" fill="#444">加捻并卷绕</text>
+<text x="70" y="270" font-size="12" text-anchor="end" fill="#444">筒管</text>
+<rect x="230" y="350" width="520" height="62" rx="6" fill="#f2f6fb" stroke="#6a9fd4"/>
+<text x="240" y="370" font-size="12" fill="#333">捻度(捻/m) = 锭子转速 ÷ 前罗拉输出速度</text>
+<text x="240" y="388" font-size="12" fill="#333">例: 锭子每分钟3000转,前罗拉直径25 mm、每分钟76转 → 输出约6.0 m/min</text>
+<text x="240" y="404" font-size="12" fill="#333">→ 捻度 = 3000 ÷ 6.0 = 500 捻/m</text>
+</svg>

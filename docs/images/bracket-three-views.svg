@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" role="img" aria-label="一个带孔支架(一块底板加一块竖板,竖板上开一个圆孔)的立体图和第一角投影三视图: 主视图从前往后看,看得见竖板和圆孔;左视图放在主视图右边,是L形轮廓,孔用虚线;俯视图放在主视图下边,孔用虚线。主视图和俯视图长对正,主视图和左视图高平齐,俯视图和左视图宽相等(借助45°线)。实线是看得见的轮廓,虚线是看不见的孔,点划线是中心线;标题栏里画投影符号或写明第一角投影,不要和第三角投影混用" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>带孔支架的三视图</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">带孔支架的立体图和三视图(第一角投影)</text>
+<path d="M60.0,250.0 L174.0,250.0 L174.0,235.8 L60.0,235.8 Z" fill="#f2f2f2" stroke="#333" stroke-width="1.5"/>
+<path d="M174.0,250.0 L207.0,223.0 L207.0,208.8 L174.0,235.8 Z" fill="#cfcfcf" stroke="#333" stroke-width="1.5"/>
+<path d="M60.0,235.8 L174.0,235.8 L198.8,215.5 L84.8,215.5 Z" fill="#e2e2e2" stroke="#333" stroke-width="1.5"/>
+<path d="M84.8,215.5 L198.8,215.5 L198.8,139.5 L84.8,139.5 Z" fill="#f2f2f2" stroke="#333" stroke-width="1.5"/>
+<path d="M198.8,215.5 L207.0,208.8 L207.0,132.8 L198.8,139.5 Z" fill="#cfcfcf" stroke="#333" stroke-width="1.5"/>
+<path d="M84.8,139.5 L198.8,139.5 L207.0,132.8 L93.0,132.8 Z" fill="#e2e2e2" stroke="#333" stroke-width="1.5"/>
+<ellipse cx="141.8" cy="177.5" rx="14" ry="14" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="120" y="300" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">立体图</text>
+<path d="M60,280 l-14,-0" fill="none" stroke="#333" stroke-width="0"/>
+<path d="M24,300 L54,276" fill="none" stroke="#c33" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="20" y="316" text-anchor="start" font-size="11" fill="#c33">主视方向</text>
+<path d="M330,70 h144.0 v114.0 h-144.0 Z" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M330,166.0 h144.0" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="402.0" cy="118.0" r="18.0" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M402.0,94.0 v48 M378.0,118.0 h48" fill="none" stroke="#888" stroke-width="1" stroke-dasharray="8 3 2 3"/>
+<text x="402.0" y="202.0" text-anchor="middle" font-size="12" fill="#222">主视图(从前往后看)</text>
+<path d="M534.0,70 h18.0 v96.0 h54.0 v18.0 h-72.0 Z" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M534.0,136.0 h18.0" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="5 3"/>
+<path d="M534.0,100.0 h18.0" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="570.0" y="202.0" text-anchor="middle" font-size="12" fill="#222">左视图(放在右边)</text>
+<path d="M330,244.0 h144.0 v72.0 h-144.0 Z" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M330,262.0 h144.0" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M384.0,244.0 v18.0" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="5 3"/>
+<path d="M420.0,244.0 v18.0" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="402.0" y="334.0" text-anchor="middle" font-size="12" fill="#222">俯视图(放在下边)</text>
+<path d="M330,184.0 V244.0 M474.0,184.0 V244.0" fill="none" stroke="#1a5fb4" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="324" y="224.0" text-anchor="end" font-size="12" fill="#1a5fb4" font-weight="bold">长对正</text>
+<path d="M474.0,70 H534.0 M474.0,166.0 H534.0" fill="none" stroke="#c33" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="504.0" y="64" text-anchor="middle" font-size="12" fill="#c33" font-weight="bold">高平齐</text>
+<path d="M518.0,228.0 L630.0,340.0" fill="none" stroke="#2a7a3a" stroke-width="1.2"/>
+<path d="M474.0,244.0 H534.0" fill="none" stroke="#2a7a3a" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M474.0,262.0 H552.0" fill="none" stroke="#2a7a3a" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M474.0,316.0 H606.0" fill="none" stroke="#2a7a3a" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M534.0,244.0 V184.0 M552.0,262.0 V184.0 M606.0,316.0 V184.0" fill="none" stroke="#2a7a3a" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="636.0" y="360.0" text-anchor="start" font-size="12" fill="#2a7a3a" font-weight="bold">宽相等(借助45°线)</text>
+<text x="410" y="390" text-anchor="middle" font-size="12" fill="#555">实线: 看得见的轮廓;虚线: 看不见的孔;点划线: 中心线</text>
+<text x="410" y="410" text-anchor="middle" font-size="12" fill="#c33">标题栏里画投影符号或写明"第一角投影",不要和第三角投影混用</text>
+</svg>

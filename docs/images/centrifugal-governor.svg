@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="离心调速器。竖轴由机器经皮带或齿轮带动旋转,顶端吊点上挂两根臂,臂端是两个重飞球;飞球通过连杆带动竖轴上的套筒上下滑动,套筒再通过杠杆关小或开大进汽节流阀。转得越快,球甩得越开、越高,套筒上升,节流阀关小;负载变重转速下降时球落下,阀门开大。锥摆高度h是球心到吊点的竖直距离,h = g ÷ ω²: 竖轴每分钟60转,h约0.25 m;每分钟75转,h约0.16 m,转速变了25%,高度变了约9 cm。竖轴一般每分钟约40-80转。调速器的皮带断了,机器会飞车" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>离心调速器和锥摆高度</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+</defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">离心调速器</text>
+<!-- 竖轴 -->
+<path d="M200,60 V370" stroke="#333" stroke-width="6"/>
+<circle cx="200" cy="70" r="6" fill="#333"/>
+<!-- 臂和球 (球心 y=150: h=80) -->
+<path d="M200,70 L130,150 M200,70 L270,150" stroke="#333" stroke-width="4"/>
+<circle cx="125" cy="156" r="20" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+<circle cx="275" cy="156" r="20" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+<!-- 连杆到套筒 -->
+<path d="M145,140 L196,200 M255,140 L204,200" stroke="#333" stroke-width="3"/>
+<rect x="188" y="196" width="24" height="34" fill="#c9a45a" stroke="#333" stroke-width="2"/>
+<!-- 轻转时的虚线位置 -->
+<path d="M200,70 L160,170 M200,70 L240,170" stroke="#aaa" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="158" cy="178" r="20" fill="none" stroke="#aaa" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="242" cy="178" r="20" fill="none" stroke="#aaa" stroke-width="2" stroke-dasharray="5 4"/>
+<!-- h 尺寸 -->
+<path d="M60,70 H190" stroke="#c33" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M60,156 H104" stroke="#c33" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M70,70 V156" stroke="#c33" stroke-width="1.5" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="58" y="118" font-size="16" font-weight="bold" text-anchor="end" fill="#c33">h</text>
+<!-- 套筒杠杆 -->
+<path d="M212,213 H330" stroke="#333" stroke-width="4"/>
+<circle cx="330" cy="213" r="5" fill="#333"/>
+<path d="M330,213 L400,213" stroke="#333" stroke-width="4"/>
+<path d="M320,232 L330,216 L340,232 Z" fill="#555"/>
+<text x="330" y="250" font-size="12" text-anchor="middle" fill="#444">支点</text>
+<path d="M400,213 V300" stroke="#333" stroke-width="3"/>
+<!-- 节流阀 -->
+<path d="M350,320 H560" stroke="#c33" stroke-width="18"/>
+<circle cx="400" cy="320" r="14" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M390,330 L410,310" stroke="#333" stroke-width="4"/>
+<path d="M400,300 V306" stroke="#333" stroke-width="3"/>
+<path d="M480,320 H540" stroke="#fff" stroke-width="2" marker-end="url(#r)"/>
+<text x="450" y="352" font-size="12.5" font-weight="bold" fill="#c33">进汽管 → 汽缸</text>
+<text x="420" y="300" font-size="12.5" font-weight="bold" fill="#222">节流阀</text>
+<!-- 传动 -->
+<rect x="170" y="370" width="60" height="16" fill="#777"/>
+<text x="240" y="392" font-size="12" fill="#444">皮带或齿轮从主轴带动</text>
+<text x="240" y="408" font-size="12" fill="#444">(竖轴一般每分钟约40-80转)</text>
+<!-- 标签 -->
+<g font-size="12.5" fill="#222">
+<text x="215" y="56" font-weight="bold">吊点</text>
+<text x="40" y="200" font-weight="bold">飞球</text><path d="M66,196 L104,166" stroke="#999"/>
+<text x="140" y="270" font-weight="bold">套筒</text><path d="M168,266 L190,228" stroke="#999"/>
+<text x="140" y="330" font-weight="bold">竖轴</text><path d="M168,326 L196,320" stroke="#999"/>
+<text x="240" y="205">杠杆</text>
+<text x="302" y="172" font-size="11.5" fill="#888">虚线: 转慢时</text><text x="302" y="187" font-size="11.5" fill="#888">球落下,h变大</text>
+</g>
+<rect x="430" y="56" width="280" height="200" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12.5" fill="#333">
+<text x="442" y="78" font-weight="bold">转快 → 球甩开升高 → 套筒上升</text>
+<text x="442" y="96">→ 杠杆关小节流阀(负载变重时反过来)</text>
+<text x="442" y="124" font-weight="bold" fill="#c33">h = g ÷ ω²</text>
+<text x="442" y="142">ω = 2π × 每分钟转数 ÷ 60</text>
+<text x="442" y="164">每分钟60转: h ≈ 0.25 m</text>
+<text x="442" y="182">每分钟75转: h ≈ 0.16 m</text>
+<text x="442" y="200">转速变25%,高度变约9 cm</text>
+<text x="442" y="228" fill="#a11" font-weight="bold">⚠ 皮带断了会"飞车"</text>
+<text x="442" y="246" fill="#a11">传动要可靠,重要的机器加超速保护</text>
+</g>
+</svg>

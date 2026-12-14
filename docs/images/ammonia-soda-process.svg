@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 440" width="780" height="440" role="img" aria-label="氨碱法(索尔维法)流程。饱和、除去钙镁杂质的食盐水进吸氨塔吸收氨(放热,要冷却),成为氨盐水;氨盐水从上往下流过碳化塔(高大的铸铁塔,内有多层带孔隔板),二氧化碳从下往上,碳酸氢钠逐渐析出,塔下部要冷却;经过滤洗涤得到碳酸氢钠湿晶体,送煅烧炉约150-200°C分解成纯碱成品,放出的二氧化碳回碳化塔;滤液含氯化铵和剩余食盐,进蒸氨塔加石灰乳加热,放出的氨回吸氨塔,废液是氯化钙溶液和未反应的盐;石灰窑烧石灰石,二氧化碳去碳化塔,石灰熟化后去蒸氨塔。总账: 2NaCl + CaCO₃ → Na₂CO₃ + CaCl₂,氨在系统里循环" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>氨碱法流程</title>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker>
+<marker id="n" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#7a3fa0"/></marker>
+<marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c60"/></marker>
+</defs>
+<text x="390" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">氨碱法(索尔维法): 氨和二氧化碳都在系统里循环</text>
+<g stroke="#333" stroke-width="2">
+<rect x="20" y="92" width="110" height="46" fill="#eef4fb"/>
+<rect x="165" y="92" width="100" height="46" fill="#f4f4f4"/>
+<rect x="310" y="80" width="130" height="140" fill="#f4f4f4"/>
+<rect x="480" y="88" width="110" height="42" fill="#f4f4f4"/>
+<rect x="480" y="158" width="110" height="44" fill="#f3e6d8"/>
+<rect x="480" y="228" width="110" height="34" fill="#fff6d8"/>
+<rect x="310" y="262" width="130" height="46" fill="#f3e6d8"/>
+<rect x="630" y="258" width="130" height="62" fill="#f4f4f4"/>
+</g>
+<g font-size="14" font-weight="bold" fill="#222" text-anchor="middle">
+<text x="75" y="113">食盐水</text>
+<text x="215" y="113">吸氨塔</text>
+<text x="375" y="104">碳化塔</text>
+<text x="535" y="114">过滤和洗涤</text>
+<text x="535" y="178">煅烧炉</text>
+<text x="535" y="250">纯碱成品</text>
+<text x="375" y="282">石灰窑</text>
+<text x="695" y="280">蒸氨塔</text>
+</g>
+<g font-size="12" fill="#555" text-anchor="middle">
+<text x="75" y="130">饱和、除钙镁</text>
+<text x="215" y="130">放热,要冷却</text>
+<text x="375" y="124">多层带孔隔板</text>
+<text x="375" y="144">氨盐水 ↓ 从上往下</text>
+<text x="375" y="162">CO₂ ↑ 从下往上</text>
+<text x="375" y="182">NaHCO₃ 逐渐析出</text>
+<text x="375" y="208">下部要冷却</text>
+<text x="535" y="194">约150-200°C</text>
+<text x="375" y="300">烧石灰石(加燃料)</text>
+<text x="695" y="296">加石灰乳、加热</text>
+<text x="695" y="312">回收氨</text>
+</g>
+<!-- main flow -->
+<path d="M130,115 H162" fill="none" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M215,92 V66 H375 V78" fill="none" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="295" y="60" text-anchor="middle" font-size="12" fill="#333">氨盐水</text>
+<path d="M440,110 H477" fill="none" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M535,130 V155" fill="none" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="542" y="148" font-size="11" fill="#333">NaHCO₃ 湿晶体</text>
+<path d="M535,202 V225" fill="none" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<!-- filtrate -->
+<path d="M590,110 H695 V255" fill="none" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="602" y="102" font-size="12" fill="#333">滤液: 氯化铵+剩余食盐</text>
+<!-- CO2 -->
+<path d="M480,190 H443" fill="none" stroke="#c60" stroke-width="2.5" marker-end="url(#c)"/>
+<text x="461" y="216" text-anchor="middle" font-size="11" fill="#c60">CO₂</text>
+<path d="M375,262 V223" fill="none" stroke="#c60" stroke-width="2.5" marker-end="url(#c)"/>
+<text x="382" y="246" font-size="12" fill="#c60">CO₂</text>
+<!-- lime -->
+<path d="M440,285 H627" fill="none" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="545" y="279" text-anchor="middle" font-size="12" fill="#333">石灰(熟化成石灰乳)</text>
+<!-- NH3 -->
+<path d="M650,320 V345 H215 V141" fill="none" stroke="#7a3fa0" stroke-width="2.5" stroke-dasharray="8 4" marker-end="url(#n)"/>
+<text x="430" y="362" text-anchor="middle" font-size="12" fill="#7a3fa0">NH₃ 回吸氨塔(氨在系统里循环)</text>
+<!-- waste -->
+<path d="M720,320 V375" fill="none" stroke="#333" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="760" y="392" text-anchor="end" font-size="12" fill="#a33">废液: 氯化钙溶液+未反应的盐</text>
+<!-- balance -->
+<rect x="20" y="400" width="520" height="30" rx="4" fill="#fff8e8" stroke="#d9b36a"/>
+<text x="30" y="420" font-size="13" fill="#333">总账: 2NaCl + CaCO₃ → Na₂CO₃ + CaCl₂  原料只有食盐和石灰石(加燃料)</text>
+</svg>

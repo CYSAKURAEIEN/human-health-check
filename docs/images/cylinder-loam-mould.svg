@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" role="img" aria-label="竖浇汽缸的泥型剖面(以缸径约300 mm为例)。地坑里竖放烘干过的泥型外模,中间是砂芯,砂芯中间是铁管或砖砌的芯骨,有通气孔;外模和砂芯之间的环形空腔就是缸壁,壁厚约25-35 mm,内孔单边留约6-10 mm镗削余量;两端法兰和缸体一起铸出,交接处做圆角;浇注系统从一侧的直浇道下去,从底部进铁水(底注),铁水平稳上升,不冲坏芯子;顶部多铸出约15-20%长度作冒口头,渣、气孔、疏松都浮在顶部,铸好后锯掉。周围填砂捣实,外模和芯子对中,四周间隙误差几 mm以内。铁水约1350-1400°C,一次浇完,约200-400 kg铁" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>竖浇汽缸的泥型剖面</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+<pattern id="sand" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#efe4c8"/><circle cx="2" cy="2" r="0.8" fill="#b9a678"/><circle cx="6" cy="5" r="0.8" fill="#b9a678"/></pattern>
+</defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">竖浇汽缸的泥型剖面</text>
+<!-- 地坑填砂 -->
+<rect x="60" y="50" width="420" height="390" fill="url(#sand)" stroke="#8a7a55" stroke-width="2"/>
+<text x="70" y="70" font-size="12" fill="#6b5a3a">地坑: 周围填砂捣实</text>
+<!-- 外模 -->
+<rect x="140" y="80" width="260" height="340" fill="#c9a77a" stroke="#6b4a1f" stroke-width="2"/>
+<!-- 金属空腔: 缸壁 x 180-200 & 340-360; 法兰顶下 -->
+<!-- 冒口头 y 90-150, 缸体 150-380, 底法兰 380-400 -->
+<path d="M175,90 H205 V150 H175 Z M335,90 H365 V150 H335 Z" fill="#f6c46a" stroke="#c33" stroke-dasharray="4 2"/>
+<path d="M160,150 H205 V168 Q195,168 195,178 V380 H205 V400 H160 V380 H180 V178 Q180,168 160,168 Z" fill="#e85a1a"/>
+<path d="M380,150 H335 V168 Q345,168 345,178 V380 H335 V400 H380 V380 H360 V178 Q360,168 380,168 Z" fill="#e85a1a"/>
+<!-- 砂芯 -->
+<rect x="205" y="86" width="130" height="320" fill="#ddd2b8" stroke="#555"/>
+<rect x="258" y="80" width="24" height="340" fill="#888" stroke="#333"/>
+<g stroke="#fff" stroke-width="1.5" stroke-dasharray="3 4"><path d="M270,86 V414"/></g>
+<!-- 镗削余量 -->
+<rect x="195" y="178" width="10" height="202" fill="#ffd35a"/>
+<rect x="335" y="178" width="10" height="202" fill="#ffd35a"/>
+<!-- 浇道 -->
+<rect x="420" y="40" width="22" height="20" fill="#e85a1a"/>
+<path d="M410,40 L452,40 L442,60 H420 Z" fill="#e85a1a" stroke="#333"/>
+<rect x="424" y="60" width="14" height="356" fill="#e85a1a" stroke="#333"/>
+<path d="M424,410 H380 V400" fill="none" stroke="#e85a1a" stroke-width="10"/>
+<path d="M432,70 V400" stroke="#fff" stroke-width="1.5" marker-end="url(#r)"/>
+<path d="M370,392 V170" stroke="#c33" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#r)"/>
+<!-- 标注右侧 -->
+<g font-size="12.5" fill="#222">
+<text x="490" y="56" font-weight="bold">直浇道 → 底注</text>
+<text x="490" y="72">从底部进铁水,平稳上升</text>
+<text x="490" y="88">不冲坏芯子;一次浇完</text>
+<text x="490" y="104">铁水约1350-1400°C</text>
+<text x="490" y="128" font-weight="bold" fill="#a33">冒口头(顶部加长)</text>
+<text x="490" y="144">多铸出约15-20%长度,渣、气孔、</text>
+<text x="490" y="160">疏松浮在这里,铸好后锯掉</text>
+<path d="M486,124 L368,110" stroke="#999"/>
+<text x="490" y="190" font-weight="bold" fill="#c33">缸壁 约25-35 mm</text>
+<text x="490" y="206">两端法兰一起铸出,交接处圆角</text>
+<path d="M486,186 L362,200" stroke="#999"/>
+<text x="490" y="236" font-weight="bold" fill="#a07000">镗削余量(黄)</text>
+<text x="490" y="252">内孔单边约6-10 mm</text>
+<path d="M486,232 L346,250" stroke="#999"/>
+<text x="490" y="282" font-weight="bold">砂芯</text>
+<text x="490" y="298">中间铁管或砖砌芯骨,有通气孔</text>
+<path d="M486,278 L320,300" stroke="#999"/>
+<text x="490" y="328" font-weight="bold">泥型外模</text>
+<text x="490" y="344">刮板刮出,进窑烘一两天</text>
+<path d="M486,324 L392,340" stroke="#999"/>
+<text x="490" y="374">外模和芯子对中:</text>
+<text x="490" y="390">四周间隙误差几 mm以内</text>
+</g>
+<text x="270" y="455" font-size="12" text-anchor="middle" fill="#222">一个缸径约300 mm的缸约200-400 kg铁</text>
+<path d="M60,420 H40" stroke="none"/>
+<text x="74" y="236" font-size="12" fill="#6b5a3a" transform="rotate(-90 74 236)">↑ 竖着浇注</text>
+</svg>

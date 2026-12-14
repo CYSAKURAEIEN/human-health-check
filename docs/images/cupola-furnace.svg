@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" role="img" aria-label="冲天炉剖面。竖立的钢板或铸铁圆筒,内衬耐火砖,内径约0.5-1 m,从风口到加料口高约3-5 m;上部侧面是加料口,焦炭和铁料一层层交替加入,铁料与焦炭约8:1到10:1,加少量石灰石;下部是底焦层,风口以上约0.6-1 m厚,先烧旺底焦再开始加铁料;环形风箱包在炉身外面,一排3-6个风口在炉底以上约0.4-0.6 m,风压约3-8 kPa;炉底最低处是出铁口,稍高处是出渣口。内径0.6 m的炉子每小时约熔铁1-2 t" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>冲天炉剖面</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker>
+</defs>
+<text x="320" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">冲天炉(化铁炉)剖面</text>
+<!-- 炉壳 -->
+<rect x="180" y="50" width="160" height="350" fill="#b5482d" stroke="#333" stroke-width="2"/>
+<rect x="196" y="50" width="128" height="334" fill="#fff"/>
+<!-- 烟囱口 -->
+<path d="M196,50 V44 M324,50 V44" stroke="#333" stroke-width="2"/>
+<!-- 加料口 -->
+<rect x="324" y="96" width="16" height="44" fill="#fff"/>
+<path d="M340,96 H380 M340,140 L380,140" stroke="#333" stroke-width="2"/>
+<text x="386" y="114" font-size="13" font-weight="bold" fill="#222">加料口</text>
+<text x="386" y="132" font-size="12" fill="#444">焦炭、铁料一层层交替,加少量石灰石</text>
+<!-- 料层 -->
+<g>
+<rect x="198" y="140" width="124" height="22" fill="#333"/><rect x="198" y="162" width="124" height="16" fill="#8f99a3"/>
+<rect x="198" y="178" width="124" height="22" fill="#333"/><rect x="198" y="200" width="124" height="16" fill="#8f99a3"/>
+<rect x="198" y="216" width="124" height="22" fill="#333"/><rect x="198" y="238" width="124" height="16" fill="#8f99a3"/>
+</g>
+<text x="386" y="176" font-size="12" fill="#222">黑: 焦炭 · 灰: 铁料</text>
+<text x="386" y="194" font-size="12" fill="#222">铁料 : 焦炭 约8:1到10:1(按重量)</text>
+<!-- 底焦 -->
+<rect x="198" y="254" width="124" height="80" fill="#3a2a22"/>
+<g fill="#f3a333"><circle cx="230" cy="300" r="5"/><circle cx="270" cy="285" r="4"/><circle cx="295" cy="310" r="5"/><circle cx="250" cy="320" r="4"/></g>
+<text x="260" y="276" font-size="12" text-anchor="middle" fill="#fff">底焦层</text>
+<path d="M360,254 V330" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="386" y="290" font-size="12" fill="#222">底焦: 风口以上约0.6-1 m厚</text>
+<text x="386" y="306" font-size="12" fill="#222">先烧旺底焦,再开始加铁料</text>
+<!-- 炉缸铁水 -->
+<rect x="198" y="358" width="124" height="26" fill="#e85a1a"/>
+<rect x="198" y="348" width="124" height="10" fill="#9c8b6b"/>
+<!-- 风箱和风口 -->
+<rect x="150" y="318" width="30" height="30" fill="#cfd8e3" stroke="#333"/>
+<rect x="340" y="318" width="30" height="30" fill="#cfd8e3" stroke="#333"/>
+<path d="M180,333 H204 M340,333 H316" stroke="#0b5cad" stroke-width="5"/>
+<path d="M90,333 H146" stroke="#0b5cad" stroke-width="3" marker-end="url(#b)"/>
+<text x="20" y="312" font-size="13" font-weight="bold" fill="#0b5cad">风箱(环形)</text>
+<text x="20" y="356" font-size="12" fill="#0b5cad">风压约3-8 kPa</text>
+<text x="20" y="372" font-size="12" fill="#0b5cad">风口一排3-6个</text>
+<path d="M380,333 V400" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="386" y="356" font-size="12" fill="#222">风口在炉底以上约0.4-0.6 m</text>
+<!-- 出铁口 出渣口 -->
+<path d="M180,378 H130" stroke="#e85a1a" stroke-width="5"/>
+<text x="20" y="400" font-size="12.5" font-weight="bold" fill="#c33">出铁口(最低处)</text>
+<path d="M340,352 H344" stroke="#9c8b6b" stroke-width="5"/>
+<path d="M340,352 L420,352" stroke="#9c8b6b" stroke-width="0"/>
+<text x="386" y="378" font-size="12.5" font-weight="bold" fill="#6b5a3a">出渣口(稍高,在背面)</text>
+<!-- 基础 -->
+<path d="M150,400 H370" stroke="#555" stroke-width="4"/>
+<path d="M200,400 V430 M320,400 V430" stroke="#555" stroke-width="5"/>
+<!-- 尺寸 -->
+<path d="M196,442 H324" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="260" y="456" font-size="12" text-anchor="middle" fill="#222">内径约0.5-1 m</text>
+<path d="M140,140 V333" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="132" y="236" font-size="12" text-anchor="middle" fill="#222" transform="rotate(-90 132 236)">风口到加料口约3-5 m</text>
+<text x="20" y="80" font-size="12.5" font-weight="bold" fill="#222">钢板或铸铁圆筒</text>
+<text x="20" y="98" font-size="12" fill="#444">内衬耐火砖</text>
+<path d="M110,94 L180,110" stroke="#999"/>
+<rect x="386" y="410" width="240" height="40" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="396" y="434" font-size="12" fill="#333">内径0.6 m的炉子每小时约熔铁1-2 t</text>
+</svg>

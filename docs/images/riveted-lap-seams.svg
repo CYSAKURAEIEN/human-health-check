@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-label="锅炉的铆钉搭接缝。单排搭接: 两块板搭在一起,一排铆钉,算例中10 mm熟铁板、铆钉孔径22 mm、孔距55 mm,接缝效率约55%;双排搭接: 两排铆钉交错布置,孔距80 mm,接缝效率约72%;图中标出铆钉孔直径d、孔距s、边距和排距。捻缝: 板边预先刨成约75°-80°的斜边,用钝头捻缝凿沿板边敲打,把板边压向另一块板形成密封,不能用尖凿划伤下面的板。筒体展开图: 相邻两节筒体的纵缝要错开,不能连成一条线,纵缝放在不受火焰直接冲刷的位置" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/><title>铆钉搭接缝、捻缝和纵缝错开</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="380" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">铆钉搭接缝、捻缝和纵缝错开</text>
+<text x="30" y="58" font-size="14" font-weight="bold" fill="#222">单排搭接(俯视)</text>
+<rect x="30" y="70" width="300" height="110" fill="#dfe3e8" stroke="#333"/>
+<rect x="30" y="70" width="300" height="60" fill="#c9ced6" stroke="#333" stroke-width="1.5"/>
+<path d="M30,130 H330" stroke="#333" stroke-width="2.5"/>
+<circle cx="50.0" cy="107" r="12.1" fill="#fff" stroke="#333" stroke-width="2"/>
+<circle cx="110.5" cy="107" r="12.1" fill="#fff" stroke="#333" stroke-width="2"/>
+<circle cx="171.0" cy="107" r="12.1" fill="#fff" stroke="#333" stroke-width="2"/>
+<circle cx="231.5" cy="107" r="12.1" fill="#fff" stroke="#333" stroke-width="2"/>
+<circle cx="292.0" cy="107" r="12.1" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M50.0,89 H110.5" stroke="#c33" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="80.2" y="85" font-size="12" text-anchor="middle" fill="#c33" font-weight="bold">s = 55 mm</text>
+<text x="36" y="146" font-size="12" fill="#222">孔径 d = 22 mm</text>
+<path d="M340,107 V130" stroke="#333" stroke-width="1" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="346" y="122" font-size="12" fill="#222">边距</text>
+<text x="30" y="198" font-size="12" fill="#333">10 mm板: 接缝效率约55%</text>
+<text x="330" y="144" font-size="11" text-anchor="end" fill="#555">上板边缘(捻缝处)</text>
+<text x="400" y="58" font-size="14" font-weight="bold" fill="#222">双排搭接(俯视,交错)</text>
+<rect x="400" y="70" width="290" height="110" fill="#dfe3e8" stroke="#333"/>
+<rect x="400" y="70" width="290" height="80" fill="#c9ced6" stroke="#333" stroke-width="1.5"/>
+<path d="M400,150 H690" stroke="#333" stroke-width="2.5"/>
+<circle cx="420.0" cy="99" r="12.1" fill="#fff" stroke="#333" stroke-width="2"/>
+<circle cx="508.0" cy="99" r="12.1" fill="#fff" stroke="#333" stroke-width="2"/>
+<circle cx="596.0" cy="99" r="12.1" fill="#fff" stroke="#333" stroke-width="2"/>
+<circle cx="464.0" cy="129" r="12.1" fill="#fff" stroke="#333" stroke-width="2"/>
+<circle cx="552.0" cy="129" r="12.1" fill="#fff" stroke="#333" stroke-width="2"/>
+<circle cx="640.0" cy="129" r="12.1" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M420.0,81 H508.0" stroke="#c33" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="464.0" y="77" font-size="12" text-anchor="middle" fill="#c33" font-weight="bold">s = 80 mm</text>
+<text x="406" y="166" font-size="12" fill="#222">孔径 d = 22 mm</text>
+<path d="M700,129 V150" stroke="#333" stroke-width="1" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="706" y="144" font-size="12" fill="#222">边距</text>
+<path d="M676,99 V129" stroke="#333" stroke-width="1" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="672" y="118" font-size="12" text-anchor="end" fill="#222">排距</text>
+<text x="400" y="198" font-size="12" fill="#333">10 mm板: 接缝效率约72%</text>
+<text x="690" y="164" font-size="11" text-anchor="end" fill="#555">上板边缘(捻缝处)</text>
+<text x="30" y="250" font-size="14" font-weight="bold" fill="#222">捻缝(剖面)</text>
+<path d="M30,330 H330 V350 H30 Z" fill="#dfe3e8" stroke="#333" stroke-width="2"/>
+<path d="M30,310 H190 L196,330 H30 Z" fill="#c9ced6" stroke="#333" stroke-width="2"/>
+<rect x="90" y="300" width="30" height="58" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<path d="M84,300 Q105,286 126,300 Z M84,358 Q105,372 126,358 Z" fill="#8f99a3" stroke="#333"/>
+<text x="105" y="390" font-size="12" text-anchor="middle" fill="#222">铆钉</text>
+<path d="M250,240 L210,318 L200,326 L198,312 L232,232 Z" fill="#888" stroke="#333"/>
+<path d="M240,236 L262,226" stroke="#333" stroke-width="6"/>
+<text x="268" y="236" font-size="12" fill="#222">钝头捻缝凿</text>
+<path d="M190,310 A20,20 0 0,1 208,316" fill="none" stroke="#c33" stroke-width="1.5"/>
+<text x="212" y="300" font-size="12" fill="#c33" font-weight="bold">板边斜边约75°-80°</text>
+<text x="30" y="410" font-size="12" fill="#333">沿板边敲打,把上板边缘压向下板形成密封</text>
+<text x="30" y="428" font-size="12" fill="#a11">只敲板边,不能用尖凿划伤下板(会成为腐蚀沟槽的起点)</text>
+<text x="30" y="446" font-size="12" fill="#333">铆钉孔要钻,不要冲;铆钉头四周也要捻</text>
+<text x="400" y="250" font-size="14" font-weight="bold" fill="#222">筒体展开图: 纵缝错开</text>
+<rect x="400" y="270" width="110" height="160" fill="#eef1f4" stroke="#333" stroke-width="2"/>
+<text x="455" y="446" font-size="12" text-anchor="middle" fill="#555">第1节</text>
+<path d="M400,300 H510" stroke="#c33" stroke-width="4"/>
+<g fill="#c33"><circle cx="408" cy="300" r="2"/><circle cx="421" cy="300" r="2"/><circle cx="434" cy="300" r="2"/><circle cx="447" cy="300" r="2"/><circle cx="460" cy="300" r="2"/><circle cx="473" cy="300" r="2"/><circle cx="486" cy="300" r="2"/><circle cx="499" cy="300" r="2"/></g>
+<rect x="510" y="270" width="110" height="160" fill="#eef1f4" stroke="#333" stroke-width="2"/>
+<text x="565" y="446" font-size="12" text-anchor="middle" fill="#555">第2节</text>
+<path d="M510,360 H620" stroke="#c33" stroke-width="4"/>
+<g fill="#c33"><circle cx="518" cy="360" r="2"/><circle cx="531" cy="360" r="2"/><circle cx="544" cy="360" r="2"/><circle cx="557" cy="360" r="2"/><circle cx="570" cy="360" r="2"/><circle cx="583" cy="360" r="2"/><circle cx="596" cy="360" r="2"/><circle cx="609" cy="360" r="2"/></g>
+<rect x="620" y="270" width="110" height="160" fill="#eef1f4" stroke="#333" stroke-width="2"/>
+<text x="675" y="446" font-size="12" text-anchor="middle" fill="#555">第3节</text>
+<path d="M620,320 H730" stroke="#c33" stroke-width="4"/>
+<g fill="#c33"><circle cx="628" cy="320" r="2"/><circle cx="641" cy="320" r="2"/><circle cx="654" cy="320" r="2"/><circle cx="667" cy="320" r="2"/><circle cx="680" cy="320" r="2"/><circle cx="693" cy="320" r="2"/><circle cx="706" cy="320" r="2"/><circle cx="719" cy="320" r="2"/></g>
+<path d="M510,270 V430 M620,270 V430" stroke="#0b5cad" stroke-width="3" stroke-dasharray="6 3"/>
+<text x="740" y="290" font-size="12" text-anchor="end" fill="#555">展开长度</text><text x="740" y="306" font-size="12" text-anchor="end" fill="#555">= π × 中径</text>
+<text x="400" y="470" font-size="12" fill="#c33">红: 纵缝(沿长度方向,最危险,相邻两节不连成一线)</text>
+<text x="400" y="488" font-size="12" fill="#0b5cad">蓝虚线: 环缝(受力只有纵缝的一半)</text>
+<text x="400" y="506" font-size="12" fill="#333">纵缝放在不受火焰直接冲刷的位置</text>
+</svg>

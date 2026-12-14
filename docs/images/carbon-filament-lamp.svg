@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 540" width="820" height="540" role="img" aria-label="碳丝白炽灯的结构: 吹制的梨形玻璃泡里,碳化竹丝做的碳丝(截面约0.1-0.3 mm,弯成U形或马蹄形)两脚用细铜丝缠在引线上,涂碳膏(灯黑调糖浆或焦油)烧成碳接点;引线穿过玻璃芯柱处要封接,历史上用膨胀和玻璃接近的铂丝,也可以拆旧白炽灯的芯柱整个重新用;泡顶的抽气管在抽到约0.1-1 Pa后用喷灯烧软拉断封口。约50 W、110 V时约0.45 A,碳丝约1800°C,光效约3 lm/W;抽了真空的玻璃泡会向内塌陷破碎,操作时戴护目镜,人不要正对着灯泡" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>碳丝白炽灯的结构</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="600" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">碳丝白炽灯的结构</text>
+<path d="M260,420 V380 C260,330 160,300 160,210 A140,140 0 0 1 440,210 C440,300 340,330 340,380 V420" fill="#eef6fb" stroke="#5a7a8a" stroke-width="2.5"/>
+<path d="M270,420 L288,300 H312 L330,420" fill="#dcebf2" stroke="#5a7a8a" stroke-width="1.5"/>
+<path d="M294,470 V300 L270,250" fill="none" stroke="#888" stroke-width="2"/>
+<path d="M306,470 V300 L330,250" fill="none" stroke="#888" stroke-width="2"/>
+<path d="M292,340 H308 M292,346 H308" fill="none" stroke="#c0a000" stroke-width="3"/>
+<path d="M270,250 C210,140 250,90 300,90 C350,90 390,140 330,250" fill="none" stroke="#d33" stroke-width="2.5"/>
+<circle cx="270" cy="250" r="5" fill="#222"/><circle cx="330" cy="250" r="5" fill="#222"/>
+<path d="M300,70 V40" fill="none" stroke="#5a7a8a" stroke-width="3"/>
+<path d="M296,40 l4,-8 l4,8" fill="none" stroke="#5a7a8a" stroke-width="2"/>
+<rect x="260" y="420" width="80" height="50" rx="4" fill="#c9a26b" stroke="#6b4a1f" stroke-width="1.5"/>
+<path d="M304,40 L520,46" fill="none" stroke="#888" stroke-width="1"/>
+<text x="526" y="50" text-anchor="start" font-size="12" fill="#222" font-weight="bold">抽气管封口</text>
+<text x="526" y="66" text-anchor="start" font-size="11" fill="#555">真空约0.1-1 Pa 后用喷灯烧软拉断</text>
+<path d="M360,130 L520,110" fill="none" stroke="#888" stroke-width="1"/>
+<text x="526" y="114" text-anchor="start" font-size="12" fill="#222" font-weight="bold">碳丝: 碳化竹丝</text>
+<text x="526" y="130" text-anchor="start" font-size="11" fill="#555">截面约0.1-0.3 mm,弯成U形或马蹄形</text>
+<path d="M330,250 L520,180" fill="none" stroke="#888" stroke-width="1"/>
+<text x="526" y="184" text-anchor="start" font-size="12" fill="#222" font-weight="bold">碳膏接点</text>
+<text x="526" y="200" text-anchor="start" font-size="11" fill="#555">细铜丝缠紧,涂灯黑调糖浆或焦油,烧成碳</text>
+<path d="M308,343 L520,250" fill="none" stroke="#888" stroke-width="1"/>
+<text x="526" y="254" text-anchor="start" font-size="12" fill="#222" font-weight="bold">引线穿过玻璃的封接</text>
+<text x="526" y="270" text-anchor="start" font-size="11" fill="#555">历史上用铂丝,膨胀和玻璃接近</text>
+<path d="M314,380 L520,320" fill="none" stroke="#888" stroke-width="1"/>
+<text x="526" y="324" text-anchor="start" font-size="12" fill="#222" font-weight="bold">玻璃芯柱</text>
+<text x="526" y="340" text-anchor="start" font-size="11" fill="#555">可拆旧白炽灯的芯柱整个重新用</text>
+<path d="M438,250 L520,390" fill="none" stroke="#888" stroke-width="1"/>
+<text x="526" y="394" text-anchor="start" font-size="12" fill="#222" font-weight="bold">玻璃泡(吹制的梨形泡)</text>
+<text x="410" y="500" text-anchor="middle" font-size="12" fill="#333">约50 W、110 V 时约0.45 A;碳丝约1800°C,光效约3 lm/W</text>
+<text x="410" y="518" text-anchor="middle" font-size="12" fill="#c33">抽了真空的玻璃泡会向内塌陷破碎: 戴护目镜,人不要正对着灯泡</text>
+</svg>

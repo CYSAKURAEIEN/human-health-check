@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="怎样做出第一根螺纹。方法一 纸三角缠绕法: 剪一张直角三角形纸片,一条直角边等于圆杆周长(多圈时乘圈数),另一条等于螺距(乘圈数);把纸片缠在圆杆上,斜边就画出一条螺旋线;沿线用锯、三角锉开槽,再逐步加深修形;精度很低,螺距误差可达约0.1-0.5 mm/100 mm,但能得到第一根螺杆。方法二 斜刀自进法: 软料圆杆转动,一把刀刃按螺旋角斜放压在圆杆上,刀的斜度推着刀架自己往前走,切出螺纹;螺距p = π × d × tanα;例: d = 30 mm,要p = 4 mm,tanα约0.042,α约2.4°;螺距比较均匀,适合做第一根母丝杠" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>纸三角缠绕法和斜刀自进法</title>
+<defs><marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">怎样做出第一根螺纹</text>
+<!-- 方法一 -->
+<text x="180" y="60" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">方法一: 纸三角缠绕法</text>
+<path d="M30,200 H230 V150 Z" fill="#fff6c8" stroke="#333" stroke-width="1.5"/>
+<text x="130" y="218" font-size="12.5" text-anchor="middle" fill="#222">底边 = 周长 × 圈数</text>
+<text x="236" y="180" font-size="12.5" fill="#222">高 = 螺距 × 圈数</text>
+<path d="M150,236 H190" stroke="#0b5cad" stroke-width="2" marker-end="url(#arB)"/>
+<text x="196" y="241" font-size="12.5" fill="#0b5cad">缠在圆杆上</text>
+<rect x="60" y="256" width="240" height="40" rx="4" fill="#e0e0e0" stroke="#333"/>
+<path d="M70,296 L90,256 M110,296 L130,256 M150,296 L170,256 M190,296 L210,256 M230,296 L250,256 M270,296 L290,256" stroke="#c33" stroke-width="2"/>
+<text x="180" y="316" font-size="12.5" text-anchor="middle" fill="#c33">斜边画出螺旋线 → 锯、锉开槽,逐步加深</text>
+<text x="180" y="340" font-size="12.5" text-anchor="middle" fill="#555">误差约0.1-0.5 mm/100 mm,但能得到第一根螺杆</text>
+
+<line x1="362" y1="46" x2="362" y2="350" stroke="#ccc" stroke-width="1.5"/>
+<!-- 方法二 -->
+<text x="540" y="60" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">方法二: 斜刀自进法(俯视)</text>
+<rect x="390" y="150" width="290" height="44" rx="4" fill="#f0d9a8" stroke="#333"/>
+<text x="400" y="142" font-size="12.5" fill="#222">软料圆杆(黄铜、硬木),直径 d,转动</text>
+<path d="M660,214 A12,12 0 1 1 672,200" fill="none" stroke="#0b5cad" stroke-width="2" marker-end="url(#arB)"/>
+<path d="M510,194 L530,194 L540,262 L520,262 Z" fill="#999" stroke="#333" transform="rotate(-8 525 228)"/>
+<path d="M525,194 V290" stroke="#999" stroke-dasharray="4 3"/>
+<text x="548" y="280" font-size="12.5" fill="#222">刀刃斜放,偏角 α</text>
+<path d="M480,300 H430" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#arB)"/>
+<text x="490" y="305" font-size="12.5" fill="#0b5cad">斜度推着刀架自己往前走</text>
+<text x="540" y="96" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b5cad">螺距 p = π × d × tanα</text>
+<text x="540" y="118" font-size="12.5" text-anchor="middle" fill="#555">例: d = 30 mm、p = 4 mm → tanα ≈ 0.042,α ≈ 2.4°</text>
+<text x="540" y="340" font-size="12.5" text-anchor="middle" fill="#555">螺距比较均匀,适合做第一根"母丝杠"</text>
+<rect x="20" y="358" width="680" height="32" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="360" y="379" font-size="13" text-anchor="middle" fill="#333">然后用旧丝杠车新丝杠,用长螺母带磨料对研平均误差,一代比一代准</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="管式热风炉剖面(尼尔森式)。砖砌燃烧室里立着一排弯成U形的铸铁管,两头分别接在下面的冷风总管和热风总管上;燃烧室下部烧煤,或从侧面引入经过除尘箱的炉顶煤气燃烧,火焰和热烟气绕过U形管后从烟囱排出;冷风从鼓风机进入冷风总管,在U形管里穿过被加热,从热风总管出来送往风口,风温约150-350°C,再高铸铁管会烧坏、漏风;管子接头用法兰和石棉、耐火泥密封。点燃时先点火、后开煤气;熄火时先关煤气、再通风" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>管式热风炉剖面</title>
+<defs><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#777"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">管式热风炉剖面(先做这种)</text>
+<!-- 砖室 -->
+<rect x="170" y="70" width="330" height="250" fill="#fff3e8" stroke="#b5482d" stroke-width="12"/>
+<!-- 烟囱 -->
+<rect x="440" y="40" width="40" height="34" fill="#b5482d"/>
+<path d="M460,64 V44" stroke="#777" stroke-width="2" marker-end="url(#g)"/>
+<text x="488" y="56" font-size="12.5" fill="#333">烟囱</text>
+<!-- 总管 -->
+<rect x="190" y="285" width="290" height="16" fill="#9ec5e8" stroke="#0b5cad"/>
+<rect x="190" y="264" width="290" height="16" fill="#f2a07a" stroke="#c33"/>
+<!-- U管 -->
+<g fill="none" stroke="#555" stroke-width="7">
+<path d="M210,285 V120 Q210,100 230,100 Q250,100 250,120 V280"/>
+<path d="M280,285 V120 Q280,100 300,100 Q320,100 320,120 V280"/>
+<path d="M350,285 V120 Q350,100 370,100 Q390,100 390,120 V280"/>
+<path d="M420,285 V120 Q420,100 440,100 Q460,100 460,120 V280"/>
+</g>
+<!-- 火焰 -->
+<g fill="#f3a333" opacity="0.8">
+<path d="M262,250 Q266,200 270,240 Q272,190 276,250 Z"/><path d="M332,250 Q336,195 340,240 Q343,185 346,250 Z"/><path d="M402,250 Q406,200 410,240 Q412,190 416,250 Z"/>
+</g>
+<path d="M265,215 Q300,130 330,120" fill="none" stroke="#c33" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#r)"/>
+<path d="M410,200 Q440,90 458,82" fill="none" stroke="#c33" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#r)"/>
+<text x="335" y="90" font-size="12" text-anchor="middle" fill="#c33">热烟气绕过U形管 → 烟囱</text>
+<!-- 炉箅/燃烧口 -->
+<text x="335" y="342" font-size="12.5" text-anchor="middle" fill="#333">燃烧室里烧煤,或从侧面引入炉顶煤气,火焰在U形管之间燃烧</text>
+<!-- 煤气进 -->
+<path d="M40,240 H160" stroke="#777" stroke-width="8"/>
+<path d="M150,240 H170" stroke="#777" stroke-width="2" marker-end="url(#g)"/>
+<rect x="50" y="200" width="60" height="30" fill="#eee" stroke="#555"/>
+<text x="80" y="220" font-size="12" text-anchor="middle" fill="#333">除尘箱</text>
+<text x="20" y="190" font-size="12.5" font-weight="bold" fill="#555">炉顶煤气</text>
+<text x="20" y="262" font-size="12" fill="#555">(含CO约20-30%)</text>
+<!-- 冷风进 -->
+<path d="M60,293 H186" stroke="#0b5cad" stroke-width="3" marker-end="url(#b)"/>
+<text x="20" y="312" font-size="12.5" font-weight="bold" fill="#0b5cad">冷风(来自鼓风机)</text>
+<text x="20" y="286" font-size="12" fill="#0b5cad">冷风总管</text>
+<!-- 热风出 -->
+<path d="M484,272 H640" stroke="#c33" stroke-width="3" marker-end="url(#r)"/>
+<text x="520" y="262" font-size="12.5" font-weight="bold" fill="#c33">热风 约150-350°C → 风口</text>
+<text x="520" y="292" font-size="12" fill="#c33">热风总管</text>
+<text x="520" y="120" font-size="12.5" fill="#333">铸铁U形管</text>
+<path d="M516,116 H466" stroke="#555" stroke-width="1"/>
+<text x="520" y="140" font-size="12" fill="#555">风温再高会烧坏、漏风</text>
+<text x="520" y="160" font-size="12" fill="#555">接头用法兰和石棉、</text>
+<text x="520" y="176" font-size="12" fill="#555">耐火泥密封</text>
+<rect x="160" y="356" width="410" height="38" rx="8" fill="#fde8e8" stroke="#c33"/>
+<text x="365" y="380" font-size="13" font-weight="bold" text-anchor="middle" fill="#a11">点燃: 先点火、后开煤气 · 熄火: 先关煤气、再通风</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" role="img" aria-label="小电网的组成: 水车(或蒸汽机)带动发电机,常配一组蓄电池;发电机进线接配电盘,盘上有电流表、电压表、总开关和熔断器,负责控制与保护;从配电盘经架空线(电杆、横担、瓷瓶)把电送到用户;用户处有电灯和电动机;接地贯穿全部,系统的一根线和所有金属外壳通过接地极可靠接地" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>小电网的组成</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="17" fill="#222" font-weight="bold">小电网的组成: 发电 → 控制与保护 → 配电 → 用电,接地贯穿全部</text>
+<path d="M0,380 H820" fill="none" stroke="#8a6a40" stroke-width="2"/>
+<rect x="0" y="380" width="820" height="60" rx="0" fill="#efe6d6" stroke="none" stroke-width="0"/>
+<circle cx="80" cy="270" r="55" fill="none" stroke="#6b4a1f" stroke-width="4"/>
+<path d="M80,270 L135,270" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<rect x="129.0" y="264.0" width="12" height="12" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="1"/>
+<path d="M80,270 L119,309" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<rect x="112.89087296526012" y="302.8908729652601" width="12" height="12" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="1"/>
+<path d="M80,270 L80,325" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<rect x="74.0" y="319.0" width="12" height="12" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="1"/>
+<path d="M80,270 L41,309" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<rect x="35.10912703473989" y="302.8908729652601" width="12" height="12" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="1"/>
+<path d="M80,270 L25,270" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<rect x="19.0" y="264.0" width="12" height="12" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="1"/>
+<path d="M80,270 L41,231" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<rect x="35.10912703473988" y="225.10912703473988" width="12" height="12" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="1"/>
+<path d="M80,270 L80,215" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<rect x="73.99999999999999" y="209.0" width="12" height="12" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="1"/>
+<path d="M80,270 L119,231" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<rect x="112.8908729652601" y="225.10912703473988" width="12" height="12" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="1"/>
+<path d="M10,190 H100 L80,210" fill="none" stroke="#4a8ac8" stroke-width="6"/>
+<text x="80" y="400" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">水车(或蒸汽机)</text>
+<path d="M80,270 H170" fill="none" stroke="#555" stroke-width="5"/>
+<rect x="170" y="240" width="70" height="60" rx="8" fill="#d9dde3" stroke="#333" stroke-width="2"/>
+<text x="205" y="275" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">发电机</text>
+<path d="M205,300 V380" fill="none" stroke="#6b4a1f" stroke-width="0"/>
+<rect x="160" y="300" width="90" height="10" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="1"/>
+<text x="205" y="400" text-anchor="middle" font-size="11" fill="#555">(常配一组蓄电池)</text>
+<path d="M240,260 H300" fill="none" stroke="#333" stroke-width="3"/>
+<rect x="300" y="150" width="120" height="200" rx="4" fill="#f3e6cc" stroke="#6b4a1f" stroke-width="2"/>
+<text x="360" y="140" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">配电盘</text>
+<circle cx="335" cy="185" r="14" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<path d="M335,185 L343,177" fill="none" stroke="#c33" stroke-width="1.5"/>
+<text x="354" y="189" text-anchor="start" font-size="11" fill="#333">电流表</text>
+<circle cx="335" cy="225" r="14" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<path d="M335,225 L343,217" fill="none" stroke="#c33" stroke-width="1.5"/>
+<text x="354" y="229" text-anchor="start" font-size="11" fill="#333">电压表</text>
+<rect x="325" y="252" width="20" height="24" rx="2" fill="#333" stroke="#222" stroke-width="1"/>
+<text x="354" y="268" text-anchor="start" font-size="11" fill="#333">总开关</text>
+<rect x="322" y="292" width="26" height="10" rx="0" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<path d="M322,297 H348" fill="none" stroke="#c60" stroke-width="1"/>
+<text x="354" y="301" text-anchor="start" font-size="11" fill="#333">熔断器</text>
+<text x="360" y="400" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">控制与保护</text>
+<path d="M470,380 V160" fill="none" stroke="#8a6a40" stroke-width="6"/>
+<path d="M446,170 H494" fill="none" stroke="#6b4a1f" stroke-width="4"/>
+<rect x="446" y="160" width="8" height="10" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+<rect x="486" y="160" width="8" height="10" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+<path d="M600,380 V160" fill="none" stroke="#8a6a40" stroke-width="6"/>
+<path d="M576,170 H624" fill="none" stroke="#6b4a1f" stroke-width="4"/>
+<rect x="576" y="160" width="8" height="10" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+<rect x="616" y="160" width="8" height="10" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+<path d="M420,190 H450 V170" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M420,206 H490 V170" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M450,160 Q515,178 580,160" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M490,160 Q555,178 620,160" fill="none" stroke="#333" stroke-width="2"/>
+<text x="535" y="140" text-anchor="middle" font-size="12" fill="#333">架空线(电杆、横担、瓷瓶)</text>
+<text x="535" y="400" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">配电</text>
+<path d="M680,380 V250 L740,200 L800,250 V380 Z" fill="#fff8e8" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M620,160 Q680,170 700,268 H790" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M580,160 Q650,190 690,300 V366 H790" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M725,268 V292 M725,310 V366" fill="none" stroke="#333" stroke-width="1.5"/>
+<circle cx="725" cy="301" r="9" fill="#ffe680" stroke="#333"/>
+<text x="712" y="325" text-anchor="end" font-size="11" fill="#333">电灯</text>
+<path d="M772,268 V297 M772,333 V366" fill="none" stroke="#333" stroke-width="1.5"/>
+<circle cx="772" cy="315" r="18" fill="#d9dde3" stroke="#333" stroke-width="1.5"/>
+<text x="772" y="320" text-anchor="middle" font-size="12" fill="#333" font-weight="bold">M</text>
+<text x="772" y="288" text-anchor="middle" font-size="11" fill="#333">电动机</text>
+<text x="740" y="400" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">用电</text>
+<path d="M205,380 V418" fill="none" stroke="#2a7a3a" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M195,418 H215 M199,423 H211 M203,428 H207" fill="none" stroke="#2a7a3a" stroke-width="2"/>
+<path d="M360,380 V418" fill="none" stroke="#2a7a3a" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M350,418 H370 M354,423 H366 M358,428 H362" fill="none" stroke="#2a7a3a" stroke-width="2"/>
+<path d="M772,380 V418" fill="none" stroke="#2a7a3a" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M762,418 H782 M766,423 H778 M770,428 H774" fill="none" stroke="#2a7a3a" stroke-width="2"/>
+<path d="M360,350 V380" fill="none" stroke="#2a7a3a" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M772,366 V380" fill="none" stroke="#2a7a3a" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="560" y="430" text-anchor="middle" font-size="11" fill="#2a7a3a">接地极: 系统的一根线和所有金属外壳可靠接地</text>
+</svg>

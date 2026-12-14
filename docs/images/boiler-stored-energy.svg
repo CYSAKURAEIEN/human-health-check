@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="锅炉储存的能量。左图: 每立方米热水在不同表压下爆裂时释放的能量,0.05 MPa(约111°C)约0.8 MJ,0.3 MPa(约144°C)约9.6 MJ,0.7 MPa(约170°C)约24 MJ;压力提高,能量急剧增加。右图(对数刻度,每格10倍): 同为1 m³,1.05 MPa的冷水(水压试验时的状态)约0.00025 MJ,0.7 MPa的压缩空气约0.9 MJ,0.7 MPa的饱和蒸汽约1.5 MJ,0.7 MPa的热水约24 MJ;冷水储存的能量只有热水的约十万分之一,所以试压必须用冷水" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/><title>锅炉在不同压力和状态下储存的能量</title>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">锅炉里储存了多少能量(每 1 m³)</text>
+<path d="M60,330 H320" stroke="#333" stroke-width="2"/><path d="M60,330 V70" stroke="#333" stroke-width="1.5"/>
+<path d="M56,330 H320" stroke="#eee"/><text x="52" y="334" font-size="11" text-anchor="end" fill="#666">0</text>
+<path d="M56,282 H320" stroke="#eee"/><text x="52" y="286" font-size="11" text-anchor="end" fill="#666">5</text>
+<path d="M56,234 H320" stroke="#eee"/><text x="52" y="238" font-size="11" text-anchor="end" fill="#666">10</text>
+<path d="M56,186 H320" stroke="#eee"/><text x="52" y="190" font-size="11" text-anchor="end" fill="#666">15</text>
+<path d="M56,138 H320" stroke="#eee"/><text x="52" y="142" font-size="11" text-anchor="end" fill="#666">20</text>
+<path d="M56,90 H320" stroke="#eee"/><text x="52" y="94" font-size="11" text-anchor="end" fill="#666">25</text>
+<text x="52" y="62" font-size="11.5" text-anchor="end" fill="#444">MJ</text>
+<rect x="90" y="322" width="50" height="8" fill="#f6c46a"/>
+<text x="115" y="316" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">0.8 MJ</text>
+<text x="115" y="348" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#222">0.05 MPa</text>
+<text x="115" y="364" font-size="11.5" text-anchor="middle" fill="#555">约111°C</text>
+<rect x="168" y="238" width="50" height="92" fill="#e8893a"/>
+<text x="193" y="232" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">9.6 MJ</text>
+<text x="193" y="348" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#222">0.3 MPa</text>
+<text x="193" y="364" font-size="11.5" text-anchor="middle" fill="#555">约144°C</text>
+<rect x="246" y="100" width="50" height="230" fill="#c33"/>
+<text x="271" y="94" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">24 MJ</text>
+<text x="271" y="348" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#222">0.7 MPa</text>
+<text x="271" y="364" font-size="11.5" text-anchor="middle" fill="#555">约170°C</text>
+<text x="190" y="80" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">热水,不同表压</text>
+<text x="190" y="384" font-size="12" text-anchor="middle" fill="#a11">0.05 → 0.5 MPa(10倍),能量约20倍</text>
+<text x="565" y="80" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">0.7 MPa附近的四种状态(对数刻度)</text>
+<path d="M430,96 V300" stroke="#eee"/><text x="430" y="316" font-size="10.5" text-anchor="middle" fill="#666">0.0001</text>
+<path d="M475,96 V300" stroke="#eee"/><text x="475" y="316" font-size="10.5" text-anchor="middle" fill="#666">0.001</text>
+<path d="M520,96 V300" stroke="#eee"/><text x="520" y="316" font-size="10.5" text-anchor="middle" fill="#666">0.01</text>
+<path d="M565,96 V300" stroke="#eee"/><text x="565" y="316" font-size="10.5" text-anchor="middle" fill="#666">0.1</text>
+<path d="M610,96 V300" stroke="#eee"/><text x="610" y="316" font-size="10.5" text-anchor="middle" fill="#666">1</text>
+<path d="M655,96 V300" stroke="#eee"/><text x="655" y="316" font-size="10.5" text-anchor="middle" fill="#666">10</text>
+<path d="M700,96 V300" stroke="#eee"/><text x="700" y="316" font-size="10.5" text-anchor="middle" fill="#666">100</text>
+<text x="700" y="332" font-size="11" text-anchor="end" fill="#666">MJ(每格10倍)</text>
+<text x="430" y="110" font-size="12.5" fill="#222">冷水(1.05 MPa试压)</text>
+<rect x="430" y="116" width="18" height="18" fill="#6a9fd4"/>
+<text x="454" y="130" font-size="12" text-anchor="start" fill="#222" font-weight="bold">约0.00025 MJ</text>
+<text x="430" y="158" font-size="12.5" fill="#222">压缩空气</text>
+<rect x="430" y="164" width="178" height="18" fill="#aaa"/>
+<text x="614" y="178" font-size="12" text-anchor="start" fill="#222" font-weight="bold">约0.9 MJ</text>
+<text x="430" y="206" font-size="12.5" fill="#222">饱和蒸汽(约4 kg)</text>
+<rect x="430" y="212" width="188" height="18" fill="#d9a441"/>
+<text x="624" y="226" font-size="12" text-anchor="start" fill="#222" font-weight="bold">约1.5 MJ</text>
+<text x="430" y="254" font-size="12.5" fill="#222">热水(约170°C)</text>
+<rect x="430" y="260" width="242" height="18" fill="#c33"/>
+<text x="666" y="274" font-size="12" text-anchor="end" fill="#fff" font-weight="bold">约24 MJ</text>
+<path d="M400,90 V370" stroke="#ccc"/>
+<rect x="420" y="342" width="290" height="50" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="430" y="362" font-size="12" fill="#333">冷水几乎不能压缩,只有热水的约十万分之一</text>
+<text x="430" y="380" font-size="12" fill="#a11" font-weight="bold">→ 试压必须用冷水,绝不能用压缩空气或蒸汽</text>
+</svg>

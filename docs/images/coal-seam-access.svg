@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img" aria-label="煤层露头和井巷(地质剖面示意)。煤层夹在沉积岩里,在山坡、河岸露出地表成为露头。走向是煤层面和水平面交线的方向,倾向和倾角是煤层往哪个方向、以多大角度往下插,厚度垂直于层面量。露头附近能露天就露天剥采;从山坡水平挖进去碰到煤层的是平硐,水能自己流出来;从露头沿煤层斜着往下挖的是斜井;从高处地面竖直往下挖到煤层的是立井。选择顺序: 露天、平硐、斜井、立井" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>煤层露头和井巷</title>
+<defs><marker id="d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">煤层露头和井巷(地质剖面示意)</text>
+<!-- 地面: 左低(河谷) 右高 -->
+<path d="M20,300 L120,300 Q200,280 260,200 Q320,120 420,110 L700,110 L700,410 L20,410 Z" fill="#efe6d2" stroke="#8b6b3d" stroke-width="2"/>
+<!-- 岩层 -->
+<g stroke="#c8b48a" stroke-width="1.2" fill="none">
+<path d="M150,300 L700,160"/><path d="M200,300 L700,190"/><path d="M110,330 L700,230"/><path d="M60,370 L700,280"/><path d="M30,400 L700,330"/>
+</g>
+<!-- 煤层 (向右下倾: 从左上露头向右下) 改为向右下插: 露头在坡上 -->
+<path d="M262,198 L700,360 L700,382 L254,214 Z" fill="#222"/>
+<text x="560" y="336" font-size="14" font-weight="bold" fill="#fff" transform="rotate(20 560 336)">煤层</text>
+<!-- 露头 -->
+<circle cx="258" cy="205" r="14" fill="none" stroke="#c33" stroke-width="2"/>
+<text x="100" y="172" font-size="14" font-weight="bold" fill="#c33">露头</text>
+<text x="100" y="190" font-size="12" fill="#555">地表风化成黑泥("煤苗"),</text><text x="100" y="206" font-size="12" fill="#555">往里挖才见硬煤</text>
+<!-- 倾角 -->
+<path d="M300,213 H380" stroke="#c33" stroke-dasharray="4 3"/>
+<path d="M360,213 A60,60 0 0 1 356,234" fill="none" stroke="#c33" stroke-width="1.5"/>
+<text x="386" y="226" font-size="13" fill="#c33">倾角</text>
+<path d="M480,282 L470,310" stroke="#c33" stroke-width="1.5" marker-start="url(#d)" marker-end="url(#d)"/>
+<text x="380" y="328" font-size="12" fill="#c33">厚度垂直层面量</text>
+<!-- 露天 -->
+<path d="M240,222 L250,196 L280,190 Z" fill="#fff" stroke="#555" stroke-dasharray="3 2"/>
+<!-- 平硐: 从山坡水平进入 -->
+<path d="M180,262 H430" stroke="#0b5cad" stroke-width="10"/>
+<text x="60" y="258" font-size="13" font-weight="bold" fill="#0b5cad">① 平硐</text>
+<text x="60" y="276" font-size="12" fill="#0b5cad">水平挖进,水自己流出</text>
+<!-- 斜井: 沿煤层 -->
+<path d="M268,200 L420,256" stroke="#2a6b2a" stroke-width="8" stroke-dasharray="10 4"/>
+<text x="430" y="252" font-size="13" font-weight="bold" fill="#2a6b2a">② 斜井(沿煤层往下)</text>
+<!-- 立井 -->
+<path d="M600,110 V325" stroke="#8a5cc2" stroke-width="10"/>
+<rect x="584" y="86" width="32" height="24" fill="none" stroke="#8a5cc2" stroke-width="2"/>
+<text x="578" y="80" font-size="13" font-weight="bold" fill="#8a5cc2" text-anchor="end">③ 立井</text>
+<text x="578" y="98" font-size="12" fill="#8a5cc2" text-anchor="end">竖直下到煤层</text>
+<!-- 走向 说明 -->
+<rect x="440" y="140" width="130" height="50" rx="6" fill="#fff" stroke="#999"/>
+<text x="452" y="160" font-size="12" fill="#222">走向: 垂直于纸面</text>
+<text x="452" y="178" font-size="12" fill="#222">(层面和水平面的交线)</text>
+<text x="40" y="320" font-size="13" fill="#555">河谷</text>
+<rect x="20" y="380" width="430" height="40" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="34" y="405" font-size="13" fill="#333">选择顺序: 露天 → 平硐 → 斜井 → 立井(能露天就不下井)</text>
+</svg>

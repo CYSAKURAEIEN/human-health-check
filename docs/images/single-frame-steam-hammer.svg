@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" role="img" aria-label="单柱蒸汽锤。C形单柱铸铁机架,顶部伸出的臂上竖直装汽缸,汽缸顶上有阀箱(手动滑阀或旋塞),操作工用阀门控制;活塞杆从汽缸下端伸出,连着锤头,锤头沿机架上的导轨直上直下,下面装可更换的上砧;锤头下面是独立的铸铁砧座,上面装下砧,砧座质量约为锤头的10-15倍,250 kg的锤头砧座约2.5-4 t。基础: 砧座和机架分开做基础,中间留缝,砧座的震动不传给机架;砧座下面依次是几层硬木枕木(吸振)、石块或混凝土墩、夯实的地基;机架基础用地脚螺栓固定。例: 锤头250 kg、落下0.6 m约1.5 kJ;双作用汽缸直径200 mm、表压0.3 MPa时约7.1 kJ" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>单柱蒸汽锤结构</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="615" y="40" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">单柱蒸汽锤</text>
+<!-- 地面 -->
+<path d="M20,330 H700" stroke="#8a7a55" stroke-width="3"/>
+<rect x="20" y="332" width="680" height="140" fill="#efe4c8"/>
+<!-- 机架 C形 -->
+<path d="M100,330 V80 H300 V130 H160 V330 Z" fill="#cfd5dc" stroke="#333" stroke-width="3"/>
+<!-- 机架基础 -->
+<rect x="70" y="332" width="100" height="80" fill="#bbb" stroke="#555" stroke-width="2"/>
+<path d="M115,330 V380 M150,330 V380" stroke="#333" stroke-width="4"/>
+<!-- 汽缸 -->
+<rect x="220" y="50" width="70" height="80" fill="#e5e8ec" stroke="#333" stroke-width="3"/>
+<rect x="224" y="98" width="62" height="12" fill="#666"/>
+<rect x="232" y="34" width="46" height="18" fill="#e8d7b5" stroke="#333" stroke-width="2"/>
+<path d="M278,40 H330" stroke="#555" stroke-width="3"/>
+<circle cx="335" cy="40" r="5" fill="#c33"/>
+<path d="M255,110 V200" stroke="#333" stroke-width="8"/>
+<!-- 导轨 -->
+<path d="M200,140 V280 M310,140 V280" stroke="#333" stroke-width="5"/>
+<path d="M160,200 H200" stroke="#cfd5dc" stroke-width="20"/>
+<!-- 锤头 -->
+<rect x="205" y="200" width="100" height="60" fill="#8f99a3" stroke="#333" stroke-width="3"/>
+<rect x="225" y="260" width="60" height="14" fill="#555"/>
+<!-- 锻件 -->
+<rect x="232" y="280" width="46" height="12" fill="#e85a1a"/>
+<!-- 砧座 -->
+<rect x="225" y="292" width="60" height="12" fill="#555"/>
+<rect x="200" y="304" width="110" height="60" fill="#666" stroke="#333" stroke-width="2"/>
+<!-- 砧座基础 -->
+<g fill="#a0784a" stroke="#6b4a1f"><rect x="190" y="364" width="130" height="10"/><rect x="190" y="374" width="130" height="10"/><rect x="190" y="384" width="130" height="10"/></g>
+<rect x="180" y="394" width="150" height="50" fill="#bbb" stroke="#555" stroke-width="2"/>
+<path d="M190,332 V364 M320,332 V364" stroke="#fff" stroke-width="2"/>
+<!-- 缝 -->
+<path d="M175,340 V440" stroke="#c33" stroke-width="2" stroke-dasharray="5 3"/>
+<!-- 标签 -->
+<g font-size="12.5" fill="#222">
+<text x="344" y="44" font-weight="bold">阀(手动滑阀或旋塞)</text>
+<text x="344" y="80" font-weight="bold">汽缸</text><path d="M340,76 L292,80" stroke="#999"/>
+<text x="344" y="160" font-weight="bold">活塞杆</text><path d="M340,156 L260,160" stroke="#999"/>
+<text x="344" y="196" font-weight="bold">导轨</text><path d="M340,192 L312,190" stroke="#999"/>
+<text x="344" y="232" font-weight="bold">锤头 + 上砧(可换)</text><path d="M340,228 L306,228" stroke="#999"/>
+<text x="344" y="290" font-weight="bold" fill="#c33">锻件</text><path d="M340,286 L280,286" stroke="#c33"/>
+<text x="344" y="320" font-weight="bold">砧座 + 下砧</text><path d="M340,316 L312,320" stroke="#999"/>
+<text x="344" y="336" font-size="11.5" fill="#444">质量约为锤头的10-15倍</text>
+<text x="344" y="384" font-weight="bold">硬木枕木(吸振)</text><path d="M340,380 L322,380" stroke="#999"/>
+<text x="344" y="420" font-weight="bold">砧座基础: 石块或混凝土墩</text><path d="M340,416 L332,416" stroke="#999"/>
+<text x="344" y="436" font-size="11.5" fill="#444">下面是夯实的地基</text>
+<text x="20" y="66" font-weight="bold">C形单柱机架(铸铁)</text>
+<text x="20" y="430" font-weight="bold">机架基础</text>
+<text x="20" y="446" font-size="11.5" fill="#444">地脚螺栓固定</text>
+<text x="20" y="466" font-size="11.5" fill="#c33">红虚线: 两个基础分开</text>
+</g>
+<rect x="520" y="60" width="190" height="186" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12" fill="#333">
+<text x="530" y="80" font-weight="bold">打击能量</text>
+<text x="530" y="100">单作用: E = m × g × h</text>
+<text x="530" y="118">锤头250 kg、落下0.6 m</text>
+<text x="530" y="136">→ 约1.5 kJ</text>
+<text x="530" y="158">双作用: 再加 p × A × h</text>
+<text x="530" y="176">汽缸200 mm、表压0.3 MPa</text>
+<text x="530" y="194">→ 约7.1 kJ</text>
+<text x="530" y="216">约等于35-40下6 kg大锤</text>
+<text x="530" y="234">250 kg锤头: 砧座约2.5-4 t</text>
+</g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="机车式火箱的拉撑。左图: 火箱侧板上的拉撑按方格布置,间距s,每根拉撑承受它周围一个s × s方格上的压力,F = p × s²;例如p = 0.7 MPa、s = 150 mm时约15.8 kN,取约25 mm的熟铁拉撑;间距加大一倍,板的应力变为4倍。右图: 单根拉撑穿过外板、水空间和内板(火箱板),两端车螺纹拧进两块板的螺孔里,两端头部铆粗;两端各钻一个直径约5 mm、深约30 mm的信号孔,拉撑断裂后水汽从信号孔喷出,马上就能发现" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>机车式火箱的拉撑布置和单根拉撑</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker>
+<pattern id="th" width="5" height="6" patternUnits="userSpaceOnUse"><path d="M0,0 L5,6" stroke="#333" stroke-width="1"/></pattern></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">火箱的拉撑</text>
+<text x="170" y="56" font-size="14" font-weight="bold" text-anchor="middle" fill="#555">火箱侧板上的拉撑布置</text>
+<rect x="30" y="70" width="280" height="240" fill="#eef1f4" stroke="#333" stroke-width="3"/>
+<g fill="#8f99a3" stroke="#333">
+<circle cx="70" cy="110" r="7"/><circle cx="130" cy="110" r="7"/><circle cx="190" cy="110" r="7"/><circle cx="250" cy="110" r="7"/>
+<circle cx="70" cy="170" r="7"/><circle cx="130" cy="170" r="7"/><circle cx="190" cy="170" r="7"/><circle cx="250" cy="170" r="7"/>
+<circle cx="70" cy="230" r="7"/><circle cx="130" cy="230" r="7"/><circle cx="190" cy="230" r="7"/><circle cx="250" cy="230" r="7"/>
+<circle cx="70" cy="290" r="7"/><circle cx="130" cy="290" r="7"/><circle cx="190" cy="290" r="7"/><circle cx="250" cy="290" r="7"/>
+</g>
+<rect x="100" y="140" width="60" height="60" fill="#f6c46a" opacity="0.5" stroke="#c33" stroke-dasharray="4 3"/>
+<path d="M130,128 H190" stroke="#c33" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="160" y="124" font-size="13" font-weight="bold" text-anchor="middle" fill="#c33">s</text>
+<path d="M270,110 V170" stroke="#c33" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="278" y="145" font-size="13" font-weight="bold" fill="#c33">s</text>
+<text x="170" y="330" font-size="12" text-anchor="middle" fill="#222">黄色方格: 一根拉撑承受的面积 s × s</text>
+<text x="30" y="352" font-size="12.5" font-weight="bold" fill="#222">F = p × s²</text>
+<text x="30" y="370" font-size="12" fill="#333">例: 0.7 MPa、s = 150 mm → 约15.8 kN → 取约25 mm拉撑</text>
+<text x="30" y="388" font-size="12" fill="#a11">间距加大一倍,板的应力变为4倍</text>
+<!-- 单根拉撑 -->
+<path d="M360,50 V390" stroke="#ccc"/>
+<text x="540" y="56" font-size="14" font-weight="bold" text-anchor="middle" fill="#555">单根拉撑(剖面)</text>
+<rect x="420" y="80" width="16" height="230" fill="#8f99a3" stroke="#333"/>
+<rect x="640" y="80" width="16" height="230" fill="#8f99a3" stroke="#333"/>
+<rect x="436" y="80" width="204" height="230" fill="#cfe3f3"/>
+<rect x="656" y="80" width="40" height="230" fill="#fff3e8"/>
+<text x="676" y="200" font-size="12" text-anchor="middle" fill="#c33" transform="rotate(-90 676 200)">火(火箱内)</text>
+<text x="538" y="110" font-size="12" text-anchor="middle" fill="#0b5cad">水空间</text>
+<!-- 拉撑 -->
+<rect x="412" y="186" width="252" height="28" fill="#dfe3e8" stroke="#333" stroke-width="1.5"/>
+<rect x="420" y="186" width="16" height="28" fill="url(#th)"/>
+<rect x="640" y="186" width="16" height="28" fill="url(#th)"/>
+<path d="M412,186 Q402,200 412,214 Z M664,186 Q674,200 664,214 Z" fill="#8f99a3" stroke="#333"/>
+<!-- 信号孔 -->
+<rect x="404" y="197" width="62" height="6" fill="#fff" stroke="#c33"/>
+<rect x="610" y="197" width="62" height="6" fill="#fff" stroke="#c33"/>
+<g font-size="12.5" fill="#222">
+<text x="380" y="76" font-weight="bold">外板</text>
+<text x="620" y="76" font-weight="bold">内板(火箱板)</text>
+<text x="380" y="250" font-weight="bold">螺纹</text><path d="M406,246 L426,214" stroke="#999"/>
+<text x="380" y="168" font-weight="bold">铆粗的头</text><path d="M420,172 L408,190" stroke="#999"/>
+<text x="470" y="250" font-weight="bold" fill="#c33">信号孔</text><path d="M480,238 L450,204" stroke="#c33"/>
+<text x="470" y="266" font-size="12" fill="#333">直径约5 mm、深约30 mm</text>
+<text x="470" y="282" font-size="12" fill="#333">拉撑断了,水汽从这里喷出</text>
+</g>
+<rect x="380" y="326" width="320" height="62" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="390" y="346" font-size="12" fill="#333">两端车螺纹,拧进两块板的螺孔里,两端头部铆粗</text>
+<text x="390" y="364" font-size="12" fill="#333">长拉撑(贯穿整个锅炉)两端用螺母加垫板,</text>
+<text x="390" y="380" font-size="12" fill="#333">中间不能下垂碰到别的部件</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 450" width="820" height="450" role="img" aria-label="低压架空线路: 笔直的硬木电杆长约6-8 m、梢径约12-15 cm,埋入地下约1/6杆长,埋入部分烧焦或涂焦油防腐,坑深约1.2-1.5 m分层夯实;杆顶装硬木或角铁横担,横担上装上釉瓷瓶;档距30-50 m;两根导线间距不小于约30 cm;弧垂夏天约为档距的1/50-1/30,不要拉得太紧;导线离地一般不低于约5 m,跨道路不低于约6 m;离房屋、树木不小于约1 m;转角杆、终端杆打拉线,拉线上串一个绝缘子" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>低压架空线路</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">低压架空线路</text>
+<rect x="0" y="380" width="820" height="60" rx="0" fill="#efe6d6" stroke="none" stroke-width="0"/>
+<path d="M0,380 H820" fill="none" stroke="#8a6a40" stroke-width="2"/>
+<rect x="144" y="194" width="12" height="223" rx="0" fill="#a07a40" stroke="#6b4a1f" stroke-width="1"/>
+<rect x="144" y="380" width="12" height="37" rx="0" fill="#4a3a20" stroke="#333" stroke-width="1"/>
+<rect x="110" y="206" width="80" height="8" rx="0" fill="#8a6a40" stroke="#5a3e1f" stroke-width="1"/>
+<rect x="115" y="196" width="10" height="10" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<rect x="175" y="196" width="10" height="10" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<rect x="594" y="194" width="12" height="223" rx="0" fill="#a07a40" stroke="#6b4a1f" stroke-width="1"/>
+<rect x="594" y="380" width="12" height="37" rx="0" fill="#4a3a20" stroke="#333" stroke-width="1"/>
+<rect x="560" y="206" width="80" height="8" rx="0" fill="#8a6a40" stroke="#5a3e1f" stroke-width="1"/>
+<rect x="565" y="196" width="10" height="10" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<rect x="625" y="196" width="10" height="10" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<path d="M150,214 L40,380" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="88" y="290.0" width="10" height="14" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="16" y="234" text-anchor="start" font-size="12" fill="#333" font-weight="bold">拉线</text>
+<text x="16" y="250" text-anchor="start" font-size="11" fill="#555">(转角杆、终端杆)</text>
+<text x="16" y="266" text-anchor="start" font-size="11" fill="#c33">拉线上串绝缘子</text>
+<path d="M60,272 L88,291.0" fill="none" stroke="#c33" stroke-width="1"/>
+<path d="M120,196 Q345,252 570,196" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M180,196 Q405,252 630,196" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M375,196 V224" fill="none" stroke="#15a" stroke-width="1.2"/>
+<path d="M368,196 H382 M368,224 H382" fill="none" stroke="#15a" stroke-width="1.2"/>
+<text x="250" y="258" text-anchor="middle" font-size="11" fill="#15a">弧垂: 夏天约为档距的1/50-1/30</text>
+<text x="250" y="274" text-anchor="middle" font-size="11" fill="#15a">不要拉得太紧(冬天会收紧)</text>
+<path d="M150,170 H600" fill="none" stroke="#15a" stroke-width="1.2"/>
+<path d="M150,164 V176 M600,164 V176" fill="none" stroke="#15a" stroke-width="1.2"/>
+<text x="375" y="164" text-anchor="middle" font-size="12" fill="#15a" font-weight="bold">档距 30-50 m</text>
+<path d="M440,224 V380" fill="none" stroke="#15a" stroke-width="1.2"/>
+<path d="M433,224 H447 M433,380 H447" fill="none" stroke="#15a" stroke-width="1.2"/>
+<text x="452" y="302.0" text-anchor="start" font-size="12" fill="#15a" font-weight="bold">离地不低于约5 m</text>
+<text x="452" y="318.0" text-anchor="start" font-size="11" fill="#15a">跨道路不低于约6 m</text>
+<text x="600" y="188" text-anchor="middle" font-size="1" fill="#333"></text>
+<path d="M570,186 H630" fill="none" stroke="#15a" stroke-width="1"/>
+<text x="645" y="190" text-anchor="start" font-size="11" fill="#15a">两线间距不小于约30 cm</text>
+<path d="M640,210 L664,234" fill="none" stroke="#888" stroke-width="1"/>
+<text x="668" y="238" text-anchor="start" font-size="12" fill="#333">横担(硬木或角铁)</text>
+<path d="M635,200 L664,260" fill="none" stroke="#888" stroke-width="1"/>
+<text x="668" y="264" text-anchor="start" font-size="12" fill="#333">瓷瓶(上釉)</text>
+<path d="M606,314 L664,304" fill="none" stroke="#888" stroke-width="1"/>
+<text x="668" y="308" text-anchor="start" font-size="12" fill="#333">电杆: 笔直硬木</text>
+<text x="668" y="324" text-anchor="start" font-size="11" fill="#555">长约6-8 m,梢径约12-15 cm</text>
+<path d="M606,400 L664,400" fill="none" stroke="#888" stroke-width="1"/>
+<text x="668" y="398" text-anchor="start" font-size="12" fill="#333">埋入约1/6杆长</text>
+<text x="668" y="414" text-anchor="start" font-size="11" fill="#555">烧焦或涂焦油防腐</text>
+<text x="375" y="430" text-anchor="middle" font-size="11" fill="#6b4a1f">离房屋、树木不小于约1 m;坑深约1.2-1.5 m,分层夯实</text>
+</svg>

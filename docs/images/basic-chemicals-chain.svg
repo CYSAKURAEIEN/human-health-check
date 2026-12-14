@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-label="基础化工的产品连锁。四种原料: 石灰石、盐、煤、硫磺或黄铁矿。石灰石进石灰窑,出二氧化碳送氨碱法,出消石灰去做漂白粉;盐和焦炉氨水进氨碱法得纯碱,纯碱用于玻璃、肥皂,纯碱加石灰得烧碱,用于肥皂、造纸;盐经盐酸或电解得氯,氯和消石灰做成漂白粉,用于自来水消毒、漂白布纸;煤在焦炉里得焦炉氨水,一路去氨碱法,一路加硫酸做硫酸铵;硫磺或黄铁矿制硫酸,硫酸用于过磷酸钙(加骨粉、磷矿)、硫酸铵(加焦炉氨水)、酸洗钢铁和拉丝、蓄电池、盐酸(加盐);黄铁矿烧渣送高炉炼铁" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>基础化工的产品连锁</title>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker>
+<marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c60"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2a7a3a"/></marker>
+</defs>
+<text x="400" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">基础化工的产品连锁: 四种原料,一张网</text>
+<rect x="20" y="45" width="100" height="30" rx="4" fill="#e8eef7" stroke="#333" stroke-width="1.5"/>
+<text x="70.0" y="65" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">石灰石</text>
+<rect x="160" y="45" width="110" height="30" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.5"/>
+<text x="215.0" y="65" text-anchor="middle" font-size="13" fill="#222">石灰窑</text>
+<rect x="310" y="45" width="110" height="30" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.5"/>
+<text x="365.0" y="65" text-anchor="middle" font-size="13" fill="#222">消石灰</text>
+<rect x="465" y="45" width="110" height="30" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.5"/>
+<text x="520.0" y="65" text-anchor="middle" font-size="13" fill="#222">漂白粉</text>
+<rect x="615" y="45" width="165" height="30" rx="4" fill="#fff6d8" stroke="#333" stroke-width="1.5"/>
+<text x="697.5" y="65" text-anchor="middle" font-size="13" fill="#222">自来水消毒、漂白布纸</text>
+<path d="M120,60 H157" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<path d="M270,60 H307" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<path d="M420,60 H462" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<path d="M575,60 H612" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="130" width="100" height="30" rx="4" fill="#e8eef7" stroke="#333" stroke-width="1.5"/>
+<text x="70.0" y="150" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">盐</text>
+<rect x="310" y="130" width="110" height="30" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.5"/>
+<text x="365.0" y="150" text-anchor="middle" font-size="13" fill="#222">氨碱法</text>
+<rect x="465" y="130" width="110" height="30" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.5"/>
+<text x="520.0" y="150" text-anchor="middle" font-size="13" fill="#222">纯碱</text>
+<rect x="615" y="130" width="165" height="30" rx="4" fill="#fff6d8" stroke="#333" stroke-width="1.5"/>
+<text x="697.5" y="150" text-anchor="middle" font-size="13" fill="#222">玻璃、肥皂</text>
+<path d="M120,145 H307" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<path d="M420,145 H462" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<path d="M575,145 H612" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<path d="M215,75 V100 H365 V127" fill="none" stroke="#c60" stroke-width="2" marker-end="url(#c)"/>
+<text x="300" y="95" text-anchor="start" font-size="12" fill="#c60">CO₂</text>
+<rect x="465" y="190" width="110" height="30" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.5"/>
+<text x="520.0" y="210" text-anchor="middle" font-size="13" fill="#222">烧碱</text>
+<rect x="615" y="190" width="165" height="30" rx="4" fill="#fff6d8" stroke="#333" stroke-width="1.5"/>
+<text x="697.5" y="210" text-anchor="middle" font-size="13" fill="#222">肥皂、造纸</text>
+<path d="M520,160 V187" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="528" y="180" text-anchor="start" font-size="11" fill="#555">加石灰</text>
+<path d="M575,205 H612" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<rect x="160" y="250" width="110" height="30" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.5"/>
+<text x="215.0" y="270" text-anchor="middle" font-size="13" fill="#222">盐酸或电解</text>
+<rect x="310" y="250" width="110" height="30" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.5"/>
+<text x="365.0" y="270" text-anchor="middle" font-size="13" fill="#222">氯</text>
+<path d="M70,160 V265 H157" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<path d="M270,265 H307" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<path d="M420,265 H440 V152 a7,7 0 0 0 0,-14 V95 H520 V78" fill="none" stroke="#2a7a3a" stroke-width="2" marker-end="url(#g)"/>
+<rect x="20" y="315" width="100" height="30" rx="4" fill="#e8eef7" stroke="#333" stroke-width="1.5"/>
+<text x="70.0" y="335" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">煤(焦炉)</text>
+<rect x="160" y="315" width="110" height="30" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.5"/>
+<text x="215.0" y="335" text-anchor="middle" font-size="13" fill="#222">焦炉氨水</text>
+<path d="M120,330 H157" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<path d="M270,322 H290 V272 a7,7 0 0 0 0,-14 V160 H307" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="425" width="100" height="30" rx="4" fill="#e8eef7" stroke="#333" stroke-width="1.5"/>
+<text x="70.0" y="445" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">硫磺/黄铁矿</text>
+<rect x="160" y="425" width="110" height="30" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.5"/>
+<text x="215.0" y="445" text-anchor="middle" font-size="13" fill="#222">硫酸</text>
+<path d="M120,440 H157" fill="none" stroke="#c60" stroke-width="2" marker-end="url(#c)"/>
+<path d="M270,440 H430 M430,375 V535" fill="none" stroke="#c60" stroke-width="2"/>
+<rect x="465" y="360" width="175" height="30" rx="4" fill="#fff6d8" stroke="#333" stroke-width="1.5"/>
+<text x="552.5" y="380" text-anchor="middle" font-size="13" fill="#222">过磷酸钙(加骨粉、磷矿)</text>
+<path d="M430,375 H462" fill="none" stroke="#c60" stroke-width="2" marker-end="url(#c)"/>
+<rect x="465" y="400" width="175" height="30" rx="4" fill="#fff6d8" stroke="#333" stroke-width="1.5"/>
+<text x="552.5" y="420" text-anchor="middle" font-size="13" fill="#222">硫酸铵</text>
+<path d="M430,415 H462" fill="none" stroke="#c60" stroke-width="2" marker-end="url(#c)"/>
+<rect x="465" y="440" width="175" height="30" rx="4" fill="#fff6d8" stroke="#333" stroke-width="1.5"/>
+<text x="552.5" y="460" text-anchor="middle" font-size="13" fill="#222">酸洗钢铁、拉丝</text>
+<path d="M430,455 H462" fill="none" stroke="#c60" stroke-width="2" marker-end="url(#c)"/>
+<rect x="465" y="480" width="175" height="30" rx="4" fill="#fff6d8" stroke="#333" stroke-width="1.5"/>
+<text x="552.5" y="500" text-anchor="middle" font-size="13" fill="#222">蓄电池</text>
+<path d="M430,495 H462" fill="none" stroke="#c60" stroke-width="2" marker-end="url(#c)"/>
+<rect x="465" y="520" width="175" height="30" rx="4" fill="#fff6d8" stroke="#333" stroke-width="1.5"/>
+<text x="552.5" y="540" text-anchor="middle" font-size="13" fill="#222">盐酸(加盐)</text>
+<path d="M430,535 H462" fill="none" stroke="#c60" stroke-width="2" marker-end="url(#c)"/>
+<path d="M270,338 H660 V415 H643" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="326" text-anchor="start" font-size="11" fill="#555">焦炉氨水 + 硫酸 → 硫酸铵</text>
+<path d="M70,455 V510 H157" fill="none" stroke="#c60" stroke-width="2" marker-end="url(#c)"/>
+<text x="78" y="500" text-anchor="start" font-size="11" fill="#c60">黄铁矿烧渣</text>
+<rect x="160" y="495" width="110" height="30" rx="4" fill="#fff6d8" stroke="#333" stroke-width="1.5"/>
+<text x="215.0" y="515" text-anchor="middle" font-size="13" fill="#222">高炉炼铁</text>
+<rect x="660" y="470" width="16" height="12" fill="#e8eef7" stroke="#333"/>
+<text x="682" y="481" text-anchor="start" font-size="12" fill="#555">原料</text>
+<rect x="660" y="494" width="16" height="12" fill="#fff6d8" stroke="#333"/>
+<text x="682" y="505" text-anchor="start" font-size="12" fill="#555">产品/用途</text>
+</svg>

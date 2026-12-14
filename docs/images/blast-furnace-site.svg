@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="依山而建的高炉布置侧视图。左边山坡顶上是原料堆场(矿石、木炭或煤、石灰石,木炭棚防雨),从坡顶用平车把炉料经加料桥直接推到炉顶平台,省去提升;高炉用石块砌成截头方锥形外壳;右边引水渠引水推动水车,带动鼓风机,风管通向风口;炉前出铁沟通到铸铁砂床,砂床上压出母铁和子铁;旁边是炉渣堆场。炉缸下面不能有地下水,不能建在河滩低地上,离河要有安全高差" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>依山而建的高炉布置</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">依山而建的高炉布置(侧视)</text>
+<!-- 山坡 -->
+<path d="M0,120 H190 Q240,130 260,200 L300,340 H0 Z" fill="#e9dfc8" stroke="#8a7a55" stroke-width="2"/>
+<!-- 地面 -->
+<path d="M0,340 H720" stroke="#8a7a55" stroke-width="2"/>
+<!-- 原料堆场 -->
+<path d="M20,120 L45,95 L70,120 Z" fill="#8b3a2a"/><path d="M80,120 L100,100 L120,120 Z" fill="#333"/><path d="M128,120 L145,104 L162,120 Z" fill="#bbb"/>
+<rect x="18" y="72" width="60" height="20" fill="none" stroke="#6b4a1f"/><path d="M14,72 L48,58 L82,72" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<text x="90" y="62" font-size="13" font-weight="bold" fill="#222">坡顶原料堆场</text>
+<text x="90" y="78" font-size="12" fill="#444">矿石、木炭或煤、石灰石</text>
+<text x="20" y="140" font-size="12" fill="#444">木炭棚(防雨)</text>
+<!-- 平车 -->
+<rect x="172" y="104" width="26" height="12" fill="#a77" stroke="#555"/><circle cx="178" cy="119" r="3" fill="#555"/><circle cx="192" cy="119" r="3" fill="#555"/>
+<!-- 加料桥 -->
+<path d="M190,122 H330" stroke="#6b4a1f" stroke-width="5"/>
+<path d="M200,122 L215,135 L230,122 L245,135 L260,122 L275,135 L290,122 L305,135 L320,122" fill="none" stroke="#6b4a1f" stroke-width="1.5"/>
+<path d="M215,135 H305" stroke="#6b4a1f" stroke-width="1.5"/>
+<path d="M210,110 H300" stroke="#c33" stroke-width="2" marker-end="url(#a)"/>
+<text x="262" y="152" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">加料桥(平车推过去)</text>
+<!-- 高炉 截头方锥 -->
+<path d="M300,340 L330,125 H410 L440,340 Z" fill="#d9cbb2" stroke="#555" stroke-width="2"/>
+<rect x="322" y="112" width="96" height="13" fill="#bbb" stroke="#555"/>
+<path d="M322,112 V100 M418,112 V100 M322,100 H418" stroke="#555" stroke-width="1.5"/>
+<text x="316" y="97" font-size="13" font-weight="bold" text-anchor="end" fill="#222">炉顶平台(围栏)</text>
+<path d="M355,100 Q360,80 352,62 M385,100 Q392,78 384,60" stroke="#f3a333" stroke-width="2" fill="none"/>
+<text x="370" y="240" font-size="15" font-weight="bold" text-anchor="middle" fill="#333">高炉</text>
+<text x="370" y="260" font-size="12" text-anchor="middle" fill="#555">石块砌截头方锥</text>
+<!-- 风管 风口 -->
+<rect x="445" y="250" width="60" height="40" fill="#cfd8e3" stroke="#555"/>
+<text x="475" y="275" font-size="12" text-anchor="middle" fill="#222">鼓风机</text>
+<path d="M445,300 H434" stroke="#0b5cad" stroke-width="4"/><path d="M436,294 L426,300 L436,306 Z" fill="#0b5cad"/>
+<path d="M475,290 V300 H445" stroke="#0b5cad" stroke-width="4" fill="none"/>
+<text x="470" y="316" font-size="12" fill="#0b5cad">风管→风口</text>
+<!-- 水车 -->
+<circle cx="580" cy="240" r="55" fill="none" stroke="#6b4a1f" stroke-width="3"/>
+<g stroke="#6b4a1f" stroke-width="2"><path d="M525,240 H635 M580,185 V295 M541,201 L619,279 M541,279 L619,201"/></g>
+<circle cx="580" cy="240" r="6" fill="#6b4a1f"/>
+<path d="M574,240 H505" stroke="#6b4a1f" stroke-width="3"/>
+<text x="450" y="244" font-size="11" fill="#6b4a1f">曲轴/连杆</text>
+<path d="M530,170 H600" stroke="#0b5cad" stroke-width="6"/>
+<path d="M520,164 V176 H530" fill="none" stroke="#0b5cad" stroke-width="2"/>
+<text x="600" y="160" font-size="12" fill="#0b5cad">引水渠</text>
+<text x="640" y="250" font-size="13" font-weight="bold" fill="#222">水车</text>
+<!-- 河 -->
+<path d="M560,340 Q590,360 640,355 T720,350 V372 H560 Z" fill="#cfe3f3"/>
+<text x="712" y="392" font-size="12" text-anchor="end" fill="#0b5cad">河(离炉子要有安全高差)</text>
+<!-- 出铁沟和砂床: 炉前(画在炉左前方地面上 -> 用透视画在下方) -->
+<path d="M310,332 H240" stroke="#d64a1a" stroke-width="4"/>
+<rect x="60" y="346" width="180" height="40" fill="#e8dcc0" stroke="#8a7a55"/>
+<path d="M240,366 H70" stroke="#d64a1a" stroke-width="4"/>
+<g stroke="#d64a1a" stroke-width="2.5"><path d="M90,366 V352 M110,366 V352 M130,366 V352 M150,366 V352 M170,366 V352 M190,366 V352 M210,366 V352 M90,366 V380 M110,366 V380 M130,366 V380 M150,366 V380 M170,366 V380 M190,366 V380 M210,366 V380"/></g>
+<path d="M240,332 V366" stroke="#d64a1a" stroke-width="4"/>
+<text x="150" y="406" font-size="12.5" text-anchor="middle" fill="#222">铸铁砂床: 主沟"母铁",短沟"子铁"(每根约20-50 kg)</text>
+<text x="268" y="326" font-size="12" fill="#d64a1a">出铁沟</text>
+<!-- 渣堆 -->
+<path d="M515,340 Q575,290 640,340 Z" fill="#9c8b6b"/>
+<text x="577" y="334" font-size="12" text-anchor="middle" fill="#fff">炉渣堆场</text>
+<rect x="470" y="40" width="240" height="68" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12" fill="#333">
+<text x="480" y="58">地基干: 炉缸下面绝不能有地下水</text>
+<text x="480" y="76">不能建在河滩低地上</text>
+<text x="480" y="94">砂床潮湿碰上铁水会蒸汽爆炸</text>
+</g>
+</svg>

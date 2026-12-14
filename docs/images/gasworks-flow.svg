@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-label="回收式炼焦和煤气厂流程。煤放进密闭炉室或铁甑,外面烧火加热,焦炭留在里面;热气体从导管出来进入冷却器(水冷的管子),分成煤焦油(黑色黏稠液体,沉在底下)、氨水(上层的水,含氨和铵盐)和煤气(冷了也不凝结的气体);煤气经洗涤器(水或稀酸洗去残余的氨)、净化箱(消石灰或氧化铁屑吸收硫化氢),进储气罐,再送给用户。1 t煤大约得到焦炭约0.65-0.75 t、煤焦油约30-50 kg、氨水约100-150 kg、煤气约300 m³" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>回收式炼焦和煤气厂流程</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">回收式炼焦和煤气厂流程</text>
+<g stroke="#333" stroke-width="1.5">
+<rect x="20" y="80" width="110" height="80" rx="6" fill="#d8c7a8"/>
+<rect x="170" y="80" width="100" height="80" rx="6" fill="#dfe9f5"/>
+<rect x="310" y="80" width="90" height="80" rx="6" fill="#eee"/>
+<rect x="440" y="80" width="90" height="88" rx="6" fill="#eee"/>
+<rect x="570" y="70" width="130" height="100" rx="6" fill="#e2f1e0"/>
+</g>
+<g font-size="14" font-weight="bold" fill="#222" text-anchor="middle">
+<text x="75" y="112">干馏炉</text><text x="220" y="112">冷却器</text><text x="355" y="112">洗涤器</text><text x="485" y="110">净化箱</text><text x="635" y="108">储气罐</text>
+</g>
+<g font-size="12" fill="#444" text-anchor="middle">
+<text x="75" y="132">密闭炉室或铁甑</text><text x="75" y="148">外面烧火加热</text>
+<text x="220" y="132">水冷的管子</text>
+<text x="355" y="132">水或稀酸</text><text x="355" y="148">洗去残余的氨</text>
+<text x="485" y="130">消石灰或</text><text x="485" y="144">氧化铁屑</text><text x="485" y="158">吸收硫化氢</text>
+<text x="635" y="128">→ 用户</text><text x="635" y="146">(照明、烧火)</text>
+</g>
+<g stroke="#444" stroke-width="2.5" fill="none" marker-end="url(#a)">
+<path d="M130,120 H166"/><path d="M270,120 H306"/><path d="M400,120 H436"/><path d="M530,120 H566"/>
+<path d="M75,160 V200"/><path d="M220,160 V200"/>
+</g>
+<text x="148" y="112" font-size="11" text-anchor="middle" fill="#555">热气体</text>
+<text x="420" y="112" font-size="11" text-anchor="middle" fill="#555">煤气</text>
+<g stroke="#333" stroke-width="1.5">
+<rect x="20" y="204" width="110" height="46" rx="6" fill="#555"/>
+<rect x="170" y="204" width="100" height="70" rx="6" fill="#fff"/>
+<rect x="172" y="244" width="96" height="28" fill="#222"/>
+<rect x="172" y="216" width="96" height="28" fill="#cfe3f3" stroke="none"/>
+</g>
+<text x="75" y="232" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">焦炭</text>
+<text x="220" y="234" font-size="12" text-anchor="middle" fill="#222">氨水(上层)</text>
+<text x="220" y="263" font-size="12" text-anchor="middle" fill="#fff">煤焦油(沉底)</text>
+<text x="290" y="244" font-size="12" fill="#555">焦油池</text>
+<rect x="20" y="290" width="680" height="60" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="36" y="314" font-size="14" font-weight="bold" fill="#8a5a00">1 t 煤大约得到:</text>
+<text x="36" y="336" font-size="13.5" fill="#333">焦炭约0.65-0.75 t · 煤焦油约30-50 kg · 氨水约100-150 kg · 煤气约300 m³</text>
+</svg>

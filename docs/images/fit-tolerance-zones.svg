@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" role="img" aria-label="间隙、过渡、过盈三种配合的公差带示意(直径25 mm,基孔制)。孔用标准铰刀铰出,尺寸固定,孔的公差带在零线(基本尺寸25.00 mm)以上,25.00-25.02 mm合格。改变轴的尺寸得到不同的配合: 间隙配合(动配合)轴比孔小约0.02-0.06 mm,能自由转动、滑动,如轴和轴瓦、活塞杆和导套;过渡配合轴比孔小0.01到大0.01 mm,能用手或木槌推进去不晃,如齿轮装在轴上加键;过盈配合(静配合)轴比孔大约0.02-0.04 mm,压进去或热装,不会松动,如车轮装在车轴上、轴承套" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>三种配合的公差带</title>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">间隙、过渡、过盈三种配合(直径25 mm,基孔制)</text>
+<text x="360" y="50" font-size="13" text-anchor="middle" fill="#555">纵向是尺寸偏差(放大很多倍);孔不变,改变轴的尺寸;轴上标的是和孔比大多少、小多少(约)</text>
+<!-- 零线 y=250 ; 1um=3px -->
+<path d="M60,250 H700" stroke="#333" stroke-width="2"/>
+<text x="56" y="254" font-size="13" text-anchor="end" fill="#222">25.00</text>
+<g font-size="12" fill="#555" text-anchor="end">
+<text x="56" y="194">+0.02</text><text x="56" y="134">+0.04</text><text x="56" y="314">−0.02</text><text x="56" y="374">−0.04</text><text x="56" y="434">−0.06</text>
+</g>
+<g stroke="#ddd" stroke-width="1"><path d="M60,190 H700 M60,130 H700 M60,310 H700 M60,370 H700 M60,430 H700"/></g>
+<!-- 孔 公差带: 0 .. +0.02 (y 190-250) -->
+<rect x="80" y="190" width="120" height="60" fill="#cfe3f3" stroke="#0b5cad" stroke-width="2"/>
+<text x="140" y="216" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b5cad">孔</text>
+<text x="140" y="236" font-size="12" text-anchor="middle" fill="#0b5cad">25.00-25.02</text>
+<text x="140" y="280" font-size="12" text-anchor="middle" fill="#555">标准铰刀铰出</text>
+<!-- 间隙: 轴比孔小 0.02-0.06 → 相对零线约 -0.02..-0.06 -->
+<rect x="250" y="310" width="110" height="120" fill="#e2f1e0" stroke="#2a6b2a" stroke-width="2"/>
+<text x="305" y="364" font-size="14" font-weight="bold" text-anchor="middle" fill="#2a6b2a">轴</text>
+<text x="305" y="384" font-size="12" text-anchor="middle" fill="#2a6b2a">小0.02-0.06</text>
+<text x="305" y="94" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">间隙配合</text>
+<text x="305" y="112" font-size="12" text-anchor="middle" fill="#555">能自由转动、滑动</text>
+<!-- 过渡: -0.01..+0.01 -->
+<rect x="410" y="220" width="110" height="60" fill="#fff3c4" stroke="#b08900" stroke-width="2"/>
+<text x="465" y="246" font-size="14" font-weight="bold" text-anchor="middle" fill="#8a5a00">轴</text>
+<text x="465" y="266" font-size="12" text-anchor="middle" fill="#8a5a00">±0.01</text>
+<text x="465" y="94" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">过渡配合</text>
+<text x="465" y="112" font-size="12" text-anchor="middle" fill="#555">手或木槌推进去,不晃</text>
+<!-- 过盈: +0.02..+0.04 above hole -->
+<rect x="570" y="130" width="110" height="60" fill="#fde7d4" stroke="#c33" stroke-width="2"/>
+<text x="625" y="156" font-size="14" font-weight="bold" text-anchor="middle" fill="#c33">轴</text>
+<text x="625" y="176" font-size="12" text-anchor="middle" fill="#c33">大0.02-0.04</text>
+<text x="625" y="94" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">过盈配合</text>
+<text x="625" y="112" font-size="12" text-anchor="middle" fill="#555">压进去或热装</text>
+<g font-size="12" fill="#333" text-anchor="middle">
+<text x="305" y="452">轴和轴瓦、活塞杆和导套</text>
+<text x="465" y="320">齿轮装在轴上(加键)</text>
+<text x="625" y="222">车轮装车轴、轴承套</text>
+</g>
+</svg>

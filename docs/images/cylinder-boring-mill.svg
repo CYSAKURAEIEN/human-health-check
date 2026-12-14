@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="威尔金森式镗床(纵剖面示意)。刀杆是一根粗大的锻钢或铸铁实心杆,直径约为缸径的1/3-1/2,两端都有轴承支撑,轴承固定在坚实的石基或铸铁底座上,和汽缸轴线对中。汽缸用楔铁、压板固定在底座上,不转动,刀杆穿过汽缸。刀头是套在刀杆上的铸铁圆盘,周边装2-4把车刀,沿键槽滑动、随刀杆转动;刀杆每转一圈,刀头前进约0.3-0.5 mm。动力来自水车或蒸汽机,经齿轮大幅减速。孔的直线度由刀杆保证,不受铸出的粗孔影响。算例: 刀杆直径120 mm,支点间1.5 m,切削力约900 N,两端支撑时挠度约0.03 mm,悬臂时约0.5 mm,是前者的16倍" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>威尔金森式镗床</title>
+<defs><marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">威尔金森式镗床(纵剖面示意)</text>
+<text x="360" y="50" font-size="13" text-anchor="middle" fill="#555">刀杆两端支撑、穿过固定的汽缸;孔的直线度由刀杆保证,不受粗孔影响</text>
+<!-- 底座 -->
+<rect x="40" y="270" width="640" height="30" fill="#ccc" stroke="#555" stroke-width="1.5"/>
+<text x="360" y="290" font-size="13" text-anchor="middle" fill="#222">石基或铸铁底座</text>
+<!-- 轴承 -->
+<g fill="#888" stroke="#333" stroke-width="1.5"><rect x="80" y="150" width="34" height="120"/><rect x="606" y="150" width="34" height="120"/></g>
+<text x="97" y="142" font-size="13" text-anchor="middle" fill="#222">轴承</text>
+<text x="623" y="142" font-size="13" text-anchor="middle" fill="#222">轴承</text>
+<!-- 汽缸 剖面 -->
+<g fill="#b9c2cc" stroke="#333" stroke-width="1.5">
+<rect x="230" y="120" width="280" height="22"/><rect x="230" y="218" width="280" height="22"/>
+</g>
+<path d="M230,142 H510 M230,218 H510" stroke="#333"/>
+<text x="450" y="112" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">汽缸(固定不转)</text>
+<g fill="#6b4a1f"><rect x="250" y="240" width="20" height="30"/><rect x="470" y="240" width="20" height="30"/></g>
+<text x="520" y="258" font-size="12" fill="#222">楔铁、压板</text>
+<!-- 刀杆 -->
+<rect x="60" y="168" width="600" height="24" fill="#8a8f96" stroke="#333" stroke-width="1.5"/>
+<path d="M60,180 H660" stroke="#555" stroke-dasharray="6 4"/>
+<text x="122" y="238" font-size="13" fill="#222">实心刀杆,直径约为</text>
+<text x="122" y="254" font-size="13" fill="#222">缸径的1/3-1/2</text>
+<!-- 刀头 -->
+<rect x="330" y="146" width="30" height="68" fill="#d9a441" stroke="#333" stroke-width="1.5"/>
+<path d="M345,146 V140 M345,214 V218" stroke="#c33" stroke-width="5"/>
+<text x="290" y="84" font-size="13" text-anchor="middle" fill="#c33">刀头(周边2-4把车刀)</text>
+<path d="M300,90 L338,144" stroke="#c33" stroke-width="1"/>
+<path d="M366,180 H420" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#arB)"/>
+<text x="380" y="168" font-size="12" fill="#0b5cad"></text>
+<text x="420" y="336" font-size="13" fill="#0b5cad">刀头沿刀杆进给:</text>
+<text x="420" y="354" font-size="13" fill="#0b5cad">刀杆每转一圈前进约0.3-0.5 mm</text>
+<path d="M440,322 L400,196" stroke="#0b5cad" stroke-width="1"/>
+<!-- 驱动 -->
+<rect x="20" y="150" width="40" height="60" rx="4" fill="#e5d3b0" stroke="#6b4a1f" stroke-width="2"/>
+<text x="40" y="236" font-size="12" text-anchor="middle" fill="#222">大齿轮</text>
+<text x="20" y="336" font-size="13" fill="#222">动力: 水车或蒸汽机,</text>
+<text x="20" y="354" font-size="13" fill="#222">经齿轮大幅减速(缸径300 mm约8.5 r/min)</text>
+<rect x="20" y="370" width="680" height="40" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="360" y="395" font-size="13" text-anchor="middle" fill="#333">算例: 刀杆直径120 mm、支点间1.5 m、切削力约900 N → 两端支撑挠度约0.03 mm,悬臂约0.5 mm(16倍)</text>
+</svg>

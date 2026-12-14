@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" width="760" height="450" role="img" aria-label="卧式单缸双作用蒸汽机总图(5 kW算例,示意,不按比例)。从左到右: 汽缸(缸径200 mm,行程400 mm,壁厚约18-25 mm),上面是滑阀箱,进汽管经调速器控制的节流阀接到滑阀箱;活塞杆直径约35-40 mm穿过缸盖的填料函;十字头在上下导板之间滑动,承受侧向力;连杆长约1.0 m,是曲柄半径的约5倍;曲柄半径0.20 m;曲轴主轴颈直径约80-100 mm,轴上装偏心轮,偏心轮拉杆带动滑阀;飞轮直径约1.6 m,轮缘铸铁约450 kg,装在地坑里;调速器由皮带从主轴带动。每分钟100转,活塞平均速度约1.33 m/s,锅炉表压0.3 MPa,不冷凝,每小时约200 kg蒸汽" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>卧式单缸双作用蒸汽机总图</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="380" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">卧式单缸双作用蒸汽机总图(5 kW算例)</text>
+<text x="380" y="46" font-size="12" text-anchor="middle" fill="#777">示意,不按比例</text>
+<!-- 机座和地坑 -->
+<path d="M20,300 H440 V385 H690 V300 H740" fill="none" stroke="#8a7a55" stroke-width="3"/>
+<rect x="30" y="276" width="440" height="24" fill="#cfd5dc" stroke="#333" stroke-width="2"/>
+<!-- 汽缸 中心线 y=230 -->
+<rect x="40" y="185" width="160" height="90" fill="#dfe3e8" stroke="#333" stroke-width="3"/>
+<rect x="50" y="195" width="140" height="70" fill="#fff" stroke="#333"/>
+<rect x="104" y="197" width="16" height="66" fill="#666"/>
+<path d="M120,230 H340" stroke="#333" stroke-width="6"/>
+<rect x="200" y="218" width="14" height="24" fill="#c9a45a" stroke="#333"/>
+<path d="M60,200 V260 M180,200 V260" stroke="#c33" stroke-width="0"/>
+<text x="120" y="296" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">汽缸</text>
+<!-- 滑阀箱 -->
+<rect x="70" y="145" width="100" height="40" fill="#e8d7b5" stroke="#333" stroke-width="2"/>
+<path d="M90,185 V195 M150,185 V195" stroke="#333" stroke-width="5"/>
+<rect x="104" y="160" width="32" height="18" fill="#a0784a"/>
+<path d="M136,169 H330" stroke="#555" stroke-width="3"/>
+<text x="20" y="140" font-size="12.5" font-weight="bold" fill="#222">滑阀箱</text>
+<path d="M56,142 L76,154" stroke="#999"/>
+<!-- 进汽管和节流阀 -->
+<path d="M120,145 V90 H30" fill="none" stroke="#c33" stroke-width="8"/>
+<circle cx="120" cy="110" r="9" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="30" y="80" font-size="12" fill="#c33">进汽(表压0.3 MPa)</text>
+<text x="134" y="114" font-size="12" fill="#222">节流阀</text>
+<!-- 调速器 -->
+<path d="M230,70 V140" stroke="#333" stroke-width="4"/>
+<path d="M230,74 L210,104 M230,74 L250,104" stroke="#333" stroke-width="2.5"/>
+<circle cx="207" cy="108" r="8" fill="#8f99a3" stroke="#333"/><circle cx="253" cy="108" r="8" fill="#8f99a3" stroke="#333"/>
+<path d="M230,118 H150 L128,108" fill="none" stroke="#555" stroke-width="2"/>
+<rect x="220" y="140" width="20" height="10" fill="#777"/>
+<path d="M236,146 L566,222 M224,146 L554,240" stroke="#7a5a2a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="262" y="78" font-size="12.5" font-weight="bold" fill="#222">调速器</text>
+<text x="262" y="94" font-size="11.5" fill="#555">皮带从主轴带动</text>
+<!-- 导板和十字头 -->
+<path d="M300,212 H430 M300,248 H430" stroke="#333" stroke-width="4"/>
+<rect x="340" y="215" width="36" height="30" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+<circle cx="358" cy="230" r="4" fill="#333"/>
+<!-- 曲轴中心 (580,230) 曲柄半径 45, 曲柄销 (548,198) -->
+<!-- 飞轮 -->
+<circle cx="580" cy="230" r="140" fill="none" stroke="#555" stroke-width="18" opacity="0.8"/>
+<g stroke="#999" stroke-width="5"><path d="M580,230 V96 M580,230 L696,163 M580,230 L696,297 M580,230 V364 M580,230 L464,297 M580,230 L464,163"/></g>
+<!-- 偏心轮 -->
+<circle cx="594" cy="216" r="20" fill="#e8d7b5" stroke="#333" stroke-width="2"/>
+<path d="M594,216 L330,169" stroke="#7a5a2a" stroke-width="3"/>
+<!-- 连杆 -->
+<path d="M358,230 L548,198" stroke="#555" stroke-width="8" stroke-linecap="round"/>
+<!-- 曲柄 -->
+<path d="M580,230 L548,198" stroke="#333" stroke-width="14" stroke-linecap="round"/>
+<circle cx="548" cy="198" r="6" fill="#c9a45a" stroke="#333"/>
+<circle cx="580" cy="230" r="10" fill="#333"/>
+<!-- 标签 -->
+<g font-size="12.5" fill="#222">
+<text x="226" y="264">填料函</text><path d="M232,252 L210,240" stroke="#999"/>
+<text x="250" y="206" font-weight="bold">活塞杆</text>
+<text x="330" y="270" font-weight="bold">十字头和导板</text>
+<text x="420" y="196" font-weight="bold">连杆</text>
+<text x="500" y="176" font-weight="bold">曲柄</text>
+<text x="350" y="140" font-weight="bold" fill="#7a5a2a">偏心轮拉杆 → 滑阀</text>
+<text x="640" y="214" font-weight="bold">偏心轮</text><path d="M638,210 L614,214" stroke="#999"/>
+<text x="620" y="262" font-weight="bold">曲轴</text>
+<text x="690" y="96" font-weight="bold">飞轮</text>
+<text x="690" y="378" font-size="12" text-anchor="end" fill="#6b5a3a">地坑</text>
+</g>
+<!-- 尺寸框 -->
+<rect x="20" y="320" width="400" height="122" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12" fill="#333">
+<text x="32" y="340">缸径200 mm,行程400 mm,壁厚约18-25 mm</text>
+<text x="32" y="358">活塞杆直径约35-40 mm(约为缸径的1/5-1/6)</text>
+<text x="32" y="376">曲柄半径0.20 m,连杆长约1.0 m(曲柄半径的约5倍)</text>
+<text x="32" y="394">主轴颈直径约80-100 mm</text>
+<text x="32" y="412">飞轮直径约1.6 m,轮缘铸铁约450 kg,轮缘速度约8.4 m/s</text>
+<text x="32" y="430">每分钟100转,活塞平均速度约1.33 m/s,约200 kg/h蒸汽</text>
+</g>
+</svg>
