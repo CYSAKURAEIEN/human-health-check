@@ -443,7 +443,7 @@ Power ≈ 9.8 × 0.2 × 4 × 0.6 ≈ 4.7 kW
 ≈ the strength of 50 people working continuously, without eating or resting
 ```
 
-For the water power formula, see [Thermodynamics and Engines - Water power](../09-advanced-science-and-engineering/03-thermodynamics-and-engines.md#81-water-power); for design and construction, see [Water Wheels, Windmills and Early Mechanisation](../../../docs/11-工业革命重建/01-水车风车与早期机械化.md).
+For the water power formula, see [Thermodynamics and Engines - Water power](../09-advanced-science-and-engineering/03-thermodynamics-and-engines.md#81-water-power); for design and construction, see [Water Wheels, Windmills and Early Mechanisation](01-water-wheels-windmills-and-early-mechanisation.md).
 
 ### 4.3 Stage 2: machine tools and measurement
 
@@ -686,7 +686,7 @@ bearings, books):
 | Ch. | Title | Stage | Difficulty | Risk | Main content |
 |----|------|------|------|------|---------|
 | 00 | Overview and Roadmap (this chapter) | All | ⭐ | — | Four elements, history, prerequisites, stages, reading order |
-| 01 | [Water Wheels, Windmills and Early Mechanisation](../../../docs/11-工业革命重建/01-水车风车与早期机械化.md) | 1 | ⭐⭐⭐ | ☠️☠️ | Designing water wheels and windmills, transmission, mills, sawing, tilt hammers |
+| 01 | [Water Wheels, Windmills and Early Mechanisation](01-water-wheels-windmills-and-early-mechanisation.md) | 1 | ⭐⭐⭐ | ☠️☠️ | Designing water wheels and windmills, transmission, mills, sawing, tilt hammers |
 | 02 | [Precision Machine Tools and Measurement](../../../docs/11-工业革命重建/02-精密机床与测量.md) | 2 | ⭐⭐⭐⭐ | ☠️☠️ | Three plates, lathe, lead screw, boring mill, gauges |
 | 03 | [Coal and Coke](../../../docs/11-工业革命重建/03-煤与焦炭.md) | 3 | ⭐⭐⭐ | ☠️☠️☠️☠️☠️ | Finding coal, small coal pits, firedamp and flooding, coking |
 | 04 | [Scaling Up Iron and Steel](../../../docs/11-工业革命重建/04-钢铁的规模化.md) | 3 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️ | Blast furnace, puddling, rolling mill, converter and open hearth |
@@ -973,7 +973,7 @@ End-of-year check:
 
 ## Related chapters
 
-- ⏭️ [Water Wheels, Windmills and Early Mechanisation](../../../docs/11-工业革命重建/01-水车风车与早期机械化.md) - stage 1, the main power before steam
+- ⏭️ [Water Wheels, Windmills and Early Mechanisation](01-water-wheels-windmills-and-early-mechanisation.md) - stage 1, the main power before steam
 - ⏭️ [From Technology to Industry](../../../docs/11-工业革命重建/12-从技术到工业.md) - planners are advised to read it next
 - 🔗 [Technology Rebuilding Roadmap](../09-advanced-science-and-engineering/00-technology-rebuilding-roadmap.md) - the technology tree of the whole handbook; this part expands its stages 2-5
 - 🔗 [Thermodynamics and Engines](../09-advanced-science-and-engineering/03-thermodynamics-and-engines.md) - principles of steam engines, water power and wind power

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" width="720" height="600" role="img" aria-label="Sections of four kinds of water wheel compared: undershot, water rushes past underneath (fall about 0.5-2 m); breastshot, water enters at axle height and is held by the breast wall (about 1.5-4 m); overshot, water falls into buckets at the top (about 3-10 m); horizontal wheel, a chute drives water at a horizontal runner and the vertical shaft drives the mill directly" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Sections of four kinds of water wheel compared</title>
+<defs><marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker></defs>
+<text x="360" y="30" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Four water wheels: where the water enters, and what fall each suits</text>
+<g fill="none" stroke="#ccc" stroke-width="1.5"><rect x="10" y="46" width="345" height="268" rx="8"/><rect x="365" y="46" width="345" height="268" rx="8"/><rect x="10" y="324" width="345" height="268" rx="8"/><rect x="365" y="324" width="345" height="268" rx="8"/></g>
+
+<text x="22" y="72" font-size="16" font-weight="bold" fill="#222">Undershot</text><text x="22" y="92" font-size="13" fill="#444">Fall about 0.5-2 m, large flow</text>
+<path d="M20,236 H330 V256 H20 Z" fill="#d6e9f7"/><path d="M20,256 H330" stroke="#8b6b3d" stroke-width="2"/>
+<circle cx="185" cy="170" r="62" fill="none" stroke="#6b4a1f" stroke-width="2.5"/>
+<circle cx="185" cy="170" r="6" fill="#6b4a1f"/>
+<line x1="185" y1="170" x2="247.0" y2="170.0" stroke="#8b6b3d" stroke-width="2"/>
+<line x1="247.0" y1="170.0" x2="261.0" y2="170.0" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="238.7" y1="201.0" x2="250.8" y2="208.0" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="216.0" y1="223.7" x2="223.0" y2="235.8" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="185" y1="170" x2="185.0" y2="232.0" stroke="#8b6b3d" stroke-width="2"/>
+<line x1="185.0" y1="232.0" x2="185.0" y2="246.0" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="154.0" y1="223.7" x2="147.0" y2="235.8" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="131.3" y1="201.0" x2="119.2" y2="208.0" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="185" y1="170" x2="123.0" y2="170.0" stroke="#8b6b3d" stroke-width="2"/>
+<line x1="123.0" y1="170.0" x2="109.0" y2="170.0" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="131.3" y1="139.0" x2="119.2" y2="132.0" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="154.0" y1="116.3" x2="147.0" y2="104.2" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="185" y1="170" x2="185.0" y2="108.0" stroke="#8b6b3d" stroke-width="2"/>
+<line x1="185.0" y1="108.0" x2="185.0" y2="94.0" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="216.0" y1="116.3" x2="223.0" y2="104.2" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="238.7" y1="139.0" x2="250.8" y2="132.0" stroke="#6b4a1f" stroke-width="3"/>
+<path d="M30,246 H110" stroke="#0b5cad" stroke-width="3" marker-end="url(#arB)"/><path d="M250,246 H320" stroke="#0b5cad" stroke-width="3" marker-end="url(#arB)"/>
+<text x="22" y="280" font-size="13" fill="#222">Only the impact of the water pushes the paddles</text><text x="22" y="300" font-size="13" fill="#0b5cad">Efficiency about 20-30% (curved vanes 55-65%)</text>
+<text x="377" y="72" font-size="16" font-weight="bold" fill="#222">Breastshot</text><text x="377" y="92" font-size="13" fill="#444">Fall about 1.5-4 m, medium to large flow</text>
+<path d="M375,168 H470 L470,180 H375 Z" fill="#d6e9f7" stroke="#0b5cad" stroke-width="1"/>
+<path d="M470,170 A78,78 0 0 0 545,252" fill="none" stroke="#999" stroke-width="10"/>
+<circle cx="545" cy="174" r="62" fill="none" stroke="#6b4a1f" stroke-width="2.5"/>
+<circle cx="545" cy="174" r="6" fill="#6b4a1f"/>
+<line x1="545" y1="174" x2="607.0" y2="174.0" stroke="#8b6b3d" stroke-width="2"/>
+<line x1="607.0" y1="174.0" x2="621.0" y2="174.0" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="598.7" y1="205.0" x2="610.8" y2="212.0" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="576.0" y1="227.7" x2="583.0" y2="239.8" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="545" y1="174" x2="545.0" y2="236.0" stroke="#8b6b3d" stroke-width="2"/>
+<line x1="545.0" y1="236.0" x2="545.0" y2="250.0" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="514.0" y1="227.7" x2="507.0" y2="239.8" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="491.3" y1="205.0" x2="479.2" y2="212.0" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="545" y1="174" x2="483.0" y2="174.0" stroke="#8b6b3d" stroke-width="2"/>
+<line x1="483.0" y1="174.0" x2="469.0" y2="174.0" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="491.3" y1="143.0" x2="479.2" y2="136.0" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="514.0" y1="120.3" x2="507.0" y2="108.2" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="545" y1="174" x2="545.0" y2="112.0" stroke="#8b6b3d" stroke-width="2"/>
+<line x1="545.0" y1="112.0" x2="545.0" y2="98.0" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="576.0" y1="120.3" x2="583.0" y2="108.2" stroke="#6b4a1f" stroke-width="3"/>
+<line x1="598.7" y1="143.0" x2="610.8" y2="136.0" stroke="#6b4a1f" stroke-width="3"/>
+<path d="M380,174 H462" stroke="#0b5cad" stroke-width="3" marker-end="url(#arB)"/><path d="M490,210 Q505,240 540,248" fill="none" stroke="#0b5cad" stroke-width="3" marker-end="url(#arB)"/>
+<path d="M545,256 H700" stroke="#0b5cad" stroke-width="2"/>
+<text x="377" y="214" font-size="13" fill="#555">Breast wall (grey)</text><text x="377" y="231" font-size="12" fill="#555">Gap about 1-2 cm</text>
+<text x="377" y="280" font-size="13" fill="#222">Enters at axle height; held by the breast wall</text><text x="377" y="300" font-size="13" fill="#0b5cad">Efficiency about 45-65%; diameter about 2 × fall</text>
+<text x="22" y="350" font-size="16" font-weight="bold" fill="#222">Overshot</text><text x="22" y="370" font-size="13" fill="#444">Fall about 3-10 m, smaller flow</text>
+<path d="M20,386 H200 V394 H20 Z" fill="#c8a165" stroke="#6b4a1f"/><path d="M20,382 H196" stroke="#0b5cad" stroke-width="4"/>
+<circle cx="180" cy="466" r="66" fill="none" stroke="#6b4a1f" stroke-width="2.5"/>
+<circle cx="180" cy="466" r="6" fill="#6b4a1f"/>
+<line x1="180" y1="466" x2="246.0" y2="466.0" stroke="#8b6b3d" stroke-width="2"/>
+<path d="M246.0,466.0 L230.0,466.0 L228.4,478.4" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M237.2,499.0 L223.3,491.0 L215.8,500.9" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M213.0,523.2 L205.0,509.3 L193.5,514.1" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<line x1="180" y1="466" x2="180.0" y2="532.0" stroke="#8b6b3d" stroke-width="2"/>
+<path d="M180.0,532.0 L180.0,516.0 L167.6,514.4" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M147.0,523.2 L155.0,509.3 L145.1,501.8" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M122.8,499.0 L136.7,491.0 L131.9,479.5" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<line x1="180" y1="466" x2="114.0" y2="466.0" stroke="#8b6b3d" stroke-width="2"/>
+<path d="M114.0,466.0 L130.0,466.0 L131.6,453.6" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M122.8,433.0 L136.7,441.0 L144.2,431.1" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M147.0,408.8 L155.0,422.7 L166.5,417.9" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<line x1="180" y1="466" x2="180.0" y2="400.0" stroke="#8b6b3d" stroke-width="2"/>
+<path d="M180.0,400.0 L180.0,416.0 L192.4,417.6" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M213.0,408.8 L205.0,422.7 L214.9,430.2" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M237.2,433.0 L223.3,441.0 L228.1,452.5" fill="none" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M200,386 Q214,392 222,410" fill="none" stroke="#0b5cad" stroke-width="3" marker-end="url(#arB)"/><path d="M252,470 Q256,500 240,526" fill="none" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#arB)"/>
+<text x="205" y="378" font-size="12" fill="#555">Trough</text><text x="262" y="480" font-size="12" fill="#0b5cad">Buckets full of water</text><text x="262" y="496" font-size="12" fill="#0b5cad">Pressed down by weight</text>
+<text x="22" y="560" font-size="13" fill="#222">Enters just past the top; 4-12 turns a minute</text><text x="22" y="580" font-size="13" fill="#0b5cad">Efficiency about 60-80%, best of wooden wheels</text>
+<text x="377" y="350" font-size="16" font-weight="bold" fill="#222">Horizontal wheel</text><text x="377" y="370" font-size="13" fill="#444">Mountain stream, fall about 1.5-4 m</text>
+<rect x="500" y="388" width="110" height="14" fill="#bbb" stroke="#555"/><rect x="500" y="404" width="110" height="14" fill="#999" stroke="#555"/><text x="618" y="402" font-size="12" fill="#222">Millstone</text>
+<path d="M480,430 H640" stroke="#8b6b3d" stroke-width="4"/><text x="645" y="434" font-size="12" fill="#222">Floor</text>
+<line x1="555" y1="418" x2="555" y2="520" stroke="#6b4a1f" stroke-width="6"/><text x="563" y="470" font-size="12" fill="#222">Vertical shaft</text>
+<ellipse cx="555" cy="522" rx="58" ry="12" fill="#e5d3b0" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M510,514 l8,16" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M530,514 l8,16" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M550,514 l8,16" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M570,514 l8,16" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M590,514 l8,16" stroke="#6b4a1f" stroke-width="2"/>
+<text x="618" y="545" font-size="12" fill="#222">Horizontal runner</text>
+<path d="M385,456 L488,508" stroke="#c8a165" stroke-width="12"/><path d="M392,452 L490,502" stroke="#0b5cad" stroke-width="3" marker-end="url(#arB)"/><text x="385" y="445" font-size="12" fill="#555">Chute</text>
+<text x="377" y="568" font-size="13" fill="#222">No gears; drives the mill directly; 60-120 r/min</text><text x="377" y="584" font-size="13" fill="#0b5cad">Efficiency about 15-30%</text>
+</svg>
