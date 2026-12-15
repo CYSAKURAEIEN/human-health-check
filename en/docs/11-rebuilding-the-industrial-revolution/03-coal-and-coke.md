@@ -1120,7 +1120,7 @@ Every pit must have:
    hurt) and analyse the cause together
 ```
 
-For record-keeping and organisation, see [Record-Keeping, Trade and Division of Labour](../07-everyday-living-skills/13-record-keeping-trade-and-division-of-labour.md) and [From Technology to Industry](../../../docs/11-工业革命重建/12-从技术到工业.md).
+For record-keeping and organisation, see [Record-Keeping, Trade and Division of Labour](../07-everyday-living-skills/13-record-keeping-trade-and-division-of-labour.md) and [From Technology to Industry](12-from-technology-to-industry.md).
 
 ---
 

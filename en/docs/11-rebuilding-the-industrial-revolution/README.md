@@ -29,7 +29,7 @@ This part expands "stages 2-5" of the [Technology Rebuilding Roadmap](../09-adva
 
 ### Organisation
 
-13. [From Technology to Industry](../../../docs/11-工业革命重建/12-从技术到工业.md) - the difference between technology and industry, the factory system and division of labour, standardisation and interchangeable parts (preferred numbers, fits, gauges), unified weights and measures, drawings and technical documents, apprenticeship and schools, capital and accumulation, transport networks, occupational safety, environment and public health, roughly how many people each stage needs
+13. [From Technology to Industry](12-from-technology-to-industry.md) - the difference between technology and industry, the factory system and division of labour, standardisation and interchangeable parts (preferred numbers, fits, gauges), unified weights and measures, drawings and technical documents, apprenticeship and schools, capital and accumulation, transport networks, occupational safety, environment and public health, roughly how many people each stage needs
 
 ## ⚠️ Important warnings
 

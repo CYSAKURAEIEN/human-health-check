@@ -1257,7 +1257,7 @@ Management:
 - record, discuss and improve the guarding after every accident (including near misses in which nobody was hurt)
 ```
 
-For making occupational safety a matter of organisation see [From technology to industry](../../../docs/11-工业革命重建/12-从技术到工业.md).
+For making occupational safety a matter of organisation see [From technology to industry](12-from-technology-to-industry.md).
 
 ### 9.6 First aid after entanglement
 
@@ -1362,7 +1362,7 @@ The commonest causes of failure:
 - 🔗 [Coal and coke](03-coal-and-coke.md) - opening up mines, ventilation and firedamp protection
 - 🔗 [Scaling up iron and steel](04-scaling-up-iron-and-steel.md) - rolled rails, wire and large forgings
 - 🔗 [Generators and motors](10-generators-and-motors.md) - replacing line shafts with electric motors
-- 🔗 [From technology to industry](../../../docs/11-工业革命重建/12-从技术到工业.md) - the factory system, standardisation and occupational safety
+- 🔗 [From technology to industry](12-from-technology-to-industry.md) - the factory system, standardisation and occupational safety
 - 🔗 [Vehicles, boats and roads](../07-everyday-living-skills/18-vehicles-boats-and-roads.md) - basics of roads, bridges and wooden boats
 - 🔗 [Textiles, sewing and tanning](../07-everyday-living-skills/07-textiles-sewing-and-tanning.md) - hand spinning, weaving, and tanning leather for belting
 - 🔗 [Thermodynamics and power machinery](../09-advanced-science-and-engineering/03-thermodynamics-and-engines.md) - principles of steam engines and comparing energy sources

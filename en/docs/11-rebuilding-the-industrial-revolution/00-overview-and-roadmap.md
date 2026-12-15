@@ -642,7 +642,7 @@ Every stage needs:
   water sources and homes
 ```
 
-See [From Technology to Industry](../../../docs/11-工业革命重建/12-从技术到工业.md).
+See [From Technology to Industry](12-from-technology-to-industry.md).
 
 ### 4.9 Table of realistic estimates
 
@@ -697,7 +697,7 @@ bearings, books):
 | 09 | [Batteries and Electromagnetism](09-batteries-and-electromagnetism.md) | 6 | ⭐⭐ | ☠️☠️ | Batteries, electromagnetic experiments, home-made instruments, wire, telegraph |
 | 10 | [Generators and Motors](10-generators-and-motors.md) | 6 | ⭐⭐⭐ | ☠️☠️☠️ | Magnets, generators, motors, transformers |
 | 11 | [Power Systems and Applications](11-power-systems-and-applications.md) | 6 | ⭐⭐⭐ | ☠️☠️☠️☠️ | Small grid, electric lighting, electrolysis, electrical safety |
-| 12 | [From Technology to Industry](../../../docs/11-工业革命重建/12-从技术到工业.md) | Throughout | ⭐⭐ | ☠️ | Division of labour, standards, drawings, schools, labour protection |
+| 12 | [From Technology to Industry](12-from-technology-to-industry.md) | Throughout | ⭐⭐ | ☠️ | Division of labour, standards, drawings, schools, labour protection |
 
 Difficulty: ⭐ reading and understanding only → ⭐⭐⭐⭐⭐ needs years of experience and a large team; risk: ☠️ low → ☠️☠️☠️☠️☠️ a single mistake can kill several people.
 
@@ -974,7 +974,7 @@ End-of-year check:
 ## Related chapters
 
 - ⏭️ [Water Wheels, Windmills and Early Mechanisation](01-water-wheels-windmills-and-early-mechanisation.md) - stage 1, the main power before steam
-- ⏭️ [From Technology to Industry](../../../docs/11-工业革命重建/12-从技术到工业.md) - planners are advised to read it next
+- ⏭️ [From Technology to Industry](12-from-technology-to-industry.md) - planners are advised to read it next
 - 🔗 [Technology Rebuilding Roadmap](../09-advanced-science-and-engineering/00-technology-rebuilding-roadmap.md) - the technology tree of the whole handbook; this part expands its stages 2-5
 - 🔗 [Thermodynamics and Engines](../09-advanced-science-and-engineering/03-thermodynamics-and-engines.md) - principles of steam engines, water power and wind power
 - 🔗 [Electrical Engineering and Electronics](../09-advanced-science-and-engineering/02-electrical-engineering-and-electronics.md) - principles of generation, transmission and the telegraph

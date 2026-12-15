@@ -1572,7 +1572,7 @@ More ⭐ means harder; more ☠️ means more dangerous.
 - 🔗 [Sheet and Wire](../05-metallurgy/11-sheet-and-wire.md) - hand wire drawing and sheet
 - 🔗 [Engineering Mechanics and Materials](../09-advanced-science-and-engineering/01-engineering-mechanics-and-materials.md) - properties, strength and factors of safety of iron and steel
 - 🔗 [Firewood and Woodland Management](../04-farming-and-animal-husbandry/09-firewood-and-woodland-management.md) - the woodland charcoal needs
-- 🔗 [From Technology to Industry](../../../docs/11-工业革命重建/12-从技术到工业.md) - factory organisation and labour
+- 🔗 [From Technology to Industry](12-from-technology-to-industry.md) - factory organisation and labour
 
 ---
 

@@ -1266,7 +1266,7 @@ The commonest causes of failure:
 - 🔗 [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md) - boring mills, lathes, planers and gauges
 - 🔗 [Coal and Coke](03-coal-and-coke.md) - fuel for the steam engine, and the place that first needed steam engines for drainage
 - 🔗 [Water Wheels, Windmills and Early Mechanisation](01-water-wheels-windmills-and-early-mechanisation.md) - power before steam; where there is water power, use it first
-- 🔗 [From Technology to Industry](../../../docs/11-工业革命重建/12-从技术到工业.md) - standardisation, drawings, records and occupational safety
+- 🔗 [From Technology to Industry](12-from-technology-to-industry.md) - standardisation, drawings, records and occupational safety
 - 🔗 [Thermodynamics and Power Machinery](../09-advanced-science-and-engineering/03-thermodynamics-and-engines.md) - laws of thermodynamics, properties of steam, Stirling engines
 - 🔗 [Advanced Casting](../05-metallurgy/07-advanced-casting.md) - sand moulds, cores and cast iron
 - 🔗 [Fitting and Machining](../05-metallurgy/09-bench-work-and-machining.md) - scraping, turning, tapping

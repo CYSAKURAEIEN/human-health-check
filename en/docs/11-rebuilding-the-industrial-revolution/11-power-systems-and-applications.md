@@ -1205,7 +1205,7 @@ Difficulty: ⭐ one or two people can learn it in a few days → ⭐⭐⭐⭐⭐
 
 - ⏮️ [Generators and motors](10-generators-and-motors.md) - Where the generators, motors and transformers used in this chapter come from
 - ⏮️ [Batteries and electromagnetism](09-batteries-and-electromagnetism.md) - Storage batteries, home-made instruments, wire insulation, telegraph equipment
-- ⏭️ [From technology to industry](../../../docs/11-工业革命重建/12-从技术到工业.md) - Standards, training, records and worker protection
+- ⏭️ [From technology to industry](12-from-technology-to-industry.md) - Standards, training, records and worker protection
 - 🔗 [Overview and roadmap](00-overview-and-roadmap.md) - Stage six: aims, manpower and time for electric power
 - 🔗 [Basic chemical industry](08-basic-chemical-industry.md) - Sulphuric acid, caustic soda, bleaching powder: raw materials for electrolysis and alternative routes
 - 🔗 [Applications of steam power](07-applications-of-steam-power.md) - Lineshafts, belts and guarding against being caught in machinery

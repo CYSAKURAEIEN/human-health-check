@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" role="img" aria-label="Pictorial and first-angle three views of a bracket with a hole (a base plate plus an upright plate with a round hole in it): the front view, looking from front to back, shows the upright and the hole; the left view, placed to the right of the front view, is an L-shaped outline with the hole dashed; the top view, placed below the front view, has the hole dashed. Front and top views: lengths aligned; front and left views: heights level; top and left views: widths equal (using a 45° line). Continuous lines are visible outlines, dashed lines the hidden hole, chain lines centre lines; draw the projection symbol or write first-angle projection in the title block, and do not mix it with third-angle projection" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Three views of a bracket with a hole</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">Bracket with a hole: pictorial and three views (first-angle projection)</text>
+<path d="M60.0,250.0 L174.0,250.0 L174.0,235.8 L60.0,235.8 Z" fill="#f2f2f2" stroke="#333" stroke-width="1.5"/>
+<path d="M174.0,250.0 L207.0,223.0 L207.0,208.8 L174.0,235.8 Z" fill="#cfcfcf" stroke="#333" stroke-width="1.5"/>
+<path d="M60.0,235.8 L174.0,235.8 L198.8,215.5 L84.8,215.5 Z" fill="#e2e2e2" stroke="#333" stroke-width="1.5"/>
+<path d="M84.8,215.5 L198.8,215.5 L198.8,139.5 L84.8,139.5 Z" fill="#f2f2f2" stroke="#333" stroke-width="1.5"/>
+<path d="M198.8,215.5 L207.0,208.8 L207.0,132.8 L198.8,139.5 Z" fill="#cfcfcf" stroke="#333" stroke-width="1.5"/>
+<path d="M84.8,139.5 L198.8,139.5 L207.0,132.8 L93.0,132.8 Z" fill="#e2e2e2" stroke="#333" stroke-width="1.5"/>
+<ellipse cx="141.8" cy="177.5" rx="14" ry="14" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="120" y="300" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">pictorial</text>
+<path d="M60,280 l-14,-0" fill="none" stroke="#333" stroke-width="0"/>
+<path d="M24,300 L54,276" fill="none" stroke="#c33" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="20" y="316" text-anchor="start" font-size="11" fill="#c33">front view direction</text>
+<path d="M330,70 h144.0 v114.0 h-144.0 Z" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M330,166.0 h144.0" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="402.0" cy="118.0" r="18.0" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M402.0,94.0 v48 M378.0,118.0 h48" fill="none" stroke="#888" stroke-width="1" stroke-dasharray="8 3 2 3"/>
+<text x="402.0" y="202.0" text-anchor="middle" font-size="12" fill="#222">front view (from front)</text>
+<path d="M534.0,70 h18.0 v96.0 h54.0 v18.0 h-72.0 Z" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M534.0,136.0 h18.0" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="5 3"/>
+<path d="M534.0,100.0 h18.0" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="570.0" y="202.0" text-anchor="middle" font-size="12" fill="#222">left view (placed on right)</text>
+<path d="M330,244.0 h144.0 v72.0 h-144.0 Z" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M330,262.0 h144.0" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M384.0,244.0 v18.0" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="5 3"/>
+<path d="M420.0,244.0 v18.0" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="402.0" y="334.0" text-anchor="middle" font-size="12" fill="#222">top view (placed below)</text>
+<path d="M330,184.0 V244.0 M474.0,184.0 V244.0" fill="none" stroke="#1a5fb4" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="324" y="224.0" text-anchor="end" font-size="12" fill="#1a5fb4" font-weight="bold">lengths aligned</text>
+<path d="M474.0,70 H534.0 M474.0,166.0 H534.0" fill="none" stroke="#c33" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="504.0" y="64" text-anchor="middle" font-size="12" fill="#c33" font-weight="bold">heights level</text>
+<path d="M518.0,228.0 L630.0,340.0" fill="none" stroke="#2a7a3a" stroke-width="1.2"/>
+<path d="M474.0,244.0 H534.0" fill="none" stroke="#2a7a3a" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M474.0,262.0 H552.0" fill="none" stroke="#2a7a3a" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M474.0,316.0 H606.0" fill="none" stroke="#2a7a3a" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M534.0,244.0 V184.0 M552.0,262.0 V184.0 M606.0,316.0 V184.0" fill="none" stroke="#2a7a3a" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="636.0" y="360.0" text-anchor="start" font-size="12" fill="#2a7a3a" font-weight="bold">widths equal (via 45° line)</text>
+<text x="410" y="390" text-anchor="middle" font-size="12" fill="#555">Continuous: visible outlines; dashed: hidden hole; chain: centre lines</text>
+<text x="410" y="410" text-anchor="middle" font-size="12" fill="#c33">Draw the projection symbol or write "first-angle projection" in the title block; never mix with third-angle</text>
+</svg>

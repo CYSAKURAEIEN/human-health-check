@@ -1198,7 +1198,7 @@ the shafts and holes and match large shafts to large holes, small to small
     interchangeable
 ```
 
-For organising standardisation, drawings and division of labour in the factory, see [From Technology to Industry](../../../docs/11-工业革命重建/12-从技术到工业.md); [Fitting and Machining - Precision and interchangeability](../05-metallurgy/09-bench-work-and-machining.md#10-accuracy-and-interchangeability) gives an introduction to go/no-go gauges.
+For organising standardisation, drawings and division of labour in the factory, see [From Technology to Industry](12-from-technology-to-industry.md); [Fitting and Machining - Precision and interchangeability](../05-metallurgy/09-bench-work-and-machining.md#10-accuracy-and-interchangeability) gives an introduction to go/no-go gauges.
 
 ---
 
@@ -1251,7 +1251,7 @@ valuable than any machine; take on apprentices and keep records from the
 first day
 ```
 
-For apprenticeship, technical records and workshop organisation, see [From Technology to Industry](../../../docs/11-工业革命重建/12-从技术到工业.md).
+For apprenticeship, technical records and workshop organisation, see [From Technology to Industry](12-from-technology-to-industry.md).
 
 ### 9.3 Shortcuts
 
@@ -1329,7 +1329,7 @@ For apprenticeship, technical records and workshop organisation, see [From Techn
 - 🔗 [Advanced Casting](../05-metallurgy/07-advanced-casting.md) - casting surface plates, beds and cylinders
 - 🔗 [Scaling Up Iron and Steel](04-scaling-up-iron-and-steel.md) - large castings and tool steel
 - 🔗 [Steam Engine Principles and Construction](05-steam-engine-principles-and-construction.md) - machining requirements for cylinders, pistons and slide valves
-- 🔗 [From Technology to Industry](../../../docs/11-工业革命重建/12-从技术到工业.md) - organising standardisation, drawings and interchangeable parts
+- 🔗 [From Technology to Industry](12-from-technology-to-industry.md) - organising standardisation, drawings and interchangeable parts
 - 🔗 [Engineering Mechanics and Materials - Machine elements](../09-advanced-science-and-engineering/01-engineering-mechanics-and-materials.md#11-machine-elements) - bearings, gears, threads
 - 🔗 [Technology Rebuilding Roadmap - Precision machining](../09-advanced-science-and-engineering/00-technology-rebuilding-roadmap.md#32-precision-machining-the-mother-machine-of-machines) - why precision machining is the bottleneck
 - 🔗 [Rebuilding Measurement Standards](../08-basic-science/09-rebuilding-measurement-standards.md) - where the metre and the kilogram come from

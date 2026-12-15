@@ -1294,7 +1294,7 @@ Pass the saturated steam from the boiler through a set of tubes in the flue to h
 - 🔗 [Coal and coke](03-coal-and-coke.md) - boiler fuel
 - 🔗 [Precision machine tools and measurement](02-precision-machine-tools-and-measurement.md) - drilling machines, lathes, gauges and tensile testing
 - 🔗 [Basic chemical industry](08-basic-chemical-industry.md) - soda ash and feed-water treatment chemicals
-- 🔗 [From technology to industry](../../../docs/11-工业革命重建/12-从技术到工业.md) - inspection systems, certified operators and occupational safety
+- 🔗 [From technology to industry](12-from-technology-to-industry.md) - inspection systems, certified operators and occupational safety
 - 🔗 [Thermodynamics and power machinery](../09-advanced-science-and-engineering/03-thermodynamics-and-engines.md) - properties of steam, principles of heat transfer
 - 🔗 [Engineering mechanics and materials](../09-advanced-science-and-engineering/01-engineering-mechanics-and-materials.md) - stress, safety factors, material properties
 - 🔗 [Welding and joining](../05-metallurgy/06-welding-and-joining.md) - basic methods of riveting and welding
