@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" role="img" aria-label="The simplest telephone, one set at each end: a carbon transmitter (a layer of carbon granules between two carbon plates, one plate attached to a diaphragm) is in one circuit with a 3-6 V battery and the primary of an induction coil; sound pushes the diaphragm, the granules are pressed tighter and looser, the resistance changes, and the current varies with the sound; the induction coil is a small transformer that steps up the varying current and sends it through the secondary onto the line; the other end of the line goes to the induction coil and receiver at the far end, the receiver being a small electromagnet with a soft-iron plate about 0.2 mm thick, which vibrates with the current and gives out sound. Use two wires for the line wherever possible, transposed every few poles; a few km to a dozen or so km with iron wire, further with copper; add a small hand-cranked generator and bell to call the other end" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>The simplest telephone</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="17" fill="#222" font-weight="bold">The simplest telephone: transmitter, receiver, battery and induction coil at each end</text>
+<text x="90" y="56" text-anchor="middle" font-size="14" fill="#15a" font-weight="bold">end A</text>
+<rect x="120" y="90" width="60" height="50" rx="4" fill="#eee" stroke="#333" stroke-width="1.5"/>
+<path d="M126,96 V134" fill="none" stroke="#333" stroke-width="3"/>
+<path d="M174,96 V134" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="136" cy="102" r="2.4" fill="#333"/>
+<circle cx="136" cy="110" r="2.4" fill="#333"/>
+<circle cx="136" cy="118" r="2.4" fill="#333"/>
+<circle cx="136" cy="126" r="2.4" fill="#333"/>
+<circle cx="142" cy="102" r="2.4" fill="#333"/>
+<circle cx="142" cy="110" r="2.4" fill="#333"/>
+<circle cx="142" cy="118" r="2.4" fill="#333"/>
+<circle cx="142" cy="126" r="2.4" fill="#333"/>
+<circle cx="148" cy="102" r="2.4" fill="#333"/>
+<circle cx="148" cy="110" r="2.4" fill="#333"/>
+<circle cx="148" cy="118" r="2.4" fill="#333"/>
+<circle cx="148" cy="126" r="2.4" fill="#333"/>
+<circle cx="154" cy="102" r="2.4" fill="#333"/>
+<circle cx="154" cy="110" r="2.4" fill="#333"/>
+<circle cx="154" cy="118" r="2.4" fill="#333"/>
+<circle cx="154" cy="126" r="2.4" fill="#333"/>
+<circle cx="160" cy="102" r="2.4" fill="#333"/>
+<circle cx="160" cy="110" r="2.4" fill="#333"/>
+<circle cx="160" cy="118" r="2.4" fill="#333"/>
+<circle cx="160" cy="126" r="2.4" fill="#333"/>
+<circle cx="166" cy="102" r="2.4" fill="#333"/>
+<circle cx="166" cy="110" r="2.4" fill="#333"/>
+<circle cx="166" cy="118" r="2.4" fill="#333"/>
+<circle cx="166" cy="126" r="2.4" fill="#333"/>
+<text x="150" y="72" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">carbon transmitter</text>
+<path d="M120,115 H90 V200" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M78,200 H102" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M84,208 H96" fill="none" stroke="#333" stroke-width="5"/>
+<text x="70" y="210" text-anchor="end" font-size="11" fill="#333">3-6 V</text>
+<path d="M90,208 V266 H160 V258" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M180,115 H190 V156 H160 V174" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="140" y="170" width="90" height="92" rx="4" fill="#fafafa" stroke="#888" stroke-width="1"/>
+<path d="M150,178 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M150,193 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M150,208 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M150,223 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M150,238 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M150,253 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M200,176 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,185 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,194 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,203 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,212 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,221 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,230 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,239 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,248 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M200,257 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M185,172 V260" fill="none" stroke="#666" stroke-width="4"/>
+<path d="M210,174 V156 H255 V213 H280" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="280" y="190" width="46" height="46" rx="23" fill="#d9dde3" stroke="#333" stroke-width="1.5"/>
+<path d="M288,190 V236" fill="none" stroke="#555" stroke-width="2"/>
+<text x="303" y="256" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">receiver</text>
+<text x="310" y="266" text-anchor="middle" font-size="10" fill="#555">electromagnet +</text><text x="310" y="278" text-anchor="middle" font-size="10" fill="#555">soft iron plate about 0.2 mm</text>
+<text x="185" y="282" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">induction coil</text>
+<text x="185" y="298" text-anchor="middle" font-size="10" fill="#555">(primary left, secondary right; stepped up onto line)</text>
+<text x="500" y="56" text-anchor="middle" font-size="14" fill="#15a" font-weight="bold">end B</text>
+<rect x="530" y="90" width="60" height="50" rx="4" fill="#eee" stroke="#333" stroke-width="1.5"/>
+<path d="M536,96 V134" fill="none" stroke="#333" stroke-width="3"/>
+<path d="M584,96 V134" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="546" cy="102" r="2.4" fill="#333"/>
+<circle cx="546" cy="110" r="2.4" fill="#333"/>
+<circle cx="546" cy="118" r="2.4" fill="#333"/>
+<circle cx="546" cy="126" r="2.4" fill="#333"/>
+<circle cx="552" cy="102" r="2.4" fill="#333"/>
+<circle cx="552" cy="110" r="2.4" fill="#333"/>
+<circle cx="552" cy="118" r="2.4" fill="#333"/>
+<circle cx="552" cy="126" r="2.4" fill="#333"/>
+<circle cx="558" cy="102" r="2.4" fill="#333"/>
+<circle cx="558" cy="110" r="2.4" fill="#333"/>
+<circle cx="558" cy="118" r="2.4" fill="#333"/>
+<circle cx="558" cy="126" r="2.4" fill="#333"/>
+<circle cx="564" cy="102" r="2.4" fill="#333"/>
+<circle cx="564" cy="110" r="2.4" fill="#333"/>
+<circle cx="564" cy="118" r="2.4" fill="#333"/>
+<circle cx="564" cy="126" r="2.4" fill="#333"/>
+<circle cx="570" cy="102" r="2.4" fill="#333"/>
+<circle cx="570" cy="110" r="2.4" fill="#333"/>
+<circle cx="570" cy="118" r="2.4" fill="#333"/>
+<circle cx="570" cy="126" r="2.4" fill="#333"/>
+<circle cx="576" cy="102" r="2.4" fill="#333"/>
+<circle cx="576" cy="110" r="2.4" fill="#333"/>
+<circle cx="576" cy="118" r="2.4" fill="#333"/>
+<circle cx="576" cy="126" r="2.4" fill="#333"/>
+<text x="560" y="72" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">carbon transmitter</text>
+<path d="M530,115 H500 V200" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M488,200 H512" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M494,208 H506" fill="none" stroke="#333" stroke-width="5"/>
+<text x="480" y="210" text-anchor="end" font-size="11" fill="#333">3-6 V</text>
+<path d="M500,208 V266 H570 V258" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M590,115 H600 V156 H570 V174" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="550" y="170" width="90" height="92" rx="4" fill="#fafafa" stroke="#888" stroke-width="1"/>
+<path d="M560,178 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M560,193 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M560,208 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M560,223 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M560,238 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M560,253 h20" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M610,176 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,185 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,194 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,203 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,212 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,221 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,230 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,239 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,248 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M610,257 h20" fill="none" stroke="#7a4a1a" stroke-width="2"/>
+<path d="M595,172 V260" fill="none" stroke="#666" stroke-width="4"/>
+<path d="M620,174 V156 H665 V213 H690" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="690" y="190" width="46" height="46" rx="23" fill="#d9dde3" stroke="#333" stroke-width="1.5"/>
+<path d="M698,190 V236" fill="none" stroke="#555" stroke-width="2"/>
+<text x="713" y="256" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">receiver</text>
+<text x="723" y="266" text-anchor="middle" font-size="10" fill="#555">electromagnet +</text><text x="723" y="278" text-anchor="middle" font-size="10" fill="#555">soft iron plate about 0.2 mm</text>
+<text x="595" y="282" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">induction coil</text>
+<text x="595" y="298" text-anchor="middle" font-size="10" fill="#555">(primary left, secondary right; stepped up onto line)</text>
+<path d="M326,213 H350 V80 H760 V213 H736" fill="none" stroke="#c33" stroke-width="2.5"/>
+<path d="M210,258 V340 H620 V258" fill="none" stroke="#c33" stroke-width="2.5"/>
+<text x="415" y="100" text-anchor="middle" font-size="11" fill="#c33" font-weight="bold">line (two wires</text><text x="415" y="114" text-anchor="middle" font-size="11" fill="#c33" font-weight="bold">where possible,</text><text x="415" y="128" text-anchor="middle" font-size="11" fill="#c33" font-weight="bold">transposed every</text><text x="415" y="142" text-anchor="middle" font-size="11" fill="#c33" font-weight="bold">few poles)</text>
+
+<text x="410" y="360" text-anchor="middle" font-size="11" fill="#555">iron wire: a few km to a dozen or so km; copper further</text>
+<text x="410" y="404" text-anchor="middle" font-size="12" fill="#333">Sound moves diaphragm → granules tighten and loosen, resistance changes → current follows sound → receiver plate vibrates</text>
+<text x="410" y="424" text-anchor="middle" font-size="11" fill="#555">Add a small hand-cranked generator and bell to call the other end (not drawn)</text>
+</svg>

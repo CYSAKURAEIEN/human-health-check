@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" role="img" aria-label="One lead-acid cell: a container (glazed pottery jar, glass jar or pitch-lined wooden box) of dilute sulphuric acid holds two plates, the positive lead dioxide (dark brown), the negative lead (grey), kept about 5-10 mm apart by separators (waxed wooden strips, glass rods, perforated hard rubber or pottery pieces); the acid density is 1.26-1.28 g/cm³ fully charged and about 1.10-1.15 g/cm³ discharged. Voltage per cell, approx.: fully charged at rest 2.10 V, half discharged about 1.95-2.0 V, end of discharge 1.75-1.8 V, on charge rising to about 2.4 V when heavy gassing begins. 6 cells in series, the negative of each to the positive of the next, give about 12 V" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>One lead-acid cell and 6 cells in series</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">Lead-acid battery: one cell, and 6 cells in series</text>
+<text x="280" y="60" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">One cell (about 2 V)</text>
+<rect x="160" y="180" width="240" height="200" rx="0" fill="#e7f1d9" stroke="none" stroke-width="0"/>
+<path d="M150,140 V390 H410 V140" fill="none" stroke="#555" stroke-width="4"/>
+<text x="280" y="408" text-anchor="middle" font-size="11" fill="#555">Container: glazed pottery, glass, or pitch-lined wooden box</text>
+<rect x="235" y="130" width="16" height="220" rx="0" fill="#6b3a1a" stroke="#333" stroke-width="1.5"/>
+<rect x="315" y="130" width="16" height="220" rx="0" fill="#a9b0b6" stroke="#333" stroke-width="1.5"/>
+<rect x="256" y="190" width="28" height="6" rx="0" fill="#e6d3a0" stroke="#8a6a20" stroke-width="1"/>
+<rect x="256" y="220" width="28" height="6" rx="0" fill="#e6d3a0" stroke="#8a6a20" stroke-width="1"/>
+<rect x="256" y="250" width="28" height="6" rx="0" fill="#e6d3a0" stroke="#8a6a20" stroke-width="1"/>
+<rect x="256" y="280" width="28" height="6" rx="0" fill="#e6d3a0" stroke="#8a6a20" stroke-width="1"/>
+<rect x="256" y="310" width="28" height="6" rx="0" fill="#e6d3a0" stroke="#8a6a20" stroke-width="1"/>
+<path d="M243,130 V110" fill="none" stroke="#333" stroke-width="3"/>
+<text x="243" y="104" text-anchor="middle" font-size="18" fill="#c33" font-weight="bold">+</text>
+<path d="M323,130 V110" fill="none" stroke="#333" stroke-width="3"/>
+<text x="323" y="104" text-anchor="middle" font-size="18" fill="#15a" font-weight="bold">−</text>
+<path d="M235,220 H144" fill="none" stroke="#888" stroke-width="1"/>
+<text x="140" y="224" text-anchor="end" font-size="12" fill="#6b3a1a" font-weight="bold">Positive: lead dioxide</text>
+<text x="140" y="240" text-anchor="end" font-size="11" fill="#6b3a1a">(dark brown)</text>
+<path d="M331,220 H430" fill="none" stroke="#888" stroke-width="1"/>
+<text x="434" y="216" text-anchor="start" font-size="12" fill="#333" font-weight="bold">Negative: lead</text>
+<text x="434" y="232" text-anchor="start" font-size="11" fill="#555">(grey)</text>
+<path d="M284,253 H430" fill="none" stroke="#888" stroke-width="1"/>
+<text x="434" y="257" text-anchor="start" font-size="12" fill="#333">Separators: plates about 5-10 mm apart</text>
+<text x="434" y="273" text-anchor="start" font-size="11" fill="#555">waxed wood, glass rods, perforated rubber or pottery</text>
+<path d="M380,340 H430" fill="none" stroke="#888" stroke-width="1"/>
+<text x="434" y="336" text-anchor="start" font-size="12" fill="#333" font-weight="bold">dilute sulphuric acid</text>
+<text x="434" y="352" text-anchor="start" font-size="11" fill="#555">charged 1.26-1.28 g/cm³</text>
+<text x="434" y="368" text-anchor="start" font-size="11" fill="#555">discharged ≈1.10-1.15 g/cm³</text>
+<rect x="600" y="300" width="190" height="120" rx="4" fill="#fff8e8" stroke="#d9b36a" stroke-width="1"/>
+<text x="612" y="322" text-anchor="start" font-size="13" fill="#333" font-weight="bold">Voltage per cell (approx.):</text>
+<text x="612" y="344" text-anchor="start" font-size="12" fill="#333">charged, at rest 2.10 V</text>
+<text x="612" y="366" text-anchor="start" font-size="12" fill="#333">half discharged about 1.95-2.0 V</text>
+<text x="612" y="388" text-anchor="start" font-size="12" fill="#333">end of discharge 1.75-1.8 V</text>
+<text x="612" y="410" text-anchor="start" font-size="12" fill="#333">gassing on charge ≈2.4 V</text>
+<text x="410" y="445" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">6 cells in series → about 12 V: negative of each to positive of the next</text>
+<rect x="102" y="490" width="76" height="80" rx="0" fill="#e7f1d9" stroke="#555" stroke-width="2"/>
+<rect x="118" y="480" width="10" height="80" rx="0" fill="#6b3a1a" stroke="#333" stroke-width="1"/>
+<rect x="152" y="480" width="10" height="80" rx="0" fill="#a9b0b6" stroke="#333" stroke-width="1"/>
+<text x="123" y="474" text-anchor="middle" font-size="13" fill="#c33" font-weight="bold">+</text>
+<text x="157" y="474" text-anchor="middle" font-size="13" fill="#15a" font-weight="bold">−</text>
+<text x="140" y="588" text-anchor="middle" font-size="11" fill="#555">about 2 V</text>
+<path d="M157,480 V500 M157,480 q45,-18 88,0" fill="none" stroke="#333" stroke-width="3"/>
+<rect x="207" y="490" width="76" height="80" rx="0" fill="#e7f1d9" stroke="#555" stroke-width="2"/>
+<rect x="223" y="480" width="10" height="80" rx="0" fill="#6b3a1a" stroke="#333" stroke-width="1"/>
+<rect x="257" y="480" width="10" height="80" rx="0" fill="#a9b0b6" stroke="#333" stroke-width="1"/>
+<text x="228" y="474" text-anchor="middle" font-size="13" fill="#c33" font-weight="bold">+</text>
+<text x="262" y="474" text-anchor="middle" font-size="13" fill="#15a" font-weight="bold">−</text>
+<text x="245" y="588" text-anchor="middle" font-size="11" fill="#555">about 2 V</text>
+<path d="M262,480 V500 M262,480 q45,-18 88,0" fill="none" stroke="#333" stroke-width="3"/>
+<rect x="312" y="490" width="76" height="80" rx="0" fill="#e7f1d9" stroke="#555" stroke-width="2"/>
+<rect x="328" y="480" width="10" height="80" rx="0" fill="#6b3a1a" stroke="#333" stroke-width="1"/>
+<rect x="362" y="480" width="10" height="80" rx="0" fill="#a9b0b6" stroke="#333" stroke-width="1"/>
+<text x="333" y="474" text-anchor="middle" font-size="13" fill="#c33" font-weight="bold">+</text>
+<text x="367" y="474" text-anchor="middle" font-size="13" fill="#15a" font-weight="bold">−</text>
+<text x="350" y="588" text-anchor="middle" font-size="11" fill="#555">about 2 V</text>
+<path d="M367,480 V500 M367,480 q45,-18 88,0" fill="none" stroke="#333" stroke-width="3"/>
+<rect x="417" y="490" width="76" height="80" rx="0" fill="#e7f1d9" stroke="#555" stroke-width="2"/>
+<rect x="433" y="480" width="10" height="80" rx="0" fill="#6b3a1a" stroke="#333" stroke-width="1"/>
+<rect x="467" y="480" width="10" height="80" rx="0" fill="#a9b0b6" stroke="#333" stroke-width="1"/>
+<text x="438" y="474" text-anchor="middle" font-size="13" fill="#c33" font-weight="bold">+</text>
+<text x="472" y="474" text-anchor="middle" font-size="13" fill="#15a" font-weight="bold">−</text>
+<text x="455" y="588" text-anchor="middle" font-size="11" fill="#555">about 2 V</text>
+<path d="M472,480 V500 M472,480 q45,-18 88,0" fill="none" stroke="#333" stroke-width="3"/>
+<rect x="522" y="490" width="76" height="80" rx="0" fill="#e7f1d9" stroke="#555" stroke-width="2"/>
+<rect x="538" y="480" width="10" height="80" rx="0" fill="#6b3a1a" stroke="#333" stroke-width="1"/>
+<rect x="572" y="480" width="10" height="80" rx="0" fill="#a9b0b6" stroke="#333" stroke-width="1"/>
+<text x="543" y="474" text-anchor="middle" font-size="13" fill="#c33" font-weight="bold">+</text>
+<text x="577" y="474" text-anchor="middle" font-size="13" fill="#15a" font-weight="bold">−</text>
+<text x="560" y="588" text-anchor="middle" font-size="11" fill="#555">about 2 V</text>
+<path d="M577,480 V500 M577,480 q45,-18 88,0" fill="none" stroke="#333" stroke-width="3"/>
+<rect x="627" y="490" width="76" height="80" rx="0" fill="#e7f1d9" stroke="#555" stroke-width="2"/>
+<rect x="643" y="480" width="10" height="80" rx="0" fill="#6b3a1a" stroke="#333" stroke-width="1"/>
+<rect x="677" y="480" width="10" height="80" rx="0" fill="#a9b0b6" stroke="#333" stroke-width="1"/>
+<text x="648" y="474" text-anchor="middle" font-size="13" fill="#c33" font-weight="bold">+</text>
+<text x="682" y="474" text-anchor="middle" font-size="13" fill="#15a" font-weight="bold">−</text>
+<text x="665" y="588" text-anchor="middle" font-size="11" fill="#555">about 2 V</text>
+<path d="M123,480 V496 H60" fill="none" stroke="#c33" stroke-width="3"/>
+<text x="56" y="500" text-anchor="end" font-size="16" fill="#c33" font-weight="bold">+</text>
+<path d="M682,480 V496 H760" fill="none" stroke="#15a" stroke-width="3"/>
+<text x="764" y="500" text-anchor="start" font-size="16" fill="#15a" font-weight="bold">−</text>
+</svg>

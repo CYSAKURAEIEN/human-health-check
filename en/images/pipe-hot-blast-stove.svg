@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="Section of a pipe hot-blast stove: a row of cast-iron U-pipes in a brick combustion chamber; cold blast enters from the cold-blast main, hot blast leaves by the hot-blast main at about 150-350°C; the chamber burns coal or top gas and the flue gas goes up the chimney" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Section of a pipe hot-blast stove</title>
+<defs><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#777"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Section of a pipe hot-blast stove (build this first)</text>
+<rect x="170" y="70" width="330" height="250" fill="#fff3e8" stroke="#b5482d" stroke-width="12"/>
+<rect x="440" y="40" width="40" height="34" fill="#b5482d"/>
+<path d="M460,64 V44" stroke="#777" stroke-width="2" marker-end="url(#g)"/>
+<text x="488" y="56" font-size="12.5" fill="#333">Chimney</text>
+<rect x="190" y="285" width="290" height="16" fill="#9ec5e8" stroke="#0b5cad"/>
+<rect x="190" y="264" width="290" height="16" fill="#f2a07a" stroke="#c33"/>
+<g fill="none" stroke="#555" stroke-width="7">
+<path d="M210,285 V120 Q210,100 230,100 Q250,100 250,120 V280"/>
+<path d="M280,285 V120 Q280,100 300,100 Q320,100 320,120 V280"/>
+<path d="M350,285 V120 Q350,100 370,100 Q390,100 390,120 V280"/>
+<path d="M420,285 V120 Q420,100 440,100 Q460,100 460,120 V280"/>
+</g>
+<g fill="#f3a333" opacity="0.8">
+<path d="M262,250 Q266,200 270,240 Q272,190 276,250 Z"/><path d="M332,250 Q336,195 340,240 Q343,185 346,250 Z"/><path d="M402,250 Q406,200 410,240 Q412,190 416,250 Z"/>
+</g>
+<path d="M265,215 Q300,130 330,120" fill="none" stroke="#c33" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#r)"/>
+<path d="M410,200 Q440,90 458,82" fill="none" stroke="#c33" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#r)"/>
+<text x="335" y="90" font-size="12" text-anchor="middle" fill="#c33">Hot flue gas round the U-pipes → chimney</text>
+<text x="335" y="342" font-size="12.5" text-anchor="middle" fill="#333">Coal burns in the chamber, or top gas enters at the side; flames play between the U-pipes</text>
+<path d="M40,240 H160" stroke="#777" stroke-width="8"/>
+<path d="M150,240 H170" stroke="#777" stroke-width="2" marker-end="url(#g)"/>
+<rect x="50" y="200" width="60" height="30" fill="#eee" stroke="#555"/>
+<text x="80" y="220" font-size="12" text-anchor="middle" fill="#333">Dust box</text>
+<text x="20" y="190" font-size="12.5" font-weight="bold" fill="#555">Top gas</text>
+<text x="20" y="262" font-size="12" fill="#555">(about 20-30% CO)</text>
+<path d="M60,293 H186" stroke="#0b5cad" stroke-width="3" marker-end="url(#b)"/>
+<text x="20" y="312" font-size="12.5" font-weight="bold" fill="#0b5cad">Cold blast</text>
+<text x="20" y="286" font-size="12" fill="#0b5cad">Cold-blast main</text>
+<path d="M484,272 H640" stroke="#c33" stroke-width="3" marker-end="url(#r)"/>
+<text x="516" y="246" font-size="12.5" font-weight="bold" fill="#c33">Hot blast</text><text x="516" y="262" font-size="12.5" font-weight="bold" fill="#c33">150-350°C → tuyeres</text>
+<text x="520" y="292" font-size="12" fill="#c33">Hot-blast main</text>
+<text x="520" y="120" font-size="12.5" fill="#333">Cast-iron U-pipes</text>
+<path d="M516,116 H466" stroke="#555" stroke-width="1"/>
+<text x="520" y="140" font-size="12" fill="#555">Any hotter: pipes burn out and leak</text>
+<text x="520" y="160" font-size="12" fill="#555">Flanged joints sealed with</text>
+<text x="520" y="176" font-size="12" fill="#555">asbestos and fireclay</text>
+<rect x="110" y="356" width="500" height="38" rx="8" fill="#fde8e8" stroke="#c33"/>
+<text x="360" y="380" font-size="13" font-weight="bold" text-anchor="middle" fill="#a11">Light: fire first, then gas · Shut down: gas off first, then ventilate</text>
+</svg>

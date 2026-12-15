@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" role="img" aria-label="Tolerance zones of clearance, transition and interference fits (25 mm diameter, hole basis): the hole stays at 25.00-25.02 mm; in a clearance fit the shaft is about 0.02-0.06 mm smaller than the hole, in a transition fit about ±0.01 mm, in an interference fit about 0.02-0.04 mm larger" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Tolerance zones of three kinds of fit</title>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Clearance, transition and interference fits (25 mm, hole basis)</text>
+<text x="360" y="50" font-size="13" text-anchor="middle" fill="#555">Vertical: deviation (enlarged); hole fixed, shaft varied; labels compare shaft with hole</text>
+<path d="M60,250 H700" stroke="#333" stroke-width="2"/>
+<text x="56" y="254" font-size="13" text-anchor="end" fill="#222">25.00</text>
+<g font-size="12" fill="#555" text-anchor="end">
+<text x="56" y="194">+0.02</text><text x="56" y="134">+0.04</text><text x="56" y="314">−0.02</text><text x="56" y="374">−0.04</text><text x="56" y="434">−0.06</text>
+</g>
+<g stroke="#ddd" stroke-width="1"><path d="M60,190 H700 M60,130 H700 M60,310 H700 M60,370 H700 M60,430 H700"/></g>
+<rect x="80" y="190" width="120" height="60" fill="#cfe3f3" stroke="#0b5cad" stroke-width="2"/>
+<text x="140" y="216" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b5cad">Hole</text>
+<text x="140" y="236" font-size="12" text-anchor="middle" fill="#0b5cad">25.00-25.02</text>
+<text x="140" y="280" font-size="12" text-anchor="middle" fill="#555">Standard reamer</text>
+<rect x="250" y="310" width="110" height="120" fill="#e2f1e0" stroke="#2a6b2a" stroke-width="2"/>
+<text x="305" y="364" font-size="14" font-weight="bold" text-anchor="middle" fill="#2a6b2a">Shaft</text>
+<text x="305" y="384" font-size="12" text-anchor="middle" fill="#2a6b2a">0.02-0.06 smaller</text>
+<text x="305" y="94" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">Clearance fit</text>
+<text x="305" y="112" font-size="12" text-anchor="middle" fill="#555">Turns, slides freely</text>
+<rect x="410" y="220" width="110" height="60" fill="#fff3c4" stroke="#b08900" stroke-width="2"/>
+<text x="465" y="246" font-size="14" font-weight="bold" text-anchor="middle" fill="#8a5a00">Shaft</text>
+<text x="465" y="266" font-size="12" text-anchor="middle" fill="#8a5a00">±0.01</text>
+<text x="465" y="94" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">Transition fit</text>
+<text x="465" y="112" font-size="12" text-anchor="middle" fill="#555">Pushed in by hand or mallet</text>
+<rect x="570" y="130" width="110" height="60" fill="#fde7d4" stroke="#c33" stroke-width="2"/>
+<text x="625" y="156" font-size="14" font-weight="bold" text-anchor="middle" fill="#c33">Shaft</text>
+<text x="625" y="176" font-size="12" text-anchor="middle" fill="#c33">0.02-0.04 larger</text>
+<text x="625" y="94" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">Interference fit</text>
+<text x="625" y="112" font-size="12" text-anchor="middle" fill="#555">Pressed or shrunk on</text>
+<g font-size="12" fill="#333" text-anchor="middle">
+<text x="305" y="452">Shaft in bearing, piston rod in guide</text>
+<text x="465" y="320">Gear on shaft (keyed)</text>
+<text x="625" y="222">Wheel on axle, bearing bush</text>
+</g>
+</svg>

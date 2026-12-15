@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" role="img" aria-label="Section of a cupola: cylindrical shell lined with firebrick, layers of coke and iron charged through the charging door, the bed coke below, a ring-shaped wind box and a row of tuyeres, the tap hole at the bottom and the slag hole a little higher" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Section of a cupola</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker>
+</defs>
+<text x="320" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Section of a cupola</text>
+<rect x="180" y="50" width="160" height="350" fill="#b5482d" stroke="#333" stroke-width="2"/>
+<rect x="196" y="50" width="128" height="334" fill="#fff"/>
+<path d="M196,50 V44 M324,50 V44" stroke="#333" stroke-width="2"/>
+<rect x="324" y="96" width="16" height="44" fill="#fff"/>
+<path d="M340,96 H380 M340,140 L380,140" stroke="#333" stroke-width="2"/>
+<text x="386" y="114" font-size="13" font-weight="bold" fill="#222">Charging door</text>
+<text x="386" y="132" font-size="12" fill="#444">Coke/iron layers + a little limestone</text>
+<g>
+<rect x="198" y="140" width="124" height="22" fill="#333"/><rect x="198" y="162" width="124" height="16" fill="#8f99a3"/>
+<rect x="198" y="178" width="124" height="22" fill="#333"/><rect x="198" y="200" width="124" height="16" fill="#8f99a3"/>
+<rect x="198" y="216" width="124" height="22" fill="#333"/><rect x="198" y="238" width="124" height="16" fill="#8f99a3"/>
+</g>
+<text x="386" y="176" font-size="12" fill="#222">Black: coke · grey: iron</text>
+<text x="386" y="194" font-size="12" fill="#222">Iron : coke about 8:1 to 10:1 (by weight)</text>
+<rect x="198" y="254" width="124" height="80" fill="#3a2a22"/>
+<g fill="#f3a333"><circle cx="230" cy="300" r="5"/><circle cx="270" cy="285" r="4"/><circle cx="295" cy="310" r="5"/><circle cx="250" cy="320" r="4"/></g>
+<text x="260" y="276" font-size="12" text-anchor="middle" fill="#fff">Bed coke</text>
+<path d="M360,254 V330" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="386" y="290" font-size="12" fill="#222">Bed coke: about 0.6-1 m above tuyeres</text>
+<text x="386" y="306" font-size="12" fill="#222">Burn bed coke hot, then charge iron</text>
+<rect x="198" y="358" width="124" height="26" fill="#e85a1a"/>
+<rect x="198" y="348" width="124" height="10" fill="#9c8b6b"/>
+<rect x="150" y="318" width="30" height="30" fill="#cfd8e3" stroke="#333"/>
+<rect x="340" y="318" width="30" height="30" fill="#cfd8e3" stroke="#333"/>
+<path d="M180,333 H204 M340,333 H316" stroke="#0b5cad" stroke-width="5"/>
+<path d="M90,333 H146" stroke="#0b5cad" stroke-width="3" marker-end="url(#b)"/>
+<text x="20" y="312" font-size="13" font-weight="bold" fill="#0b5cad">Wind box (ring)</text>
+<text x="20" y="356" font-size="12" fill="#0b5cad">Blast about 3-8 kPa</text>
+<text x="20" y="372" font-size="12" fill="#0b5cad">A row of 3-6 tuyeres</text>
+<path d="M380,333 V400" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="386" y="356" font-size="12" fill="#222">Tuyeres about 0.4-0.6 m above bottom</text>
+<path d="M180,378 H130" stroke="#e85a1a" stroke-width="5"/>
+<text x="20" y="400" font-size="12.5" font-weight="bold" fill="#c33">Tap hole (lowest point)</text>
+<path d="M340,352 H344" stroke="#9c8b6b" stroke-width="5"/>
+<path d="M340,352 L420,352" stroke="#9c8b6b" stroke-width="0"/>
+<text x="386" y="378" font-size="12.5" font-weight="bold" fill="#6b5a3a">Slag hole (higher, at the back)</text>
+<path d="M150,400 H370" stroke="#555" stroke-width="4"/>
+<path d="M200,400 V430 M320,400 V430" stroke="#555" stroke-width="5"/>
+<path d="M196,442 H324" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="260" y="456" font-size="12" text-anchor="middle" fill="#222">Inside diameter about 0.5-1 m</text>
+<path d="M140,140 V333" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="132" y="236" font-size="12" text-anchor="middle" fill="#222" transform="rotate(-90 132 236)">Tuyeres → door: about 3-5 m</text>
+<text x="20" y="80" font-size="12.5" font-weight="bold" fill="#222">Steel/cast-iron shell</text>
+<text x="20" y="98" font-size="12" fill="#444">Firebrick lining</text>
+<path d="M110,94 L180,110" stroke="#999"/>
+<rect x="386" y="410" width="240" height="40" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="396" y="434" font-size="12" fill="#333">A 0.6 m cupola melts about 1-2 t an hour</text>
+</svg>

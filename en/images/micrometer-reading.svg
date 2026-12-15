@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="The construction and reading of a micrometer: frame, anvil, spindle, sleeve, thimble and ratchet; reading example: 12.5 mm showing on the sleeve, thimble division 23 on the datum line, reading 12.73 mm" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>The construction and reading of a micrometer</title>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">The construction and reading of a micrometer</text>
+<path d="M60,90 H150 V110 H84 V130 H250 V112 H272 V148 H60 Z" fill="#9aa3ad" stroke="#333" stroke-width="1.5"/>
+<rect x="150" y="92" width="20" height="16" fill="#555"/>
+<text x="160" y="144" font-size="12" fill="#fff" text-anchor="middle">Frame</text>
+<text x="158" y="82" font-size="12" text-anchor="middle" fill="#222">Anvil</text>
+<rect x="170" y="86" width="20" height="28" fill="#f3a333" stroke="#333"/>
+<text x="122" y="125" font-size="12" text-anchor="middle" fill="#222">Work (orange)</text>
+<rect x="190" y="94" width="50" height="12" fill="#ccc" stroke="#333"/>
+<text x="215" y="82" font-size="12" text-anchor="middle" fill="#222">Spindle</text>
+<rect x="200" y="88" width="170" height="24" fill="#e8e8e8" stroke="#333"/>
+<path d="M240,100 H370" stroke="#333" stroke-width="1"/>
+<g stroke="#333" stroke-width="1">
+<path d="M240,100 v-10 M250,100 v-6 M260,100 v-6 M270,100 v-6 M280,100 v-6 M290,100 v-10 M300,100 v-6 M310,100 v-6 M320,100 v-6 M330,100 v-6 M340,100 v-10 M350,100 v-6 M360,100 v-6"/>
+<path d="M245,100 v6 M255,100 v6 M265,100 v6 M275,100 v6 M285,100 v6 M295,100 v6 M305,100 v6 M315,100 v6 M325,100 v6 M335,100 v6 M345,100 v6 M355,100 v6 M365,100 v6"/>
+</g>
+<path d="M365,82 H470 V118 H365 Z" fill="#d9e2ec" stroke="#333" stroke-width="1.5"/>
+<rect x="470" y="88" width="30" height="24" fill="#bbb" stroke="#333"/>
+<text x="485" y="132" font-size="12" text-anchor="middle" fill="#222">Ratchet</text>
+<text x="418" y="76" font-size="12" text-anchor="middle" fill="#222">Thimble (50 divisions)</text>
+<text x="320" y="128" font-size="12" text-anchor="middle" fill="#222">Sleeve</text>
+
+<rect x="20" y="160" width="680" height="190" rx="8" fill="#f9f9f9" stroke="#ccc"/>
+<text x="40" y="186" font-size="14" font-weight="bold" fill="#222">Reading enlarged (example: 12.73 mm)</text>
+<rect x="60" y="230" width="360" height="40" fill="#e8e8e8" stroke="#333"/>
+<path d="M60,250 H420" stroke="#333" stroke-width="1.5"/>
+<g stroke="#333" stroke-width="1.5">
+<path d="M70,250 v-18 M98,250 v-10 M126,250 v-10 M154,250 v-10 M182,250 v-10 M210,250 v-18 M238,250 v-10 M266,250 v-10 M294,250 v-10 M322,250 v-10 M350,250 v-18 M378,250 v-10 M406,250 v-10"/>
+<path d="M84,250 v10 M112,250 v10 M140,250 v10 M168,250 v10 M196,250 v10 M224,250 v10 M252,250 v10 M280,250 v10 M308,250 v10 M336,250 v10 M364,250 v10 M392,250 v10 M420,250 v10"/>
+</g>
+<g font-size="12" fill="#222" text-anchor="middle"><text x="70" y="226">0</text><text x="210" y="226">5</text><text x="350" y="226">10</text></g>
+<text x="60" y="290" font-size="12" fill="#555">Top: 1 mm; bottom: half mm; middle line: datum</text>
+<path d="M420,210 H560 V290 H420 Z" fill="#d9e2ec" stroke="#333" stroke-width="1.5"/>
+<g stroke="#333" stroke-width="1.2">
+<path d="M420,214 h10 M420,226 h16 M420,238 h10 M420,250 h10 M420,262 h10 M420,274 h10 M420,286 h16"/>
+</g>
+<g font-size="11" fill="#222"><text x="440" y="230">25</text><text x="434" y="254" fill="#c33" font-weight="bold">23</text><text x="440" y="290">20</text></g>
+<path d="M420,250 H432" stroke="#c33" stroke-width="2.5"/>
+<text x="470" y="236" font-size="12" fill="#222">Thimble edge</text>
+<text x="470" y="252" font-size="12" fill="#222">at 12.5</text>
+<g font-size="14" fill="#222">
+<text x="40" y="320">Sleeve: 12 mm + half-mm line = <tspan font-weight="bold">12.5 mm</tspan></text>
+<text x="40" y="342">Thimble: division <tspan fill="#c33" font-weight="bold">23</tspan> on the datum = 0.23 mm  →  reading = 12.5 + 0.23 = <tspan font-weight="bold" fill="#0b5cad">12.73 mm</tspan></text>
+</g>
+<rect x="20" y="362" width="680" height="48" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="36" y="382" font-size="13" fill="#333">Principle: screw pitch 0.5 mm, 0.5 mm per turn; thimble 50 divisions, each 0.5 ÷ 50 = 0.01 mm</text>
+<text x="36" y="400" font-size="13" fill="#333">Turn the ratchet until it slips: the same force every time (about 5-10 N), so different people get the same result</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" role="img" aria-label="Along the river from upstream to downstream: the water intake (no industry of any kind and no dumping on the stretch above the intake or round the source), housing, general workshops (joinery, machine shop), smelting, coking and foundry, chemicals and tanning, waste tips (not on the river beach); across the prevailing wind, housing goes upwind and coke ovens, chemical works and lime kilns downwind; coking, chemicals and tanning at least a few hundred m from homes and water sources; forge, foundry and boiler house at least about 10 m from timber buildings and granaries against fire" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Industrial zoning along the river and wind</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a5fb4"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#888"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">Industrial zoning along the river and wind</text>
+<path d="M0,300 C150,285 300,315 450,300 C600,285 700,312 820,300" fill="none" stroke="#4a8ac8" stroke-width="28"/>
+<text x="30" y="340" text-anchor="start" font-size="13" fill="#1a5fb4" font-weight="bold">upstream</text>
+<text x="790" y="340" text-anchor="end" font-size="13" fill="#1a5fb4" font-weight="bold">downstream</text>
+<path d="M360,330 H460" fill="none" stroke="#1a5fb4" stroke-width="2" marker-end="url(#a)"/>
+<text x="410" y="350" text-anchor="middle" font-size="11" fill="#1a5fb4">direction of flow</text>
+<path d="M60,70 H200" fill="none" stroke="#888" stroke-width="3" marker-end="url(#g)"/>
+<text x="210" y="74" text-anchor="start" font-size="11" fill="#555">prevailing wind (schematic; wind need not follow the river; plan for it separately)</text>
+<rect x="20" y="110" width="115" height="140" rx="6" fill="#dff0ff" stroke="#666" stroke-width="1.5"/>
+<text x="77" y="160" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">water intake</text>
+<text x="77" y="182" text-anchor="middle" font-size="10" fill="#555">no industry upstream</text>
+<text x="77" y="197" text-anchor="middle" font-size="10" fill="#555">no dumping</text>
+<rect x="150" y="110" width="115" height="140" rx="6" fill="#e8f5e0" stroke="#666" stroke-width="1.5"/>
+<text x="207" y="160" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">housing</text>
+<text x="207" y="182" text-anchor="middle" font-size="10" fill="#555">upwind</text>
+<rect x="280" y="110" width="115" height="140" rx="6" fill="#f4f4f4" stroke="#666" stroke-width="1.5"/>
+<text x="337" y="152" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">general</text><text x="337" y="168" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">workshops</text>
+<text x="337" y="186" text-anchor="middle" font-size="10" fill="#555">joinery, machine shop</text>
+<rect x="410" y="110" width="115" height="140" rx="6" fill="#f3e0cc" stroke="#666" stroke-width="1.5"/>
+<text x="467" y="160" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">smelting, coking</text>
+<text x="467" y="178" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">foundry</text>
+<text x="467" y="200" text-anchor="middle" font-size="10" fill="#555">a few hundred m</text><text x="467" y="212" text-anchor="middle" font-size="10" fill="#555">from homes</text>
+<rect x="560" y="110" width="115" height="140" rx="6" fill="#f3d9d9" stroke="#666" stroke-width="1.5"/>
+<text x="617" y="152" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">chemicals,</text><text x="617" y="168" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">tanning</text>
+<text x="617" y="186" text-anchor="middle" font-size="10" fill="#555">a few hundred m from</text><text x="617" y="198" text-anchor="middle" font-size="10" fill="#555">homes, water</text>
+<rect x="690" y="110" width="115" height="140" rx="6" fill="#e0d8cc" stroke="#666" stroke-width="1.5"/>
+<text x="747" y="160" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">waste tips</text>
+<text x="747" y="182" text-anchor="middle" font-size="10" fill="#555">not on the</text><text x="747" y="194" text-anchor="middle" font-size="10" fill="#555">river beach</text>
+<path d="M77,250 V286" fill="none" stroke="#1a5fb4" stroke-width="3"/>
+<rect x="65" y="280" width="24" height="10" rx="0" fill="#fff" stroke="#1a5fb4" stroke-width="1.5"/>
+<path d="M460,110 q10,-14 25,-10 q14,-16 30,-6" fill="none" stroke="#999" stroke-width="2"/>
+<path d="M610,110 q10,-14 25,-10 q14,-16 30,-6" fill="none" stroke="#999" stroke-width="2"/>
+<text x="410" y="390" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">Housing upwind and upstream; coke ovens, chemical works, lime kilns downwind and downstream</text>
+<text x="410" y="410" text-anchor="middle" font-size="12" fill="#555">Forge, foundry, boiler house at least about 10 m from timber buildings and granaries (fire)</text>
+</svg>

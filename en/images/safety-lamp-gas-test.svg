@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-label="The safety lamp and the flame cap: the oil lamp is enclosed in a fine iron-gauze cylinder so the flame cannot get out; to test for firedamp raise it slowly from floor to roof — a small pale blue cap at about 1.5-2%, a very clear cap at about 3-4%, the gauze full of blue flame means the explosive range" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Structure of the safety lamp and the flame cap</title>
+<defs><pattern id="mesh" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0,0 L6,6 M6,0 L0,6" stroke="#888" stroke-width="0.7"/></pattern></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Structure of the safety lamp and the flame cap</text>
+<g stroke="#333" stroke-width="1.5">
+<path d="M110,60 H150 L156,76 H104 Z" fill="#999"/>
+<rect x="114" y="40" width="32" height="20" rx="6" fill="none"/>
+<rect x="100" y="76" width="60" height="180" fill="url(#mesh)"/>
+<path d="M96,76 V256 M164,76 V256" stroke-width="3"/>
+<rect x="96" y="256" width="68" height="44" fill="#c9a35b"/>
+<rect x="104" y="300" width="52" height="10" fill="#777"/>
+</g>
+<path d="M130,250 V236" stroke="#555" stroke-width="3"/>
+<path d="M130,236 Q124,226 130,214 Q136,226 130,236 Z" fill="#f3a333"/>
+<g font-size="13" fill="#222">
+<text x="176" y="72">Top cap</text>
+<text x="176" y="140">Fine iron-gauze cylinder</text>
+<text x="176" y="156" font-size="12" fill="#555">About 10-11 wires per cm</text>
+<text x="176" y="230">Flame (wick turned down)</text>
+<text x="176" y="282">Oil vessel</text>
+<text x="176" y="306">Lock (never open below)</text>
+</g>
+<text x="40" y="340" font-size="12.5" fill="#333">Principle: firedamp passes in and burns inside;</text>
+<text x="40" y="358" font-size="12.5" fill="#333">the wire cools the flame, so it cannot get out</text>
+<line x1="360" y1="44" x2="360" y2="370" stroke="#ccc" stroke-width="1.5"/>
+<text x="540" y="56" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">Raise slowly from floor to roof</text>
+<g>
+<path d="M380,300 H700" stroke="#999"/>
+<!-- 1 -->
+<path d="M420,300 Q412,284 420,270 Q428,284 420,300 Z" fill="#f3a333"/>
+<text x="420" y="324" font-size="13" text-anchor="middle" fill="#222">No change</text>
+<text x="420" y="342" font-size="12" text-anchor="middle" fill="#2a6b2a">Very little</text>
+<!-- 2 -->
+<path d="M500,300 Q492,284 500,270 Q508,284 500,300 Z" fill="#f3a333"/>
+<path d="M500,270 Q488,256 500,240 Q512,256 500,270 Z" fill="#9ec3ff" opacity="0.8"/>
+<text x="500" y="324" font-size="13" text-anchor="middle" fill="#222">Pale cap</text>
+<text x="500" y="342" font-size="12" text-anchor="middle" fill="#b08900">About 1.5-2%</text>
+<!-- 3 -->
+<path d="M580,300 Q572,284 580,270 Q588,284 580,300 Z" fill="#f3a333"/>
+<path d="M580,270 Q562,240 580,200 Q598,240 580,270 Z" fill="#6fa8ff" opacity="0.85"/>
+<text x="580" y="324" font-size="13" text-anchor="middle" fill="#222">Clear cap</text>
+<text x="580" y="342" font-size="12" text-anchor="middle" fill="#c60">About 3-4%</text>
+<!-- 4 -->
+<rect x="640" y="110" width="44" height="190" fill="url(#mesh)" stroke="#333"/>
+<rect x="642" y="112" width="40" height="186" fill="#3b7ddd" opacity="0.55"/>
+<text x="662" y="324" font-size="13" text-anchor="middle" fill="#c33" font-weight="bold">Gauze full</text>
+<text x="662" y="342" font-size="13" text-anchor="middle" fill="#c33" font-weight="bold">of blue flame</text>
+</g>
+<text x="420" y="110" font-size="12.5" fill="#555">Taller cap,</text>
+<text x="420" y="128" font-size="12.5" fill="#555">higher concentration</text>
+<text x="390" y="160" font-size="12.5" fill="#555">Read in the dark, eyes adapted first</text>
+<rect x="20" y="376" width="680" height="54" rx="8" fill="#fdecec" stroke="#c33"/>
+<text x="36" y="398" font-size="13" fill="#a00">⚠ Gauze full of blue flame = explosive range: no sudden moves, lower the lamp, get out</text>
+<text x="36" y="418" font-size="13" fill="#a00">⚠ Fails if the gauze is holed, red-hot or sooted; never look for firedamp with a naked flame</text>
+</svg>

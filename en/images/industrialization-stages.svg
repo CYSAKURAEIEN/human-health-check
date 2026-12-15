@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 610" width="720" height="610" role="img" aria-label="The six stages of industrialisation and how they match the part 09 technology tree. Throughout: organisation (division of labour, standards, drawings, schools, bookkeeping), chapter 12. Stage 1 water-powered mechanisation: water wheels and windmills, mills, tilt hammers, blowing, chapter 01. Stage 2 machine tools and measurement: surface plates, lathes, lead screws, gauges, chapter 02. Stage 3 coal, coke and iron: coal pits, coking, blast furnaces, puddling, rolling, chapters 03 and 04. Stages 1 to 3 match part 09 stage 2, metallurgy and machinery. Stage 4 steam power: atmospheric engine, Watt engine, high-pressure boiler, chapters 05, 06 and 07, matching part 09 stage 4, power. Stage 5 basic chemical industry: sulphuric acid, soda ash, bleaching powder, fertiliser, glass, chapter 08, can run alongside stages 3 and 4, matching part 09 stage 3, basic chemical industry and materials. Stage 6 electricity: batteries and telegraph, generators and motors, small grid, chapters 09, 10 and 11; with salvaged copper wire and magnets it can come much earlier; matches part 09 stage 5, electricity. The stages overlap: when one stage begins, the one before keeps growing" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>The six stages of industrialisation</title>
+<defs>
+<marker id="arK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+</defs>
+<text x="360" y="30" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">The six stages of industrialisation</text>
+<text x="360" y="54" font-size="14" text-anchor="middle" fill="#555">Left: stages and chapters of this part; right: matching stages of the part 09 roadmap</text>
+
+<rect x="60" y="70" width="410" height="36" rx="8" fill="#f3eccf" stroke="#b39b3a" stroke-width="1.5"/>
+<text x="265" y="94" font-size="15" text-anchor="middle" fill="#222"><tspan font-weight="bold">Throughout: organisation</tspan> (standards, schools…) Ch. 12</text>
+
+<g stroke="#333" stroke-width="1.5">
+<rect x="60" y="120" width="410" height="54" rx="8" fill="#dff0f7"/>
+<rect x="60" y="190" width="410" height="54" rx="8" fill="#dff0f7"/>
+<rect x="60" y="260" width="410" height="54" rx="8" fill="#dff0f7"/>
+<rect x="60" y="330" width="410" height="54" rx="8" fill="#fde7d4"/>
+<rect x="60" y="400" width="410" height="54" rx="8" fill="#e8e1f3"/>
+<rect x="60" y="470" width="410" height="54" rx="8" fill="#fff3c4"/>
+</g>
+<g fill="#222" font-size="15">
+<text x="74" y="143" font-weight="bold">Stage 1 Water-powered mechanisation</text><text x="456" y="143" text-anchor="end" fill="#0b5cad">Ch. 01</text>
+<text x="74" y="164" font-size="13" fill="#444">Water wheels, windmills, mills, tilt hammers, blowing</text>
+<text x="74" y="213" font-weight="bold">Stage 2 Machine tools and measurement</text><text x="456" y="213" text-anchor="end" fill="#0b5cad">Ch. 02</text>
+<text x="74" y="234" font-size="13" fill="#444">Surface plates, lathes, lead screws, gauges</text>
+<text x="74" y="283" font-weight="bold">Stage 3 Coal, coke and iron</text><text x="456" y="283" text-anchor="end" fill="#0b5cad">Ch. 03, 04</text>
+<text x="74" y="304" font-size="13" fill="#444">Coal pits, coking, blast furnaces, puddling, rolling</text>
+<text x="74" y="353" font-weight="bold">Stage 4 Steam power</text><text x="456" y="353" text-anchor="end" fill="#0b5cad">Ch. 05, 06, 07</text>
+<text x="74" y="374" font-size="13" fill="#444">Atmospheric engine → Watt engine → high-pressure boiler</text>
+<text x="74" y="423" font-weight="bold">Stage 5 Basic chemical industry</text><text x="456" y="423" text-anchor="end" fill="#0b5cad">Ch. 08</text>
+<text x="74" y="444" font-size="13" fill="#444">Sulphuric acid, soda ash, bleaching powder, fertiliser, glass</text>
+<text x="74" y="493" font-weight="bold">Stage 6 Electricity</text><text x="456" y="493" text-anchor="end" fill="#0b5cad">Ch. 09, 10, 11</text>
+<text x="74" y="514" font-size="13" fill="#444">Batteries, telegraph → generators, motors → small grid</text>
+</g>
+<g stroke="#444" stroke-width="2" marker-end="url(#arK)">
+<path d="M265,174 v14"/><path d="M265,244 v14"/><path d="M265,314 v14"/><path d="M265,384 v14"/><path d="M265,454 v14"/>
+</g>
+
+<!-- parallel and early -->
+<path d="M58,427 H38 V287 H56" fill="none" stroke="#8a5cc2" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arK)"/>
+<text x="28" y="357" font-size="13" fill="#8a5cc2" text-anchor="middle" transform="rotate(-90 28 357)">Alongside 3 and 4</text>
+<path d="M14,497 H6 V140 H56" fill="none" stroke="#b08900" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arK)"/>
+
+<!-- part 09 -->
+<g stroke="#999" stroke-width="1.5" fill="#f5f8fc">
+<rect x="510" y="120" width="190" height="194" rx="8"/>
+<rect x="510" y="330" width="190" height="54" rx="8"/>
+<rect x="510" y="400" width="190" height="54" rx="8"/>
+<rect x="510" y="470" width="190" height="54" rx="8"/>
+</g>
+<g fill="#222" font-size="14" text-anchor="middle">
+<text x="605" y="212" font-weight="bold">Part 09 stage 2</text>
+<text x="605" y="234">Metallurgy and machinery</text>
+<text x="605" y="353" font-weight="bold">Stage 4 Power</text>
+<text x="605" y="374" font-size="13" fill="#555">Thermodynamics and engines</text>
+<text x="605" y="423" font-weight="bold">Stage 3 Chemicals</text>
+<text x="605" y="444" font-size="13" fill="#555">Advanced chemistry</text>
+<text x="605" y="493" font-weight="bold">Stage 5 Electricity</text>
+<text x="605" y="514" font-size="13" fill="#555">Electrical eng. and electronics</text>
+</g>
+<g stroke="#999" stroke-width="1.5" stroke-dasharray="4 3">
+<path d="M470,217 H510"/><path d="M470,357 H510"/><path d="M470,427 H510"/><path d="M470,497 H510"/>
+</g>
+
+<rect x="20" y="540" width="680" height="58" rx="8" fill="#fff6e5" stroke="#d9a441" stroke-width="1.5"/>
+<text x="36" y="564" font-size="14" fill="#333">The stages overlap: when one stage begins, the one before keeps growing.</text>
+<text x="36" y="586" font-size="14" fill="#8a5a00">Yellow dashed line: with salvaged copper wire and magnets, electricity can come much earlier</text>
+</svg>

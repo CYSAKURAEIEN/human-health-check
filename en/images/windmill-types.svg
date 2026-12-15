@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="The shapes of four kinds of windmill compared: in the post mill the whole mill house turns round a central post; in the tower mill only the cap turns; the Chinese vertical-sail windmill has a vertical shaft and needs no turning into the wind; the multi-blade water-pumping windmill turns into the wind by its tail vane and drives a piston pump in the well" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>The shapes of four kinds of windmill compared</title>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">The shapes of four kinds of windmill compared</text>
+<g fill="none" stroke="#ccc" stroke-width="1.5">
+<rect x="8" y="44" width="170" height="416" rx="8"/><rect x="186" y="44" width="170" height="416" rx="8"/><rect x="364" y="44" width="170" height="416" rx="8"/><rect x="542" y="44" width="170" height="416" rx="8"/>
+</g>
+<g font-size="15" font-weight="bold" fill="#222" text-anchor="middle">
+<text x="93" y="68">Post mill</text><text x="271" y="68">Tower mill</text><text x="449" y="68">Chinese vertical-sail</text><text x="627" y="68">Multi-blade pumping</text>
+</g>
+<path d="M14,330 H172 M192,330 H350 M370,330 H528 M548,330 H706" stroke="#8b6b3d" stroke-width="2"/>
+
+<g stroke="#6b4a1f" stroke-width="2">
+<path d="M93,330 V250" stroke-width="8"/>
+<path d="M60,330 L93,280 L126,330" fill="none"/>
+<rect x="62" y="170" width="62" height="80" fill="#f3e6cf"/>
+<path d="M62,170 L93,150 L124,170" fill="#e5d3b0"/>
+<path d="M124,230 L165,320" stroke-width="4"/>
+</g>
+<g stroke="#555" stroke-width="2" fill="#fff">
+<path d="M70,180 L30,110 L42,104 L80,174 Z"/><path d="M70,180 L120,120 L130,130 L80,186 Z"/><path d="M70,180 L110,250 L98,256 L62,186 Z"/><path d="M70,180 L22,236 L14,226 L62,174 Z"/>
+</g>
+<circle cx="70" cy="180" r="5" fill="#333"/>
+<text x="150" y="315" font-size="12" text-anchor="end" fill="#222">Tail pole</text>
+<text x="104" y="300" font-size="12" fill="#222">Post</text>
+<g font-size="12.5" fill="#222"><text x="18" y="354">Whole house turns on post;</text><text x="18" y="372">push tail pole to face wind</text><text x="18" y="396" fill="#0b5cad">All timber, no tower</text><text x="18" y="414" fill="#c33">Size limited; overturns</text><text x="18" y="432" fill="#c33">easily in a gale</text></g>
+
+<g stroke="#6b4a1f" stroke-width="2">
+<path d="M240,330 L252,175 H290 L302,330 Z" fill="#e8e1d6"/>
+<path d="M248,175 Q271,145 294,175 Z" fill="#c8a165"/>
+<rect x="263" y="300" width="16" height="30" fill="#8b6b3d"/>
+</g>
+<g stroke="#555" stroke-width="2" fill="#fff" transform="translate(0,26)">
+<path d="M248,140 L200,76 L212,70 L256,134 Z"/><path d="M248,140 L310,82 L318,94 L256,146 Z"/><path d="M248,140 L300,206 L290,214 L240,146 Z"/><path d="M248,140 L196,200 L188,190 L240,134 Z"/>
+</g>
+<circle cx="248" cy="166" r="5" fill="#333"/>
+<text x="300" y="150" font-size="12" fill="#222">Cap turns</text>
+<text x="306" y="250" font-size="12" fill="#222">Masonry tower</text>
+<g font-size="12.5" fill="#222"><text x="196" y="354">Tower fixed, only cap turns</text><text x="196" y="372">(winch turns cap to wind)</text><text x="196" y="396" fill="#0b5cad">Can be tall; machines</text><text x="196" y="414" fill="#0b5cad">on several floors</text><text x="196" y="432" fill="#c33">Cap track must be accurate</text></g>
+
+<g stroke="#6b4a1f" stroke-width="2">
+<path d="M449,330 V120" stroke-width="5"/>
+<path d="M390,140 H508 M390,300 H508" stroke-width="3"/>
+</g>
+<g fill="#f6e7c4" stroke="#8b6b3d" stroke-width="1.5">
+<path d="M392,144 h22 v152 h-22 Z"/><path d="M420,144 h10 v152 h-10 Z" opacity="0.7"/><path d="M468,144 h6 v152 h-6 Z"/><path d="M484,144 h22 v152 h-22 Z"/>
+</g>
+<text x="449" y="112" font-size="12" text-anchor="middle" fill="#222">Vertical shaft, about 8 sails</text>
+<g font-size="12.5" fill="#222"><text x="374" y="354">Open to the wind downwind,</text><text x="374" y="372">edge-on to it upwind</text><text x="374" y="396" fill="#0b5cad">No turning to wind; simple</text><text x="374" y="414" fill="#c33">Efficiency 10-15%; large</text><text x="374" y="432" fill="#555">Lifts sea water at salt works</text></g>
+
+<g stroke="#555" stroke-width="2">
+<path d="M600,330 L622,160 L640,330 Z" fill="none"/>
+<path d="M606,280 H634 M612,230 H630" fill="none"/>
+<path d="M621,170 V330" stroke="#0b5cad" stroke-width="2"/>
+</g>
+<circle cx="612" cy="150" r="44" fill="none" stroke="#555" stroke-width="1.5"/>
+<g stroke="#555" stroke-width="2">
+<path d="M612,150 L612,106 M612,150 L643,119 M612,150 L656,150 M612,150 L643,181 M612,150 L612,194 M612,150 L581,181 M612,150 L568,150 M612,150 L581,119 M612,150 L629,109 M612,150 L653,133 M612,150 L653,167 M612,150 L629,191 M612,150 L595,191 M612,150 L571,167 M612,150 L571,133 M612,150 L595,109"/>
+</g>
+<path d="M620,150 H690 L700,130 L700,170 Z" fill="#e5d3b0" stroke="#6b4a1f" stroke-width="1.5"/>
+<text x="674" y="190" font-size="12" text-anchor="middle" fill="#222">Tail vane</text>
+<rect x="612" y="330" width="18" height="30" fill="none" stroke="#0b5cad" stroke-dasharray="3 2"/>
+<text x="636" y="352" font-size="12" fill="#0b5cad">Piston pump</text>
+<text x="565" y="250" font-size="12" text-anchor="middle" fill="#0b5cad">Pump rod</text>
+<g font-size="12.5" fill="#222"><text x="552" y="378">2-5 m across, a dozen to</text><text x="552" y="396">two dozen blades</text><text x="552" y="414" fill="#0b5cad">Starts in light wind</text><text x="552" y="432" fill="#c33">Slow; unsuited to milling</text><text x="552" y="450" fill="#c33">and generating</text></g>
+</svg>

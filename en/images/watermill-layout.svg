@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" role="img" aria-label="Overall layout of a water-powered works (plan): a low weir across the river and an intake sluice lead water into a headrace that follows the contour; at its end are the forebay and the essential spillway; through the control sluice, trash rack and trough the water falls on the wheel, and the tailrace returns it to the river" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Overall layout of a water-powered works</title>
+<defs><marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Overall layout of a water-powered works (plan)</text>
+
+<path d="M90,50 C130,160 230,270 330,330 S520,440 640,480" fill="none" stroke="#9cc3e6" stroke-width="50"/>
+<path d="M90,50 C130,160 230,270 330,330 S520,440 640,480" fill="none" stroke="#d6e9f7" stroke-width="44"/>
+<path d="M100,70 C130,150 200,230 270,285" fill="none" stroke="#0b5cad" stroke-width="2" marker-end="url(#arB)"/>
+<text x="40" y="160" font-size="15" font-weight="bold" fill="#0b5cad">River</text>
+<text x="40" y="180" font-size="12" fill="#555">Steep slope,</text>
+<text x="40" y="196" font-size="12" fill="#555">about 1/100-1/1000</text>
+
+<path d="M76,112 L148,92" stroke="#7a5a2a" stroke-width="7"/>
+<text x="40" y="222" font-size="13" fill="#222">Low weir (brown bar,</text><text x="40" y="238" font-size="12" fill="#555">top left): raises the level</text>
+<rect x="146" y="80" width="16" height="20" fill="#555"/>
+<text x="138" y="70" font-size="13" fill="#222">Intake sluice (shut in floods)</text>
+
+<path d="M160,90 H470 Q540,92 548,168" fill="none" stroke="#9cc3e6" stroke-width="14"/>
+<path d="M160,90 H470 Q540,92 548,168" fill="none" stroke="#d6e9f7" stroke-width="10"/>
+<path d="M240,90 H330" stroke="#0b5cad" stroke-width="2" marker-end="url(#arB)"/>
+<text x="250" y="122" font-size="14" font-weight="bold" fill="#222">Headrace: follows the contour</text>
+<text x="250" y="140" font-size="12" fill="#555">Slope about 1/1000-1/2000; the river drops, the channel hardly does</text>
+<text x="250" y="156" font-size="12" fill="#555">→ by the wheel it has "saved up" a fall</text>
+
+<rect x="500" y="168" width="130" height="68" rx="16" fill="#d6e9f7" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="565" y="198" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">Forebay</text>
+<text x="565" y="216" font-size="12" text-anchor="middle" fill="#555">Storage, settling</text>
+<path d="M500,220 Q430,250 372,326" fill="none" stroke="#9cc3e6" stroke-width="10"/>
+<path d="M480,230 Q440,252 408,286" fill="none" stroke="#0b5cad" stroke-width="2" marker-end="url(#arB)"/>
+<text x="352" y="232" font-size="13" font-weight="bold" fill="#c33">Spillway (essential!)</text>
+<text x="352" y="250" font-size="12" fill="#555">Surplus to river</text>
+
+<rect x="582" y="236" width="20" height="8" fill="#555"/>
+<path d="M580,250 h24 M584,246 v8 M590,246 v8 M596,246 v8 M602,246 v8" stroke="#333" stroke-width="1.2"/>
+<text x="612" y="252" font-size="12" fill="#222">Sluice + rack</text>
+<rect x="586" y="256" width="12" height="30" fill="#c8a165" stroke="#6b4a1f"/>
+<text x="612" y="276" font-size="12" fill="#222">Trough</text>
+<rect x="548" y="286" width="110" height="56" fill="none" stroke="#555" stroke-width="1.5" stroke-dasharray="5 3"/>
+<rect x="580" y="292" width="24" height="44" fill="#e5d3b0" stroke="#6b4a1f" stroke-width="2"/>
+<text x="664" y="308" font-size="13" font-weight="bold" fill="#222">Wheel</text>
+<text x="664" y="326" font-size="12" fill="#555">and works</text>
+<path d="M592,340 Q594,398 560,438" fill="none" stroke="#9cc3e6" stroke-width="12"/>
+<path d="M592,350 Q592,392 568,420" fill="none" stroke="#0b5cad" stroke-width="2" marker-end="url(#arB)"/>
+<text x="612" y="380" font-size="13" font-weight="bold" fill="#222">Tailrace</text>
+<text x="612" y="398" font-size="12" fill="#555">back to river; lower</text>
+<text x="612" y="414" font-size="12" fill="#555">than wheel bottom</text>
+
+<rect x="20" y="420" width="330" height="66" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="34" y="442" font-size="13" fill="#333">Channel and weir: often over half the work</text>
+<text x="34" y="462" font-size="13" fill="#333">Channel velocity about 0.3-0.8 m/s:</text><text x="34" y="480" font-size="13" fill="#333">too slow silts up, too fast washes out</text>
+</svg>

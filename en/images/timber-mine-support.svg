@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="Timber set support: in cross-section the cap is about 18-22 cm across, the two legs splay inwards at about 80° with their feet dug into the floor, lagging and wedges tighten it against the roof; clear width about 1.8-2.4 m, clear height about 1.8-2.0 m; in long section the sets are about 0.8-1.0 m apart" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Timber set support</title>
+<defs><marker id="d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Timber set support</text>
+<text x="200" y="56" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">Cross-section</text>
+<path d="M20,70 H380 V380 H20 Z" fill="#cfc6b4"/>
+<path d="M80,110 H320 L330,350 H70 Z" fill="#fff"/>
+<path d="M84,102 H316" stroke="#a07a43" stroke-width="6"/>
+<g stroke="#a07a43" stroke-width="5"><path d="M74,140 V330"/><path d="M326,140 V330"/></g>
+<rect x="80" y="110" width="240" height="20" rx="8" fill="#c8a165" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M96,130 L80,356" stroke="#c8a165" stroke-width="18"/>
+<path d="M304,130 L320,356" stroke="#c8a165" stroke-width="18"/>
+<path d="M96,130 L80,356 M304,130 L320,356" stroke="#6b4a1f" stroke-width="1"/>
+<path d="M60,350 H340" stroke="#555" stroke-width="2"/>
+<g fill="#8b4513"><path d="M140,102 l18,0 l-18,8 Z"/><path d="M240,102 l18,0 l-18,8 Z"/></g>
+<g font-size="12.5" fill="#222">
+<text x="200" y="90" text-anchor="middle">Lagging + wedges driven tight</text>
+<text x="200" y="124" text-anchor="middle" font-weight="bold">Cap Φ about 18-22 cm</text>
+<text x="110" y="250">Legs Φ about 16-20 cm</text>
+<text x="110" y="266">Splayed in at about 80°</text>
+<text x="200" y="372" text-anchor="middle">Feet dug about 10-20 cm into floor</text>
+</g>
+<path d="M104,300 H296" stroke="#c33" stroke-width="1.5" marker-start="url(#d)" marker-end="url(#d)"/>
+<text x="200" y="294" font-size="12.5" text-anchor="middle" fill="#c33">Clear width about 1.8-2.4 m</text>
+<path d="M226,132 V348" stroke="#c33" stroke-width="1.5" marker-start="url(#d)" marker-end="url(#d)"/>
+<text x="232" y="200" font-size="12.5" fill="#c33">Clear height</text><text x="232" y="216" font-size="12.5" fill="#c33">about 1.8-2.0 m</text>
+<text x="200" y="400" font-size="12" text-anchor="middle" fill="#555">Cap length = roadway width + about 0.3 m</text>
+
+<text x="560" y="56" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">Long section (along the roadway)</text>
+<path d="M410,90 H710 V110 H410 Z" fill="#cfc6b4"/>
+<path d="M410,110 H710" stroke="#a07a43" stroke-width="5"/>
+<g fill="#c8a165" stroke="#6b4a1f"><rect x="440" y="114" width="16" height="170"/><rect x="530" y="114" width="16" height="170"/><rect x="620" y="114" width="16" height="170"/></g>
+<path d="M410,286 H710" stroke="#555" stroke-width="2"/>
+<path d="M448,304 H538" stroke="#c33" stroke-width="1.5" marker-start="url(#d)" marker-end="url(#d)"/>
+<text x="493" y="322" font-size="12.5" text-anchor="middle" fill="#c33">Set spacing about 0.8-1.0 m</text>
+<text x="420" y="346" font-size="12.5" fill="#555">Poor roof: close to about 0.5-0.6 m</text>
+<rect x="410" y="358" width="300" height="50" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="422" y="378" font-size="12.5" fill="#333">Pine crackles before it fails — a natural alarm;</text>
+<text x="422" y="396" font-size="12.5" fill="#333">never use rotten, worm-eaten or knotty wood</text>
+</svg>

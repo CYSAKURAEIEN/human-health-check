@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-label="Hydrostatic test connections: boiler filled with cold water, vent cock at the highest point, safety valves removed and seats blanked off; hand pump with a calibrated pressure gauge and small safety valve, a second gauge on the boiler; circumference measured at three places; during the test people stay only at the side at a distance" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Hydrostatic test connections and where people stand</title>
+<defs><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker></defs>
+<text x="380" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Hydrostatic test: fill with cold water, pressurise with a hand pump</text>
+<rect x="140" y="110" width="380" height="160" rx="40" fill="#9ec5e8" stroke="#333" stroke-width="4"/>
+<text x="330" y="196" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b5cad">Filled with cold water (not below about 15°C)</text>
+<g stroke="#c33" stroke-width="2.5" stroke-dasharray="5 3"><path d="M190,106 V274 M330,106 V274 M470,106 V274"/></g>
+<text x="330" y="292" font-size="12" text-anchor="middle" fill="#c33">Circumference at 3 places (before and after)</text>
+<path d="M420,110 V80" stroke="#333" stroke-width="5"/>
+<rect x="412" y="74" width="16" height="10" fill="#555"/>
+<text x="436" y="70" font-size="12.5" font-weight="bold" fill="#222">Vent cock at highest point</text>
+<text x="436" y="86" font-size="11.5" fill="#444">close when only water, no bubbles</text>
+<rect x="250" y="98" width="40" height="12" fill="#555"/>
+<text x="214" y="70" font-size="12.5" font-weight="bold" fill="#222">Safety valves off, blanked</text>
+<path d="M270,74 V96" stroke="#999"/>
+<path d="M170,118 V84" stroke="#333" stroke-width="3"/>
+<circle cx="170" cy="70" r="14" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M170,70 L178,62" stroke="#333" stroke-width="2"/>
+<text x="20" y="66" font-size="12.5" font-weight="bold" fill="#222">Gauge ②</text>
+<text x="20" y="82" font-size="11.5" fill="#444">(on the boiler)</text>
+<path d="M150,250 H70 V330" fill="none" stroke="#0b5cad" stroke-width="5"/>
+<path d="M110,250 H146" stroke="#0b5cad" stroke-width="2" marker-end="url(#b)"/>
+<rect x="40" y="330" width="60" height="50" fill="#cfd5dc" stroke="#333" stroke-width="2"/>
+<path d="M70,330 V300 L120,290" fill="none" stroke="#333" stroke-width="4"/>
+<text x="70" y="398" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#222">Hand pump</text>
+<circle cx="125" cy="345" r="14" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M100,345 H111" stroke="#333" stroke-width="3"/>
+<path d="M125,345 L131,336" stroke="#333" stroke-width="2"/>
+<text x="146" y="342" font-size="12" fill="#222">Gauge ① (calibrated)</text>
+<path d="M70,380 V392" stroke="none"/>
+<rect x="22" y="338" width="18" height="10" fill="#c33"/>
+<text x="146" y="372" font-size="12" fill="#c33">Small safety valve on pump</text>
+<text x="146" y="388" font-size="11.5" fill="#444">set just above test pressure</text>
+<path d="M144,368 L40,344" stroke="#c33" stroke-width="1"/>
+<rect x="560" y="110" width="180" height="250" rx="8" fill="#f7f7f7" stroke="#999"/>
+<text x="650" y="130" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">Where people stand (plan)</text>
+<rect x="610" y="190" width="80" height="110" rx="20" fill="#9ec5e8" stroke="#333" stroke-width="2"/>
+<text x="650" y="250" font-size="11.5" text-anchor="middle" fill="#0b5cad">Boiler</text>
+<path d="M590,150 L710,150 L690,190 H610 Z M590,340 L710,340 L690,300 H610 Z" fill="#fde8e8" stroke="#c33" stroke-dasharray="4 3"/>
+<text x="650" y="170" font-size="11.5" text-anchor="middle" fill="#a11">Front: nobody</text>
+<text x="650" y="328" font-size="11.5" text-anchor="middle" fill="#a11">Rear: nobody</text>
+<circle cx="580" cy="245" r="8" fill="#2a7a3a"/>
+<circle cx="722" cy="245" r="8" fill="#2a7a3a"/>
+<text x="650" y="378" font-size="11.5" text-anchor="middle" fill="#2a7a3a">Green dots: watch from</text><text x="650" y="392" font-size="11.5" text-anchor="middle" fill="#2a7a3a">the side, at a distance</text>
+<rect x="304" y="310" width="250" height="96" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12" fill="#333">
+<text x="312" y="330">Test pressure: 1.5 × max. working pressure</text>
+<text x="312" y="348">Working pressure, check; then slowly up</text>
+<text x="312" y="366">Hold 10-30 min; reading must not fall</text>
+<text x="312" y="384">Inspector nears only at working pressure</text>
+<text x="312" y="400" fill="#a11" font-weight="bold">Never test with compressed air or steam</text>
+</g>
+</svg>

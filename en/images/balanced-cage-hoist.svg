@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" width="760" height="480" role="img" aria-label="Balanced double-cage winding: the engine drives the drum through reduction gears; the drum has a band brake and a depth indicator; two ropes wound in opposite directions on the drum pass over the sheaves on the headframe, each carrying a cage, one up and one down; the cages run in guides, and the headframe has overwind stops" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Balanced double-cage winding system</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+<marker id="d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="380" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Balanced double-cage winding system</text>
+<path d="M20,250 H540 M620,250 H740" stroke="#8a7a55" stroke-width="3"/>
+<rect x="20" y="252" width="520" height="220" fill="#efe4c8"/><rect x="620" y="252" width="120" height="220" fill="#efe4c8"/>
+<rect x="30" y="150" width="270" height="100" fill="none" stroke="#999" stroke-dasharray="5 4"/>
+<text x="40" y="144" font-size="12.5" font-weight="bold" fill="#555">Winding house</text>
+<rect x="40" y="200" width="70" height="40" fill="#dfe3e8" stroke="#333" stroke-width="2"/>
+<text x="75" y="225" font-size="12" text-anchor="middle" fill="#222">Engine</text>
+<circle cx="135" cy="215" r="12" fill="#cfd5dc" stroke="#333" stroke-width="2"/>
+<circle cx="168" cy="205" r="24" fill="#cfd5dc" stroke="#333" stroke-width="2"/>
+<path d="M110,220 H123" stroke="#333" stroke-width="4"/>
+<text x="150" y="246" font-size="11.5" text-anchor="middle" fill="#222">Gear reduction about 1:8</text>
+<circle cx="240" cy="205" r="30" fill="#c9a45a" stroke="#333" stroke-width="3"/>
+<circle cx="240" cy="205" r="5" fill="#333"/>
+<path d="M240,169 A36,36 0 0,1 276,205" fill="none" stroke="#2a7a3a" stroke-width="4"/>
+<text x="240" y="140" font-size="12" text-anchor="middle" fill="#222">Drum about 1.2 m</text>
+<text x="310" y="216" font-size="11.5" fill="#2a7a3a">Band brake</text>
+<rect x="190" y="160" width="20" height="44" fill="#fff" stroke="#333"/>
+<path d="M200,164 V200" stroke="#999"/><rect x="193" y="184" width="14" height="5" fill="#c33"/>
+<text x="148" y="166" font-size="11.5" text-anchor="end" fill="#222">Depth indicator</text>
+<path d="M150,162 L190,170" stroke="#999"/>
+<path d="M240,175 L554,66" stroke="#333" stroke-width="2"/>
+<path d="M240,235 L590,66" stroke="#333" stroke-width="2"/>
+<path d="M540,250 L575,60 M640,250 L605,60 M545,220 L635,220 M552,180 L628,180 M560,140 L620,140 M568,100 L612,100 M548,250 L632,100" stroke="#6b4a1f" stroke-width="3" fill="none"/>
+<circle cx="554" cy="82" r="16" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="590" cy="82" r="16" fill="none" stroke="#333" stroke-width="3"/>
+<text x="650" y="76" font-size="12.5" font-weight="bold" fill="#222">Sheaves</text>
+<text x="650" y="150" font-size="12.5" font-weight="bold" fill="#222">Headframe</text>
+<rect x="550" y="118" width="80" height="6" fill="#c33"/>
+<text x="650" y="114" font-size="11.5" fill="#c33">Overwind stops</text>
+<text x="650" y="128" font-size="11" fill="#c33">(steam off, brake)</text>
+<path d="M535,124 V196" stroke="#c33" stroke-width="1.2" marker-start="url(#d)" marker-end="url(#d)"/>
+<text x="528" y="176" font-size="11" text-anchor="end" fill="#c33">Overwind height</text><text x="528" y="190" font-size="11" text-anchor="end" fill="#c33">several m</text>
+<rect x="540" y="250" width="80" height="220" fill="#fff" stroke="#8a7a55" stroke-width="2"/>
+<path d="M548,250 V470 M612,250 V470" stroke="#a0784a" stroke-width="3"/>
+<path d="M570,82 V200" stroke="#333" stroke-width="2"/>
+<rect x="556" y="200" width="28" height="40" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+<path d="M606,82 V400" stroke="#333" stroke-width="2"/>
+<rect x="592" y="400" width="28" height="40" fill="#8f99a3" stroke="#333" stroke-width="2"/>
+<path d="M520,250 V226 M640,250 V226" stroke="#2a7a3a" stroke-width="3"/>
+<text x="534" y="242" font-size="11.5" text-anchor="end" fill="#2a7a3a">Shaft-top fence and gate</text>
+<path d="M530,232 V202" stroke="#c33" stroke-width="2" marker-end="url(#k)"/>
+<path d="M650,380 V420" stroke="#c33" stroke-width="2" marker-end="url(#k)"/>
+<g font-size="12" fill="#222">
+<text x="430" y="300" font-weight="bold">Cage ① (up)</text>
+<text x="650" y="370" font-weight="bold">Cage ②</text><text x="650" y="440">(down)</text>
+<text x="430" y="326">Wooden guides:</text><text x="430" y="342">no swinging</text>
+<text x="430" y="364">Safety catches</text><text x="430" y="380">on cage top</text>
+</g>
+<text x="280" y="96" font-size="11.5" fill="#333">Two ropes wound in opposite directions</text>
+<rect x="30" y="300" width="380" height="166" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<g font-size="12" fill="#333">
+<text x="42" y="318" font-weight="bold">One up, one down: cage and tub weights cancel</text>
+<text x="42" y="334">→ lifts only coal and rope: power more than halved</text>
+<text x="42" y="352">E.g. shaft 50 m, 400 kg coal per wind, 0.8 m/s</text>
+<text x="42" y="368">   P = 400 × 9.8 × 0.8 ÷ 0.65 ≈ 4.8 kW</text>
+<text x="42" y="384">Drum 1.2 m → about 13 rpm; engine 100 rpm</text>
+<text x="42" y="402">Drum at least about 60 × wire-rope diameter,</text>
+<text x="42" y="418">about 30 × hemp-rope diameter</text>
+<text x="42" y="438" fill="#a11">No winding of people without brake, depth</text><text x="42" y="454" fill="#a11">indicator, overwind stops and safety catches</text>
+</g>
+</svg>

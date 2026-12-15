@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="Wilkinson-type boring mill: a thick solid boring bar supported in bearings at both ends passes through the cylinder, which is fixed to the base with wedges and clamps; the cutter head turns with the bar and feeds along it, about 0.3-0.5 mm per turn" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Wilkinson-type boring mill</title>
+<defs><marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker></defs>
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Wilkinson-type boring mill (longitudinal section, schematic)</text>
+<text x="360" y="50" font-size="13" text-anchor="middle" fill="#555">Bar supported at both ends through the fixed cylinder; the bar, not the rough bore, sets the straightness</text>
+<rect x="40" y="270" width="640" height="30" fill="#ccc" stroke="#555" stroke-width="1.5"/>
+<text x="360" y="290" font-size="13" text-anchor="middle" fill="#222">Stone foundation or cast-iron base</text>
+<g fill="#888" stroke="#333" stroke-width="1.5"><rect x="80" y="150" width="34" height="120"/><rect x="606" y="150" width="34" height="120"/></g>
+<text x="97" y="142" font-size="13" text-anchor="middle" fill="#222">Bearing</text>
+<text x="623" y="142" font-size="13" text-anchor="middle" fill="#222">Bearing</text>
+<g fill="#b9c2cc" stroke="#333" stroke-width="1.5">
+<rect x="230" y="120" width="280" height="22"/><rect x="230" y="218" width="280" height="22"/>
+</g>
+<path d="M230,142 H510 M230,218 H510" stroke="#333"/>
+<text x="450" y="112" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">Cylinder (fixed)</text>
+<g fill="#6b4a1f"><rect x="250" y="240" width="20" height="30"/><rect x="470" y="240" width="20" height="30"/></g>
+<text x="520" y="258" font-size="12" fill="#222">Wedges, clamps</text>
+<rect x="60" y="168" width="600" height="24" fill="#8a8f96" stroke="#333" stroke-width="1.5"/>
+<path d="M60,180 H660" stroke="#555" stroke-dasharray="6 4"/>
+<text x="122" y="238" font-size="13" fill="#222">Solid bar, diameter about</text>
+<text x="122" y="254" font-size="13" fill="#222">1/3-1/2 of the bore</text>
+<rect x="330" y="146" width="30" height="68" fill="#d9a441" stroke="#333" stroke-width="1.5"/>
+<path d="M345,146 V140 M345,214 V218" stroke="#c33" stroke-width="5"/>
+<text x="290" y="84" font-size="13" text-anchor="middle" fill="#c33">Cutter head (2-4 tools)</text>
+<path d="M300,90 L338,144" stroke="#c33" stroke-width="1"/>
+<path d="M366,180 H420" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#arB)"/>
+<text x="380" y="168" font-size="12" fill="#0b5cad"></text>
+<text x="420" y="336" font-size="13" fill="#0b5cad">Head feeds along the bar:</text>
+<text x="420" y="354" font-size="13" fill="#0b5cad">about 0.3-0.5 mm per turn</text>
+<path d="M440,322 L400,196" stroke="#0b5cad" stroke-width="1"/>
+<rect x="20" y="150" width="40" height="60" rx="4" fill="#e5d3b0" stroke="#6b4a1f" stroke-width="2"/>
+<text x="40" y="236" font-size="12" text-anchor="middle" fill="#222">Large gear</text>
+<text x="20" y="336" font-size="13" fill="#222">Power: water wheel or steam engine,</text>
+<text x="20" y="354" font-size="13" fill="#222">geared well down (300 mm bore: about 8.5 r/min)</text>
+<rect x="20" y="370" width="680" height="40" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="360" y="395" font-size="13" text-anchor="middle" fill="#333">Bar 120 mm, span 1.5 m, force about 900 N: deflection about 0.03 mm (both ends) vs 0.5 mm (cantilever, 16×)</text>
+</svg>

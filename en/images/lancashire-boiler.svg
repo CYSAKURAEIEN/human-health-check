@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-label="Lancashire boiler: in long section two furnace tubes run through the shell with the grates at the front, stiffening rings on the furnace tubes and stays holding the flat ends; in cross section the shell sits on a brick setting with a bottom flue below and side flues on each side; flue gas goes back through the furnace tubes, forward along the bottom flue and back along the side flues to the chimney" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Long section and cross section of a Lancashire boiler</title>
+<defs><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="380" y="28" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">Lancashire boiler (two furnace tubes)</text>
+<text x="260" y="56" font-size="14" font-weight="bold" text-anchor="middle" fill="#555">Long section</text>
+<rect x="40" y="90" width="460" height="230" fill="#e9d6c0" stroke="#b5482d" stroke-width="2"/>
+<rect x="60" y="100" width="420" height="160" fill="#cfe3f3" stroke="#333" stroke-width="4"/>
+<rect x="62" y="102" width="416" height="38" fill="#fff"/>
+<path d="M62,140 H478" stroke="#0b5cad" stroke-width="2"/>
+<rect x="60" y="180" width="420" height="56" fill="#fff3e8" stroke="#333" stroke-width="3"/>
+<g stroke="#333" stroke-width="3"><path d="M180,176 V240 M260,176 V240 M340,176 V240 M420,176 V240"/></g>
+<path d="M64,228 H150" stroke="#333" stroke-width="3" stroke-dasharray="8 4"/>
+<path d="M70,226 Q85,200 100,226 Q115,196 130,226 Q140,205 148,226 Z" fill="#f3a333"/>
+<g stroke="#555" stroke-width="3"><path d="M60,118 L120,150 M480,118 L420,150 M60,250 L110,262 M480,250 L430,262"/></g>
+<rect x="60" y="270" width="420" height="40" fill="#fff" stroke="#b5482d" stroke-width="2"/>
+<path d="M160,208 H470 Q495,210 495,250 V290 H470" fill="none" stroke="#c33" stroke-width="3" marker-end="url(#r)"/>
+<path d="M470,290 H80" stroke="#c33" stroke-width="3" marker-end="url(#r)"/>
+<text x="275" y="304" font-size="12" text-anchor="middle" fill="#c33">② Bottom flue, forward</text>
+<text x="300" y="214" font-size="12" text-anchor="middle" fill="#c33">① Furnace tube, back</text>
+<text x="70" y="330" font-size="12" fill="#c33">③ At the front, into the side flues, back → ④ chimney</text>
+<g font-size="12.5" fill="#222">
+<text x="60" y="80" font-weight="bold">Shell</text><path d="M90,82 L110,100" stroke="#999"/>
+<text x="200" y="80" font-weight="bold">Stiffening ring</text><path d="M240,82 L260,176" stroke="#999"/>
+<text x="330" y="80" font-weight="bold">Stays (flat end)</text><path d="M410,82 L440,130" stroke="#999"/>
+<text x="108" y="196" font-size="11.5" text-anchor="middle">Grate</text>
+<text x="300" y="132" font-size="12" text-anchor="middle" fill="#555">Steam space</text>
+<text x="300" y="166" font-size="12" text-anchor="middle" fill="#0b5cad">Water</text>
+</g>
+<path d="M60,345 H480" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="270" y="362" font-size="12" text-anchor="middle" fill="#222">Length about 7-9 m</text>
+<path d="M530,50 V400" stroke="#ccc"/>
+<text x="640" y="56" font-size="14" font-weight="bold" text-anchor="middle" fill="#555">Cross section</text>
+<rect x="545" y="90" width="190" height="230" fill="#e9d6c0" stroke="#b5482d" stroke-width="2"/>
+<circle cx="640" cy="180" r="80" fill="#cfe3f3" stroke="#333" stroke-width="4"/>
+<path d="M572,138 A80,80 0 0,1 708,138 Z" fill="#fff"/>
+<path d="M572,138 H708" stroke="#0b5cad" stroke-width="2"/>
+<circle cx="608" cy="200" r="26" fill="#fff3e8" stroke="#333" stroke-width="3"/>
+<circle cx="672" cy="200" r="26" fill="#fff3e8" stroke="#333" stroke-width="3"/>
+<rect x="600" y="270" width="80" height="40" fill="#fff" stroke="#b5482d" stroke-width="2"/>
+<path d="M552,120 V250 Q552,262 560,262 L572,250 M728,120 V250 Q728,262 720,262 L708,250" fill="none" stroke="#fff" stroke-width="0"/>
+<path d="M548,150 H562 V250 H548 Z M718,150 H732 V250 H718 Z" fill="#fff" stroke="#b5482d" stroke-width="1.5"/>
+<g font-size="12" fill="#c33" font-weight="bold">
+<text x="640" y="295" text-anchor="middle">Bottom flue</text>
+</g>
+<text x="555" y="350" font-size="12" fill="#c33">White strips at sides: side flues</text>
+<text x="640" y="236" font-size="11.5" text-anchor="middle" fill="#222">Two furnace tubes</text>
+<path d="M640,100 V260" stroke="none"/>
+<path d="M560,380 H720" stroke="#555" stroke-width="1.2" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="640" y="396" font-size="12" text-anchor="middle" fill="#222">Shell diameter about 2-2.8 m</text>
+<rect x="20" y="372" width="500" height="44" rx="8" fill="#fff6e5" stroke="#d9a441"/>
+<text x="30" y="390" font-size="12" fill="#333">Pressure about 0.5-1.0 MPa, evaporation about 2-4 t/h, two fires stoked alternately</text>
+<text x="30" y="408" font-size="12" fill="#333">Much water: explosions are extremely violent; rings stop the tubes collapsing</text>
+</svg>
