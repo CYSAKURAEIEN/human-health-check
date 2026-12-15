@@ -1378,7 +1378,7 @@ For spinning by hand, see [Textiles, Mending and Tanning - Spinning](../07-every
   Generators and Motors
 ```
 
-For generating electricity with water power, see [Electrical Engineering and Electronics](../09-advanced-science-and-engineering/02-electrical-engineering-and-electronics.md) and [Generators and Motors](../../../docs/11-工业革命重建/10-发电机与电动机.md).
+For generating electricity with water power, see [Electrical Engineering and Electronics](../09-advanced-science-and-engineering/02-electrical-engineering-and-electronics.md) and [Generators and Motors](10-generators-and-motors.md).
 
 ---
 
@@ -1451,7 +1451,7 @@ the side of a saw sash, or the area swept by windmill sails:
 - ⏮️ [Overview and Roadmap](00-overview-and-roadmap.md) - where this chapter stands in the two industrial revolutions
 - ⏭️ [Precision Machine Tools and Measurement](02-precision-machine-tools-and-measurement.md) - driving lathes by water power to make more accurate shafts and gears
 - 🔗 [Applications of Steam Power](07-applications-of-steam-power.md) - line shafts and pulley calculations, mechanising textiles
-- 🔗 [Generators and Motors](../../../docs/11-工业革命重建/10-发电机与电动机.md) - generating electricity with water wheels and windmills
+- 🔗 [Generators and Motors](10-generators-and-motors.md) - generating electricity with water wheels and windmills
 - 🔗 [Thermodynamics and Engines](../09-advanced-science-and-engineering/03-thermodynamics-and-engines.md) - the basic formulas of water and wind power
 - 🔗 [Engineering Mechanics and Materials](../09-advanced-science-and-engineering/01-engineering-mechanics-and-materials.md) - shafts, gears, timber strength, factors of safety
 - 🔗 [Blowing Equipment and Forges](../05-metallurgy/08-bellows-and-forges.md) - the water-powered bellows

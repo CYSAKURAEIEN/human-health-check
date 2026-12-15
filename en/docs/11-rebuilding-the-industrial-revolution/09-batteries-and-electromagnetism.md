@@ -616,7 +616,7 @@ Testing:
 - The wire gets hot → the current exceeds what the wire allows; see the table in 8.2
 ```
 
-The electromagnet is the basis of the telegraph sounder, the relay and the electric bell, and later of the generator's field (see [Generators and motors](../../../docs/11-工业革命重建/10-发电机与电动机.md)).
+The electromagnet is the basis of the telegraph sounder, the relay and the electric bell, and later of the generator's field (see [Generators and motors](10-generators-and-motors.md)).
 
 ---
 
@@ -673,7 +673,7 @@ The voltage is very low (only a few hundredths of a V) though the current can be
 but it proved that "continuous turning gives continuous electricity"
 ```
 
-For really practical generators (commutator, self-excitation, armature windings) see [Generators and motors](../../../docs/11-工业革命重建/10-发电机与电动机.md).
+For really practical generators (commutator, self-excitation, armature windings) see [Generators and motors](10-generators-and-motors.md).
 
 ### 6.4 The induction coil (principle only)
 
@@ -702,7 +702,7 @@ Used in rebuilding for: testing insulation (under high voltage, any leak is obvi
 ✗ Hammering, or heating to a few hundred degrees Celsius, destroys the magnetism
 ```
 
-For the kinds of magnet and the fields used in generators see [Generators and motors](../../../docs/11-工业革命重建/10-发电机与电动机.md).
+For the kinds of magnet and the fields used in generators see [Generators and motors](10-generators-and-motors.md).
 
 ---
 
@@ -1252,7 +1252,7 @@ Operating rules:
 ## Related chapters
 
 - ⏮️ [Basic chemical industry](08-basic-chemical-industry.md) - sulphuric acid, copper sulphate, ammonium chloride and other cell materials
-- ⏭️ [Generators and motors](../../../docs/11-工业革命重建/10-发电机与电动机.md) - magnets, commutators, self-excited generators: turning this chapter's induction into continuous power
+- ⏭️ [Generators and motors](10-generators-and-motors.md) - magnets, commutators, self-excited generators: turning this chapter's induction into continuous power
 - 🔗 [Power systems and applications](../../../docs/11-工业革命重建/11-电力系统与应用.md) - storage batteries in power stations, overhead lines, electrolytic refining of copper, **electrical safety**
 - 🔗 [Overview and roadmap](00-overview-and-roadmap.md) - where the electrical stage stands in industrialisation as a whole
 - 🔗 [Precision machine tools and measurement](02-precision-machine-tools-and-measurement.md) - calipers and micrometers for measuring wire, lathes for winding

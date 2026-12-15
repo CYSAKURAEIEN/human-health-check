@@ -309,7 +309,7 @@ Routine maintenance:
 
 Line-shaft friction losses are large: in a long workshop the line shaft, countershafts and belts running light take about 20%–40% of the engine's power. The workshop layout is locked to the line shaft, and moving one machine means changing belts. The roof of the workshop is full of belts, dark and dangerous.
 
-The second industrial revolution solved this with the electric motor: first one motor driving a section of line shaft (group drive), later one motor for each machine. Once you have [Generators and motors](../../../docs/11-工业革命重建/10-发电机与电动机.md), take out the line shafts step by step.
+The second industrial revolution solved this with the electric motor: first one motor driving a section of line shaft (group drive), later one motor for each machine. Once you have [Generators and motors](10-generators-and-motors.md), take out the line shafts step by step.
 
 ---
 
@@ -785,7 +785,7 @@ For forging itself see [Simple tool forging](../05-metallurgy/03-forging-simple-
 | Milling flour | Line shaft drives millstones or roller mills | About 3–5 kW per pair of stones | [Grain and oil processing](../07-everyday-living-skills/14-grain-and-oil-processing.md) |
 | Oil pressing, rice hulling | Line shaft drives the press screw or huller | About 2–5 kW | As above |
 | Pumping town water | Engine drives plunger pumps delivering water to a high-level reservoir | Calculate as in 4.1 | [Water engineering and supply](../07-everyday-living-skills/10-water-supply.md) |
-| Generating electricity | Engine drives a generator by belt | According to output | [Generators and motors](../../../docs/11-工业革命重建/10-发电机与电动机.md) |
+| Generating electricity | Engine drives a generator by belt | According to output | [Generators and motors](10-generators-and-motors.md) |
 
 ```
 ⚠️ Dust explosions in flour mills and sawmills:
@@ -1361,7 +1361,7 @@ The commonest causes of failure:
 - 🔗 [Precision machine tools and measurement](02-precision-machine-tools-and-measurement.md) - lathes, cone pulleys, back gears and interchangeable parts
 - 🔗 [Coal and coke](03-coal-and-coke.md) - opening up mines, ventilation and firedamp protection
 - 🔗 [Scaling up iron and steel](04-scaling-up-iron-and-steel.md) - rolled rails, wire and large forgings
-- 🔗 [Generators and motors](../../../docs/11-工业革命重建/10-发电机与电动机.md) - replacing line shafts with electric motors
+- 🔗 [Generators and motors](10-generators-and-motors.md) - replacing line shafts with electric motors
 - 🔗 [From technology to industry](../../../docs/11-工业革命重建/12-从技术到工业.md) - the factory system, standardisation and occupational safety
 - 🔗 [Vehicles, boats and roads](../07-everyday-living-skills/18-vehicles-boats-and-roads.md) - basics of roads, bridges and wooden boats
 - 🔗 [Textiles, sewing and tanning](../07-everyday-living-skills/07-textiles-sewing-and-tanning.md) - hand spinning, weaving, and tanning leather for belting
