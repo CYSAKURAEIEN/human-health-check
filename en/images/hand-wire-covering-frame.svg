@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-label="Hand-cranked wire-covering frame: bare copper wire runs off the supply reel, advancing slowly through a hollow spindle; a small yarn bobbin is mounted on the hollow spindle, and turning the crank turns the spindle so that the bobbin circles the copper wire, winding cotton onto it in a spiral, turn against turn with no gaps; the covered wire is taken up on the take-up reel at the other end. Important wire is double-covered, a second layer wound in the opposite direction after the first; after winding into a coil, dry it (about 100°C for a few hours) and dip it hot in wax or varnish" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Hand-cranked wire-covering frame</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker><marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c60"/></marker></defs>
+<text x="400" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">Wire-covering frame: the bobbin circles the wire, winding cotton on in a spiral</text>
+<rect x="40" y="300" width="720" height="14" rx="0" fill="#c9a26b" stroke="#6b4a1f" stroke-width="2"/>
+<path d="M100,220 V300" fill="none" stroke="#6b4a1f" stroke-width="6"/>
+<circle cx="100" cy="200" r="44" fill="#f3e6cc" stroke="#6b4a1f" stroke-width="2"/>
+<circle cx="100" cy="200" r="30" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1"/>
+<circle cx="100" cy="200" r="5" fill="#333"/>
+<text x="100" y="336" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">supply reel</text>
+<text x="100" y="352" text-anchor="middle" font-size="11" fill="#555">bare copper wire</text>
+<path d="M700,220 V300" fill="none" stroke="#6b4a1f" stroke-width="6"/>
+<circle cx="700" cy="200" r="44" fill="#f3e6cc" stroke="#6b4a1f" stroke-width="2"/>
+<circle cx="700" cy="200" r="30" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1"/>
+<circle cx="700" cy="200" r="5" fill="#333"/>
+<text x="700" y="336" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">take-up reel</text>
+<text x="700" y="352" text-anchor="middle" font-size="11" fill="#555">covered wire</text>
+<path d="M100,170 H330" fill="none" stroke="#d08a4a" stroke-width="2.5"/>
+<rect x="330" y="160" width="10" height="0" rx="0" fill="none" stroke="none" stroke-width="0"/>
+<rect x="320" y="162" width="160" height="16" rx="3" fill="#ddd" stroke="#555" stroke-width="1.5"/>
+<text x="252" y="214" text-anchor="middle" font-size="12" fill="#333">hollow spindle (wire passes through)</text>
+<path d="M360,178 V300 M440,178 V300" fill="none" stroke="#6b4a1f" stroke-width="5"/>
+<ellipse cx="380" cy="170" rx="8" ry="30" fill="#e6d3a0" stroke="#8a6a20" stroke-width="1.5"/>
+<path d="M380,200 V240 H410" fill="none" stroke="#333" stroke-width="3"/>
+<circle cx="410" cy="240" r="5" fill="#333"/>
+<text x="448" y="256" text-anchor="start" font-size="12" fill="#333">crank: turns the spindle</text>
+<path d="M470,170 V120" fill="none" stroke="#555" stroke-width="3"/>
+<rect x="458" y="90" width="24" height="30" rx="3" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<path d="M458,96 H482" fill="none" stroke="#aaa" stroke-width="1"/>
+<path d="M458,101 H482" fill="none" stroke="#aaa" stroke-width="1"/>
+<path d="M458,106 H482" fill="none" stroke="#aaa" stroke-width="1"/>
+<path d="M458,111 H482" fill="none" stroke="#aaa" stroke-width="1"/>
+<path d="M458,116 H482" fill="none" stroke="#aaa" stroke-width="1"/>
+<path d="M470,120 L520,168" fill="none" stroke="#888" stroke-width="1.5"/>
+<text x="492" y="90" text-anchor="start" font-size="12" fill="#333">yarn bobbin (cotton)</text>
+<text x="492" y="106" text-anchor="start" font-size="11" fill="#555">circles the wire with the spindle</text>
+<path d="M440,80 a30,14 0 1 1 60,0" fill="none" stroke="#c60" stroke-width="1.5" marker-end="url(#c)"/>
+<path d="M480,170 H700" fill="none" stroke="#d08a4a" stroke-width="4"/>
+<path d="M520,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M526,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M532,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M538,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M544,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M550,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M556,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M562,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M568,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M574,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M580,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M586,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M592,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M598,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M604,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M610,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M616,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M622,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M628,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M634,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M640,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M646,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M652,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M658,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M664,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M670,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M676,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M682,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M688,166 l4,8" fill="none" stroke="#eee8d0" stroke-width="3"/>
+<path d="M520,166 H690 M520,174 H690" fill="none" stroke="#bba" stroke-width="0.5"/>
+<path d="M150,150 H300" fill="none" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="225" y="144" text-anchor="middle" font-size="12" fill="#333">wire advances slowly</text>
+<text x="605" y="154" text-anchor="middle" font-size="11" fill="#555">turn against turn, no gaps</text>
+<text x="400" y="385" text-anchor="middle" font-size="12" fill="#333">Important wire is double-covered: after the first layer, a second in the opposite direction</text>
+<text x="400" y="405" text-anchor="middle" font-size="12" fill="#555">After winding the coil, dry it (about 100°C, a few hours) and dip it hot in wax or varnish</text>
+</svg>

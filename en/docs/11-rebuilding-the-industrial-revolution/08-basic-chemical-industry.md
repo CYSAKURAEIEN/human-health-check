@@ -1118,7 +1118,7 @@ Difficulty: ⭐ only needs care → ⭐⭐⭐⭐⭐ needs years of experience an
 ## Related chapters
 
 - ⏮️ [Applications of steam power](07-applications-of-steam-power.md) - mills, pumps, stirring and steam heating all depend on it
-- ⏭️ [Batteries and electromagnetism](../../../docs/11-工业革命重建/09-电池与电磁学.md) - sulphuric acid and lead made into storage batteries
+- ⏭️ [Batteries and electromagnetism](09-batteries-and-electromagnetism.md) - sulphuric acid and lead made into storage batteries
 - 🔗 [Coal and coke](03-coal-and-coke.md) - coke-oven ammonia liquor and gas are chemical raw materials
 - 🔗 [Scaling up iron and steel](04-scaling-up-iron-and-steel.md) - limestone flux, pickling, Thomas slag
 - 🔗 [Power systems and applications](../../../docs/11-工业革命重建/11-电力系统与应用.md) - electrolysis of brine for caustic soda and chlorine

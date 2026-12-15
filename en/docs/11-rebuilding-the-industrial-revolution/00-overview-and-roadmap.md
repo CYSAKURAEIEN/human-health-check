@@ -627,7 +627,7 @@ Graduation standard:
   → once again: use what already exists first
 ```
 
-See [Batteries and Electromagnetism](../../../docs/11-工业革命重建/09-电池与电磁学.md), [Generators and Motors](../../../docs/11-工业革命重建/10-发电机与电动机.md) and [Power Systems and Applications](../../../docs/11-工业革命重建/11-电力系统与应用.md); for the principles, see [Electrical Engineering and Electronics](../09-advanced-science-and-engineering/02-electrical-engineering-and-electronics.md).
+See [Batteries and Electromagnetism](09-batteries-and-electromagnetism.md), [Generators and Motors](../../../docs/11-工业革命重建/10-发电机与电动机.md) and [Power Systems and Applications](../../../docs/11-工业革命重建/11-电力系统与应用.md); for the principles, see [Electrical Engineering and Electronics](../09-advanced-science-and-engineering/02-electrical-engineering-and-electronics.md).
 
 ### 4.8 Throughout: organisation
 
@@ -694,7 +694,7 @@ bearings, books):
 | 06 | [Boilers and High-Pressure Steam](06-boilers-and-high-pressure-steam.md) | 4 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️☠️ | Boiler types, wall-thickness calculation, safety fittings, inspection |
 | 07 | [Applications of Steam Power](07-applications-of-steam-power.md) | 4 | ⭐⭐⭐ | ☠️☠️☠️ | Line shafts and belts, textiles, mines, ships, railways |
 | 08 | [Basic Chemical Industry](08-basic-chemical-industry.md) | 5 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️ | Sulphuric acid, soda ash, bleaching powder, fertiliser, glass |
-| 09 | [Batteries and Electromagnetism](../../../docs/11-工业革命重建/09-电池与电磁学.md) | 6 | ⭐⭐ | ☠️☠️ | Batteries, electromagnetic experiments, home-made instruments, wire, telegraph |
+| 09 | [Batteries and Electromagnetism](09-batteries-and-electromagnetism.md) | 6 | ⭐⭐ | ☠️☠️ | Batteries, electromagnetic experiments, home-made instruments, wire, telegraph |
 | 10 | [Generators and Motors](../../../docs/11-工业革命重建/10-发电机与电动机.md) | 6 | ⭐⭐⭐ | ☠️☠️☠️ | Magnets, generators, motors, transformers |
 | 11 | [Power Systems and Applications](../../../docs/11-工业革命重建/11-电力系统与应用.md) | 6 | ⭐⭐⭐ | ☠️☠️☠️☠️ | Small grid, electric lighting, electrolysis, electrical safety |
 | 12 | [From Technology to Industry](../../../docs/11-工业革命重建/12-从技术到工业.md) | Throughout | ⭐⭐ | ☠️ | Division of labour, standards, drawings, schools, labour protection |
