@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 480" width="840" height="480" role="img" aria-label="Layout of a small station switchboard: the panel is slate, marble or thick porcelain, never wood; the generator feed runs from top to bottom through the ammeter, the main switch (knife switch) and the main fuse (in the live conductor) to the busbar; the voltmeter is connected to the busbar; below the busbar the circuits branch off (lighting 1, lighting 2, workshop motors), each with its own switch and fuse, and under each switch is written which line it controls. A DC arc does not go out by itself: open the branches first and the main switch last; DC knife switches have springs to snap open quickly, with at least about 5 cm between blade and clip at 220 V, arc shields or covers over the switches, and the operator stands to one side; dry boards or rubber mats in front of the panel, an access passage behind it" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Small station switchboard layout</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">Small station switchboard layout (slate or marble panel)</text>
+<rect x="200" y="50" width="420" height="420" rx="6" fill="#e6e2da" stroke="#666" stroke-width="3"/>
+<text x="410" y="72" text-anchor="middle" font-size="12" fill="#555">generator feed</text>
+<path d="M410,78 V100" fill="none" stroke="#c33" stroke-width="3"/>
+<circle cx="410" cy="118" r="18" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="410" y="123" text-anchor="middle" font-size="13" fill="#333" font-weight="bold">A</text>
+<text x="436" y="122" text-anchor="start" font-size="12" fill="#333">ammeter</text>
+<path d="M410,136 V156" fill="none" stroke="#c33" stroke-width="3"/>
+<circle cx="410" cy="184" r="3" fill="#333"/>
+<rect x="405" y="156" width="10" height="8" rx="0" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1"/>
+<path d="M410,184 L424,162" fill="none" stroke="#d08a4a" stroke-width="4"/>
+<path d="M424,162 l6,-8" fill="none" stroke="#333" stroke-width="3"/>
+<text x="440" y="178" text-anchor="start" font-size="12" fill="#333">main switch (knife switch)</text>
+<path d="M410,184 V200" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="403" y="200" width="14" height="26" rx="2" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<path d="M410,200 V226" fill="none" stroke="#c60" stroke-width="1"/>
+<text x="426" y="218" text-anchor="start" font-size="12" fill="#333">main fuse (in the live conductor)</text>
+<path d="M410,226 V250" fill="none" stroke="#c33" stroke-width="3"/>
+<path d="M250,250 H570" fill="none" stroke="#c33" stroke-width="5"/>
+<text x="580" y="254" text-anchor="start" font-size="11" fill="#555">busbar</text>
+<circle cx="260" cy="200" r="18" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="260" y="205" text-anchor="middle" font-size="13" fill="#333" font-weight="bold">V</text>
+<path d="M260,218 V250" fill="none" stroke="#333" stroke-width="1.5"/>
+<text x="260" y="172" text-anchor="middle" font-size="12" fill="#333">voltmeter</text>
+<path d="M290,250 V296" fill="none" stroke="#c33" stroke-width="3"/>
+<circle cx="290" cy="324" r="3" fill="#333"/>
+<rect x="285" y="296" width="10" height="8" rx="0" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1"/>
+<path d="M290,324 L304,302" fill="none" stroke="#d08a4a" stroke-width="4"/>
+<path d="M304,302 l6,-8" fill="none" stroke="#333" stroke-width="3"/>
+<path d="M290,324 V340" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="283" y="340" width="14" height="26" rx="2" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<path d="M290,340 V366" fill="none" stroke="#c60" stroke-width="1"/>
+<path d="M290,366 V420" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="246" y="392" width="88" height="22" rx="3" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="290" y="408" text-anchor="middle" font-size="12" fill="#222">lighting 1</text>
+<path d="M410,250 V296" fill="none" stroke="#c33" stroke-width="3"/>
+<circle cx="410" cy="324" r="3" fill="#333"/>
+<rect x="405" y="296" width="10" height="8" rx="0" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1"/>
+<path d="M410,324 L424,302" fill="none" stroke="#d08a4a" stroke-width="4"/>
+<path d="M424,302 l6,-8" fill="none" stroke="#333" stroke-width="3"/>
+<path d="M410,324 V340" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="403" y="340" width="14" height="26" rx="2" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<path d="M410,340 V366" fill="none" stroke="#c60" stroke-width="1"/>
+<path d="M410,366 V420" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="366" y="392" width="88" height="22" rx="3" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="410" y="408" text-anchor="middle" font-size="12" fill="#222">lighting 2</text>
+<path d="M530,250 V296" fill="none" stroke="#c33" stroke-width="3"/>
+<circle cx="530" cy="324" r="3" fill="#333"/>
+<rect x="525" y="296" width="10" height="8" rx="0" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1"/>
+<path d="M530,324 L544,302" fill="none" stroke="#d08a4a" stroke-width="4"/>
+<path d="M544,302 l6,-8" fill="none" stroke="#333" stroke-width="3"/>
+<path d="M530,324 V340" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="523" y="340" width="14" height="26" rx="2" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<path d="M530,340 V366" fill="none" stroke="#c60" stroke-width="1"/>
+<path d="M530,366 V420" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="486" y="392" width="88" height="22" rx="3" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="530" y="408" text-anchor="middle" font-size="11" fill="#222">workshop motors</text>
+<text x="410" y="440" text-anchor="middle" font-size="12" fill="#555">Switch and fuse for each circuit; label under each switch which line it controls</text>
+<text x="410" y="456" text-anchor="middle" font-size="11" fill="#555">(Only the live conductor is drawn; fuses must be in the live conductor)</text>
+<text x="640" y="92" text-anchor="start" font-size="12" fill="#222" font-weight="bold">Panel: slate, marble or</text><text x="640" y="106" text-anchor="start" font-size="12" fill="#222" font-weight="bold">thick porcelain</text>
+<text x="640" y="120" text-anchor="start" font-size="11" fill="#555">never wood (leaks when damp,</text><text x="640" y="134" text-anchor="start" font-size="11" fill="#555">burns in an arc)</text>
+<text x="640" y="172" text-anchor="start" font-size="12" fill="#222" font-weight="bold">A DC arc does not go out</text><text x="640" y="186" text-anchor="start" font-size="12" fill="#222" font-weight="bold">by itself:</text>
+<text x="640" y="200" text-anchor="start" font-size="11" fill="#555">open branches first,</text><text x="640" y="214" text-anchor="start" font-size="11" fill="#555">main switch last</text>
+<text x="640" y="252" text-anchor="start" font-size="12" fill="#222" font-weight="bold">DC knife switches spring</text><text x="640" y="266" text-anchor="start" font-size="12" fill="#222" font-weight="bold">open quickly;</text>
+<text x="640" y="280" text-anchor="start" font-size="11" fill="#555">at 220 V, blade to clip</text><text x="640" y="294" text-anchor="start" font-size="11" fill="#555">at least about 5 cm</text>
+<text x="640" y="332" text-anchor="start" font-size="12" fill="#222" font-weight="bold">Dry boards or rubber mats</text><text x="640" y="346" text-anchor="start" font-size="12" fill="#222" font-weight="bold">in front,</text>
+<text x="640" y="360" text-anchor="start" font-size="11" fill="#555">access passage behind</text>
+<text x="30" y="120" text-anchor="start" font-size="12" fill="#c33" font-weight="bold">Operator stands to one side;</text>
+<text x="30" y="136" text-anchor="start" font-size="11" fill="#555">arc shields or covers</text><text x="30" y="150" text-anchor="start" font-size="11" fill="#555">over switches</text>
+</svg>

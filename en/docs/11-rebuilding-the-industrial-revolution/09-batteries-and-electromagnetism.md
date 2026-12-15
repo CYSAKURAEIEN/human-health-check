@@ -6,7 +6,7 @@
 
 **This chapter is only for a civilisation-collapse scenario with no ready-made batteries or electrical equipment.** Car batteries, dry cells, multimeters, enamelled wire, magnets and electronic components from the ruins are far more useful than anything this chapter can make; use the ready-made ones first.
 
-- ⚡ **Voltage**: the batteries and telegraph lines in this chapter are all kept below 36 V. **Treat anything above 36 V (too many cells in series, induction coils, banks of Leyden jars) as a real shock hazard**, and first read the electrical safety part of [Power systems and applications](../../../docs/11-工业革命重建/11-电力系统与应用.md). With wet hands or standing on damp ground, even lower voltages are not reliably safe
+- ⚡ **Voltage**: the batteries and telegraph lines in this chapter are all kept below 36 V. **Treat anything above 36 V (too many cells in series, induction coils, banks of Leyden jars) as a real shock hazard**, and first read the electrical safety part of [Power systems and applications](11-power-systems-and-applications.md). With wet hands or standing on damp ground, even lower voltages are not reliably safe
 - 🔥 **Short circuits**: a lead-acid storage battery has very low internal resistance; an iron wire across its terminals carries several hundred A, the wire glows red instantly and spatters molten metal. Take off rings and watches, and insulate tool handles
 - 💥 **Hydrogen explosions**: lead-acid batteries on charge and copper-zinc cells at work both give off hydrogen, which explodes on meeting a spark in a closed box. Keep batteries in a ventilated place, no naked flames while charging, and when connecting or disconnecting, break the circuit first (the break makes a spark)
 - 🧪 **Sulphuric acid**: lead-acid batteries and some primary cells use dilute sulphuric acid. When diluting, **only ever pour the acid slowly into the water**, never the other way round; see [Chemistry – Diluting strong acid: acid into water](../08-basic-science/03-chemistry.md#64-diluting-concentrated-acid-acid-into-water). For splashes on the skin see [Wound care – Chemical burns](../01-first-aid-and-family-health/02-wounds-and-injuries.md#chemical-burns); in the eyes see [Foreign bodies – Chemicals in the eye (emergency!)](../01-first-aid-and-family-health/04-foreign-bodies-and-choking.md#chemicals-in-the-eye-emergency)
@@ -428,7 +428,7 @@ Sources of materials:
 
 ### 4.4 The lead-acid storage battery
 
-A rechargeable battery, the main store of electricity once generators exist (for load levelling at a power station see [Power systems and applications](../../../docs/11-工业革命重建/11-电力系统与应用.md)). Planté in 1859 used simply two lead plates in dilute sulphuric acid; no special materials are needed, but "forming" takes a long time.
+A rechargeable battery, the main store of electricity once generators exist (for load levelling at a power station see [Power systems and applications](11-power-systems-and-applications.md)). Planté in 1859 used simply two lead plates in dilute sulphuric acid; no special materials are needed, but "forming" takes a long time.
 
 ```
 Principle:
@@ -1136,7 +1136,7 @@ Earthing:
 - a poor earth greatly increases the circuit resistance, especially in drought; pour water into the earth pit
 ```
 
-For general line-building practice and safety see [Power systems and applications](../../../docs/11-工业革命重建/11-电力系统与应用.md). **Telegraph lines and power lines must be built separately**, never on the same poles: voltage from a power line getting into a telegraph line can electrocute the operator.
+For general line-building practice and safety see [Power systems and applications](11-power-systems-and-applications.md). **Telegraph lines and power lines must be built separately**, never on the same poles: voltage from a power line getting into a telegraph line can electrocute the operator.
 
 ### 9.6 Lightning protection
 
@@ -1253,7 +1253,7 @@ Operating rules:
 
 - ⏮️ [Basic chemical industry](08-basic-chemical-industry.md) - sulphuric acid, copper sulphate, ammonium chloride and other cell materials
 - ⏭️ [Generators and motors](10-generators-and-motors.md) - magnets, commutators, self-excited generators: turning this chapter's induction into continuous power
-- 🔗 [Power systems and applications](../../../docs/11-工业革命重建/11-电力系统与应用.md) - storage batteries in power stations, overhead lines, electrolytic refining of copper, **electrical safety**
+- 🔗 [Power systems and applications](11-power-systems-and-applications.md) - storage batteries in power stations, overhead lines, electrolytic refining of copper, **electrical safety**
 - 🔗 [Overview and roadmap](00-overview-and-roadmap.md) - where the electrical stage stands in industrialisation as a whole
 - 🔗 [Precision machine tools and measurement](02-precision-machine-tools-and-measurement.md) - calipers and micrometers for measuring wire, lathes for winding
 - 🔗 [Sheet and wire](../05-metallurgy/11-sheet-and-wire.md) - draw plates, drawing steps and annealing

@@ -38,7 +38,7 @@ For chemical burns see [Wound care – Chemical burns](../01-first-aid-and-famil
 | Chlorinating well water and stored water | [Water engineering and supply – Disinfection](../07-everyday-living-skills/10-water-supply.md#disinfection) |
 | Solar and boiled salt | [Salt making](../07-everyday-living-skills/15-salt-making.md) |
 | Coking and coal gas (the source of ammonia liquor) | [Coal and coke](03-coal-and-coke.md) |
-| Electrolysis of brine for caustic soda and chlorine | [Power systems and applications](../../../docs/11-工业革命重建/11-电力系统与应用.md) |
+| Electrolysis of brine for caustic soda and chlorine | [Power systems and applications](11-power-systems-and-applications.md) |
 
 This chapter is about **scaling these up into industries**: the industrial route for each product, how it links with other products, the equipment and labour needed, and the main hazards and pollution.
 
@@ -673,7 +673,7 @@ Electrolysis (once you have electricity):
   ⚠️ chlorine is toxic and hydrogen explosive: collect them separately and keep strictly away from sources of ignition
 ```
 
-See [Power systems and applications](../../../docs/11-工业革命重建/11-电力系统与应用.md) for details.
+See [Power systems and applications](11-power-systems-and-applications.md) for details.
 
 ### 5.5 Hazards of the alkali works
 
@@ -830,7 +830,7 @@ Fuel: early pot furnaces used about several t of coal per t of glass (approx.); 
 | Bottles and jars | Hand-blown, later blown into iron moulds | Iron moulds (cast and machined); the first worth scaling up |
 | Window glass | Crown process (blown into a large bubble and spun into a disc), cylinder process (blown into a long cylinder, split and flattened) | Skilled workers; flattening and annealing furnaces |
 | Chemical glassware | Blown; must withstand sudden temperature changes | Heat-resistant glass needs boron, very hard to make yourself; salvage it first |
-| Lenses, lamp bulbs | Blown + ground | Bulbs must hold a vacuum, see [Power systems and applications](../../../docs/11-工业革命重建/11-电力系统与应用.md) |
+| Lenses, lamp bulbs | Blown + ground | Bulbs must hold a vacuum, see [Power systems and applications](11-power-systems-and-applications.md) |
 
 ```
 Annealing on a large scale: a long tunnel kiln (lehr); glassware on trays is pushed slowly from the hot end to the cold end,
@@ -1121,7 +1121,7 @@ Difficulty: ⭐ only needs care → ⭐⭐⭐⭐⭐ needs years of experience an
 - ⏭️ [Batteries and electromagnetism](09-batteries-and-electromagnetism.md) - sulphuric acid and lead made into storage batteries
 - 🔗 [Coal and coke](03-coal-and-coke.md) - coke-oven ammonia liquor and gas are chemical raw materials
 - 🔗 [Scaling up iron and steel](04-scaling-up-iron-and-steel.md) - limestone flux, pickling, Thomas slag
-- 🔗 [Power systems and applications](../../../docs/11-工业革命重建/11-电力系统与应用.md) - electrolysis of brine for caustic soda and chlorine
+- 🔗 [Power systems and applications](11-power-systems-and-applications.md) - electrolysis of brine for caustic soda and chlorine
 - 🔗 [Chemistry](../08-basic-science/03-chemistry.md) - basics of acids, bases, salts and chemical safety
 - 🔗 [Advanced chemistry](../09-advanced-science-and-engineering/05-advanced-chemistry.md) - equilibrium, rates, titration, important industrial processes
 - 🔗 [Lime and building materials](../07-everyday-living-skills/16-lime-and-building-materials.md) - burning lime and cement

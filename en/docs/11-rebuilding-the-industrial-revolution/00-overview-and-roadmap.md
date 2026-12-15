@@ -627,7 +627,7 @@ Graduation standard:
   → once again: use what already exists first
 ```
 
-See [Batteries and Electromagnetism](09-batteries-and-electromagnetism.md), [Generators and Motors](10-generators-and-motors.md) and [Power Systems and Applications](../../../docs/11-工业革命重建/11-电力系统与应用.md); for the principles, see [Electrical Engineering and Electronics](../09-advanced-science-and-engineering/02-electrical-engineering-and-electronics.md).
+See [Batteries and Electromagnetism](09-batteries-and-electromagnetism.md), [Generators and Motors](10-generators-and-motors.md) and [Power Systems and Applications](11-power-systems-and-applications.md); for the principles, see [Electrical Engineering and Electronics](../09-advanced-science-and-engineering/02-electrical-engineering-and-electronics.md).
 
 ### 4.8 Throughout: organisation
 
@@ -696,7 +696,7 @@ bearings, books):
 | 08 | [Basic Chemical Industry](08-basic-chemical-industry.md) | 5 | ⭐⭐⭐⭐ | ☠️☠️☠️☠️ | Sulphuric acid, soda ash, bleaching powder, fertiliser, glass |
 | 09 | [Batteries and Electromagnetism](09-batteries-and-electromagnetism.md) | 6 | ⭐⭐ | ☠️☠️ | Batteries, electromagnetic experiments, home-made instruments, wire, telegraph |
 | 10 | [Generators and Motors](10-generators-and-motors.md) | 6 | ⭐⭐⭐ | ☠️☠️☠️ | Magnets, generators, motors, transformers |
-| 11 | [Power Systems and Applications](../../../docs/11-工业革命重建/11-电力系统与应用.md) | 6 | ⭐⭐⭐ | ☠️☠️☠️☠️ | Small grid, electric lighting, electrolysis, electrical safety |
+| 11 | [Power Systems and Applications](11-power-systems-and-applications.md) | 6 | ⭐⭐⭐ | ☠️☠️☠️☠️ | Small grid, electric lighting, electrolysis, electrical safety |
 | 12 | [From Technology to Industry](../../../docs/11-工业革命重建/12-从技术到工业.md) | Throughout | ⭐⭐ | ☠️ | Division of labour, standards, drawings, schools, labour protection |
 
 Difficulty: ⭐ reading and understanding only → ⭐⭐⭐⭐⭐ needs years of experience and a large team; risk: ☠️ low → ☠️☠️☠️☠️☠️ a single mistake can kill several people.

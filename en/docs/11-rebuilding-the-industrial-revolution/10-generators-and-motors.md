@@ -24,7 +24,7 @@ This chapter's bottom lines:
 6. If someone is electrocuted: cut the power first, then rescue; call 120 at once; if breathing and heartbeat have stopped, do CPR
 ```
 
-For electric shock first aid see [Acute symptoms – Electric shock injuries](../01-first-aid-and-family-health/05-acute-symptoms.md#electric-shock-injuries) and [Basic first aid – CPR](../01-first-aid-and-family-health/00-basic-first-aid.md#cardiopulmonary-resuscitation-cpr). For the basic concepts of electricity see [Physics – Electricity and magnetism](../08-basic-science/02-physics.md#7-electricity-and-magnetism); for an introduction to the principles see [Electrical engineering and electronics – Generators](../09-advanced-science-and-engineering/02-electrical-engineering-and-electronics.md#3-generators); for cells, electromagnetic experiments and home-made instruments see [Batteries and electromagnetism](09-batteries-and-electromagnetism.md); for distribution and electrical safety see [Power systems and applications](../../../docs/11-工业革命重建/11-电力系统与应用.md).
+For electric shock first aid see [Acute symptoms – Electric shock injuries](../01-first-aid-and-family-health/05-acute-symptoms.md#electric-shock-injuries) and [Basic first aid – CPR](../01-first-aid-and-family-health/00-basic-first-aid.md#cardiopulmonary-resuscitation-cpr). For the basic concepts of electricity see [Physics – Electricity and magnetism](../08-basic-science/02-physics.md#7-electricity-and-magnetism); for an introduction to the principles see [Electrical engineering and electronics – Generators](../09-advanced-science-and-engineering/02-electrical-engineering-and-electronics.md#3-generators); for cells, electromagnetic experiments and home-made instruments see [Batteries and electromagnetism](09-batteries-and-electromagnetism.md); for distribution and electrical safety see [Power systems and applications](11-power-systems-and-applications.md).
 
 **This chapter is only for a civilisation-collapse scenario without existing electric power.** In a modern society, generation and connection to lines must be done by licensed electricians to code; never connect a home-made generator to the public grid or to a house's distribution board.
 
@@ -421,7 +421,7 @@ Key points:
 
 ### 4.4 Example B: a 110 V, 10 kW shunt DC generator
 
-**Aim**: the 10 kW station in the [Overview and roadmap](00-overview-and-roadmap.md). 110 V was the voltage commonly used by the first DC lighting stations in history, and carbon-filament lamps are made for it too. **110 V can kill**: before building and running it, read the safety part of [Power systems and applications](../../../docs/11-工业革命重建/11-电力系统与应用.md) in full.
+**Aim**: the 10 kW station in the [Overview and roadmap](00-overview-and-roadmap.md). 110 V was the voltage commonly used by the first DC lighting stations in history, and carbon-filament lamps are made for it too. **110 V can kill**: before building and running it, read the safety part of [Power systems and applications](11-power-systems-and-applications.md) in full.
 
 ```
 Chosen:
@@ -1131,7 +1131,7 @@ Run at full load continuously for several hours, measuring every half hour:
 ## Related chapters
 
 - ⏮️ [Batteries and electromagnetism](09-batteries-and-electromagnetism.md) - cells, electromagnetic experiments, home-made instruments, wire and insulation
-- ⏭️ [Power systems and applications](../../../docs/11-工业革命重建/11-电力系统与应用.md) - distribution, voltage drop, fuses and earthing, electric light, electrolysis, electrical safety
+- ⏭️ [Power systems and applications](11-power-systems-and-applications.md) - distribution, voltage drop, fuses and earthing, electric light, electrolysis, electrical safety
 - 🔗 [Overview and roadmap](00-overview-and-roadmap.md) - the 10 kW station example and the graduation standard of stage six
 - 🔗 [Water wheels, windmills and early mechanisation](01-water-wheels-windmills-and-early-mechanisation.md) - water power to drive generators
 - 🔗 [Precision machine tools and measurement](02-precision-machine-tools-and-measurement.md) - turning commutators, journals and end covers

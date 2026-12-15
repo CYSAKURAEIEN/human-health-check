@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" width="820" height="500" role="img" aria-label="DC 220 V, a motor case touches the live conductor, the circuit fuse is rated 20 A (blows only at about 40 A). Case A: the case is connected only to a nearby earth electrode (about 4 Ω), and the station earth electrode is also about 4 Ω; the fault current goes through the earth, about 220 ÷ (4 + 4) ≈ 27 A, not reaching 40 A, so the fuse does not blow, and the case is about 27 × 4 ≈ 110 V above earth, carrying a lethal voltage for a long time. Case B: the case is connected by a protective conductor back to the station neutral, line resistance about 0.5 Ω, fault current about 220 ÷ 0.5 ≈ 440 A, the fuse blows instantly and the case is made dead; the protective conductor is run together with the live conductor, and the local earth electrode is a second safeguard that cannot replace the protective conductor" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Fault current: protective conductor vs earth electrodes</title>
+<defs><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#e90"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">When a motor case touches the live conductor, which way does the fault current go?</text>
+<text x="210" y="62" text-anchor="middle" font-size="14" fill="#c33" font-weight="bold">Case A: two earth electrodes only ✗</text>
+<rect x="20" y="330" width="380" height="100" rx="0" fill="#efe6d6" stroke="none" stroke-width="0"/>
+<path d="M20,330 H400" fill="none" stroke="#8a6a40" stroke-width="2"/>
+<rect x="40" y="120" width="80" height="70" rx="6" fill="#d9dde3" stroke="#333" stroke-width="2"/>
+<text x="80" y="150" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">station</text>
+<text x="80" y="168" text-anchor="middle" font-size="11" fill="#555">DC 220 V</text>
+<path d="M120,135 H310 V160" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="180" y="128" width="26" height="14" rx="2" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="193" y="120" text-anchor="middle" font-size="11" fill="#333">fuse 20 A</text>
+<text x="193" y="104" text-anchor="middle" font-size="10" fill="#555">(blows only at about 40 A)</text>
+<path d="M120,175 H340 V200" fill="none" stroke="#15a" stroke-width="3"/>
+<text x="250" y="170" text-anchor="middle" font-size="11" fill="#15a">neutral</text>
+<path d="M80,190 V360" fill="none" stroke="#2a7a3a" stroke-width="2"/>
+<rect x="68" y="360" width="24" height="8" rx="0" fill="#777" stroke="#333" stroke-width="1"/>
+<text x="80" y="380" text-anchor="middle" font-size="11" fill="#333">station earth electrode</text><text x="80" y="394" text-anchor="middle" font-size="11" fill="#333">about 4 Ω</text>
+<rect x="280" y="200" width="90" height="70" rx="8" fill="#ccc" stroke="#333" stroke-width="2"/>
+<text x="325" y="240" text-anchor="middle" font-size="11" fill="#222">motor case</text>
+<path d="M310,160 L304,200" fill="none" stroke="#c33" stroke-width="3"/>
+<path d="M300,196 l8,-6 l-2,10 l8,-6" fill="none" stroke="#e90" stroke-width="2"/>
+<text x="270" y="190" text-anchor="end" font-size="11" fill="#e90" font-weight="bold">fault to case</text>
+<path d="M325,270 V360" fill="none" stroke="#2a7a3a" stroke-width="2"/>
+<rect x="313" y="360" width="24" height="8" rx="0" fill="#777" stroke="#333" stroke-width="1"/>
+<text x="325" y="380" text-anchor="middle" font-size="11" fill="#333">local earth electrode</text><text x="325" y="394" text-anchor="middle" font-size="11" fill="#333">about 4 Ω</text>
+<path d="M320,366 Q210,440 90,366" fill="none" stroke="#e90" stroke-width="2.5" marker-end="url(#o)" stroke-dasharray="6 4"/>
+<text x="210" y="420" text-anchor="middle" font-size="11" fill="#e90" font-weight="bold">fault current through the earth</text>
+<text x="210" y="452" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">fault current ≈ 220 ÷ (4 + 4) ≈ 27 A</text>
+<text x="210" y="470" text-anchor="middle" font-size="12" fill="#c33" font-weight="bold">below 40 A: the fuse does not blow!</text>
+<text x="210" y="488" text-anchor="middle" font-size="11" fill="#c33">case to earth ≈ 27 × 4 ≈ 110 V: a lethal voltage for a long time</text>
+<text x="610" y="62" text-anchor="middle" font-size="14" fill="#2a7a3a" font-weight="bold">Case B: protective conductor back to station neutral ✓</text>
+<rect x="420" y="330" width="380" height="100" rx="0" fill="#efe6d6" stroke="none" stroke-width="0"/>
+<path d="M420,330 H800" fill="none" stroke="#8a6a40" stroke-width="2"/>
+<rect x="440" y="120" width="80" height="70" rx="6" fill="#d9dde3" stroke="#333" stroke-width="2"/>
+<text x="480" y="150" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">station</text>
+<text x="480" y="168" text-anchor="middle" font-size="11" fill="#555">DC 220 V</text>
+<path d="M520,135 H710 V160" fill="none" stroke="#c33" stroke-width="3"/>
+<rect x="580" y="128" width="26" height="14" rx="2" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="593" y="120" text-anchor="middle" font-size="11" fill="#333">fuse 20 A</text>
+<text x="593" y="104" text-anchor="middle" font-size="10" fill="#555">(blows only at about 40 A)</text>
+<path d="M520,175 H740 V200" fill="none" stroke="#15a" stroke-width="3"/>
+<text x="650" y="170" text-anchor="middle" font-size="11" fill="#15a">neutral</text>
+<path d="M480,190 V360" fill="none" stroke="#2a7a3a" stroke-width="2"/>
+<rect x="468" y="360" width="24" height="8" rx="0" fill="#777" stroke="#333" stroke-width="1"/>
+<text x="480" y="380" text-anchor="middle" font-size="11" fill="#333">station earth electrode</text><text x="480" y="394" text-anchor="middle" font-size="11" fill="#333">about 4 Ω</text>
+<rect x="680" y="200" width="90" height="70" rx="8" fill="#ccc" stroke="#333" stroke-width="2"/>
+<text x="725" y="240" text-anchor="middle" font-size="11" fill="#222">motor case</text>
+<path d="M710,160 L704,200" fill="none" stroke="#c33" stroke-width="3"/>
+<path d="M700,196 l8,-6 l-2,10 l8,-6" fill="none" stroke="#e90" stroke-width="2"/>
+<text x="670" y="190" text-anchor="end" font-size="11" fill="#e90" font-weight="bold">fault to case</text>
+<path d="M770,250 H785 V300 H540 V175" fill="none" stroke="#2a7a3a" stroke-width="3" stroke-dasharray="8 4"/>
+<circle cx="540" cy="175" r="4" fill="#2a7a3a"/>
+<text x="660" y="316" text-anchor="middle" font-size="11" fill="#2a7a3a">protective conductor (run with the live, about 0.5 Ω)</text>
+<path d="M725,270 V360" fill="none" stroke="#2a7a3a" stroke-width="2"/>
+<rect x="713" y="360" width="24" height="8" rx="0" fill="#777" stroke="#333" stroke-width="1"/>
+<text x="725" y="380" text-anchor="middle" font-size="11" fill="#333">local earth electrode:</text><text x="725" y="394" text-anchor="middle" font-size="11" fill="#333">second safeguard</text>
+<text x="610" y="452" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">fault current ≈ 220 ÷ 0.5 ≈ 440 A</text>
+<text x="610" y="470" text-anchor="middle" font-size="12" fill="#2a7a3a" font-weight="bold">the fuse blows instantly; the case is made dead</text>
+<text x="610" y="488" text-anchor="middle" font-size="11" fill="#555">an earth electrode cannot replace the protective conductor</text>
+</svg>

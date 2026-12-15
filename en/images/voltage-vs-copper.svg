@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 510" width="820" height="510" role="img" aria-label="Sending the same 8 kW, 300 m one way, with 5% allowable voltage drop, in copper wire: at 110 V the current is about 73 A, the section about 130 mm², about 700 kg of copper, simply not feasible; at 220 V the current is about 36 A, section 35 mm² (diameter about 6.7 mm), about 190 kg of copper; at 440 V the current is about 18 A, section about 9 mm², about 50 kg of copper. Doubling the voltage cuts the copper to 1/4 for the same percentage drop; doubling the distance needs 4 times the copper" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Voltage and copper compared</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<text x="410" y="28" text-anchor="middle" font-size="17" fill="#222" font-weight="bold">Same 8 kW, 300 m one way, 5% drop: the higher the voltage, the less copper</text>
+<text x="55" y="80" text-anchor="middle" font-size="12" fill="#555" font-weight="bold">voltage</text>
+<text x="190" y="80" text-anchor="middle" font-size="12" fill="#555" font-weight="bold">wire section (to scale)</text>
+<text x="330" y="80" text-anchor="middle" font-size="12" fill="#555" font-weight="bold">copper</text>
+<text x="70" y="145" text-anchor="middle" font-size="16" fill="#222" font-weight="bold">110 V</text>
+<text x="70" y="164" text-anchor="middle" font-size="11" fill="#555">about 73 A</text>
+<circle cx="190" cy="140" r="36.5" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1.5"/>
+<text x="190" y="192.48561360317242" text-anchor="middle" font-size="11" fill="#333">about 130 mm²</text>
+<rect x="330" y="124" width="434.0" height="32" rx="3" fill="#c33" stroke="none" stroke-width="0"/>
+<text x="756.0" y="145" text-anchor="end" font-size="13" fill="#fff" font-weight="bold">about 700 kg — not feasible</text>
+<text x="70" y="255" text-anchor="middle" font-size="16" fill="#222" font-weight="bold">220 V</text>
+<text x="70" y="274" text-anchor="middle" font-size="11" fill="#555">about 36 A</text>
+<circle cx="190" cy="250" r="18.9" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1.5"/>
+<text x="190" y="284" text-anchor="middle" font-size="11" fill="#333">35 mm² (diameter about 6.7 mm)</text>
+<rect x="330" y="234" width="117.8" height="32" rx="3" fill="#e08a00" stroke="none" stroke-width="0"/>
+<text x="455.8" y="255" text-anchor="start" font-size="13" fill="#222" font-weight="bold">about 190 kg</text>
+<text x="70" y="365" text-anchor="middle" font-size="16" fill="#222" font-weight="bold">440 V</text>
+<text x="70" y="384" text-anchor="middle" font-size="11" fill="#555">about 18 A</text>
+<circle cx="190" cy="360" r="9.6" fill="#d08a4a" stroke="#7a4a1a" stroke-width="1.5"/>
+<text x="190" y="394" text-anchor="middle" font-size="11" fill="#333">about 9 mm²</text>
+<rect x="330" y="344" width="31.0" height="32" rx="3" fill="#2a7a3a" stroke="none" stroke-width="0"/>
+<text x="369.0" y="365" text-anchor="start" font-size="13" fill="#222" font-weight="bold">about 50 kg</text>
+<text x="410" y="470" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">Double the voltage: 1/4 the copper for the same % drop; double the distance: 4 times the copper</text>
+<text x="410" y="490" text-anchor="middle" font-size="12" fill="#555">Build the station near the load; if the waterwheel is far from the village, raise the voltage instead</text>
+</svg>
