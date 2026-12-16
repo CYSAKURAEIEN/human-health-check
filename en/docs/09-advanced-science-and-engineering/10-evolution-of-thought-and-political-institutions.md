@@ -980,6 +980,7 @@ For methods of preservation see [Teaching and knowledge preservation](../07-ever
 - 🔗 [Measurement and scientific method](../08-basic-science/00-measurement-and-scientific-method.md) - The scientific method and controlled experiments
 - 🔗 [From technology to industry](../11-rebuilding-the-industrial-revolution/12-from-technology-to-industry.md) - The factory system, fairness and worker protection
 - 🔗 [Mental health](../01-first-aid-and-family-health/10-mental-health.md) - Psychological support in disaster
+- ⏭️ [Organisation and Management](11-organisation-and-management.md) - Practical methods for planning, decisions, division of labour and supervision
 
 ---
 

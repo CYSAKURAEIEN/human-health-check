@@ -174,6 +174,7 @@ For those who want to go deeper: how to rebuild technology layer by layer.
 - **Computing and information**: the abacus and slide rule, logic circuits and how computers work, algorithms, information theory and error correction, preserving knowledge on paper
 - **Advanced celestial navigation**: celestial coordinates, finding direction precisely, measuring latitude and longitude, home-made angle-measuring instruments, dead reckoning, compiling a calendar
 - **The evolution of thought and political institutions**: Greek philosophy and Athenian democracy, the pre-Qin thinkers, the Roman Republic and Roman law, Magna Carta, the Renaissance, the Reformation and the Scientific Revolution, the Enlightenment and social contract theory, modern currents of thought and the lessons of totalitarianism, comparing forms of government, lessons for rebuilding communities
+- **Organisation and management**: breaking down goals, Gantt charts and the critical path, estimating durations, weighted decision tables and expected value, traps of judgement, span of control and forms of organisation, matching authority and responsibility and delegation, theories of motivation, crisis command, meetings and reporting, plan-do-check-act and control charts, finding root causes, risk registers and emergency plans, after-action reviews, mediating conflicts and negotiation, a short history of management thought
 
 ### [X. Identifying and Collecting Chinese Medicinal Herbs](docs/10-chinese-medicinal-herbs/README.md)
 
