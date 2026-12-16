@@ -149,7 +149,7 @@ The most basic skills for long-term living, and the easiest to overlook.
 The mathematics, physics, chemistry, biology and medicine that have most shaped human society, as the theoretical foundation for rebuilding technology from scratch.
 
 - **Measurement and scientific method**: controlled experiments, rebuilding the metre and kilogram from a seconds pendulum and water, unit conversion, measuring without instruments
-- **Mathematics**: ratios and dilution, Pythagoras' theorem, area and volume, trigonometry, exponents and logarithms, the ideas of calculus, probability and statistics
+- **Mathematics**: teaching arithmetic from zero, ratios and dilution, equations and sequences, Pythagoras' theorem, area and volume, ruler-and-compass constructions, trigonometry and triangulation, exponents and logarithms, the ideas of calculus, probability, statistics and combinatorics, logic and proof
 - **Physics**: simple machines, work and energy, water power, air pressure and buoyancy, heat, sound and light, electricity and magnetism, astronomy and the calendar
 - **Chemistry**: elements and the reactivity series of metals, calculating with equations, important reactions such as combustion, smelting, lime and fermentation, concentration, acids, bases and salts, chemical safety
 - **Basics of biology and medicine**: germ theory and how disinfection works, immunity and vaccines, antibiotics and resistance, deficiency diseases, heredity and selection, epidemiology
@@ -167,7 +167,7 @@ For those who want to go deeper: how to rebuild technology layer by layer.
 - **Engineering mechanics and materials**: stress and material strength, safety factors, beams and arches, foundations, the principles of heat-treating steel, concrete, machine elements
 - **Electrical engineering and electronics**: alternating current and three-phase power, generators and small-scale generation, transformers and transmission, storage batteries, the telegraph and Morse code, radio, semiconductors
 - **Thermodynamics and engines**: Carnot efficiency, boiler safety, steam engines, internal combustion engines and alternative fuels, heat transfer and insulation, refrigeration, water and wind power
-- **Higher mathematics**: calculus and numerical methods, series, differential equations, complex numbers, linear algebra, statistical inference and experimental design
+- **Higher mathematics**: calculus and numerical methods, series, differential equations, complex numbers, linear algebra and eigenvalues, statistical inference and experimental design, probability distributions, analytic geometry and vectors, multivariable calculus, Fourier series, error analysis
 - **Advanced chemistry**: chemical thermodynamics and equilibrium, reaction rates and catalysis, electrochemistry, organic chemistry, analytical chemistry, chemical engineering principles
 - **Modern physics**: quanta and atomic spectra, semiconductors and lasers, relativity, nuclear physics and radiation dose
 - **Advanced biomedicine**: molecular biology, immunology, physiology, principles of pharmacology, aseptic technique and microscopy, evidence-based medicine
@@ -569,4 +569,4 @@ This project is open source under the [MIT License](../LICENSE).
 
 **Remember: preparation and knowledge are the best survival tools!**
 
-Last updated: October 2026
+Last updated: December 2026

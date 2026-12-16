@@ -14,6 +14,11 @@ Quick guide to uses:
 - AC circuit calculations                                     → complex numbers
 - Mixing, force and circuit problems with several unknowns    → linear algebra
 - Deciding whether a medicine or a seed really works          → statistical inference
+- Long-term trends, natural frequencies                       → eigenvalues
+- Map coordinates, reflectors, orbits, combining forces       → analytic geometry and vectors
+- Error propagation, ground slope, least-material designs     → multivariable calculus
+- Harmonics, vibration diagnosis, sound                       → Fourier series
+- How many digits to keep, how errors accumulate              → errors in numerical calculation
 ```
 
 ---
@@ -385,6 +390,28 @@ Correlation coefficient r (-1 to 1): the closer to ±1, the stronger the straigh
 ⚠️ Correlation is not causation
 ```
 
+
+### 7.4 Eigenvalues and eigenvectors: what happens in the long run
+
+```
+For some matrices A, multiplying a vector v only stretches or shrinks v: A × v = λ × v
+  λ is called an eigenvalue, v an eigenvector
+
+Eigenvalues of a 2 × 2 matrix | a b ; c d |: solve λ² - (a + d)λ + (ad - bc) = 0
+
+Example (migration): two villages; each year 10% of village A moves to village B, and 20% of village B moves to village A
+  this year's numbers (A, B) → next year = | 0.9 0.2 ; 0.1 0.8 | × (A, B)
+  characteristic equation λ² - 1.7λ + 0.7 = 0 → λ = 1 or λ = 0.7
+  eigenvector for λ = 1 is (2, 1): in the long run the ratio of A to B settles at 2 : 1
+  λ = 0.7: the departure from the steady state shrinks to 0.7 times each year, so after a few years it is close to steady
+
+Uses:
+- Long-term trends: population, age structure of livestock, the share of each use in a land rotation
+- Vibration: the natural frequencies of machines, bridges and buildings are eigenvalues;
+  resonance occurs when the frequency of an external force is close to a natural frequency (see 5.4)
+- Deciding whether an iterative calculation converges: it converges only if the largest eigenvalue has absolute value less than 1
+```
+
 ---
 
 ## 8. Statistical inference: is the result a fluke?
@@ -471,7 +498,284 @@ Example: two seed varieties, each sown on 10 plots, average 3900 kg/ha and 3600 
 ❌ Too small a sample: even a method that really works may show no difference
 ```
 
+### 8.6 Common probability distributions
+
+```
+Binomial distribution: n identical trials, each succeeding with probability p; probability of exactly k successes
+  P(k) = C(n, k) × pᵏ × (1 - p)ⁿ⁻ᵏ
+  mean = np, standard deviation = √(np(1 - p))
+
+  Example: seed germination rate 80%; how many seeds per hole to make sure almost every hole has a seedling?
+    probability that no seed in a hole comes up = 0.2ⁿ
+    1 seed: 20% of holes empty; 2 seeds: 4%; 3 seeds: 0.8%
+    → 3 seeds per hole, about 99% of holes have seedlings (thin them after they come up)
+
+Poisson distribution: probability that a rare event happens k times in a period (on average λ times)
+  P(k) = λᵏ × e^(-λ) ÷ k!
+
+  Example: a factory averages 2 minor injury accidents a month; one month there are 5. Is that abnormal?
+    P(0) ≈ 0.135, P(1) ≈ 0.271, P(2) ≈ 0.271, P(3) ≈ 0.180, P(4) ≈ 0.090
+    P(5 or more) = 1 - 0.947 ≈ 5%
+    → about one month in 20 will have this many by chance; several high months in a row call for a serious look at the cause
+
+Normal distribution: the result of many small factors added together (see Basic Science – Mathematics 9.2)
+  for large n, both the binomial and the Poisson distributions approach the normal distribution
+```
+
+### 8.7 How many people need to be surveyed
+
+```
+Estimating a proportion by sampling (e.g. how many households are short of food, how many people have a symptom),
+with 95% confidence and an error no larger than E:
+  required sample size n ≈ 1.96² × p(1 - p) ÷ E²
+  if p is unknown, take p = 0.5 (the most conservative)
+
+  E = 10%: n ≈ 97
+  E = 5%:  n ≈ 385
+  E = 2%:  n ≈ 2401
+
+⚠️ The sample must be random (draw lots, or take every few households from a register);
+   asking only those nearby or those willing to answer is biased however many people you ask
+```
+
 For the basic idea of controlled experiments see [Measurement and the Scientific Method – The scientific method](../08-basic-science/00-measurement-and-scientific-method.md#1-the-scientific-method).
+
+---
+
+## 9. Analytic geometry and vectors
+
+### 9.1 Equations of lines and circles
+
+```
+Line through two points (x₁, y₁), (x₂, y₂):
+  slope k = (y₂ - y₁) ÷ (x₂ - x₁), equation y - y₁ = k(x - x₁)
+Two lines are perpendicular: the product of their slopes is -1
+Distance from point (x₀, y₀) to the line ax + by + c = 0:
+  d = |ax₀ + by₀ + c| ÷ √(a² + b²)
+Distance between two points: √((x₂ - x₁)² + (y₂ - y₁)²) (this is Pythagoras' theorem)
+
+Circle with centre (a, b) and radius r: (x - a)² + (y - b)² = r²
+
+Use: give points on a map coordinates, and distances, areas and intersections can all be calculated
+  instead of drawn and measured on paper (drawing has large errors)
+Area of a polygon (coordinate method, vertices taken in order):
+  area = |x₁y₂ - x₂y₁ + x₂y₃ - x₃y₂ + …… + xₙy₁ - x₁yₙ| ÷ 2
+  → measure the coordinates of each corner of a field and you can calculate its area
+```
+
+### 9.2 Conic sections: ellipse, parabola, hyperbola
+
+```
+Cutting a cone with a plane at different angles gives a circle, ellipse, parabola or hyperbola
+
+Ellipse: the sum of the distances to two foci is constant (= 2a)
+  x²/a² + y²/b² = 1, distance from focus to centre c = √(a² - b²)
+  To draw one: drive two nails at the foci, put a loop of string round them, pull it tight with a pencil and draw round
+  Planetary orbits are ellipses with the Sun at one focus (Kepler's first law);
+  the Earth's orbit is very close to a circle (eccentricity about 0.017)
+
+Parabola: equal distances to the focus and to a line (the directrix)
+  y = x² ÷ (4f), f is the distance from focus to vertex
+  Property: rays parallel to the axis all reflect to the focus
+  Example: a parabolic solar cooker 1 m across with a focal length of 0.5 m; how deep should the centre be?
+    at the rim x = 0.5 m, depth y = 0.5² ÷ (4 × 0.5) = 0.125 m
+  Conversely, a lamp at the focus gives a parallel beam (searchlight)
+
+Hyperbola: the difference of the distances to two foci is constant
+  x²/a² - y²/b² = 1
+  Use: the time difference between two places hearing the same sound puts the source on a hyperbola;
+    three or more observation points fix its position (time-difference location)
+```
+
+For planetary orbits see [Celestial navigation](09-celestial-navigation.md). ⚠️ The focus of a parabolic reflector is very hot and can set clothing alight and burn the eyes; do not look into the focus and do not put your hand near it.
+
+### 9.3 Vectors: quantities with size and direction
+
+```
+Vector: force, velocity and displacement all have direction; drawn as arrows, written as components a = (a₁, a₂, a₃)
+Length |a| = √(a₁² + a₂² + a₃²)
+
+Addition: add corresponding components; geometrically the parallelogram rule (combining forces)
+  two ropes pulling the same object: the resultant is the sum of the two force vectors
+
+Dot product (scalar product): a · b = a₁b₁ + a₂b₂ + a₃b₃ = |a| × |b| × cos θ
+  → used to find angles; a dot product of 0 means perpendicular
+  work done W = F · s
+  Example: pull a cart 50 m with a force of 200 N at 30° above the horizontal
+    W = 200 × 50 × cos30° ≈ 8660 J (only the horizontal component does work)
+
+Cross product (vector product): a × b is perpendicular to a and b, length = |a| × |b| × sin θ
+  torque = lever arm × force
+  Example: spanner 0.3 m long, 100 N applied at right angles, torque = 0.3 × 100 = 30 N·m
+
+Projection: component of a in the direction of b = (a · b) ÷ |b|
+  Example: an object on a slope; component of gravity along the slope = mg × sin(slope angle)
+```
+
+For resolving forces in engineering see [Engineering Mechanics and Materials](01-engineering-mechanics-and-materials.md).
+
+### 9.4 Polar coordinates and parametric equations
+
+```
+Polar coordinates: describe a point by distance r and angle θ
+  x = r cos θ, y = r sin θ; r = √(x² + y²)
+  Suit problems around a centre: radar, bearings and distances around a survey station, circular sites
+
+Parametric equations: x and y are both written as functions of another quantity t (often time)
+  Projectile motion: x = v₀ cos α × t, y = v₀ sin α × t - g t²/2
+  (ignoring air resistance; range = v₀² × sin 2α ÷ g, greatest at α = 45°)
+```
+
+---
+
+## 10. Multivariable calculus
+
+### 10.1 Partial derivatives and propagation of errors
+
+```
+When a function has several variables, differentiating with only one varying and the others held fixed gives a partial derivative
+  f(x, y) = x²y, ∂f/∂x = 2xy, ∂f/∂y = x²
+
+Error propagation: how measurement errors affect a calculated result
+  df ≈ (∂f/∂x) × dx + (∂f/∂y) × dy
+  Relative error (power form): for f = xᵃ × yᵇ, df/f ≈ |a| × dx/x + |b| × dy/y
+
+Example: measure a cylindrical water tank, radius 0.50 m (error ±1 cm) and height 1.00 m (error ±1 cm),
+  V = πr²h, relative error ≈ 2 × 2% + 1% = 5%
+  → the error in the radius counts double, so the radius must be measured especially carefully
+```
+
+### 10.2 The gradient: which direction changes fastest
+
+```
+Gradient ∇f = (∂f/∂x, ∂f/∂y): points in the direction in which f increases fastest; its length is the greatest rate of change
+
+Example: ground height h(x, y)
+  the gradient points up the steepest slope, and its length is the slope there
+  water always flows opposite to the gradient → used to work out drainage direction and choose ditch routes
+  contour lines are perpendicular to the gradient
+
+Gradient descent (finding a minimum numerically): start from a point,
+  take a small step in the -∇f direction each time, and repeat until it stops going down
+  → optimisation problems with no formula solution (e.g. fitting data with several parameters) can all be computed this way
+```
+
+### 10.3 Constrained maxima and minima: Lagrange multipliers
+
+```
+To find the maximum or minimum of f(x, y) subject to the constraint g(x, y) = 0:
+  solve the system ∇f = λ × ∇g, g = 0
+
+Example: make a lidded cylindrical can of volume V from as little sheet metal as possible
+  surface area S = 2πr² + 2πrh, constraint πr²h = V
+  solution h = 2r: the least material when the height equals the diameter
+  → many tins, buckets and storage tanks are close to this ratio (in practice seams, transport and so on also count)
+```
+
+### 10.4 Multiple integrals: area, volume and centre of gravity
+
+```
+Double integral ∬ f(x, y) dx dy: divide the region into many small pieces, multiply each piece's f value by its area and add up
+
+Numerical method (like the one-dimensional trapezium rule):
+  Example: estimating how much water a pond holds. Lay a 10 m × 10 m grid over the surface,
+  measure the depth once at the centre of each square; 20 squares, average depth 1.5 m
+  volume ≈ 20 × 100 m² × 1.5 m = 3000 m³
+
+Centre of gravity: x̄ = ∬ x dA ÷ ∬ dA (each piece's area times its distance from an axis, added up, divided by the total area)
+  Use: judging whether a stack, boat or cart will tip over; when lifting, put the lifting point directly above the centre of gravity
+```
+
+---
+
+## 11. Fourier series: breaking any periodic waveform into sine waves
+
+### 11.1 The idea
+
+```
+Any periodic waveform (sound, vibration, distortion of alternating current, the temperature cycle over a year)
+can be treated as many sine waves of different frequencies added together:
+  the fundamental (same frequency as the waveform) + twice the frequency + three times + ……
+
+Fourier (1768-1830) put forward this method while studying heat conduction
+```
+
+### 11.2 Formulas
+
+```
+For a function with period 2π:
+  f(x) = a₀/2 + Σ [aₙ cos(nx) + bₙ sin(nx)]   (n = 1, 2, 3, ……)
+  aₙ = (1/π) ∫ f(x) cos(nx) dx   (integrated from -π to π)
+  bₙ = (1/π) ∫ f(x) sin(nx) dx
+
+For period T, replace x with 2πt/T
+
+When there is no formula to integrate, use numerical integration (see 3.3): take N equally spaced points in one period,
+  aₙ ≈ (2/N) × Σ f(tₖ) cos(2πn tₖ/T), and bₙ likewise
+```
+
+### 11.3 Example: the square wave
+
+```
+A square wave that is -1 from -π to 0 and +1 from 0 to π:
+  f(x) = (4/π) × [sin x + sin(3x)/3 + sin(5x)/5 + ……]
+  only odd multiples of the frequency; the nth harmonic has 1/n the amplitude of the fundamental
+
+The more terms, the closer to a square wave, but there is always an overshoot of about 9% at the jumps
+  (the Gibbs phenomenon: no finite number of terms removes it)
+```
+
+### 11.4 Uses
+
+```
+- Sound: at the same pitch, different instruments have different harmonics, which is why they sound different
+- Machine diagnosis: an unusually large frequency in a vibration points to a problem with a particular part
+  (e.g. a frequency equal to the shaft speed often comes from imbalance)
+- Electric power: non-linear loads put 3rd and 5th harmonics into the current, causing heating and interference
+- Solving differential equations: heat conduction, the vibration of strings
+- Signal processing and data compression (modern audio and image compression are based on similar ideas)
+```
+
+---
+
+## 12. Errors in numerical calculation
+
+### 12.1 Significant figures
+
+```
+The number of digits in a measurement must match its precision: 1.23 m measured with a metre rule has 3 significant figures;
+  do not write it as 1.2300 m (pretending to be accurate to 0.1 mm)
+
+Rules (approximate):
+- Multiplication and division: the result has as many significant figures as the least precise value used
+  3.14 × 2.1 = 6.594 → write 6.6
+- Addition and subtraction: the result has as many decimal places as the value with the fewest
+  12.3 + 0.456 = 12.756 → write 12.8
+- Keep one or two extra digits in intermediate steps and round only at the end
+```
+
+### 12.2 How errors accumulate
+
+```
+- Addition and subtraction: absolute errors add (10.0 ± 0.1) + (5.0 ± 0.1) = 15.0 ± 0.2
+- Multiplication and division: relative errors add (see 10.1)
+- Independent random errors: combine as the square root of the sum of squares, which is smaller than adding them directly
+  √(0.1² + 0.1²) ≈ 0.14
+
+⚠️ Subtracting two nearly equal large numbers loses many significant figures
+  1000.3 ± 0.1 minus 1000.1 ± 0.1 = 0.2 ± 0.2; the error is as large as the result
+  → where possible rewrite the formula to avoid subtracting close numbers, or measure the difference directly
+```
+
+### 12.3 When to stop an iterative calculation
+
+```
+For repeated-calculation methods such as Newton's method, Euler's method and gradient descent:
+✓ Stop when two successive results differ by less than the accuracy you need
+✓ Set a maximum number of iterations so that it cannot run forever if it does not converge
+✓ Check the result once by another method or by substituting it back into the original equation
+✗ Results that keep growing or jump back and forth: not converging; change the starting point or reduce the step size
+```
 
 ---
 
@@ -482,6 +786,8 @@ For the basic idea of controlled experiments see [Measurement and the Scientific
 - ⏮️ [Electrical Engineering and Electronics](02-electrical-engineering-and-electronics.md) - AC circuits need complex numbers
 - ⏭️ [Advanced Chemistry](05-advanced-chemistry.md)
 - ⏭️ [Modern Physics](06-modern-physics.md)
+- 🔗 [Celestial navigation](09-celestial-navigation.md) - elliptical orbits, trigonometric calculation
+- 🔗 [Surveying and Mapping](../08-basic-science/08-surveying-and-mapping.md) - coordinates, area, triangulation
 
 ---
 
