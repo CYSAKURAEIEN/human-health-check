@@ -1447,6 +1447,7 @@ Difficulty: ⭐ only needs reading and understanding → ⭐⭐⭐⭐⭐ needs y
 - 🔗 [Sanitation](../07-everyday-living-skills/03-sanitation.md) - Privies and refuse once people are concentrated
 - 🔗 [Technology rebuilding roadmap – People](../09-advanced-science-and-engineering/00-technology-rebuilding-roadmap.md#36-people) - In the end technology is held by people
 - 🔗 [Doomsday survival – Rebuilding community](../03-wilderness-survival/06-long-term-collapse-survival.md#rebuilding-the-community) - The community foundations before industrialisation
+- 🔗 [Organisation and Management](../09-advanced-science-and-engineering/11-organisation-and-management.md) - Critical path, decisions, quality control charts, risk management
 
 ---
 

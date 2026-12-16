@@ -264,7 +264,7 @@ Records to keep over the long term:
 Preservation: make several copies and store them separately (see Education and Knowledge Preservation)
 ```
 
-Related chapters: [Handling the Dead after Disasters](../02-disaster-response/07-handling-the-dead-after-disasters.md), [Surveying and Mapping – Land measurement and boundaries](../08-basic-science/08-surveying-and-mapping.md#6-measuring-land-and-boundaries), [Weather Observation and Forecasting – Weather diary](../08-basic-science/07-weather-observation-and-forecasting.md#62-weather-diary), [Education and Knowledge Preservation – Copying and preserving records](12-education-and-knowledge-preservation.md#copying-and-preserving-records).
+Related chapters: [Handling the Dead after Disasters](../02-disaster-response/07-handling-the-dead-after-disasters.md), [Surveying and Mapping – Land measurement and boundaries](../08-basic-science/08-surveying-and-mapping.md#6-measuring-land-and-boundaries), [Weather Observation and Forecasting – Weather diary](../08-basic-science/07-weather-observation-and-forecasting.md#62-weather-diary), [Education and Knowledge Preservation – Copying and preserving records](12-education-and-knowledge-preservation.md#copying-and-preserving-records), [Organisation and Management](../09-advanced-science-and-engineering/11-organisation-and-management.md) (general methods for planning, decisions, quality and risk management).
 
 ---
 
