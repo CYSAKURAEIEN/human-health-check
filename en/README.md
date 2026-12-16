@@ -173,6 +173,7 @@ For those who want to go deeper: how to rebuild technology layer by layer.
 - **Advanced biomedicine**: molecular biology, immunology, physiology, principles of pharmacology, aseptic technique and microscopy, evidence-based medicine
 - **Computing and information**: the abacus and slide rule, logic circuits and how computers work, algorithms, information theory and error correction, preserving knowledge on paper
 - **Advanced celestial navigation**: celestial coordinates, finding direction precisely, measuring latitude and longitude, home-made angle-measuring instruments, dead reckoning, compiling a calendar
+- **The evolution of thought and political institutions**: Greek philosophy and Athenian democracy, the pre-Qin thinkers, the Roman Republic and Roman law, Magna Carta, the Renaissance, the Reformation and the Scientific Revolution, the Enlightenment and social contract theory, modern currents of thought and the lessons of totalitarianism, comparing forms of government, lessons for rebuilding communities
 
 ### [X. Identifying and Collecting Chinese Medicinal Herbs](docs/10-chinese-medicinal-herbs/README.md)
 

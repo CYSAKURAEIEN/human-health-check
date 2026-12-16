@@ -18,6 +18,7 @@ The content is roughly at the level of an introductory university science and en
 8. [Advanced Biomedicine](07-advanced-biomedicine.md) - the central dogma and mutation, the division of labour in the immune system and types of vaccine, physiology of circulation, breathing, body fluids and blood sugar, pharmacology (therapeutic index, half-life and steady state, dosing by body weight, interactions), microscopes, aseptic technique and Gram staining, diagnostic reasoning, evidence-based medicine and randomised controlled trials, inflammation and wound healing
 9. [Computing and Information](08-computing-and-information.md) - the abacus, slide rules and mathematical tables, number bases and two's complement, Boolean logic, adders and flip-flops, from relays to transistors, computer architecture and instruction execution, searching, sorting and algorithm efficiency, data structures, information entropy and compression, error detection and correction, principles of encryption, packet switching, the lifespan of digital records and preserving them on paper
 10. [Advanced Celestial Navigation](09-celestial-navigation.md) - celestial coordinates, the sidereal day, Polaris and the Southern Cross, finding north and south from a stick's shadow, magnetic declination, finding latitude from Polaris and the noon sun (the solar declination formula), finding longitude from the time difference and the equation of time, quadrants and sextants, dead reckoning, the gnomon and leap years and leap months, Kepler's laws and satellite orbits, solar and lunar eclipses
+11. [The Evolution of Thought and Political Institutions](10-evolution-of-thought-and-political-institutions.md) - written law, the Axial Age, Greek philosophy and Athenian democracy, the pre-Qin thinkers, the Roman Republic and Roman law, the Middle Ages and Magna Carta, the Renaissance, the Reformation and the Scientific Revolution, social contract theory and the Enlightenment, the American and French Revolutions, 19th- and 20th-century currents of thought and the lessons of totalitarianism, comparing forms of government, lessons for rebuilding communities, thinking tools and a reading list
 
 ## ⚠️ Notes
 
@@ -37,6 +38,8 @@ The content is roughly at the level of an introductory university science and en
    (semiconductors, radiation), Advanced Biomedicine (pharmacology, evidence-based medicine)
 5. Information and navigation: Computing and Information (algorithms, preserving
    knowledge), Advanced Celestial Navigation (position finding, calendars)
+6. Social organisation: The Evolution of Thought and Political Institutions (how to
+   decide things together, how to stop power being abused)
 ```
 
 ## 🔗 Related chapters
@@ -44,6 +47,7 @@ The content is roughly at the level of an introductory university science and en
 - [Basic Science](../08-basic-science/README.md) - the prerequisite knowledge for this part
 - [Metallurgy](../05-metallurgy/README.md) - where the materials come from
 - [Everyday Living Skills](../07-everyday-living-skills/README.md) - practical housing, energy and electricity use
+- [Record-keeping, Trade and Division of Labour](../07-everyday-living-skills/13-record-keeping-trade-and-division-of-labour.md) - practical community rules and decision-making
 
 ---
 
