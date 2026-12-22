@@ -521,7 +521,8 @@ Consequences:
 ```
 1543  Copernicus, On the Revolutions of the Heavenly Spheres: the Earth goes round the Sun
 1543  Vesalius, On the Fabric of the Human Body: dissected with his own hands, correcting Galen's errors of more than a thousand years
-1609  Kepler's laws of planetary motion; Galileo saw the moons of Jupiter through a telescope
+1609  Kepler's laws of planetary motion
+1610  Galileo saw the moons of Jupiter through a telescope
 1620  Bacon, Novum Organum: knowledge comes from systematic observation and experiment, by induction to general laws
       "knowledge is power"
 1633  Galileo tried by the Inquisition for supporting heliocentrism, forced to recant publicly, and kept under house arrest for the rest of his life

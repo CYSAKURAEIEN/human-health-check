@@ -47,7 +47,8 @@ Timeline:
 c. 1286     Spectacles appear in Italy
 1298        Wang Zhen prints the Jingde County Gazetteer with wooden movable type and designs revolving type tables
 c. 1450     Gutenberg uses metal type, oil-based ink and a press
-1608        The Dutch spectacle maker Lipperhey applies for a patent on the telescope; the next year Galileo turns one on the Moon and Jupiter
+1608        The Dutch spectacle maker Lipperhey applies for a patent on the telescope; in 1609 Galileo builds his own and looks at the Moon,
+            and in January 1610 he discovers the moons of Jupiter
 1670s       Van Leeuwenhoek sees bacteria for the first time through a tiny single lens
 ```
 
@@ -140,10 +141,10 @@ Wang Zhen's way: put the wooden type by rhyme into the compartments of revolving
 ### 3.3 Metal type
 
 ```
-Type metal (by mass, for reference): lead about 70-80%, antimony about 12-23%, tin about 3-10%
+Type metal (by mass, for reference): lead about 55-80%, antimony about 12-28%, tin about 3-18%
 - Antimony hardens the alloy and it hardly shrinks as it sets, so the edges of strokes are sharp
 - Tin helps it flow
-- Melting point about 240-280°C (lower than pure lead)
+- With less antimony and tin it melts at about 240-280°C; harder alloys with more antimony need up to about 330°C
 
 Casting:
 1. Punch: cut a raised, reversed character on the end of a hardened steel bar (the most laborious part; lasts a long time)
@@ -171,7 +172,9 @@ For safe melting and casting of lead see [Advanced Casting](../05-metallurgy/07-
 3. Proofreading: print a proof, another person reads it against the original, correct the errors
 4. Inking: ink = thickened boiled linseed oil (or tung oil) + lampblack; dab on with a leather pad
    (water-based ink forms beads on metal)
-   ☠️ Boil oil outdoors on a low fire; above 300°C it catches fire by itself; keep a lid ready beside you
+   ☠️ Boil oil outdoors on a low fire: above 200°C the vapour lights from any flame;
+      at about 340°C it catches fire by itself. Keep a lid ready; oily rags heat up and catch fire by themselves,
+      so spread them out to dry or keep them in water, never in a heap
 5. Printing: dampen the paper slightly, lay it on, and press once with the press
 6. Afterwards clean with lye or petrol and put the type back in its compartments
 

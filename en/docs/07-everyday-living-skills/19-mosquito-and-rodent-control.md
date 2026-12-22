@@ -202,14 +202,14 @@ Holes they can get through: house mouse about 6 mm (a pencil fits in),
 
 ### Granaries: keep them from getting up
 
-![Rat-proof granary: floor 1 m or more above the ground, an upturned sheet-metal cone on every post, nothing to jump from within 1 m all round, ladder taken away after use](../../images/rat-proof-granary.svg)
+![Rat-proof granary: floor 1.2 m or more above the ground, an upturned sheet-metal cone on every post, nothing to jump from within 1.5 m all round, ladder taken away after use](../../images/rat-proof-granary.svg)
 
-*Figure: rats climb and jump (about 1 m along and 60 cm up), so the guard must be at least 80 cm above the ground with clear space all round*
+*Figure: rats climb and jump (about 1.2 m along and nearly 1 m up), so the guard must be at least 1 m above the ground with clear space all round*
 
 ```
-✓ Floor 1 m or more above the ground, with guards on the posts:
-  a sheet-metal disc or upturned cone 60 cm or more across, at least 80 cm above the ground
-✓ Nothing within 1 m all round, not against a wall; take the ladder away when not in use
+✓ Floor 1.2 m or more above the ground, with guards on the posts:
+  a sheet-metal disc or upturned cone 60 cm or more across, at least 1 m above the ground
+✓ Nothing within 1.5 m all round, not against a wall; take the ladder away when not in use
 ✓ Put grain in steel drums, large jars or cement bins with heavy lids
 ✓ Seed grain and medicines go in the tightest containers first
 ```
@@ -324,7 +324,7 @@ For keeping records and charts see [Organisation and Management - Control charts
 5. No ibuprofen or aspirin for dengue; it is most dangerous when the fever falls
 6. Cover faeces and clear rubbish every week → more than half the flies are gone
 7. Rats: block holes first (6 mm gaps), seal the grain, then set many traps
-8. Granary 1 m off the ground, guards on the posts 80 cm up
+8. Granary 1.2 m off the ground, guards on the posts 1 m up
 9. No rat poison of unknown origin; wet dead rats with disinfectant before handling
 10. Do not touch large numbers of dead rats; report at once
 ```
