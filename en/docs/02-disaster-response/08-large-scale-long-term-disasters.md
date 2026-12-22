@@ -89,7 +89,7 @@ After 3 months: produce for yourselves
 - Restore trade and bookkeeping
 ```
 
-For working out days of supply see [Record-keeping, Trade and Division of Labour](../07-everyday-living-skills/13-record-keeping-trade-and-division-of-labour.md#working-out-how-long-it-will-last); for running meetings and choosing leaders see [Organisation and Management](../09-advanced-science-and-engineering/11-organisation-and-management.md); for watches and safety see [Community Safety and Dispute Resolution](../../../docs/07-日常生活技能/21-社区安全与纠纷处理.md).
+For working out days of supply see [Record-keeping, Trade and Division of Labour](../07-everyday-living-skills/13-record-keeping-trade-and-division-of-labour.md#working-out-how-long-it-will-last); for running meetings and choosing leaders see [Organisation and Management](../09-advanced-science-and-engineering/11-organisation-and-management.md); for watches and safety see [Community Safety and Dispute Resolution](../07-everyday-living-skills/21-community-safety-and-disputes.md).
 
 ---
 
@@ -143,7 +143,7 @@ Do not:
 | Contact, body fluids | Ebola and the like | Protective clothing, isolation, safe burial |
 | Rats, fleas | Plague, haemorrhagic fever | Keep out rats and kill fleas; do not touch sick or dead rats, report at once |
 
-For keeping out mosquitoes and rats see [Mosquito and Rodent Control](../../../docs/07-日常生活技能/19-蚊虫与鼠害防治.md); for handling the dead see [Handling the Dead after Disasters - Deaths from infectious disease](07-handling-the-dead-after-disasters.md#people-who-died-of-infectious-diseases).
+For keeping out mosquitoes and rats see [Mosquito and Rodent Control](../07-everyday-living-skills/19-mosquito-and-rodent-control.md); for handling the dead see [Handling the Dead after Disasters - Deaths from infectious disease](07-handling-the-dead-after-disasters.md#people-who-died-of-infectious-diseases).
 
 ---
 
