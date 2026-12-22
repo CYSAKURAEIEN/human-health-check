@@ -165,6 +165,10 @@ Conclusions:
 ✓ Recalculate as the work goes on: a non-critical task that slips too far becomes critical too
 ```
 
+![Order of the jobs in building a granary, with the critical path](../../images/critical-path.svg)
+
+*Figure: the critical path A → B → E → F → H is in red, 23 days in all; the jobs in blue have slack*
+
 ### 2.4 Estimating durations and leaving a margin
 
 ```
@@ -609,6 +613,10 @@ Any of the following means the process may have changed; stop and look for the c
 When none of these appears, do not adjust the process because one or two bricks are heavy or light:
   "correcting" normal variation only makes the variation larger
 ```
+
+![Control chart of green brick weight, showing normal variation, 7 points in a row on one side and one point beyond a limit](../../images/control-chart.svg)
+
+*Figure: normal variation on the left needs no adjustment; 7 points in a row above the centre line in the middle and one point above the upper control limit on the right both mean stop and look for the cause*
 
 The control chart was introduced by Walter Shewhart of Bell Laboratories in the United States in 1924, and rests on the normal distribution (see [Mathematics – the normal distribution](../08-basic-science/01-mathematics.md#92-the-normal-distribution)).
 

@@ -330,7 +330,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 
 <!-- 示意图目录开始: 由 tools/build_figure_index.py 生成,不要手工编辑 -->
 
-262 diagrams in all (266 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
+287 diagrams in all (291 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
 
 ### I. First Aid and Family Health Handbook
 
@@ -352,6 +352,9 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Infectious Disease at Home](docs/01-first-aid-and-family-health/15-infectious-disease-at-home.md)**: [Making up &#8220;84&#8221; bleach](docs/01-first-aid-and-family-health/15-infectious-disease-at-home.md#84-bleach-chlorine-based-disinfectant)
 - **[Skin Conditions and Parasites](docs/01-first-aid-and-family-health/16-skin-conditions-and-parasites.md)**: [Treating scabies: whole body, whole family, clothing and bedding](docs/01-first-aid-and-family-health/16-skin-conditions-and-parasites.md#what-to-do)
 - **[Menstrual Hygiene and Contraception](docs/01-first-aid-and-family-health/17-menstrual-hygiene-and-contraception.md)**: [Making reusable cloth sanitary pads](docs/01-first-aid-and-family-health/17-menstrual-hygiene-and-contraception.md#washing-and-storage-the-most-important-part)
+- **[腹痛、泌尿与五官常见病](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md)**: [Abdominal pain by location](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md#abdominal-pain-by-location) · [Urinary infection: bladder or kidney?](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md#first-tell-whether-it-is-the-bladder-or-the-kidney)
+- **[孕期保健与婴幼儿喂养](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md)**: [Breastfeeding: is the latch right?](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md#the-correct-latch) · [Arm circumference: a quick check for malnutrition (6 months-5 years)](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md#finding-malnutrition)
+- **[伤残康复与辅助器具](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md)**: [Underarm crutches: size and weight-bearing](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md#making-underarm-crutches) · [Bandaging a stump: a slanting figure of eight](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md#elastic-bandaging-shaping-the-stump-into-a-cone)
 
 ### II. Disaster Response Handbook
 
@@ -362,6 +365,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Man-made Disasters: A Response Guide](docs/02-disaster-response/05-man-made-disasters.md)**: [Chemical leak: leave upwind or crosswind; if there is no time, shut doors and windows and shelter](docs/02-disaster-response/05-man-made-disasters.md#what-to-do-at-once)
 - **[Emergency Communication and Family Reunification](docs/02-disaster-response/06-emergency-communication-and-family-reunification.md)**: [Family emergency communication plan](docs/02-disaster-response/06-emergency-communication-and-family-reunification.md#before-a-disaster-family-communication-plan)
 - **[Handling the Dead after Disasters](docs/02-disaster-response/07-handling-the-dead-after-disasters.md)**: [Handling the dead after a disaster: key points](docs/02-disaster-response/07-handling-the-dead-after-disasters.md#-key-points-for-handling-the-dead-after-disasters)
+- **[大范围、长时间的灾害](docs/02-disaster-response/08-large-scale-long-term-disasters.md)**: [A large, long disaster: the pace of the response](docs/02-disaster-response/08-large-scale-long-term-disasters.md#the-general-pace-of-the-response) · [A metal box for spare electronics](docs/02-disaster-response/08-large-scale-long-term-disasters.md#electromagnetic-pulse-from-a-nuclear-explosion)
 
 ### III. Wilderness Survival Guide
 
@@ -389,6 +393,8 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Aquaculture Guide](docs/04-farming-and-animal-husbandry/07-aquaculture.md)**: [Family fish pond: cross-section and preparation before stocking](docs/04-farming-and-animal-husbandry/07-aquaculture.md#pond-conditions)
 - **[Seed Saving and Breeding](docs/04-farming-and-animal-husbandry/08-seed-saving-and-breeding.md)**: [Grafting: cleft grafting and T-budding](docs/04-farming-and-animal-husbandry/08-seed-saving-and-breeding.md#grafting)
 - **[Firewood and Woodland Management](docs/04-farming-and-animal-husbandry/09-firewood-and-woodland-management.md)**: [Coppice: how to cut, and cutting plot by plot in rotation](docs/04-farming-and-animal-husbandry/09-firewood-and-woodland-management.md#how-to-cut) · [Felling a tree: notch, hinge wood and escape routes](docs/04-farming-and-animal-husbandry/09-firewood-and-woodland-management.md#felling-trees)
+- **[灌溉、排水与田间水利](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md)**: [Field channels: water in high, water out low (plan view)](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#channels-from-the-source-to-the-field) · [Three grades of ditch, each deeper than the last](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#drainage-three-grades-of-ditch)
+- **[养蜂与食用菌](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md)**: [A movable-frame hive](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md#the-hive) · [Oyster mushrooms: from straw to crop (about 40-60 days)](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md#adding-spawn-incubating-fruiting) · [Inoculating logs: drill, fill, seal](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md#growing-shiitake-and-wood-ear-on-logs)
 
 ### V. Metallurgy
 
@@ -433,6 +439,9 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Lime and Building Materials](docs/07-everyday-living-skills/16-lime-and-building-materials.md)**: [Lime kiln and slaking quicklime](docs/07-everyday-living-skills/16-lime-and-building-materials.md#the-firing)
 - **[Rope and Knots](docs/07-everyday-living-skills/17-rope-and-knots.md)**: [Reef knot](docs/07-everyday-living-skills/17-rope-and-knots.md#reef-knot-for-tying-up-only) · [Bowline](docs/07-everyday-living-skills/17-rope-and-knots.md#bowline-a-loop-that-does-not-tighten) · [Figure-of-eight knot](docs/07-everyday-living-skills/17-rope-and-knots.md#figure-of-eight-stopper-knot-and-figure-of-eight-loop) · [Clove hitch](docs/07-everyday-living-skills/17-rope-and-knots.md#clove-hitch-tying-to-a-post) · [Trucker's hitch](docs/07-everyday-living-skills/17-rope-and-knots.md#truckers-hitch-cinching-a-rope-tight)
 - **[Vehicles, Boats and Roads](docs/07-everyday-living-skills/18-vehicles-boats-and-roads.md)**: [Why a wheelbarrow saves effort](docs/07-everyday-living-skills/18-vehicles-boats-and-roads.md#why-a-wheelbarrow-saves-effort) · [Wheels and axles](docs/07-everyday-living-skills/18-vehicles-boats-and-roads.md#axles-and-bushings) · [Balancing a two-wheeled handcart](docs/07-everyday-living-skills/18-vehicles-boats-and-roads.md#balancing-a-two-wheeled-cart) · [Bridges: beam, arch and suspension bridges, and testing](docs/07-everyday-living-skills/18-vehicles-boats-and-roads.md#-testing-and-using-bridges) · [Rafts: working out the load from buoyancy](docs/07-everyday-living-skills/18-vehicles-boats-and-roads.md#rafts-working-out-the-load-from-buoyancy)
+- **[蚊虫与鼠害防治](../docs/07-日常生活技能/19-蚊虫与鼠害防治.md)**: [Where mosquitoes breed: tip it out every week](../docs/07-日常生活技能/19-蚊虫与鼠害防治.md#第一步-不让它生) · [A rat-proof granary](../docs/07-日常生活技能/19-蚊虫与鼠害防治.md#粮仓-让它上不来)
+- **[酿造、制糖与调味品](../docs/07-日常生活技能/20-酿造制糖与调味品.md)**: [Maltose syrup: sprout, convert, boil down](../docs/07-日常生活技能/20-酿造制糖与调味品.md#麦芽糖-不用甘蔗也能有糖) · [Vinegar in two steps: closed first, then open](../docs/07-日常生活技能/20-酿造制糖与调味品.md#酿醋)
+- **[社区安全与纠纷处理](../docs/07-日常生活技能/21-社区安全与纠纷处理.md)**: [Four layers of community safety](../docs/07-日常生活技能/21-社区安全与纠纷处理.md#防盗-让人不想来不好拿) · [Face to face: calming a conflict](../docs/07-日常生活技能/21-社区安全与纠纷处理.md#当面冲突-把火降下来)
 
 ### VIII. Basic Science
 
@@ -459,6 +468,9 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Advanced Biomedicine](docs/09-advanced-science-and-engineering/07-advanced-biomedicine.md)**: [Drugs in the body: dose, half-life and dosing interval](docs/09-advanced-science-and-engineering/07-advanced-biomedicine.md#43-half-life-and-dosing-interval)
 - **[Computing and Information](docs/09-advanced-science-and-engineering/08-computing-and-information.md)**: [Binary and logic circuits](docs/09-advanced-science-and-engineering/08-computing-and-information.md#32-adders)
 - **[Advanced Celestial Navigation](docs/09-advanced-science-and-engineering/09-celestial-navigation.md)**: [Measuring latitude: the Polaris method and the noon sun method](docs/09-advanced-science-and-engineering/09-celestial-navigation.md#32-the-noon-sun-method-works-on-any-day)
+- **[The evolution of thought and political institutions](docs/09-advanced-science-and-engineering/10-evolution-of-thought-and-political-institutions.md)**: [Timeline of thought and institutions](docs/09-advanced-science-and-engineering/10-evolution-of-thought-and-political-institutions.md#13-timeline-overview)
+- **[Organisation and Management](docs/09-advanced-science-and-engineering/11-organisation-and-management.md)**: [The critical path: building a granary](docs/09-advanced-science-and-engineering/11-organisation-and-management.md#23-the-critical-path-which-jobs-delay-the-whole-project-by-a-day-for-every-day-they-slip) · [A control chart: green brick weight](docs/09-advanced-science-and-engineering/11-organisation-and-management.md#73-control-charts-telling-normal-variation-from-a-real-problem)
+- **[印刷与光学](../docs/09-进阶科学与工程/12-印刷与光学.md)**: [Woodblock printing in six steps](../docs/09-进阶科学与工程/12-印刷与光学.md#二雕版印刷) · [Grinding a convex lens](../docs/09-进阶科学与工程/12-印刷与光学.md#六磨一片透镜) · [Telescope and microscope: how the light goes](../docs/09-进阶科学与工程/12-印刷与光学.md#九望远镜)
 
 ### X. Identifying and Collecting Chinese Medicinal Herbs
 
