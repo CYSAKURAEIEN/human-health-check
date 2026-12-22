@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-label="用文恩图检验三个三段论,每个用三个重叠的圈,左上S、右上P、下方M。左: 所有M是P,所有S是M,所以所有S是P;涂掉M在P外的部分和S在M外的部分后,S剩下的部分全在P里,有效。中: 所有P是M,所有S是M,所以所有S是P;涂完以后,S在M里、P外还有一块空白,标问号,无效。右: 所有M是P,有些S是M,所以有些S是P;涂掉M在P外的部分,叉号落在三个圈的重叠处,有效" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>用文恩图检验三段论</title>
+<defs>
+<pattern id="ht" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#e3e8ee"/><path d="M0 0 V7" stroke="#5a6b7d" stroke-width="2.4"/></pattern>
+<mask id="mM0" maskUnits="userSpaceOnUse" x="5" y="115" width="230" height="210"><rect x="5" y="115" width="230" height="210" fill="#fff"/><circle cx="120" cy="250" r="62" fill="#000"/></mask>
+<mask id="mP0" maskUnits="userSpaceOnUse" x="5" y="115" width="230" height="210"><rect x="5" y="115" width="230" height="210" fill="#fff"/><circle cx="155" cy="190" r="62" fill="#000"/></mask>
+<mask id="mM1" maskUnits="userSpaceOnUse" x="245" y="115" width="230" height="210"><rect x="245" y="115" width="230" height="210" fill="#fff"/><circle cx="360" cy="250" r="62" fill="#000"/></mask>
+<mask id="mP1" maskUnits="userSpaceOnUse" x="245" y="115" width="230" height="210"><rect x="245" y="115" width="230" height="210" fill="#fff"/><circle cx="395" cy="190" r="62" fill="#000"/></mask>
+<mask id="mM2" maskUnits="userSpaceOnUse" x="485" y="115" width="230" height="210"><rect x="485" y="115" width="230" height="210" fill="#fff"/><circle cx="600" cy="250" r="62" fill="#000"/></mask>
+<mask id="mP2" maskUnits="userSpaceOnUse" x="485" y="115" width="230" height="210"><rect x="485" y="115" width="230" height="210" fill="#fff"/><circle cx="635" cy="190" r="62" fill="#000"/></mask>
+</defs>
+<text x="360" y="28" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">用文恩图检验三段论</text>
+<rect x="6" y="42" width="228" height="386" rx="10" fill="none" stroke="#2c7a2c" stroke-width="1.5"/>
+<text x="120" y="64" font-size="14" fill="#222" text-anchor="middle">所有M是P</text>
+<text x="120" y="84" font-size="14" fill="#222" text-anchor="middle">所有S是M</text>
+<text x="120" y="104" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">∴ 所有S是P</text>
+<circle cx="120" cy="250" r="62" fill="url(#ht)" mask="url(#mP0)"/>
+<circle cx="85" cy="190" r="62" fill="url(#ht)" mask="url(#mM0)"/>
+<circle cx="85" cy="190" r="62" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<circle cx="155" cy="190" r="62" fill="none" stroke="#2c7a2c" stroke-width="2.5"/>
+<circle cx="120" cy="250" r="62" fill="none" stroke="#c98a00" stroke-width="2.5"/>
+<text x="26" y="150" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">S</text>
+<text x="214" y="150" font-size="17" fill="#2c7a2c" text-anchor="middle" font-weight="bold">P</text>
+<text x="188" y="298" font-size="17" fill="#c98a00" text-anchor="middle" font-weight="bold">M</text>
+<text x="120" y="352" font-size="14" fill="#555" text-anchor="middle">AAA-1</text>
+<text x="120" y="378" font-size="18" fill="#2c7a2c" text-anchor="middle" font-weight="bold">✓ 有效</text>
+<text x="120" y="404" font-size="13" fill="#222" text-anchor="middle">S剩下的部分都在P里</text>
+<rect x="246" y="42" width="228" height="386" rx="10" fill="none" stroke="#c33" stroke-width="1.5"/>
+<text x="360" y="64" font-size="14" fill="#222" text-anchor="middle">所有P是M</text>
+<text x="360" y="84" font-size="14" fill="#222" text-anchor="middle">所有S是M</text>
+<text x="360" y="104" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">∴ 所有S是P</text>
+<circle cx="395" cy="190" r="62" fill="url(#ht)" mask="url(#mM1)"/>
+<circle cx="325" cy="190" r="62" fill="url(#ht)" mask="url(#mM1)"/>
+<circle cx="325" cy="190" r="62" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<circle cx="395" cy="190" r="62" fill="none" stroke="#2c7a2c" stroke-width="2.5"/>
+<circle cx="360" cy="250" r="62" fill="none" stroke="#c98a00" stroke-width="2.5"/>
+<text x="266" y="150" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">S</text>
+<text x="454" y="150" font-size="17" fill="#2c7a2c" text-anchor="middle" font-weight="bold">P</text>
+<text x="428" y="298" font-size="17" fill="#c98a00" text-anchor="middle" font-weight="bold">M</text>
+<text x="324" y="232" font-size="22" fill="#c33" text-anchor="middle" font-weight="bold">?</text>
+<text x="360" y="352" font-size="14" fill="#555" text-anchor="middle">AAA-2</text>
+<text x="360" y="378" font-size="18" fill="#c33" text-anchor="middle" font-weight="bold">✗ 无效</text>
+<text x="360" y="404" font-size="13" fill="#222" text-anchor="middle">问号那块S可能在P外面</text>
+<rect x="486" y="42" width="228" height="386" rx="10" fill="none" stroke="#2c7a2c" stroke-width="1.5"/>
+<text x="600" y="64" font-size="14" fill="#222" text-anchor="middle">所有M是P</text>
+<text x="600" y="84" font-size="14" fill="#222" text-anchor="middle">有些S是M</text>
+<text x="600" y="104" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">∴ 有些S是P</text>
+<circle cx="600" cy="250" r="62" fill="url(#ht)" mask="url(#mP2)"/>
+<circle cx="565" cy="190" r="62" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<circle cx="635" cy="190" r="62" fill="none" stroke="#2c7a2c" stroke-width="2.5"/>
+<circle cx="600" cy="250" r="62" fill="none" stroke="#c98a00" stroke-width="2.5"/>
+<text x="506" y="150" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">S</text>
+<text x="694" y="150" font-size="17" fill="#2c7a2c" text-anchor="middle" font-weight="bold">P</text>
+<text x="668" y="298" font-size="17" fill="#c98a00" text-anchor="middle" font-weight="bold">M</text>
+<path d="M592 206 L608 222 M592 222 L608 206" stroke="#c33" stroke-width="3.5"/>
+<text x="600" y="352" font-size="14" fill="#555" text-anchor="middle">AII-1</text>
+<text x="600" y="378" font-size="18" fill="#2c7a2c" text-anchor="middle" font-weight="bold">✓ 有效</text>
+<text x="600" y="404" font-size="13" fill="#222" text-anchor="middle">叉号已经在S和P里</text>
+</svg>

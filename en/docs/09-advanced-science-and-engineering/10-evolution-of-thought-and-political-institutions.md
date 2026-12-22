@@ -901,7 +901,7 @@ Perhaps the most practical thing philosophy has left us is not any conclusion bu
    → when making rules, ask whether you could still accept them if you were in the worst position
 ```
 
-For mathematical and statistical methods of judgement see [Higher mathematics – Confidence intervals and hypothesis tests](04-higher-mathematics.md).
+For a systematic account of logic (fallacies, syllogisms, truth tables, finding causes) with exercises see [Logic](../08-basic-science/10-logic.md); for mathematical and statistical methods of judgement see [Higher mathematics – Confidence intervals and hypothesis tests](04-higher-mathematics.md).
 
 ---
 

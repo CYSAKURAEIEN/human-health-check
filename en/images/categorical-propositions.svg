@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" role="img" aria-label="The four categorical propositions, each drawn as two overlapping circles, S left and P right. Top left A, all S are P: the part of S outside P is shaded. Top right E, no S are P: the overlap is shaded. Bottom left I, some S are P: a cross in the overlap. Bottom right O, some S are not P: a cross in the part of S outside P. Diagonals join A with O and E with I: they contradict, so exactly one of each pair is true" font-family="Arial,'Helvetica Neue',Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>The four categorical propositions and contradiction</title>
+<defs>
+<pattern id="ht" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#e3e8ee"/><path d="M0 0 V7" stroke="#5a6b7d" stroke-width="2.4"/></pattern>
+<clipPath id="cA"><circle cx="118" cy="150" r="54"/></clipPath>
+<clipPath id="cE"><circle cx="538" cy="150" r="54"/></clipPath>
+<clipPath id="cI"><circle cx="118" cy="410" r="54"/></clipPath>
+<clipPath id="cO"><circle cx="538" cy="410" r="54"/></clipPath>
+</defs>
+<text x="360" y="28" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">The four categorical propositions and contradiction</text>
+<path d="M262 222 L458 338 M458 222 L262 338" stroke="#c33" stroke-width="2.5"/>
+<rect x="290" y="254" width="140" height="52" rx="8" fill="#fff" stroke="#c33" stroke-width="1.5"/>
+<text x="360" y="276" font-size="15" fill="#c33" text-anchor="middle" font-weight="bold">Contradictory</text>
+<text x="360" y="296" font-size="13" fill="#c33" text-anchor="middle">one true, one false</text>
+<circle cx="118" cy="150" r="54" fill="url(#ht)"/>
+<circle cx="182" cy="150" r="54" fill="#fff"/>
+<circle cx="118" cy="150" r="54" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<circle cx="182" cy="150" r="54" fill="none" stroke="#2c7a2c" stroke-width="2.5"/>
+<text x="72" y="104" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">S</text>
+<text x="228" y="104" font-size="17" fill="#2c7a2c" text-anchor="middle" font-weight="bold">P</text>
+<text x="150" y="64" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">A  All S are P</text>
+<text x="150" y="82" font-size="13" fill="#555" text-anchor="middle">universal affirmative</text>
+<circle cx="602" cy="150" r="54" fill="url(#ht)" clip-path="url(#cE)"/>
+<circle cx="538" cy="150" r="54" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<circle cx="602" cy="150" r="54" fill="none" stroke="#2c7a2c" stroke-width="2.5"/>
+<text x="492" y="104" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">S</text>
+<text x="648" y="104" font-size="17" fill="#2c7a2c" text-anchor="middle" font-weight="bold">P</text>
+<text x="570" y="64" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">E  No S are P</text>
+<text x="570" y="82" font-size="13" fill="#555" text-anchor="middle">universal negative</text>
+<circle cx="118" cy="410" r="54" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<circle cx="182" cy="410" r="54" fill="none" stroke="#2c7a2c" stroke-width="2.5"/>
+<text x="72" y="364" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">S</text>
+<text x="228" y="364" font-size="17" fill="#2c7a2c" text-anchor="middle" font-weight="bold">P</text>
+<path d="M142 402 L158 418 M142 418 L158 402" stroke="#c33" stroke-width="3.5"/>
+<text x="150" y="492" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">I  Some S are P</text>
+<text x="150" y="512" font-size="13" fill="#555" text-anchor="middle">particular affirmative</text>
+<circle cx="538" cy="410" r="54" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<circle cx="602" cy="410" r="54" fill="none" stroke="#2c7a2c" stroke-width="2.5"/>
+<text x="492" y="364" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">S</text>
+<text x="648" y="364" font-size="17" fill="#2c7a2c" text-anchor="middle" font-weight="bold">P</text>
+<path d="M502 402 L518 418 M502 418 L518 402" stroke="#c33" stroke-width="3.5"/>
+<text x="570" y="492" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">O  Some S are not P</text>
+<text x="570" y="512" font-size="13" fill="#555" text-anchor="middle">particular negative</text>
+<rect x="205" y="530" width="26" height="18" fill="url(#ht)" stroke="#888"/>
+<text x="238" y="544" font-size="13" fill="#222" text-anchor="start">nothing there</text>
+<path d="M382 531 L398 547 M382 547 L398 531" stroke="#c33" stroke-width="3.5"/>
+<text x="406" y="544" font-size="13" fill="#222" text-anchor="start">at least one there</text>
+</svg>

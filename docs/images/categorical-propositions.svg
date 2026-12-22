@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" role="img" aria-label="四种直言命题,每种用两个重叠的圈表示,左圈S右圈P。左上A所有S是P: S在P外面的部分涂阴影。右上E没有S是P: 重叠部分涂阴影。左下I有些S是P: 重叠部分打叉。右下O有些S不是P: S在P外面的部分打叉。对角线连接A和O、E和I,互相矛盾,必定一真一假" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>四种直言命题和矛盾关系</title>
+<defs>
+<pattern id="ht" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#e3e8ee"/><path d="M0 0 V7" stroke="#5a6b7d" stroke-width="2.4"/></pattern>
+<clipPath id="cA"><circle cx="118" cy="150" r="54"/></clipPath>
+<clipPath id="cE"><circle cx="538" cy="150" r="54"/></clipPath>
+<clipPath id="cI"><circle cx="118" cy="410" r="54"/></clipPath>
+<clipPath id="cO"><circle cx="538" cy="410" r="54"/></clipPath>
+</defs>
+<text x="360" y="28" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">四种直言命题和矛盾关系</text>
+<path d="M262 222 L458 338 M458 222 L262 338" stroke="#c33" stroke-width="2.5"/>
+<rect x="290" y="254" width="140" height="52" rx="8" fill="#fff" stroke="#c33" stroke-width="1.5"/>
+<text x="360" y="276" font-size="15" fill="#c33" text-anchor="middle" font-weight="bold">矛盾</text>
+<text x="360" y="296" font-size="13" fill="#c33" text-anchor="middle">必定一真一假</text>
+<circle cx="118" cy="150" r="54" fill="url(#ht)"/>
+<circle cx="182" cy="150" r="54" fill="#fff"/>
+<circle cx="118" cy="150" r="54" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<circle cx="182" cy="150" r="54" fill="none" stroke="#2c7a2c" stroke-width="2.5"/>
+<text x="72" y="104" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">S</text>
+<text x="228" y="104" font-size="17" fill="#2c7a2c" text-anchor="middle" font-weight="bold">P</text>
+<text x="150" y="64" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">A 所有S都是P</text>
+<text x="150" y="82" font-size="13" fill="#555" text-anchor="middle">全称肯定</text>
+<circle cx="602" cy="150" r="54" fill="url(#ht)" clip-path="url(#cE)"/>
+<circle cx="538" cy="150" r="54" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<circle cx="602" cy="150" r="54" fill="none" stroke="#2c7a2c" stroke-width="2.5"/>
+<text x="492" y="104" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">S</text>
+<text x="648" y="104" font-size="17" fill="#2c7a2c" text-anchor="middle" font-weight="bold">P</text>
+<text x="570" y="64" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">E 没有S是P</text>
+<text x="570" y="82" font-size="13" fill="#555" text-anchor="middle">全称否定</text>
+<circle cx="118" cy="410" r="54" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<circle cx="182" cy="410" r="54" fill="none" stroke="#2c7a2c" stroke-width="2.5"/>
+<text x="72" y="364" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">S</text>
+<text x="228" y="364" font-size="17" fill="#2c7a2c" text-anchor="middle" font-weight="bold">P</text>
+<path d="M142 402 L158 418 M142 418 L158 402" stroke="#c33" stroke-width="3.5"/>
+<text x="150" y="492" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">I 有些S是P</text>
+<text x="150" y="512" font-size="13" fill="#555" text-anchor="middle">特称肯定</text>
+<circle cx="538" cy="410" r="54" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<circle cx="602" cy="410" r="54" fill="none" stroke="#2c7a2c" stroke-width="2.5"/>
+<text x="492" y="364" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">S</text>
+<text x="648" y="364" font-size="17" fill="#2c7a2c" text-anchor="middle" font-weight="bold">P</text>
+<path d="M502 402 L518 418 M502 418 L518 402" stroke="#c33" stroke-width="3.5"/>
+<text x="570" y="492" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">O 有些S不是P</text>
+<text x="570" y="512" font-size="13" fill="#555" text-anchor="middle">特称否定</text>
+<rect x="205" y="530" width="26" height="18" fill="url(#ht)" stroke="#888"/>
+<text x="238" y="544" font-size="13" fill="#222" text-anchor="start">那里没有东西</text>
+<path d="M382 531 L398 547 M382 547 L398 531" stroke="#c33" stroke-width="3.5"/>
+<text x="406" y="544" font-size="13" fill="#222" text-anchor="start">那里至少有一个</text>
+</svg>

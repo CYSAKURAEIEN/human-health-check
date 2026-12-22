@@ -132,6 +132,8 @@ Think of them as switches:
 NAND gates can be combined to make every other logic gate
 ```
 
+For truth tables, De Morgan's laws and rules of inference see [Logic – Symbolic logic](../08-basic-science/10-logic.md#7-symbolic-logic-testing-with-truth-tables).
+
 ### 3.2 Adders
 
 ```

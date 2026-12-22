@@ -18,6 +18,7 @@ The other parts explain "how" (how to smelt iron, how to make soap, how to build
 8. [Weather observation and forecasting](07-weather-observation-and-forecasting.md) - what causes weather, reading the clouds and the sequence of a change in the weather, signs of thunderstorms, air pressure and wind, wind force scale, the reasoning behind weather sayings and how reliable they are, frost, home-made rain gauges and barometers, a weather diary, China's climate
 9. [Surveying and mapping](08-surveying-and-mapping.md) - survey ropes, ranging poles and home-made angle-measuring instruments, contour lines with an A-frame, indirect measurement of distances and heights, triangulation and the plane table, levelling and setting canal gradients, traverse surveys and drawing maps, coordinates, calculating areas, boundary markers and land records
 10. [Rebuilding measurement standards](09-rebuilding-measurement-standards.md) - how units relate to each other and the order of rebuilding, calibrating the second by the sidereal day, fixing the metre by the seconds pendulum and by latitude, fixing the kilogram with water and its error, fixed points of temperature, ready-made references in the ruins, how big derived units really are, calibrating the ampere, volt and ohm by electrolysis of copper, units that cannot be made, prototypes and copying step by step, the historical *chi*, *jin* and *sheng* in old books
+11. [Logic](10-logic.md) - premises and conclusions, validity and soundness, argument maps, five tests of a definition, more than twenty common fallacies, categorical propositions and syllogisms (Venn diagrams and six rules), truth tables, rules of inference, quantifiers, analogy, Mill's five methods, testing hypotheses, judging probability, exercises with answers
 
 ## 🎯 The thirteen most useful things
 
@@ -49,7 +50,9 @@ The other parts explain "how" (how to smelt iron, how to make soap, how to build
 4. Look up physics and chemistry as you need them: mechanics for building,
    heat for heating and cooking, electromagnetism for generating power,
    chemical reactions for smelting, soap-making and brewing
-5. Apply the formulas to real problems and work them through on paper;
+5. Read Logic together with the scientific method: one teaches how to get
+   facts, the other how to draw conclusions from them
+6. Apply the formulas to real problems and work them through on paper;
    this is far more useful than memorising them
 ```
 
