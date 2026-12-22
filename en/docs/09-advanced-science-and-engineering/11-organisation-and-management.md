@@ -753,6 +753,8 @@ Disagreement in a community is normal; what must be prevented is disagreement tu
 8. If mediation fails, decide according to the rules the community has published in advance
 ```
 
+For calming a face-to-face conflict and mediating between neighbours, see [Community Safety and Dispute Resolution](../07-everyday-living-skills/21-community-safety-and-disputes.md).
+
 ### 9.3 Negotiation: look at interests, not positions
 
 ```
@@ -938,6 +940,7 @@ The Toyota Production System (Taiichi Ohno and others, 1950s-1970s):
 
 - ⏮️ [The Evolution of Thought and Political Institutions](10-evolution-of-thought-and-political-institutions.md) - why power must be supervised, the procedure for community deliberation, thinking tools
 - ⏮️ [Higher Mathematics](04-higher-mathematics.md) - statistical inference, sampling, optimisation
+- ⏭️ [Printing and Optics](12-printing-and-optics.md) - copying knowledge, making lenses and instruments
 - 🔗 [Record-keeping, Trade and Division of Labour](../07-everyday-living-skills/13-record-keeping-trade-and-division-of-labour.md) - bookkeeping, stock, rationing, skills registers, rotas, preventing mistakes and unfairness
 - 🔗 [From technology to industry](../11-rebuilding-the-industrial-revolution/12-from-technology-to-industry.md) - factory division of labour, bottleneck operations, standardisation, process cards, labour protection
 - 🔗 [Long-term Collapse Survival – rebuilding the community](../03-wilderness-survival/06-long-term-collapse-survival.md#rebuilding-the-community) - how to get organised in the first period after a disaster

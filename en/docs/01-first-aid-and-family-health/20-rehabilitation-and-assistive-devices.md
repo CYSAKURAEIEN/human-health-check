@@ -287,7 +287,7 @@ Speaking: do not finish sentences for them; short sentences, pictures, gestures;
 Mood: depression after a stroke is very common and slows recovery; tell the doctor
 ```
 
-To prevent another stroke: control blood pressure, stop smoking, take medicines on time; see [Stockpiling Medicines for Chronic Illness](08-chronic-medication-stockpile.md).
+To prevent another stroke: control blood pressure, stop smoking, take medicines on time; see [Chronic Medication Stockpile](08-chronic-medication-stockpile.md).
 
 ---
 
@@ -327,7 +327,7 @@ Tools for one hand:
 - Dressing: affected side on first, off last; elastic waists and Velcro instead of buttons
 ```
 
-For woodwork and fitting handrails see [Woodworking and Tool Maintenance](../07-everyday-living-skills/09-woodworking-and-tool-maintenance.md); for housing see [Long-term Housing](../07-everyday-living-skills/05-long-term-shelter.md).
+For woodwork and fitting handrails see [Woodworking and Tool Maintenance](../07-everyday-living-skills/09-woodworking-and-tool-maintenance.md); for housing see [Long-term Shelter](../07-everyday-living-skills/05-long-term-shelter.md).
 
 ---
 

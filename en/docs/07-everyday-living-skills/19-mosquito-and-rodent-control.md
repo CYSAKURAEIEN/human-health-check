@@ -28,10 +28,10 @@ What works best is not chemicals but the surroundings: empty standing water, cov
 Insecticide and rat poison are the last step, and must be used safely.
 
 ✓ For wasp stings, ticks and snakebites see "Wasps, Ticks and Dangerous Animals";
-  for scabies, lice and bedbugs on the body see "Skin Diseases and Parasites"
+  for scabies, lice and bedbugs on the body see "Skin Conditions and Parasites"
 ```
 
-Related: [Sanitation](03-sanitation.md), [Infectious Disease at Home](../01-first-aid-and-family-health/15-infectious-disease-at-home.md), [Wasps, Ticks and Dangerous Animals](../03-wilderness-survival/10-wasps-ticks-and-dangerous-animals.md), [Skin Diseases and Parasites](../01-first-aid-and-family-health/16-skin-conditions-and-parasites.md).
+Related: [Sanitation](03-sanitation.md), [Infectious Disease at Home](../01-first-aid-and-family-health/15-infectious-disease-at-home.md), [Wasps, Ticks and Dangerous Animals](../03-wilderness-survival/10-wasps-ticks-and-dangerous-animals.md), [Skin Conditions and Parasites](../01-first-aid-and-family-health/16-skin-conditions-and-parasites.md).
 
 ---
 

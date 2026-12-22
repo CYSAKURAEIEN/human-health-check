@@ -875,6 +875,8 @@ Grid failures, extreme weather and war can all cause large-scale, long-lasting p
 
 For emergency lighting, generators and fuel safety, see [Lighting and Energy](../07-everyday-living-skills/06-lighting-and-energy.md#emergency-lighting-in-a-power-cut); for carbon monoxide poisoning, see [Home and Traffic Accidents](../01-first-aid-and-family-health/07-home-and-traffic-accidents.md#carbon-monoxide-poisoning); for electrical safety when the power comes back, see [Household Electrical Safety – Restoring power after a disaster](../07-everyday-living-skills/08-household-electrical-safety.md#restoring-power-after-a-disaster); for storing insulin, see [Stockpiling Medicines for Chronic Illness – During a power cut](../01-first-aid-and-family-health/08-chronic-medication-stockpile.md#during-a-power-cut); for how much water you need, storing and purifying it, see [Water Sources and Supply](../07-everyday-living-skills/10-water-supply.md#how-much-water-you-need); for saving phone battery, see [Emergency Communication and Finding Family – Saving phone battery](06-emergency-communication-and-family-reunification.md#saving-phone-battery).
 
+When power and water stay off for weeks or several regions are hit at once, see [Large-scale, Long-lasting Disasters](08-large-scale-long-term-disasters.md).
+
 ---
 
 ## 📝 Summary

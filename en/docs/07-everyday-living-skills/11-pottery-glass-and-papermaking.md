@@ -319,6 +319,8 @@ Thick pieces need longer
 
 For how lenses work see [Physics – Waves, sound and light](../08-basic-science/02-physics.md#6-waves-sound-and-light).
 
+For grinding lenses and making spectacles, telescopes and microscopes, see [Printing and Optics](../09-advanced-science-and-engineering/12-printing-and-optics.md).
+
 ---
 
 ## Papermaking

@@ -590,6 +590,8 @@ Saving water:
 
 For storing and bringing water see [Water sources and supply](../07-everyday-living-skills/10-water-supply.md).
 
+For deciding when to irrigate field crops, building channels and draining fields, see [Irrigation, Drainage and Field Water Works](10-irrigation-and-drainage.md).
+
 ### Top-dressing
 
 ```

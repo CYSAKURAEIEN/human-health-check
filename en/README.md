@@ -33,12 +33,15 @@ First aid, dealing with common illnesses and injuries, and long-term health care
 - **Mental health**: normal reactions after a crisis, psychological first aid, suicide risk, grief, children's mental health
 - **Infectious disease at home**: home isolation, making up "84" bleach solution, diarrhoeal and respiratory infections, vaccines
 - **Skin conditions and parasites**: scabies, head lice, bedbugs, ringworm, impetigo
+- **Abdominal, urinary, eye, ear and throat problems**: danger signs and locations of abdominal pain, appendicitis, urinary infections and stones, being unable to pass urine, red eye, earache, sore throat, sinusitis
 
 **Special groups**
 - **Emergency childbirth and newborn care**: danger signs in pregnancy, delivering a baby when there is no time to reach hospital, the newborn's golden minute, postpartum haemorrhage
+- **Pregnancy care and infant feeding**: antenatal checks, folic acid and nutrition, medicines in pregnancy, baby movements, breastfeeding, when there is no breast milk, complementary food, growth charts and malnutrition
 - **Elder care**: preventing falls, what to do after a fall, care for the bedridden, dementia and wandering
 - **Child safety**: preventing drowning, falls, accidental swallowing, choking and scalds; car safety; preventing children getting lost
 - **Menstrual hygiene and contraception**: menstrual products, home-made cloth pads, contraception, emergency contraception
+- **Rehabilitation and assistive devices**: joint movements, sizing and using crutches and wheelchairs, care after an amputation, simple prostheses, care in paralysis, stroke rehabilitation, adapting the home
 
 ### [II. Disaster Response Handbook](docs/02-disaster-response/README.md)
 
@@ -51,6 +54,7 @@ Prevention, response and self-rescue for all kinds of natural and man-made disas
 - **Man-made disasters**: war and unrest, chemical spills, nuclear and radiation accidents, terrorist attacks, crowd crushes, power and water cuts
 - **Emergency communication and finding family**: family communication plans, text messages first, saving phone battery, walkie-talkies, finding each other after separation
 - **Handling the dead after disasters**: myths about bodies and epidemics, protection, identification and records, temporary storage and burial
+- **Large-scale, long-lasting disasters**: pandemics, solar storms and electromagnetic pulses, volcanic winter, repeated harvest failure and famine, long supply cuts, staying or leaving
 
 ### [III. Wilderness Survival Guide](docs/03-wilderness-survival/README.md)
 
@@ -89,6 +93,8 @@ How to grow and raise common edible and useful plants and animals.
 - **Fish farming**: ponds and pond cleaning, polyculture stocking densities, water quality and emergency action when fish gasp at the surface, feeding, fish and ducks in rice paddies, fish diseases, harvesting and keeping fish fresh, safety around ponds
 - **Seed saving and breeding**: self- and cross-pollination, isolation distances and hand pollination, saving seed from the main crops, drying and storing seed, germination tests, cuttings and grafting, selection year by year, community seed banks
 - **Firewood and woodland management**: how much wood a household and a kiln burn, heat value and drying, woodland yield, coppice rotation, tree planting, protecting forests, other fuels, saving fuel, felling safety
+- **Irrigation, drainage and field water works**: crop water needs, when to irrigate, channels and lifting water, furrow and border irrigation, saving water, three-ditch drainage, salty land, ponds and cisterns, rules for sharing water
+- **Beekeeping and mushroom growing**: hives, catching swarms, management through the year, taking honey, stings and honey safety; growing oyster mushrooms, shiitake and wood ear, and their safety
 
 ### [V. Metallurgy](docs/05-metallurgy/README.md)
 
@@ -143,6 +149,9 @@ The most basic skills for long-term living, and the easiest to overlook.
 - **Lime and building materials**: the lime cycle, lime kilns, slaking and ageing, lime mortar and *sanhetu* (lime-clay-sand concrete), whitewashing and disinfection, improving acid soil, gypsum, recovering cement and recycled aggregate
 - **Rope and knots**: fibre sources, twisting and making rope, rope strength and safety factors, a dozen or so common knots, splicing, lashing, building and hoisting, care
 - **Vehicles, boats and roads**: bicycles and handcarts, carrying loads by hand, wheels and axles, draught animals and harness, road drainage and surfacing, bridges, rafts and boats, crossing rivers, comparing ways of transport
+- **Mosquito and rodent control**: clearing standing water, mosquito nets and repellents, flies and cockroaches, blocking rat holes and rat-proof granaries, killing rats safely, diseases spread by mosquitoes and rats, termites
+- **Brewing, sugar making and condiments**: maltose, brown sugar, beet sugar, vinegar, the risks of soy sauce and soya paste, spices, fermentation starter
+- **Community safety and dispute resolution**: preventing theft, watches and patrols, receiving people from outside, calming conflicts, mediation, principles for dealing with broken rules, protecting people at risk, rumours, relations between villages
 
 ### [VIII. Basic Science](docs/08-basic-science/README.md)
 
@@ -175,6 +184,7 @@ For those who want to go deeper: how to rebuild technology layer by layer.
 - **Advanced celestial navigation**: celestial coordinates, finding direction precisely, measuring latitude and longitude, home-made angle-measuring instruments, dead reckoning, compiling a calendar
 - **The evolution of thought and political institutions**: Greek philosophy and Athenian democracy, the pre-Qin thinkers, the Roman Republic and Roman law, Magna Carta, the Renaissance, the Reformation and the Scientific Revolution, the Enlightenment and social contract theory, modern currents of thought and the lessons of totalitarianism, comparing forms of government, lessons for rebuilding communities
 - **Organisation and management**: breaking down goals, Gantt charts and the critical path, estimating durations, weighted decision tables and expected value, traps of judgement, span of control and forms of organisation, matching authority and responsibility and delegation, theories of motivation, crisis command, meetings and reporting, plan-do-check-act and control charts, finding root causes, risk registers and emergency plans, after-action reviews, mediating conflicts and negotiation, a short history of management thought
+- **Printing and optics**: woodblocks, movable type, stencil duplicating; power and focal length of lenses, grinding lenses, spectacles, telescopes, microscopes
 
 ### [X. Identifying and Collecting Chinese Medicinal Herbs](docs/10-chinese-medicinal-herbs/README.md)
 
@@ -251,6 +261,8 @@ In case one day nobody knows how big these units really are, the "How to rebuild
 | Bq, Sv, mSv | becquerel, sievert, millisievert | Radioactivity, radiation dose | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#74-units-you-cannot-make) |
 | nmi, kn | nautical mile, knot | 1 nmi = 1852 m; 1 kn = 1 nmi/h | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#32-from-the-size-of-the-earth-as-a-check) |
 | °, ′ | degree, minute of arc | Angle; 1° = 60′ | [Measuring angles](docs/08-basic-science/08-surveying-and-mapping.md#13-measuring-angles) |
+| D | dioptre | Power of a lens, equal to 1 divided by the focal length in metres, 1 D = 1/m; 1 D is what is called "100 degrees" for spectacles in China; negative for short-sighted lenses | [Measuring focal length](docs/09-advanced-science-and-engineering/12-printing-and-optics.md#63-testing) |
+| IU | international unit | Amount of a vitamin or medicine by its effect; the mass differs from substance to substance; vitamin D: 40 IU = 1 μg | — |
 | %vol | percentage by volume | Alcohol strength; e.g. a "56%vol *baijiu*" (Chinese spirit) is what is commonly called "56-degree *baijiu*" | — |
 
 Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilograms per hectare), mg/kg (milligrams per kilogram of body weight), J/(kg·°C) (joules per kilogram per degree Celsius).
@@ -285,6 +297,9 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 | Situation | Chapter link |
 |------|----------|
 | Cold and fever | [Common illnesses](docs/01-first-aid-and-family-health/01-common-illnesses.md#colds) |
+| Abdominal pain | [Abdominal pain: rule out the dangerous causes first](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md#abdominal-pain-rule-out-the-dangerous-causes-first) (hard as a board, or getting worse and worse: go to an emergency department at once) |
+| Painful or frequent urination, cannot pass urine | [Urinary tract infection](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md#urinary-tract-infection), [acute urinary retention](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md#cannot-pass-urine-acute-urinary-retention) |
+| Red eyes, earache, sore throat | [Eyes](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md#red-eye-eye-pain-and-blurred-vision), [ears](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md#earache-and-hearing-loss), [throat](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md#sore-throat-and-sinusitis) |
 | Fracture | [Bone and joint injuries](docs/01-first-aid-and-family-health/03-bone-and-joint-injuries.md#fractures) |
 | Scalds and burns | [Wounds and injuries](docs/01-first-aid-and-family-health/02-wounds-and-injuries.md#scalds-and-burns) |
 | Cuts, bites | [Wounds and injuries](docs/01-first-aid-and-family-health/02-wounds-and-injuries.md#cuts-and-grazes) |
@@ -296,6 +311,9 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 | Asthma attack | [Acute asthma attack](docs/01-first-aid-and-family-health/06-heart-stroke-and-sudden-illness.md#acute-asthma-attack) |
 | Road accident | [At the scene of a road accident](docs/01-first-aid-and-family-health/07-home-and-traffic-accidents.md#at-the-scene-of-a-road-accident) |
 | An older person has fallen | [What to do after an older person falls](docs/01-first-aid-and-family-health/13-elder-care.md#what-to-do-after-an-older-person-falls) |
+| What to watch for in pregnancy | [Antenatal checks](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md#antenatal-checks) |
+| No breast milk, baby not gaining weight | [When there is no breast milk](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md#when-there-is-no-breast-milk), [growth](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md#growth-how-to-tell-whether-the-child-is-doing-well) |
+| How high to set crutches, and how to walk with them | [Crutches and walking aids](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md#crutches-and-walking-aids) |
 | An older person or child is missing | [Preventing children getting lost](docs/01-first-aid-and-family-health/14-child-safety.md#preventing-children-getting-lost) (call 110 at once; do not wait 24 hours) |
 | Separated from family, cannot get in touch | [Emergency communication and finding family](docs/02-disaster-response/06-emergency-communication-and-family-reunification.md#finding-family-members-after-you-are-separated) |
 | Someone at home has an infectious disease | [Infectious disease at home](docs/01-first-aid-and-family-health/15-infectious-disease-at-home.md#when-someone-at-home-has-an-infectious-disease) |
@@ -304,6 +322,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 | Fire | [Responding to fire](docs/02-disaster-response/04-fire.md#building-fires) |
 | Flood | [Weather disasters](docs/02-disaster-response/02-weather-disasters.md#floods) |
 | Tsunami | [Ocean disasters](docs/02-disaster-response/03-ocean-disasters.md#tsunamis) |
+| A disaster over a wide area, no outside help for a long time | [The general pace of the response](docs/02-disaster-response/08-large-scale-long-term-disasters.md#the-general-pace-of-the-response) |
 | Lost in the wild | [Forest survival](docs/03-wilderness-survival/02-forest-survival.md#finding-your-direction) |
 | No water or food | [Basic survival skills](docs/03-wilderness-survival/00-basic-survival-skills.md) |
 | Calling for help in the wild but cannot describe where you are | [Calling for help](docs/03-wilderness-survival/07-trip-preparation-and-calling-for-help.md#calling-for-help-say-clearly-where-you-are) |
@@ -317,6 +336,10 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 | Is the herb you dug up a poisonous plant? | [Comparison of easily confused poisonous plants](docs/10-chinese-medicinal-herbs/09-toxic-herbs-and-poisonous-look-alikes.md#4-poisonous-plants-that-are-easily-confused) (*Gouwen*, pokeweed, water hemlock, etc.; if you are not sure, do not pick it) |
 | Feeling unwell after taking self-collected herbs or herbal wine | [General treatment of poisoning](docs/10-chinese-medicinal-herbs/09-toxic-herbs-and-poisonous-look-alikes.md#5-general-handling-of-poisoning) (call 120 at once and take the remaining herbs with you) |
 | How to save seed, and whether it will germinate | [Seed saving and breeding](docs/04-farming-and-animal-husbandry/08-seed-saving-and-breeding.md#germination-testing) |
+| How much water crops need, water standing in the fields | [Irrigation](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#how-much-water-crops-really-need), [drainage](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#drainage-three-grades-of-ditch) |
+| Many mosquitoes, rats in the house | [Mosquitoes](docs/07-everyday-living-skills/19-mosquito-and-rodent-control.md#step-one-stop-them-breeding), [rats](docs/07-everyday-living-skills/19-mosquito-and-rodent-control.md#rats-and-mice-block-first-then-kill) |
+| Someone making trouble, strangers arriving | [Calming conflict](docs/07-everyday-living-skills/21-community-safety-and-disputes.md#face-to-face-conflict-bringing-the-heat-down), [receiving people from outside](docs/07-everyday-living-skills/21-community-safety-and-disputes.md#receiving-people-from-outside) (if there is danger, leave first and call 110) |
+| Cannot read near print, no glasses | [Spectacles](docs/09-advanced-science-and-engineering/12-printing-and-optics.md#8-spectacles) |
 | The salt has run out | [Salt making](docs/07-everyday-living-skills/15-salt-making.md#salt-from-seawater-the-basic-idea) |
 | How to tie knots | [Common knots](docs/07-everyday-living-skills/17-rope-and-knots.md#common-knots) |
 | How much gradient to give an irrigation channel | [Levelling](docs/08-basic-science/08-surveying-and-mapping.md#4-levelling) |
@@ -352,9 +375,9 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Infectious Disease at Home](docs/01-first-aid-and-family-health/15-infectious-disease-at-home.md)**: [Making up &#8220;84&#8221; bleach](docs/01-first-aid-and-family-health/15-infectious-disease-at-home.md#84-bleach-chlorine-based-disinfectant)
 - **[Skin Conditions and Parasites](docs/01-first-aid-and-family-health/16-skin-conditions-and-parasites.md)**: [Treating scabies: whole body, whole family, clothing and bedding](docs/01-first-aid-and-family-health/16-skin-conditions-and-parasites.md#what-to-do)
 - **[Menstrual Hygiene and Contraception](docs/01-first-aid-and-family-health/17-menstrual-hygiene-and-contraception.md)**: [Making reusable cloth sanitary pads](docs/01-first-aid-and-family-health/17-menstrual-hygiene-and-contraception.md#washing-and-storage-the-most-important-part)
-- **[腹痛、泌尿与五官常见病](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md)**: [Abdominal pain by location](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md#abdominal-pain-by-location) · [Urinary infection: bladder or kidney?](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md#first-tell-whether-it-is-the-bladder-or-the-kidney)
-- **[孕期保健与婴幼儿喂养](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md)**: [Breastfeeding: is the latch right?](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md#the-correct-latch) · [Arm circumference: a quick check for malnutrition (6 months-5 years)](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md#finding-malnutrition)
-- **[伤残康复与辅助器具](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md)**: [Underarm crutches: size and weight-bearing](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md#making-underarm-crutches) · [Bandaging a stump: a slanting figure of eight](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md#elastic-bandaging-shaping-the-stump-into-a-cone)
+- **[Abdominal, Urinary, Eye, Ear and Throat Problems](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md)**: [Abdominal pain by location](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md#abdominal-pain-by-location) · [Urinary infection: bladder or kidney?](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md#first-tell-whether-it-is-the-bladder-or-the-kidney)
+- **[Pregnancy Care and Infant Feeding](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md)**: [Breastfeeding: is the latch right?](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md#the-correct-latch) · [Arm circumference: a quick check for malnutrition (6 months-5 years)](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md#finding-malnutrition)
+- **[Rehabilitation and Assistive Devices](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md)**: [Underarm crutches: size and weight-bearing](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md#making-underarm-crutches) · [Bandaging a stump: a slanting figure of eight](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md#elastic-bandaging-shaping-the-stump-into-a-cone)
 
 ### II. Disaster Response Handbook
 
@@ -365,7 +388,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Man-made Disasters: A Response Guide](docs/02-disaster-response/05-man-made-disasters.md)**: [Chemical leak: leave upwind or crosswind; if there is no time, shut doors and windows and shelter](docs/02-disaster-response/05-man-made-disasters.md#what-to-do-at-once)
 - **[Emergency Communication and Family Reunification](docs/02-disaster-response/06-emergency-communication-and-family-reunification.md)**: [Family emergency communication plan](docs/02-disaster-response/06-emergency-communication-and-family-reunification.md#before-a-disaster-family-communication-plan)
 - **[Handling the Dead after Disasters](docs/02-disaster-response/07-handling-the-dead-after-disasters.md)**: [Handling the dead after a disaster: key points](docs/02-disaster-response/07-handling-the-dead-after-disasters.md#-key-points-for-handling-the-dead-after-disasters)
-- **[大范围、长时间的灾害](docs/02-disaster-response/08-large-scale-long-term-disasters.md)**: [A large, long disaster: the pace of the response](docs/02-disaster-response/08-large-scale-long-term-disasters.md#the-general-pace-of-the-response) · [A metal box for spare electronics](docs/02-disaster-response/08-large-scale-long-term-disasters.md#electromagnetic-pulse-from-a-nuclear-explosion)
+- **[Large-scale, Long-lasting Disasters](docs/02-disaster-response/08-large-scale-long-term-disasters.md)**: [A large, long disaster: the pace of the response](docs/02-disaster-response/08-large-scale-long-term-disasters.md#the-general-pace-of-the-response) · [A metal box for spare electronics](docs/02-disaster-response/08-large-scale-long-term-disasters.md#electromagnetic-pulse-from-a-nuclear-explosion)
 
 ### III. Wilderness Survival Guide
 
@@ -393,8 +416,8 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Aquaculture Guide](docs/04-farming-and-animal-husbandry/07-aquaculture.md)**: [Family fish pond: cross-section and preparation before stocking](docs/04-farming-and-animal-husbandry/07-aquaculture.md#pond-conditions)
 - **[Seed Saving and Breeding](docs/04-farming-and-animal-husbandry/08-seed-saving-and-breeding.md)**: [Grafting: cleft grafting and T-budding](docs/04-farming-and-animal-husbandry/08-seed-saving-and-breeding.md#grafting)
 - **[Firewood and Woodland Management](docs/04-farming-and-animal-husbandry/09-firewood-and-woodland-management.md)**: [Coppice: how to cut, and cutting plot by plot in rotation](docs/04-farming-and-animal-husbandry/09-firewood-and-woodland-management.md#how-to-cut) · [Felling a tree: notch, hinge wood and escape routes](docs/04-farming-and-animal-husbandry/09-firewood-and-woodland-management.md#felling-trees)
-- **[灌溉、排水与田间水利](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md)**: [Field channels: water in high, water out low (plan view)](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#channels-from-the-source-to-the-field) · [Three grades of ditch, each deeper than the last](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#drainage-three-grades-of-ditch)
-- **[养蜂与食用菌](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md)**: [A movable-frame hive](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md#the-hive) · [Oyster mushrooms: from straw to crop (about 40-60 days)](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md#adding-spawn-incubating-fruiting) · [Inoculating logs: drill, fill, seal](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md#growing-shiitake-and-wood-ear-on-logs)
+- **[Irrigation, Drainage and Field Water Works](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md)**: [Field channels: water in high, water out low (plan view)](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#channels-from-the-source-to-the-field) · [Three grades of ditch, each deeper than the last](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#drainage-three-grades-of-ditch)
+- **[Beekeeping and Mushroom Growing](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md)**: [A movable-frame hive](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md#the-hive) · [Oyster mushrooms: from straw to crop (about 40-60 days)](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md#adding-spawn-incubating-fruiting) · [Inoculating logs: drill, fill, seal](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md#growing-shiitake-and-wood-ear-on-logs)
 
 ### V. Metallurgy
 
@@ -439,9 +462,9 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Lime and Building Materials](docs/07-everyday-living-skills/16-lime-and-building-materials.md)**: [Lime kiln and slaking quicklime](docs/07-everyday-living-skills/16-lime-and-building-materials.md#the-firing)
 - **[Rope and Knots](docs/07-everyday-living-skills/17-rope-and-knots.md)**: [Reef knot](docs/07-everyday-living-skills/17-rope-and-knots.md#reef-knot-for-tying-up-only) · [Bowline](docs/07-everyday-living-skills/17-rope-and-knots.md#bowline-a-loop-that-does-not-tighten) · [Figure-of-eight knot](docs/07-everyday-living-skills/17-rope-and-knots.md#figure-of-eight-stopper-knot-and-figure-of-eight-loop) · [Clove hitch](docs/07-everyday-living-skills/17-rope-and-knots.md#clove-hitch-tying-to-a-post) · [Trucker's hitch](docs/07-everyday-living-skills/17-rope-and-knots.md#truckers-hitch-cinching-a-rope-tight)
 - **[Vehicles, Boats and Roads](docs/07-everyday-living-skills/18-vehicles-boats-and-roads.md)**: [Why a wheelbarrow saves effort](docs/07-everyday-living-skills/18-vehicles-boats-and-roads.md#why-a-wheelbarrow-saves-effort) · [Wheels and axles](docs/07-everyday-living-skills/18-vehicles-boats-and-roads.md#axles-and-bushings) · [Balancing a two-wheeled handcart](docs/07-everyday-living-skills/18-vehicles-boats-and-roads.md#balancing-a-two-wheeled-cart) · [Bridges: beam, arch and suspension bridges, and testing](docs/07-everyday-living-skills/18-vehicles-boats-and-roads.md#-testing-and-using-bridges) · [Rafts: working out the load from buoyancy](docs/07-everyday-living-skills/18-vehicles-boats-and-roads.md#rafts-working-out-the-load-from-buoyancy)
-- **[蚊虫与鼠害防治](docs/07-everyday-living-skills/19-mosquito-and-rodent-control.md)**: [Where mosquitoes breed: tip it out every week](docs/07-everyday-living-skills/19-mosquito-and-rodent-control.md#step-one-stop-them-breeding) · [A rat-proof granary](docs/07-everyday-living-skills/19-mosquito-and-rodent-control.md#granaries-keep-them-from-getting-up)
-- **[酿造、制糖与调味品](docs/07-everyday-living-skills/20-brewing-sugar-and-condiments.md)**: [Maltose syrup: sprout, convert, boil down](docs/07-everyday-living-skills/20-brewing-sugar-and-condiments.md#maltose-sugar-without-sugar-cane) · [Vinegar in two steps: closed first, then open](docs/07-everyday-living-skills/20-brewing-sugar-and-condiments.md#making-vinegar)
-- **[社区安全与纠纷处理](docs/07-everyday-living-skills/21-community-safety-and-disputes.md)**: [Four layers of community safety](docs/07-everyday-living-skills/21-community-safety-and-disputes.md#preventing-theft-make-it-unattractive-and-difficult) · [Face to face: calming a conflict](docs/07-everyday-living-skills/21-community-safety-and-disputes.md#face-to-face-conflict-bringing-the-heat-down)
+- **[Mosquito and Rodent Control](docs/07-everyday-living-skills/19-mosquito-and-rodent-control.md)**: [Where mosquitoes breed: tip it out every week](docs/07-everyday-living-skills/19-mosquito-and-rodent-control.md#step-one-stop-them-breeding) · [A rat-proof granary](docs/07-everyday-living-skills/19-mosquito-and-rodent-control.md#granaries-keep-them-from-getting-up)
+- **[Brewing, Sugar Making and Condiments](docs/07-everyday-living-skills/20-brewing-sugar-and-condiments.md)**: [Maltose syrup: sprout, convert, boil down](docs/07-everyday-living-skills/20-brewing-sugar-and-condiments.md#maltose-sugar-without-sugar-cane) · [Vinegar in two steps: closed first, then open](docs/07-everyday-living-skills/20-brewing-sugar-and-condiments.md#making-vinegar)
+- **[Community Safety and Dispute Resolution](docs/07-everyday-living-skills/21-community-safety-and-disputes.md)**: [Four layers of community safety](docs/07-everyday-living-skills/21-community-safety-and-disputes.md#preventing-theft-make-it-unattractive-and-difficult) · [Face to face: calming a conflict](docs/07-everyday-living-skills/21-community-safety-and-disputes.md#face-to-face-conflict-bringing-the-heat-down)
 
 ### VIII. Basic Science
 
@@ -470,7 +493,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Advanced Celestial Navigation](docs/09-advanced-science-and-engineering/09-celestial-navigation.md)**: [Measuring latitude: the Polaris method and the noon sun method](docs/09-advanced-science-and-engineering/09-celestial-navigation.md#32-the-noon-sun-method-works-on-any-day)
 - **[The evolution of thought and political institutions](docs/09-advanced-science-and-engineering/10-evolution-of-thought-and-political-institutions.md)**: [Timeline of thought and institutions](docs/09-advanced-science-and-engineering/10-evolution-of-thought-and-political-institutions.md#13-timeline-overview)
 - **[Organisation and Management](docs/09-advanced-science-and-engineering/11-organisation-and-management.md)**: [The critical path: building a granary](docs/09-advanced-science-and-engineering/11-organisation-and-management.md#23-the-critical-path-which-jobs-delay-the-whole-project-by-a-day-for-every-day-they-slip) · [A control chart: green brick weight](docs/09-advanced-science-and-engineering/11-organisation-and-management.md#73-control-charts-telling-normal-variation-from-a-real-problem)
-- **[印刷与光学](../docs/09-进阶科学与工程/12-印刷与光学.md)**: [Woodblock printing in six steps](../docs/09-进阶科学与工程/12-印刷与光学.md#二雕版印刷) · [Grinding a convex lens](../docs/09-进阶科学与工程/12-印刷与光学.md#六磨一片透镜) · [Telescope and microscope: how the light goes](../docs/09-进阶科学与工程/12-印刷与光学.md#九望远镜)
+- **[Printing and Optics](docs/09-advanced-science-and-engineering/12-printing-and-optics.md)**: [Woodblock printing in six steps](docs/09-advanced-science-and-engineering/12-printing-and-optics.md#2-woodblock-printing) · [Grinding a convex lens](docs/09-advanced-science-and-engineering/12-printing-and-optics.md#6-grinding-a-lens) · [Telescope and microscope: how the light goes](docs/09-advanced-science-and-engineering/12-printing-and-optics.md#9-telescopes)
 
 ### X. Identifying and Collecting Chinese Medicinal Herbs
 

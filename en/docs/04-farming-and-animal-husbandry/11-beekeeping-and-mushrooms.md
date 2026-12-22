@@ -226,7 +226,7 @@ Honey:
   - Boiling does not fully remove the poison
 ```
 
-For anaphylactic shock see [Acute Conditions - Allergic reactions](../01-first-aid-and-family-health/05-acute-symptoms.md#allergic-reactions); for Leigongteng, Gouwen and others see [Toxic Herbs and Poisonous Look-alikes](../10-chinese-medicinal-herbs/09-toxic-herbs-and-poisonous-look-alikes.md).
+For anaphylactic shock see [Acute Symptoms - Allergic reactions](../01-first-aid-and-family-health/05-acute-symptoms.md#allergic-reactions); for Leigongteng, Gouwen and others see [Toxic Herbs and Poisonous Look-alikes](../10-chinese-medicinal-herbs/09-toxic-herbs-and-poisonous-look-alikes.md).
 
 ---
 

@@ -233,4 +233,5 @@ Related chapters: [Mental Health – Grief](../01-first-aid-and-family-health/10
 
 ---
 
+**Next chapter**: [Large-scale, Long-lasting Disasters](08-large-scale-long-term-disasters.md)
 **Back**: [Chapter index](README.md) | [Main contents](../../README.md)

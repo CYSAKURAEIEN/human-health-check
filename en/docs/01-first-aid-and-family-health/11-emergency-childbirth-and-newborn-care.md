@@ -314,6 +314,8 @@ For recognising emotional problems and suicide risk after birth, see [Mental Hea
 
 For nutrition, see [Nutrition and deficiency diseases - Special groups](../07-everyday-living-skills/02-nutrition-and-deficiency-diseases.md#special-groups).
 
+For the correct latch, expressing and storing milk, what to do when there is no breast milk, and complementary food after 6 months, see [Pregnancy Care and Infant Feeding](19-pregnancy-care-and-infant-feeding.md).
+
 ### Cord care
 
 ```

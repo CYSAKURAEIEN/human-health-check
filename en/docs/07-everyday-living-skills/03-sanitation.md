@@ -234,6 +234,8 @@ For using animal manure, see [Farming and animal husbandry – Soil improvement]
 ✓ Store grain sealed in jars or metal drums (against rats)
 ```
 
+For details, see [Mosquito and Rodent Control](19-mosquito-and-rodent-control.md).
+
 ---
 
 ## Disposing of diseased animal carcasses

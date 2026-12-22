@@ -26,6 +26,9 @@ These skills are useful in ordinary times, and they become critical when the wat
 16. [Lime and building materials](16-lime-and-building-materials.md) - the lime cycle, raw materials, lime kilns, slaking and maturing, lime mortar and *sanhetu* (lime-clay-sand tamped earth), whitewashing walls to disinfect, improving acid soil, gypsum, recycling cement, other building materials
 17. [Rope and knots](17-rope-and-knots.md) - fibre sources, twisting and making rope, strength and safety factors, common knots, finishing rope ends and splicing, lashing, building, hoisting and drawing water, care, safety
 18. [Vehicles, boats and roads](18-vehicles-boats-and-roads.md) - bicycles and handcarts, carrying by hand, wheels and axles, draught animals and harness, roads, bridges, rafts and boats, crossing rivers, comparing ways of transport
+19. [Mosquito and rodent control](19-mosquito-and-rodent-control.md) - clearing standing water, mosquito nets, repellents, diseases spread by mosquitoes, flies and cockroaches, blocking rat holes, rat-proof granaries, killing rats and dealing with dead ones, diseases spread by rats and fleas, termites
+20. [Brewing, sugar making and condiments](20-brewing-sugar-and-condiments.md) - the four kinds of fermentation microbe, maltose, brown sugar, beet sugar, vinegar, the risks of soy sauce and soya paste, seasoning without condiments, spices, fermentation starter
+21. [Community safety and dispute resolution](21-community-safety-and-disputes.md) - what to fear first, preventing theft, watches and patrols, receiving people from outside, calming conflicts, mediation, principles for dealing with broken rules, protecting people at risk, rumours, getting on with neighbouring villages
 
 ## ⚠️ The most important points
 
@@ -47,6 +50,8 @@ These skills are useful in ordinary times, and they become critical when the wat
 - Toilets at least 30 m from water sources, and downhill of them
 - There must be somewhere to wash hands next to the toilet
 - Never put fresh excreta on vegetables
+- Empty standing water once a week (plant saucers, tyres, bottles and tins) and mosquitoes cannot grow up; tell the doctor if you have a fever and have been bitten by mosquitoes
+- **Do not touch large numbers of dead rats**; report at once to the disease control centre; pick up dead rats with gloves, after spraying them with disinfectant
 
 ### Housing
 
@@ -92,6 +97,12 @@ These skills are useful in ordinary times, and they become critical when the wat
 - Never eat industrial salt (sodium nitrite), de-icing salt or salt of unknown origin; home-made salt contains no iodine
 - Quicklime gives off a lot of heat with water; if it gets into the eyes, brush it out first, then rinse with water; let lime putty mature before using it
 
+### Brewing and sugar making
+
+- Never give honey to babies under 1 year
+- If a vinegar jar grows green, black or blue fur, throw the whole jar away; the acidity of home-made vinegar is unknown, so do not use it for canning
+- Keep children away when boiling syrup; syrup that sticks to the skin causes deep burns
+
 ### Rope and transport
 
 - Use the reef knot only for tying bundles, never for joining load-bearing ropes; do not stand in line with a rope under load
@@ -102,6 +113,8 @@ These skills are useful in ordinary times, and they become critical when the wat
 - Several people must know each key skill (delivering babies, treating wounds, purifying water)
 - Keep seed grain separately and never eat it; start rationing early
 - At least two people present whenever the store is opened or goods handed out, and the accounts open to all
+- Protect people, not goods: in a robbery or when someone has a weapon, step back, leave and call 110; keep watch in pairs, do not chase or block anyone
+- No traps or electric fences that can injure people; penalties only by published rules and a group decision, never private punishment
 
 ## 🔗 Related chapters
 

@@ -35,7 +35,7 @@ Three bottom lines:
 - Someone caught in the act of a serious crime should be held and handed to the police as soon as possible
 ```
 
-For how a community discusses and sets rules see [Record-keeping, Trade and Division of Labour - Rules and decisions](13-record-keeping-trade-and-division-of-labour.md#rules-and-decisions) and [The Evolution of Ideas and Political Systems - Basic procedure for community meetings](../09-advanced-science-and-engineering/10-evolution-of-thought-and-political-institutions.md#123-basic-procedure-for-community-meetings); for command in a crisis see [Organisation and Management - Command in a crisis](../09-advanced-science-and-engineering/11-organisation-and-management.md#54-command-in-a-crisis); for protection in war see [Man-made Disasters - War and armed conflict](../02-disaster-response/05-man-made-disasters.md#war-and-armed-conflict).
+For how a community discusses and sets rules see [Record-keeping, Trade and Division of Labour - Rules and decisions](13-record-keeping-trade-and-division-of-labour.md#rules-and-decisions) and [The Evolution of Thought and Political Institutions - Basic procedure for community meetings](../09-advanced-science-and-engineering/10-evolution-of-thought-and-political-institutions.md#123-basic-procedure-for-community-meetings); for command in a crisis see [Organisation and Management - Command in a crisis](../09-advanced-science-and-engineering/11-organisation-and-management.md#54-command-in-a-crisis); for protection in war see [Man-made Disasters - War and armed conflict](../02-disaster-response/05-man-made-disasters.md#war-and-armed-conflict).
 
 ---
 
@@ -128,7 +128,7 @@ If you see something suspicious:
 ❌ Do not take knives or sticks to "teach them a lesson": it makes the conflict worse, and you may be badly hurt and held legally responsible
 ```
 
-For rotas see [Record-keeping, Trade and Division of Labour - Organising work](13-record-keeping-trade-and-division-of-labour.md#organising-work); for walkie-talkies see [Emergency Communication and Finding Family - Walkie-talkies](../02-disaster-response/06-emergency-communication-and-family-reunification.md#walkie-talkies).
+For rotas see [Record-keeping, Trade and Division of Labour - Organising work](13-record-keeping-trade-and-division-of-labour.md#organising-work); for walkie-talkies see [Emergency Communication and Family Reunification - Walkie-talkies](../02-disaster-response/06-emergency-communication-and-family-reunification.md#walkie-talkies).
 
 ---
 
@@ -324,7 +324,7 @@ Where there is no news, rumour fills the gap.
 ❌ Do not pass on "inside information" without a source
 ```
 
-For ways of thinking see [The Evolution of Ideas and Political Systems](../09-advanced-science-and-engineering/10-evolution-of-thought-and-political-institutions.md); for the dangers of crowds see [Stampedes and crowding](../02-disaster-response/05-man-made-disasters.md#stampedes-and-crowd-crushes).
+For ways of thinking see [The Evolution of Thought and Political Institutions](../09-advanced-science-and-engineering/10-evolution-of-thought-and-political-institutions.md); for the dangers of crowds see [Stampedes and crowding](../02-disaster-response/05-man-made-disasters.md#stampedes-and-crowd-crushes).
 
 ---
 

@@ -15,6 +15,8 @@ This part covers how to grow and raise common edible and useful plants and anima
 7. [Fish farming](07-aquaculture.md) - ponds and pond cleaning, polyculture stocking densities, water quality and emergency action when fish gasp at the surface, feeding, fish and ducks in rice paddies, fish diseases, harvesting and keeping fish fresh
 8. [Seed saving and breeding](08-seed-saving-and-breeding.md) - self- and cross-pollination, isolation distances, hand pollination, saving seed from the main crops, seed storage and lifespan, germination tests, cuttings, division, layering and grafting, selection, community seed banks
 9. [Firewood and woodland management](09-firewood-and-woodland-management.md) - how much wood you burn and its heating value, drying wood, firewood yield from woodland, coppice rotation, tree planting, protecting forests, other fuels, saving fuel, safe tree felling
+10. [Irrigation, drainage and field water works](10-irrigation-and-drainage.md) - crop water needs, looking at the soil, plants and sky, whether the source is enough, channels, lifting water, four kinds of surface irrigation, saving water, three-ditch drainage, salty land, ponds and cisterns, rules for running the water
+11. [Beekeeping and mushroom growing](11-beekeeping-and-mushrooms.md) - colonies and hives, catching swarms, management through the year, diseases and pests, taking honey, stings and honey safety; spawn, oyster mushrooms, shiitake and wood ear on logs, safety with edible fungi
 
 ## 🌱 Growing basics
 
@@ -64,6 +66,8 @@ Making compost:
 ✓ How deep: soak it through (encourages deep roots)
 ✓ Drainage: do not let water stand
 ```
+
+For irrigating and draining field crops see [Irrigation, Drainage and Field Water Works](10-irrigation-and-drainage.md).
 
 **Signs of thirst**:
 - Wilting leaves

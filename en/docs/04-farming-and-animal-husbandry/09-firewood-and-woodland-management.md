@@ -574,4 +574,5 @@ For edible and poisonous plants see [Forest Survival – Food](../03-wilderness-
 
 ---
 
+**Next chapter**: [Irrigation, Drainage and Field Water Works](10-irrigation-and-drainage.md)
 **Back**: [Chapter index](README.md) | [Main contents](../../README.md)

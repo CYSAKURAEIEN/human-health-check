@@ -195,7 +195,7 @@ What makes a metal box work:
 
 *Figure: the metal must be unbroken and the seam tight; a layer of card separates the contents from the metal*
 
-For radiation protection after a nuclear explosion see [Nuclear radiation](05-man-made-disasters.md#nuclear-radiation); for what to watch when power returns see [Restoring power after a disaster](../07-everyday-living-skills/08-household-electrical-safety.md#restoring-power-after-a-disaster); for rebuilding a small grid from scratch see [Power Systems and Their Uses](../11-rebuilding-the-industrial-revolution/11-power-systems-and-applications.md).
+For radiation protection after a nuclear explosion see [Nuclear radiation](05-man-made-disasters.md#nuclear-radiation); for what to watch when power returns see [Restoring power after a disaster](../07-everyday-living-skills/08-household-electrical-safety.md#restoring-power-after-a-disaster); for rebuilding a small grid from scratch see [Power Systems and Applications](../11-rebuilding-the-industrial-revolution/11-power-systems-and-applications.md).
 
 ---
 
@@ -302,7 +302,7 @@ Examples:
 | Electronic parts     | Many years        | Strip old machines                     |
 ```
 
-Related: [Stockpiling Medicines for Chronic Illness](../01-first-aid-and-family-health/08-chronic-medication-stockpile.md), [Salt Making](../07-everyday-living-skills/15-salt-making.md), [Soap Making](../07-everyday-living-skills/04-soap-making.md), [Seed Saving and Breeding](../04-farming-and-animal-husbandry/08-seed-saving-and-breeding.md), [Printing and Optics - Spectacles](../../../docs/09-进阶科学与工程/12-印刷与光学.md#八眼镜).
+Related: [Chronic Medication Stockpile](../01-first-aid-and-family-health/08-chronic-medication-stockpile.md), [Salt Making](../07-everyday-living-skills/15-salt-making.md), [Soap Making](../07-everyday-living-skills/04-soap-making.md), [Seed Saving and Breeding](../04-farming-and-animal-husbandry/08-seed-saving-and-breeding.md), [Printing and Optics - Spectacles](../09-advanced-science-and-engineering/12-printing-and-optics.md#8-spectacles).
 
 ---
 

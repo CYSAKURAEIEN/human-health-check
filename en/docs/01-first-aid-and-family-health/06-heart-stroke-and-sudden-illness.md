@@ -35,6 +35,8 @@ Any one of these → call 120 immediately
 
 *Figure: The "Stroke 1-2-0" mnemonic and key points while waiting for the ambulance*
 
+For rehabilitation of paralysis on one side after a stroke, see [Rehabilitation and Assistive Devices](20-rehabilitation-and-assistive-devices.md).
+
 ### Why every minute counts
 
 - Clot-dissolving drugs (intravenous thrombolysis) for ischaemic stroke generally have to be given **within 4.5 hours of onset**

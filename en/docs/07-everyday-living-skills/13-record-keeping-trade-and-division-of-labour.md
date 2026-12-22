@@ -233,6 +233,8 @@ A community does not necessarily need "money" internally; accounts can take its 
 ✓ When a rule is unreasonable, change it at a meeting rather than each person breaking it
 ```
 
+For mediating disputes, dealing with rule-breaking and receiving outsiders, see [Community Safety and Dispute Resolution](21-community-safety-and-disputes.md).
+
 ---
 
 ## Preventing errors and unfairness

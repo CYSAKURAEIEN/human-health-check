@@ -312,6 +312,8 @@ Against insects:
 
 For aflatoxin see [Food Processing and Preservation – Aflatoxin](01-food-processing-and-preservation.md#aflatoxin); for working out how long your stocks will last see [Record-keeping, Trade and Division of Labour – Working out how long it will last](13-record-keeping-trade-and-division-of-labour.md#working-out-how-long-it-will-last).
 
+For rat-proof granaries and ways to kill rats, see [Mosquito and Rodent Control](19-mosquito-and-rodent-control.md).
+
 ---
 
 ## Rice: hulling and milling

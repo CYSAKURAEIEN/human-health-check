@@ -293,7 +293,7 @@ Preparing formula safely:
   a baby under 6 months drinks about 150 mL/kg of milk a day
 ```
 
-For where clean water comes from see [Water Supply Engineering](../07-everyday-living-skills/10-water-supply.md#purification-from-muddy-water-to-drinking-water).
+For where clean water comes from see [Water Sources and Water Supply](../07-everyday-living-skills/10-water-supply.md#purification-from-muddy-water-to-drinking-water).
 
 ---
 
