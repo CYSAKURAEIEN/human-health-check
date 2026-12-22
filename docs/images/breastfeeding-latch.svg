@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="正确含接: 嘴张得很大,含住乳头和下面大部分乳晕,下唇外翻,下巴贴着乳房,能听到吞咽声,不痛。不正确: 只含住乳头,嘴张得小,下唇内收,持续疼痛,脸颊凹进去,有啧啧声,用小指伸进嘴角断开吸力后重来。吃够的信号: 第6天以后每天尿6次以上,10-14天回到出生体重,以后每周约增150-200 g" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="正确含接: 嘴张得很大,含住乳头和下面大部分乳晕,下唇外翻,下巴贴着乳房,能听到吞咽声,不痛。不正确: 只含住乳头,嘴张得小,下唇内收,持续疼痛,脸颊凹进去,有啧啧声,用小指伸进嘴角断开吸力后重来。吃够的信号: 第6天以后每天尿6次以上,10-14天回到出生体重,以后头3个月每周约增150-200 g" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
 <title>母乳喂养: 含接得对不对</title>
 <defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
@@ -32,5 +32,5 @@
 <text x="382" y="368" font-size="14" fill="#222">   重新来</text>
 <rect x="8" y="388" width="704" height="72" rx="10" fill="#f3f8fd" stroke="#b8d0e6" stroke-width="1.5"/>
 <text x="22" y="412" font-size="14" fill="#0b5cad" font-weight="bold">吃够了的信号: 第6天以后每天尿6次以上,尿色浅;吃完放松</text>
-<text x="22" y="440" font-size="14" fill="#222">10-14天内回到出生体重,以后每周约增长150-200 g;达不到就去看医生</text>
+<text x="22" y="440" font-size="14" fill="#222">10-14天内回到出生体重,以后头3个月每周约增150-200 g;达不到就去看医生</text>
 </svg>

@@ -220,7 +220,7 @@ Poor latch: lasting pain, flattened nipple, cheeks sucked in, smacking sounds
   with pale urine
 ✓ Several loose yellow stools a day from day 5
 ✓ Weight drops at first after birth (by no more than 7-10%), is back to birth weight within 10-14 days,
-  then rises by about 150-200 g a week
+  then rises by about 150-200 g a week in the first 3 months
 ✓ Relaxed and content after feeding
 
 ⚠️ Little dark urine, very sleepy, sucks weakly, no weight gain, skin getting yellower → see a doctor

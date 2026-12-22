@@ -182,7 +182,7 @@ Worked example: 1 ha of maize, 100 m³ a day, water 3 m below the field
 | Bucket and rope, shaduf | 1-5 m | 1-3 m³/h (3 m lift) |
 | Swing basket (two people with ropes) | 0.5-1.5 m | 5-10 m³/h (1 m lift, two people) |
 | Treadle dragon-spine water ladder | 1-3 m | 5-10 m³/h (1 m lift, per person) |
-| Treadle pump, hand pump | Up to about 7 m | 3-6 m³/h (2-3 m lift) |
+| Treadle pump, hand pump | Up to about 7 m | 3-5 m³/h (1-6 m lift, less the higher) |
 | Water-driven noria | 0.7-0.8 times the diameter | No people needed; see Part XI |
 | Solar pump | Depends on the pump | 1 kW peak power, 10 m lift: about 50-80 m³/d on a sunny day |
 
@@ -197,7 +197,7 @@ For lifting water with water power see [Water Wheels and Windmills - Pumping and
 | Method | Suits | How, and dimensions |
 |------|------|------------|
 | Basin flooding (paddies) | Rice | Level the plot to within 3-5 cm, with a bund 20-30 cm high all round |
-| Border strips | Wheat, alfalfa, closely sown vegetables | Strips 2-4 m wide, 30-80 m long, slope along the flow about 1/500-1/200, ridges 15-20 cm high |
+| Border strips | Wheat, alfalfa, closely sown vegetables | Strips 2-4 m wide, 30-70 m long, slope along the flow about 1/1000-1/300, ridges 15-20 cm high |
 | Furrows | Maize, potatoes, cotton, vegetables on ridges | Furrows 15-20 cm deep, slope no more than 1/200; length 30-45 m on sand, 60-90 m on loam, 100-120 m on clay |
 | Hole watering, sowing with water | Fruit trees, urgent sowing in a drought | 1-3 L per hole poured at the roots, covered with dry soil |
 
@@ -205,7 +205,8 @@ For lifting water with water power see [Water Wheels and Windmills - Pumping and
 Three rules for doing it well:
 1. Level it: with a 10 cm difference across the field, the high part dies of drought and the low part drowns;
    level every year with a drag board, using water to find the high spots
-2. "Shut off at 80%": close the gate when the water has covered 80% of the strip or furrow; the rest runs on to the end by itself
+2. "Shut off at 80%": with strips about 50 m long, close the gate when the water has covered 80%; the rest runs on to the end by itself;
+   close at 90% for strips 30-40 m long, and let it reach the end if under 30 m
    → no puddle at the end, and about 20% less water used
 3. Not too strong a flow: if it cuts gullies, the flow is too large; if it will not run and soaks in at the top, it is too small
 
@@ -248,14 +249,14 @@ Most crops other than paddy rice begin to die when the roots stand in water for 
 ```
 Three ditches:
 - Bed furrows (one every 2-4 m): 20-25 cm deep
-- Cross ditches (across the field, one every 30-50 m): 30-35 cm deep
-- Perimeter ditch (round the field): 40-50 cm deep, leading to the outside drain
+- Cross ditches (across the field, one every 30-50 m): 25-30 cm deep
+- Perimeter ditch (round the field): 30-40 cm deep, leading to the outside drain
   → each deeper than the last, so that the water can flow away
 
 Standard: no water in the ditches a few hours after rain stops, and you can walk in the field without sinking
 ```
 
-![Three grades of drainage ditch: bed furrows 20-25 cm, cross ditches 30-35 cm, perimeter ditch 40-50 cm, each deeper than the last, draining to the river outside](../../images/field-drainage.svg)
+![Three grades of drainage ditch: bed furrows 20-25 cm, cross ditches 25-30 cm, perimeter ditch 30-40 cm, each deeper than the last, draining to the river outside](../../images/field-drainage.svg)
 
 *Figure: the three ditches get deeper step by step; the outlet must be lower than the bottom of the perimeter ditch, or all the digging is wasted*
 

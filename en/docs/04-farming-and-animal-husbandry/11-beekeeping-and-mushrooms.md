@@ -93,7 +93,8 @@ Wider than this, they build new comb; narrower, they seal it with propolis.
 A movable-frame hive uses this width so that each comb can be lifted out and inspected.
 
 Standard ten-frame hive (Italian bee):
-- Brood box about 465 × 380 × 265 mm inside, holding 10 frames
+- Brood box about 465 × 380 × 245 mm inside (length × width × height), holding 10 frames
+- Standard box for the Chinese bee: about 440 × 370 × 270 mm
 - Centres of neighbouring combs 35 mm apart (32 mm for the Chinese bee)
 - About 8 mm all round between the frames and the walls
 - Boards about 20 mm thick, Chinese fir or pine; tung oil on the outside, ❌ no paint inside
@@ -146,7 +147,7 @@ Inspecting a colony:
 | Honey flow | Add supers; take honey only when ripe; no medicines |
 | Summer heat | Shade, water, open the ventilation; guard against hornets |
 | Autumn | Replace old queens, treat mites; feed for winter (sugar : water = 2:1) |
-| Winter | In the north leave 10-15 kg of honey per colony; narrow the entrance against mice and keep the floor dry; do not open, just listen |
+| Winter | Leave a strong colony 20-40 kg of honey in the north, about 15-20 kg in the south, less for the small colonies of the Chinese bee; narrow the entrance against mice and keep the floor dry; do not open, just listen |
 
 ```
 Dividing (one colony into two):
@@ -183,7 +184,7 @@ Note: a colony that has lost its queen becomes restless and flies about after tw
 ```
 When: at least 80% of the honey on the comb is capped (sealed with wax), water content about 20% or less
   - Thin uncapped honey ferments and turns sour
-  - Always leave enough for the bees: 3-5 kg in summer, 10-15 kg for winter
+  - Always leave enough for the bees: 3-5 kg in summer; for winter 20-40 kg in the north, 15-20 kg in the south
 
 How:
 1. In the evening or early morning shake the bees off the comb and brush off the rest with a soft brush
@@ -310,7 +311,7 @@ Let it cool below 28°C before adding spawn
 
 ```
 1. Adding spawn: in a clean room without draughts, hands and tools wiped with 75% alcohol
-   A layer of substrate, a layer of spawn, more round the edges; spawn about 10-15% of the wet weight
+   A layer of substrate, a layer of spawn, more round the edges; spawn about 10-15% of the dry weight of the substrate
 2. Incubating: 20-25°C, no direct light, air once a day, 20-30 days until white throughout
    - The centre of a bag must not go above 28°C; if stacked high, spread them out
    - Green or black spots → take the bag outdoors at once, away from the others,
@@ -364,7 +365,7 @@ For safety when felling see [Firewood and Woodland Management](09-firewood-and-w
 ☠️ Other fungi also grow in sheds, on bags and on logs: pick only the kind you know;
   never eat any with a different colour or shape
 ✓ Cook oyster mushrooms and shiitake through; do not eat them raw
-✓ Soaking dried wood ear and white fungus: 2-4 hours in cold water, then eat at once;
+✓ Soaking dried wood ear and white fungus: 1-2 hours in cold water, never more than 4, in the fridge in hot weather, then eat at once;
   left overnight at room temperature, slimy or smelling odd → throw away (bongkrekic acid: not destroyed by cooking, no antidote)
 ⚠️ Breathing in spores for a long time in a mushroom house causes fever, cough and wheezing ("mushroom lung")
   → ventilate before picking and wear a mask; if symptoms appear, leave and see a doctor
@@ -381,7 +382,7 @@ For bongkrekic acid see [Food Processing and Preservation - Bongkrekic acid](../
 1. The greatest value of honeybees is pollination; keep Chinese bees in the hills and Italian bees where the plains are full of flowers
 2. A bee space of 6-9 mm is the key to the movable-frame hive
 3. Open hives on sunny days of 15°C or more, smoke first, move slowly, keep clear of the entrance
-4. Take capped honey, and leave 10-15 kg per colony for winter
+4. Take capped honey, and leave each colony enough for winter: 20-40 kg in the north, 15-20 kg in the south
 5. Burn and bury colonies with American foulbrood; do not try to save them
 6. Wheezing, tight throat or dizziness after a sting → anaphylactic shock, 120
 7. Do not eat bitter, astringent or numbing honey, or wild hill honey of unknown origin; no honey under 1 year
