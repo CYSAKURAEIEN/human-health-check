@@ -1306,7 +1306,7 @@ Noria (traditional in China): a large undershot wheel set directly in the river,
     useful power ≈ 9800 × 0.002 × 8 ≈ 160 W
   Needs no attendance; irrigates fields day and night
 Square-pallet chain pump (*fanche*): a chain of wooden boards moving round in a
-  wooden trough scrapes water up; lift about 1-3 m; can be driven by treading,
+  wooden trough scrapes water up; one lifts about 1 m, higher needs several in relay; can be driven by treading,
   by oxen or by a windmill
 Archimedean screw: a helical blade inside a sloping wooden tube lifts water as
   it turns; lift about 1-3 m

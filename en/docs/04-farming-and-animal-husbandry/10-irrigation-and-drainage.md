@@ -65,6 +65,7 @@ Water to apply = crop water use - effective rainfall
 Worked example: 1 ha of maize at its peak, no rain, 6 mm a day
   Water needed per day = 6 × 10 = 60 m³
   With seepage from channels and losses at the field, only about 60% reaches the roots
+  (that is with good management; with long channels or poor management only 20-30%)
   → take from the source = 60 ÷ 0.6 = 100 m³/d
   → irrigating 12 hours a day, flow = 100 ÷ (12 × 3600) ≈ 0.0023 m³/s = 2.3 L/s
   A stream with a flow of 30 L/s can serve about 13 ha
@@ -87,9 +88,9 @@ The plants: leaves rolled in the early morning (not at noon), dull colour → al
 The sky: heavy rain forecast in two or three days: wait; do not irrigate on windy days or late in grain filling (to prevent lodging)
 
 How much water soil holds (the part crops can use, per 1 m depth of soil):
-- Sand: about 50-100 mm   → little and often
-- Loam: about 120-170 mm
-- Clay: about 160-220 mm  → more at a time, longer intervals
+- Sand: about 25-100 mm   → little and often
+- Loam: about 100-175 mm
+- Clay: about 175-250 mm  → more at a time, longer intervals
 Irrigate when half has been used; leafy vegetables with roots 40 cm deep and maize with roots 1 m deep last very different numbers of days
 ```
 
@@ -172,16 +173,17 @@ How much effort it takes:
 Worked example: 1 ha of maize, 100 m³ a day, water 3 m below the field
   = 100000 kg × 9.8 × 3 m ≈ 2.9 MJ ≈ 0.8 kWh (useful work)
   A man-powered water wheel or hand pump is about 50% efficient → 1.6 kWh needed
-  One person gives a steady 60 W or so, about 0.5 kWh in an 8-hour day
-  → about 3-4 people treading all day
+  One person gives a steady 60 W or so: about 0.24 kWh in 4 hours a day, about 0.5 kWh for a strong worker treading a full 8 hours
+  → about 4-7 people treading
   This is why people in the past built gravity channels first and lifted water only when they had to
 ```
 
 | Method | Lift | What one person can raise |
 |------|------|----------------|
-| Bucket and rope, shaduf | 1-5 m | 1-3 m³/h (3 m lift) |
-| Swing basket (two people with ropes) | 0.5-1.5 m | 5-10 m³/h (1 m lift, two people) |
-| Treadle dragon-spine water ladder | 1-3 m | 5-10 m³/h (1 m lift, per person) |
+| Shaduf | 1-3 m | 2-4 m³/h (less the higher) |
+| Bucket and rope on a windlass | Wells over 5 m | About 1 m³/h |
+| Swing basket (two people with ropes) | 0.3-1 m | 5-10 m³/h (0.6 m lift, two people) |
+| Treadle dragon-spine water ladder | About 1 m; higher needs several in relay | About 6 m³/h (0.9 m lift, per person) |
 | Treadle pump, hand pump | Up to about 7 m | 3-5 m³/h (1-6 m lift, less the higher) |
 | Water-driven noria | 0.7-0.8 times the diameter | No people needed; see Part XI |
 | Solar pump | Depends on the pump | 1 kW peak power, 10 m lift: about 50-80 m³/d on a sunny day |
@@ -205,8 +207,9 @@ For lifting water with water power see [Water Wheels and Windmills - Pumping and
 Three rules for doing it well:
 1. Level it: with a 10 cm difference across the field, the high part dies of drought and the low part drowns;
    level every year with a drag board, using water to find the high spots
-2. "Shut off at 80%": with strips about 50 m long, close the gate when the water has covered 80%; the rest runs on to the end by itself;
-   close at 90% for strips 30-40 m long, and let it reach the end if under 30 m
+2. "Shut off at 80%": close the gate before the water reaches the end; the rest runs on to the end by itself
+   - Loam: close at 70-80%; clay soaks slowly, close at 60%; sand soaks fast, let it reach the end
+   - Close later on short strips: at 90% for 30-40 m, and let it reach the end if under 30 m
    → no puddle at the end, and about 20% less water used
 3. Not too strong a flow: if it cuts gullies, the flow is too large; if it will not run and soaks in at the top, it is too small
 
@@ -244,7 +247,7 @@ Harvesting rain:
 
 ## Drainage: three grades of ditch
 
-Most crops other than paddy rice begin to die when the roots stand in water for 1-3 days. In southern China wheat, rape and beans "fear wet, not drought".
+Most crops other than paddy rice are damaged or die when the roots stand in water for 2-5 days, sooner in hot weather or when small. In southern China wheat, rape and beans "fear wet, not drought".
 
 ```
 Three ditches:
@@ -288,8 +291,9 @@ salt in the groundwater → with the water table less than 2 m below the surface
 Order of improvement:
 1. Drainage ditches first: 1.5-2 m deep, to push the water table below 1.5-2 m
 2. Then level, build bunds and flood to wash out the salt:
-   - About 1 m depth of water washes out about 80% of the salt in the top 1 m of soil
-   - Flood in several rounds of 10-15 cm each, in autumn and winter or before sowing
+   - About 1 m depth of water, kept ponded, washes out 70-80% of the salt in the top 1 m of soil
+   - Flood in several rounds of 10-15 cm each, letting each soak away before the next: this washes out 80-90%
+     but takes longer; do it in autumn and winter or before sowing
 3. In spring harrow early and mulch, to cut evaporation and stop salt returning
 4. Plenty of organic manure, and green manure crops (sesbania, alfalfa)
 5. Start with salt-tolerant crops
@@ -349,7 +353,7 @@ For dividing up work see [Record-keeping, Trade and Division of Labour](../07-ev
 2. At the peak take about 2-3 L/s from the source per ha (12 hours of irrigation a day)
 3. Dig and squeeze a handful of soil to judge moisture; when water is short, protect the stage that drought hurts most
 4. The main channel follows the contour on the high side, slope about 1/1000-1/2000; in sandy soil it must be lined
-5. Do not lift water if gravity will do: raising water 3 m for 1 ha takes 3-4 people treading all day
+5. Do not lift water if gravity will do: raising water 3 m for 1 ha takes 4-7 people treading
 6. Level the field; "shut off at 80%"
 7. Three ditches: bed furrow < cross ditch < perimeter ditch; dry soon after the rain stops
 8. Irrigating without draining makes salty land; drain first, then wash out the salt

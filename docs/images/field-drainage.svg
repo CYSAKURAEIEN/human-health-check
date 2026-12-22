@@ -48,6 +48,6 @@
 <text x="20" y="290" font-size="12" fill="#777">剖面示意,不按比例</text>
 <rect x="8" y="314" width="704" height="106" rx="10" fill="#f3f8fd" stroke="#b8d0e6" stroke-width="1.5"/>
 <text x="22" y="340" font-size="14" fill="#0b5cad" font-weight="bold">标准: 雨停后几小时内沟里没有水,田里走路不陷脚</text>
-<text x="22" y="366" font-size="14" fill="#222">小麦、油菜、豆类的根泡水1-3天就开始死;水稻田除外</text>
+<text x="22" y="366" font-size="14" fill="#222">小麦、油菜、豆类的根泡水2-5天就会受害;水稻田除外</text>
 <text x="22" y="392" font-size="14" fill="#222">出口低于外河时装单向门(拍门),外河涨水自动关上</text>
 </svg>
