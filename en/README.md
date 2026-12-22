@@ -220,8 +220,8 @@ A theory-and-practice route for recreating the two industrial revolutions (steam
 When the network and power are down, web pages will not open. We recommend that you **download a copy to your phone and computer now, and print the important chapters on paper**:
 
 - Download the files in `offline-latest` from this repository's [Releases](https://github.com/CYSAKURAEIEN/human-health-check/releases/tag/offline-latest):
-  - **HTML** (about 4 MB): open it in the browser on a phone or computer to read offline; the table of contents and the links between chapters all work
-  - **PDF** (about 2000 pages, 40 MB): for printing, or for keeping on devices without a browser
+  - **HTML** (about 9 MB): open it in the browser on a phone or computer to read offline; the table of contents and the links between chapters all work
+  - **PDF** (about 3000 pages, 50 MB): for printing, or for keeping on devices without a browser
 - They are regenerated automatically every time the content is updated. You can also build them yourself by running `python3 tools/build_offline.py` (needs pandoc) and `python3 tools/build_pdf.py` (needs playwright and pypdf)
 - **How to check the version**: the file opens with a "version information" page giving the version number (build date plus commit ID), build time, repository address and the matching commit; every PDF page also has the version number in its footer. Use the commit ID to find the source text it was built from in the repository. The handbook is revised continually, so if you have an old version, compare it with the latest one
 - When printing, print these first: basic first aid, wounds and injuries, poisoning, water purification, the comparison of poisonous plants
