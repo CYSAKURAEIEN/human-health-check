@@ -277,6 +277,8 @@ Compound microscope (objective + eyepiece) magnification = objective magnificati
   Seeing bacteria usually needs about 1000× (oil immersion lens)
 ```
 
+For how to make them and calculate the magnification, see [Printing and Optics](12-printing-and-optics.md).
+
 ### 5.2 Aseptic technique
 
 ```

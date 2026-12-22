@@ -1369,6 +1369,8 @@ For siting toilets and hygiene see [Sanitation](../07-everyday-living-skills/03-
 
 For preventing and escaping wildfires see [Forest fires](04-fire.md#forest-fires).
 
+For water-saving irrigation, ponds and cisterns, and ways of sharing water, see [Irrigation, Drainage and Field Water Works](../04-farming-and-animal-husbandry/10-irrigation-and-drainage.md).
+
 ---
 
 ## Sandstorms

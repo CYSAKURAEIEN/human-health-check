@@ -748,6 +748,8 @@ Most vomiting is gastroenteritis and passes in a day or two. But vomiting can al
 
 Related chapters: [Heart Attack and Chest Pain](06-heart-stroke-and-sudden-illness.md#heart-attack-and-chest-pain), [Stroke](06-heart-stroke-and-sudden-illness.md#stroke), [Carbon Monoxide Poisoning](07-home-and-traffic-accidents.md#carbon-monoxide-poisoning), [Poisoning](12-poisoning.md).
 
+For judging abdominal pain by its location, and when to go to an emergency department at once, see [Abdominal, Urinary, Eye, Ear and Throat Problems](18-abdominal-urinary-eye-ear-and-throat-problems.md).
+
 ### What to Do Straight Away
 
 #### While Vomiting

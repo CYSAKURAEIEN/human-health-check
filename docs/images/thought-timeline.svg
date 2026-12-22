@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640" role="img" aria-label="约前1754年汉谟拉比法典;约前600-前300年轴心时代;前508年雅典民主制;前221年秦统一;476年西罗马灭亡;1215年大宪章;约1350-1600年文艺复兴;约1450年活字印刷;1517年宗教改革;1543-1687年科学革命;1648年威斯特伐利亚和约;1688-1689年光荣革命;约1680-1800年启蒙运动;1776年独立宣言;1789年法国大革命;1848年欧洲革命;1911年辛亥革命;1948年世界人权宣言" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>思想与制度的时间线</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">思想与制度的时间线</text>
+<text x="360" y="54" font-size="13" fill="#555" text-anchor="middle">左边: 思想和知识    右边: 制度和事件    (竖直间距不按年代比例)</text>
+<rect x="8" y="70" width="704" height="136" rx="8" fill="#f7f1e4"/>
+<rect x="8" y="212" width="704" height="64" rx="8" fill="#eef0ea"/>
+<rect x="8" y="282" width="704" height="124" rx="8" fill="#e8f0f8"/>
+<rect x="8" y="412" width="704" height="108" rx="8" fill="#fdf0dc"/>
+<rect x="8" y="526" width="704" height="104" rx="8" fill="#f3eaf3"/>
+<text x="18" y="87" font-size="12" fill="#777" font-weight="bold">古代</text>
+<text x="18" y="229" font-size="12" fill="#777" font-weight="bold">中世纪</text>
+<text x="18" y="299" font-size="12" fill="#777" font-weight="bold">文艺复兴与科学革命</text>
+<text x="18" y="429" font-size="12" fill="#777" font-weight="bold">启蒙与革命</text>
+<text x="18" y="543" font-size="12" fill="#777" font-weight="bold">近现代</text>
+<rect x="357" y="70" width="6" height="560" fill="#999"/>
+<circle cx="360" cy="92" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="92" x2="384" y2="92" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="97" font-size="13.5" fill="#222">约前1754年  汉谟拉比法典</text>
+<circle cx="360" cy="124" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<line x1="336" y1="124" x2="354" y2="124" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="330" y="129" font-size="13.5" fill="#222" text-anchor="end">轴心时代: 希腊哲学、先秦诸子  约前600-前300年</text>
+<circle cx="360" cy="140" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="140" x2="384" y2="140" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="145" font-size="13.5" fill="#222">前508年  雅典民主制</text>
+<circle cx="360" cy="164" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="164" x2="384" y2="164" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="169" font-size="13.5" fill="#222">前509-前27年  罗马共和国</text>
+<circle cx="360" cy="188" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="188" x2="384" y2="188" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="193" font-size="13.5" fill="#222">前221年  秦统一,郡县制</text>
+<circle cx="360" cy="230" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="230" x2="384" y2="230" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="235" font-size="13.5" fill="#222">476年  西罗马帝国灭亡</text>
+<circle cx="360" cy="248" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<line x1="336" y1="248" x2="354" y2="248" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="330" y="253" font-size="13.5" fill="#222" text-anchor="end">巴格达"智慧宫"翻译典籍  9世纪</text>
+<circle cx="360" cy="264" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="264" x2="384" y2="264" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="269" font-size="13.5" fill="#222">1215年  英国《大宪章》</text>
+<circle cx="360" cy="312" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<line x1="336" y1="312" x2="354" y2="312" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="330" y="317" font-size="13.5" fill="#222" text-anchor="end">文艺复兴  约1350-1600年</text>
+<circle cx="360" cy="330" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<line x1="336" y1="330" x2="354" y2="330" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="330" y="335" font-size="13.5" fill="#222" text-anchor="end">古腾堡活字印刷  约1450年</text>
+<circle cx="360" cy="348" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="348" x2="384" y2="348" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="353" font-size="13.5" fill="#222">1517年  路德宗教改革</text>
+<circle cx="360" cy="368" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<line x1="336" y1="368" x2="354" y2="368" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="330" y="373" font-size="13.5" fill="#222" text-anchor="end">科学革命  1543-1687年</text>
+<circle cx="360" cy="390" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="390" x2="384" y2="390" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="395" font-size="13.5" fill="#222">1648年  威斯特伐利亚和约</text>
+<circle cx="360" cy="434" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="434" x2="384" y2="434" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="439" font-size="13.5" fill="#222">1688-1689年  光荣革命、《权利法案》</text>
+<circle cx="360" cy="456" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<line x1="336" y1="456" x2="354" y2="456" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="330" y="461" font-size="13.5" fill="#222" text-anchor="end">启蒙运动  约1680-1800年</text>
+<circle cx="360" cy="478" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="478" x2="384" y2="478" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="483" font-size="13.5" fill="#222">1776年  美国《独立宣言》</text>
+<circle cx="360" cy="498" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="498" x2="384" y2="498" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="503" font-size="13.5" fill="#222">1789年  法国大革命、《人权宣言》</text>
+<circle cx="360" cy="544" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="544" x2="384" y2="544" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="549" font-size="13.5" fill="#222">1848年  欧洲革命</text>
+<circle cx="360" cy="562" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<line x1="336" y1="562" x2="354" y2="562" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="330" y="567" font-size="13.5" fill="#222" text-anchor="end">密尔《论自由》、达尔文  1859年</text>
+<circle cx="360" cy="580" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="580" x2="384" y2="580" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="585" font-size="13.5" fill="#222">1911年  辛亥革命,帝制结束</text>
+<circle cx="360" cy="598" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="598" x2="384" y2="598" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="603" font-size="13.5" fill="#222">1914-1945年  两次世界大战</text>
+<circle cx="360" cy="616" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="616" x2="384" y2="616" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="621" font-size="13.5" fill="#222">1948年  《世界人权宣言》</text>
+</svg>

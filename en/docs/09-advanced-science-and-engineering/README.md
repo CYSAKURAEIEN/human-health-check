@@ -20,6 +20,7 @@ The content is roughly at the level of an introductory university science and en
 10. [Advanced Celestial Navigation](09-celestial-navigation.md) - celestial coordinates, the sidereal day, Polaris and the Southern Cross, finding north and south from a stick's shadow, magnetic declination, finding latitude from Polaris and the noon sun (the solar declination formula), finding longitude from the time difference and the equation of time, quadrants and sextants, dead reckoning, the gnomon and leap years and leap months, Kepler's laws and satellite orbits, solar and lunar eclipses
 11. [The Evolution of Thought and Political Institutions](10-evolution-of-thought-and-political-institutions.md) - written law, the Axial Age, Greek philosophy and Athenian democracy, the pre-Qin thinkers, the Roman Republic and Roman law, the Middle Ages and Magna Carta, the Renaissance, the Reformation and the Scientific Revolution, social contract theory and the Enlightenment, the American and French Revolutions, 19th- and 20th-century currents of thought and the lessons of totalitarianism, comparing forms of government, lessons for rebuilding communities, thinking tools and a reading list
 12. [Organisation and Management](11-organisation-and-management.md) - the five functions of management, size and grouping, breaking down goals and Gantt charts, a worked critical-path example, three-point estimates, seasonal planning, weighted decision tables, expected value and the worst case, reversible and irreversible decisions, traps of judgement and the pre-mortem, span of control and forms of organisation, responsibility assignment tables and levels of delegation, deputies and handovers, theories of motivation, leading a small group, crisis command, preventing abuse of power, minutes and work logs, the quality cycle and control charts, five whys and the 80/20 rule, error-proofing and checklists, risk registers and emergency plans, after-action reviews, mediating conflicts and negotiation, a short history of management thought (Dujiangyan, Taylor, Fayol, Weber, Hawthorne, Drucker, Deming, Toyota)
+13. [Printing and Optics](12-printing-and-optics.md) - preparing, cutting and printing woodblocks, wooden, clay and lead movable type, setting and presswork, stencil duplicating and other ways of copying, lens formulas and power, steps and tests in grinding convex lenses, magnifying glasses and pinholes, reading glasses and glasses for short sight, Keplerian and Galilean telescopes, single-lens and compound microscopes
 
 ## ⚠️ Notes
 
@@ -42,6 +43,8 @@ The content is roughly at the level of an introductory university science and en
 6. Social organisation: The Evolution of Thought and Political Institutions (how to
    decide things together, how to stop power being abused),
    Organisation and Management (planning, decisions, division of labour, quality and risk)
+7. Spreading knowledge and seeing clearly: Printing and Optics (woodblocks and
+   movable type, grinding lenses, spectacles, microscopes)
 ```
 
 ## 🔗 Related chapters

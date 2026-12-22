@@ -144,6 +144,8 @@ For feeding and care of a newborn in the first few days see [Emergency childbirt
   (severely short of protein)
 ```
 
+For how to feed babies in practice, see [Pregnancy Care and Infant Feeding](../01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md).
+
 ### Older people
 
 - Bad teeth easily lead to eating too little and too narrow a diet; make food soft and finely chopped

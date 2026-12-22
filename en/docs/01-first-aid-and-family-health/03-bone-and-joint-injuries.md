@@ -743,6 +743,8 @@ When no medical care can be obtained (remote areas, long-term isolation after a 
 - Do not try to "set bones" yourself, or straighten a deformity that has already partly healed
 ```
 
+For how to size and walk with crutches, and how to do joint exercises, see [Rehabilitation and Assistive Devices](20-rehabilitation-and-assistive-devices.md).
+
 ### ⚠️ See a doctor immediately
 
 All fractures need a doctor!

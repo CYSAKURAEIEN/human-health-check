@@ -2,7 +2,7 @@
 
 ## 📋 Overview
 
-This part covers first aid, dealing with common illnesses and injuries, and long-term health care for family members. It is in three groups: **first aid**, which you need the moment something happens; **common illnesses and long-term health**, which you look after day to day; and **special groups** such as pregnant women and new mothers, older people, children and women.
+This part covers first aid, dealing with common illnesses and injuries, and long-term health care for family members. It is in three groups: **first aid**, which you need the moment something happens; **common illnesses and long-term health**, which you look after day to day; and **special groups** such as pregnant women and new mothers, babies and small children, older people, children, women and people with disabilities.
 
 ### First aid (read this group first)
 
@@ -23,13 +23,16 @@ This part covers first aid, dealing with common illnesses and injuries, and long
 12. [Mental health](10-mental-health.md) - normal reactions after a crisis, psychological first aid, suicide risk, grief, children's mental health
 13. [Infectious disease at home](15-infectious-disease-at-home.md) - home isolation, making up "84" bleach (sodium hypochlorite) solution, diarrhoeal and respiratory infections, vaccines
 14. [Skin conditions and parasites](16-skin-conditions-and-parasites.md) - scabies, head lice, bedbugs, ringworm, impetigo, prickly heat and eczema
+15. [Abdominal, urinary, eye, ear and throat problems](18-abdominal-urinary-eye-ear-and-throat-problems.md) - danger signs of abdominal pain, abdominal pain by location, appendicitis, urinary infections, stones, urinary retention, red eye, middle ear infection, sore throat, sinusitis
 
 ### Special groups
 
-15. [Emergency childbirth and newborn care](11-emergency-childbirth-and-newborn-care.md) - danger signs in pregnancy, delivering a baby when there is no time to reach hospital, the newborn's golden minute, postpartum haemorrhage
-16. [Elder care](13-elder-care.md) - preventing falls, what to do after a fall, care for the bedridden (pressure sores, feeding), dementia and wandering
-17. [Child safety](14-child-safety.md) - preventing drowning, falls, accidental swallowing, choking and scalds; car safety; preventing children getting lost
-18. [Menstrual hygiene and contraception](17-menstrual-hygiene-and-contraception.md) - menstrual products, home-made cloth pads, toxic shock syndrome, contraception, emergency contraception
+16. [Emergency childbirth and newborn care](11-emergency-childbirth-and-newborn-care.md) - danger signs in pregnancy, delivering a baby when there is no time to reach hospital, the newborn's golden minute, postpartum haemorrhage
+17. [Pregnancy care and infant feeding](19-pregnancy-care-and-infant-feeding.md) - antenatal checks, folic acid, iron and calcium, medicines in pregnancy, baby movements, breastfeeding and expressing milk, when there is no breast milk, complementary food from 6 months, growth charts and upper arm circumference
+18. [Elder care](13-elder-care.md) - preventing falls, what to do after a fall, care for the bedridden (pressure sores, feeding), dementia and wandering
+19. [Child safety](14-child-safety.md) - preventing drowning, falls, accidental swallowing, choking and scalds; car safety; preventing children getting lost
+20. [Menstrual hygiene and contraception](17-menstrual-hygiene-and-contraception.md) - menstrual products, home-made cloth pads, toxic shock syndrome, contraception, emergency contraception
+21. [Rehabilitation and assistive devices](20-rehabilitation-and-assistive-devices.md) - joint movements, crutches and wheelchairs, bandaging after an amputation and phantom limb pain, simple prostheses, care after spinal cord injury, rehabilitation of one-sided paralysis, impaired sight and hearing, adapting the home
 
 ## ⚠️ Important reminders
 
@@ -43,6 +46,8 @@ In any of these situations, call the emergency number at once or go to hospital:
 - ❌ Sudden drooping of the mouth, weakness on one side of the body, slurred speech (stroke; see [Stroke](06-heart-stroke-and-sudden-illness.md#stroke))
 - ❌ Several people have a headache and feel dizzy at the same time — suspect carbon monoxide poisoning
 - ❌ A pregnant woman has vaginal bleeding, a severe headache with blurred vision, convulsions, fewer baby movements, or is about to give birth (see [Emergency childbirth](11-emergency-childbirth-and-newborn-care.md))
+- ❌ Severe abdominal pain, a belly as hard as a board, vomiting blood or black stools, pain moving from the navel to the lower right of the belly (see [Abdominal pain](18-abdominal-urinary-eye-ear-and-throat-problems.md#call-120-or-go-to-an-emergency-department-at-once))
+- ❌ Completely unable to pass urine, with a painful swollen lower belly; sudden blurred vision or severe eye pain
 - ❌ Someone says they want to kill themselves or is preparing to harm themselves (see [Mental health – suicide risk](10-mental-health.md#suicide-risk-recognition-and-response))
 - ❌ Severe bleeding that cannot be stopped
 - ❌ A serious blow to the head

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" role="img" aria-label="糯米10份、大麦芽或小麦芽1份。1 麦子发芽5-7天,芽长3-5 cm。2 糯米蒸熟加热水搅成稠粥。3 放凉到55-60°C拌入碎麦芽。4 盖严保温5-6小时。5 布袋压出汁液。6 熬到105-107°C成糖稀,120-130°C成硬糖。糖浆粘皮肤会深度烫伤" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>麦芽糖: 发芽、糖化、熬糖</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">麦芽糖: 发芽、糖化、熬糖</text>
+<rect x="8" y="52" width="228" height="184" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="20" y="76" font-size="15" fill="#0b5cad" font-weight="bold">1 发芽5-7天</text>
+<text x="20" y="182" font-size="13" fill="#222">芽长3-5 cm、白绿色就用</text>
+<text x="20" y="200" font-size="13" fill="#222">15-22°C,早晚淋水</text>
+<rect x="246" y="52" width="228" height="184" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="258" y="76" font-size="15" fill="#0b5cad" font-weight="bold">2 蒸米</text>
+<text x="258" y="182" font-size="13" fill="#222">糯米10份蒸熟</text>
+<text x="258" y="200" font-size="13" fill="#222">加热水搅成稠粥</text>
+<rect x="484" y="52" width="228" height="184" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="496" y="76" font-size="15" fill="#0b5cad" font-weight="bold">3 放凉再拌麦芽</text>
+<text x="496" y="182" font-size="13" fill="#222">先放凉到55-60°C</text>
+<text x="496" y="200" font-size="13" fill="#222">拌入碎麦芽1份</text>
+<rect x="8" y="246" width="228" height="184" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="20" y="270" font-size="15" fill="#0b5cad" font-weight="bold">4 保温5-6小时</text>
+<text x="20" y="376" font-size="13" fill="#222">低于50°C就加热水补温</text>
+<text x="20" y="394" font-size="13" fill="#222">米粒变空壳、汤变清甜</text>
+<rect x="246" y="246" width="228" height="184" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="258" y="270" font-size="15" fill="#0b5cad" font-weight="bold">5 压出汁液</text>
+<text x="258" y="376" font-size="13" fill="#222">布袋过滤</text>
+<text x="258" y="394" font-size="13" fill="#222">渣喂猪、鸡</text>
+<rect x="484" y="246" width="228" height="184" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="496" y="270" font-size="15" fill="#0b5cad" font-weight="bold">6 熬</text>
+<text x="496" y="376" font-size="13" fill="#222">105-107°C: 稠糖稀,能拉丝</text>
+<text x="496" y="394" font-size="13" fill="#222">120-130°C: 可以拉的硬糖</text>
+<path d="M62,140 H182 L174,158 H70 Z" fill="#d9b56a" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M72,140 q5,-22 0,-34" fill="none" stroke="#7cb56a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M85,140 q-5,-22 0,-40" fill="none" stroke="#7cb56a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M98,140 q5,-22 0,-46" fill="none" stroke="#7cb56a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M111,140 q-5,-22 0,-34" fill="none" stroke="#7cb56a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M124,140 q5,-22 0,-40" fill="none" stroke="#7cb56a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M137,140 q-5,-22 0,-46" fill="none" stroke="#7cb56a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M150,140 q5,-22 0,-34" fill="none" stroke="#7cb56a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M163,140 q-5,-22 0,-40" fill="none" stroke="#7cb56a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M176,140 q5,-22 0,-46" fill="none" stroke="#7cb56a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M308,112 H412 V148 Q360,168 308,148 Z" fill="#b8c0c6" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="360" cy="112" rx="52" ry="11" fill="#f8f4e6" stroke="#333" stroke-width="2"/>
+<path d="M340,96 q6,-8 0,-16 M360,94 q6,-8 0,-16 M380,96 q6,-8 0,-16" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M538,112 H642 V148 Q590,168 538,148 Z" fill="#b8c0c6" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="590" cy="112" rx="52" ry="11" fill="#f3e6bd" stroke="#333" stroke-width="2"/>
+<rect x="654" y="82" width="12" height="56" rx="6" fill="#fff" stroke="#333" stroke-width="1.8"/>
+<rect x="657" y="102" width="6" height="34" fill="#c33"/>
+<circle cx="660" cy="140" r="8" fill="#c33" stroke="#333" stroke-width="2"/>
+<text x="590" y="143" font-size="15" fill="#c33" text-anchor="middle" font-weight="bold">55-60°C</text>
+<path d="M66,306 H178 V350 Q122,362 66,350 Z" fill="#d9c39a" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M60,306 Q122,282 184,306 Z" fill="#c9ae7a" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M66,320 q14,8 28,0 t28,0 t28,0 t28,0 M66,338 q14,8 28,0 t28,0 t28,0 t28,0" fill="none" stroke="#a08050" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M334,286 H386 L396,318 Q360,336 324,318 Z" fill="#f3ead2" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M334,286 L320,280 M386,286 L400,280" fill="none" stroke="#333" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M360,332 v8" fill="none" stroke="#d9a02a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M322,346 H398 L392,360 H328 Z" fill="#e8b84a" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M538,296 H642 V332 Q590,352 538,332 Z" fill="#b8c0c6" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="590" cy="296" rx="52" ry="11" fill="#c9792a" stroke="#333" stroke-width="2"/>
+<path d="M566,361 q4,-8 -2,-12 M590,363 q6,-8 0,-13 M614,361 q4,-8 -2,-12" fill="none" stroke="#e06020" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M596,292 L640,262" fill="none" stroke="#8a5a2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M640,264 q8,16 2,28" fill="none" stroke="#c9792a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="8" y="440" width="704" height="72" rx="10" fill="#fdf3f3" stroke="#e6b8b8" stroke-width="1.5"/>
+<text x="22" y="466" font-size="14" fill="#c33" font-weight="bold">⚠️ 糖浆比开水烫得多,会粘在皮肤上: 长袖、厚手套、旁边备一桶冷水,孩子远离</text>
+<text x="22" y="492" font-size="14" fill="#222">太烫(60°C以上)酶会失效,太凉会变酸;10 kg糯米大约得6-8 kg糖稀</text>
+</svg>

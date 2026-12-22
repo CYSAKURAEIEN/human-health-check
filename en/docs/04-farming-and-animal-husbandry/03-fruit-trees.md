@@ -1182,6 +1182,8 @@ Hand pollination:
 
 For the general principles of hand pollination, see [Seed saving and breeding - Bagging and hand pollination](08-seed-saving-and-breeding.md#bagging-and-hand-pollination).
 
+For how to keep bees, see [Beekeeping and Mushroom Growing](11-beekeeping-and-mushrooms.md).
+
 ### Pest and disease control
 
 **Prevention first**:

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" role="img" aria-label="1 保持约1.5-2 m距离,侧面45°,双手看得见,留出路。2 放低声音,慢,短句。3 让对方说完。4 复述他的意思和感受。5 给两个可行的选择。6 设界限。看到凶器、醉酒失控、威胁要杀人: 后退、关门、拨打110" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>当面冲突: 把火降下来</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">当面冲突: 把火降下来</text>
+<line x1="20" y1="190" x2="460" y2="190" stroke="#999" stroke-width="2"/>
+<circle cx="110" cy="104" r="12" fill="#fbeadb" stroke="#333" stroke-width="2"/>
+<path d="M96,120 h28 l4,40 h-36 Z" fill="#f3c9c9" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M102,160 V190 M118,160 V190" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M96,122 L78,104 L84,84 M124,122 L142,108" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="330" cy="104" r="12" fill="#fbeadb" stroke="#333" stroke-width="2"/>
+<path d="M316,120 h28 l4,40 h-36 Z" fill="#cfe4f5" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M322,160 V190 M338,160 V190" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M318,122 L298,132 L286,124 M344,122 L352,140 L340,146" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M142,204 H310" fill="none" stroke="#0b5cad" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#ablue)" marker-end="url(#ablue)"/>
+<text x="226" y="224" font-size="14" fill="#0b5cad" text-anchor="middle" font-weight="bold">约1.5-2 m,侧面45°</text>
+<rect x="410" y="96" width="44" height="94" rx="2" fill="#fff" stroke="#333" stroke-width="2"/>
+<circle cx="420" cy="146" r="3" fill="#333" stroke="#333" stroke-width="2"/>
+<line x1="368" y1="110" x2="404" y2="110" stroke="#2e7d32" stroke-width="2" marker-end="url(#agreen)"/>
+<text x="432" y="84" font-size="13" fill="#2e7d32" text-anchor="middle">出路</text>
+<path d="M196,74 H312 Q320,74 320,82 V96 L312,102 L304,112 L296,104 H196 Q188,104 188,96 V82 Q188,74 196,74 Z" fill="#fff" stroke="#555" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="254" y="94" font-size="13" fill="#222" text-anchor="middle">你先说,我听着</text>
+<rect x="476" y="60" width="236" height="164" rx="8" fill="#fdf3f3" stroke="#e6b8b8" stroke-width="1.5"/>
+<text x="488" y="84" font-size="15" fill="#c33" font-weight="bold">⚠️ 马上离开、求助</text>
+<text x="488" y="108" font-size="13" fill="#222">手里有刀、棍、酒瓶</text>
+<text x="488" y="128" font-size="13" fill="#222">说要杀人</text>
+<text x="488" y="148" font-size="13" fill="#222">醉酒失控、听不进话</text>
+<text x="488" y="168" font-size="13" fill="#222">→ 慢慢后退,关上门,</text>
+<text x="488" y="188" font-size="13" fill="#222">   拨打110</text>
+<text x="488" y="208" font-size="13" fill="#222">抢劫: 给他东西,不反抗</text>
+<rect x="8" y="240" width="228" height="92" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="20" y="264" font-size="15" fill="#0b5cad" font-weight="bold">1 站位</text>
+<text x="20" y="290" font-size="13" fill="#222">双手看得见,动作慢</text>
+<text x="20" y="308" font-size="13" fill="#222">不堵门,不指着他</text>
+<rect x="246" y="240" width="228" height="92" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="258" y="264" font-size="15" fill="#0b5cad" font-weight="bold">2 放低声音</text>
+<text x="258" y="290" font-size="13" fill="#222">比他更慢、更低</text>
+<text x="258" y="308" font-size="13" fill="#222">一次一句,短句</text>
+<rect x="484" y="240" width="228" height="92" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="496" y="264" font-size="15" fill="#0b5cad" font-weight="bold">3 让他说完</text>
+<text x="496" y="290" font-size="13" fill="#222">不打断、不争对错</text>
+<text x="496" y="308" font-size="13" fill="#222">旁边的人站远、安静</text>
+<rect x="8" y="342" width="228" height="92" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="20" y="366" font-size="15" fill="#0b5cad" font-weight="bold">4 复述</text>
+<text x="20" y="392" font-size="13" fill="#222">"你是说……,对吗?"</text>
+<text x="20" y="410" font-size="13" fill="#222">"换了我也会生气"</text>
+<rect x="246" y="342" width="228" height="92" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="258" y="366" font-size="15" fill="#0b5cad" font-weight="bold">5 给两个选择</text>
+<text x="258" y="392" font-size="13" fill="#222">"现在一起查登记本,</text>
+<text x="258" y="410" font-size="13" fill="#222">或者我去叫负责人"</text>
+<rect x="484" y="342" width="228" height="92" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="496" y="366" font-size="15" fill="#0b5cad" font-weight="bold">6 设界限</text>
+<text x="496" y="392" font-size="13" fill="#222">"我愿意帮你,</text>
+<text x="496" y="410" font-size="13" fill="#222">但是不能砸东西"</text>
+<rect x="8" y="446" width="704" height="44" rx="10" fill="#fdf9ee" stroke="#e3cf9a" stroke-width="1.5"/>
+<text x="360" y="473" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">❌ 不说"冷静点!""这是规定""再闹就……";不当众取笑</text>
+</svg>

@@ -91,6 +91,10 @@ about 1680-1800 Enlightenment
 1948            United Nations Universal Declaration of Human Rights
 ```
 
+![Timeline of thought and institutions: ideas and knowledge on the left, institutions and events on the right](../../images/thought-timeline.svg)
+
+*Figure: ideas and knowledge on the left, institutions and events on the right; many changes in institutions were preceded by decades, even a century or more, of preparation in thought*
+
 ---
 
 ## 2. The ancient world: written law and the first reflections

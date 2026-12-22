@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="膀胱炎: 尿频、尿急、小便灼痛、下腹胀,不发烧或很低,1-2天内就医。肾盂肾炎: 38°C以上、寒战、腰痛、恶心呕吐,当天就医;神志不清、血压低打120。细菌从尿道口往上走" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>尿路感染: 膀胱还是肾?</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">尿路感染: 膀胱还是肾?</text>
+<path d="M290,120 C262,112 248,150 262,186 C272,214 300,206 300,184 C300,170 292,168 294,154 C296,142 312,132 290,120 Z" fill="#f0b0a8" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M430,120 C458,112 472,150 458,186 C448,214 420,206 420,184 C420,170 428,168 426,154 C424,142 408,132 430,120 Z" fill="#f0b0a8" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M298,166 C324,190 326,250 340,300" fill="none" stroke="#d9a05a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M422,166 C396,190 394,250 380,300" fill="none" stroke="#d9a05a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320,310 C316,290 404,290 400,310 C410,360 380,376 370,380 V408 H350 V380 C340,376 310,360 320,310 Z" fill="#fde8c8" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M328,330 H392 C392,356 376,368 360,370 C344,368 328,356 328,330 Z" fill="#f7dd84" stroke="#e2b84a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="360" y1="442" x2="360" y2="412" stroke="#c33" stroke-width="2" marker-end="url(#ared)"/>
+<text x="360" y="460" font-size="13" fill="#c33" text-anchor="middle">细菌从尿道口往上走</text>
+<path d="M334,292 C322,250 318,206 304,186" fill="none" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#ared)"/>
+<text x="276" y="106" font-size="13" fill="#555" text-anchor="middle">肾</text>
+<text x="414" y="346" font-size="13" fill="#555">膀胱</text>
+<rect x="484" y="72" width="228" height="196" rx="8" fill="#fdf3f3" stroke="#e6b8b8" stroke-width="1.5"/>
+<text x="498" y="96" font-size="15" fill="#c33" font-weight="bold">肾盂肾炎(上尿路)</text>
+<text x="498" y="120" font-size="13" fill="#222">38°C以上,常有寒战</text>
+<text x="498" y="140" font-size="13" fill="#222">一侧或两侧腰痛,</text>
+<text x="498" y="160" font-size="13" fill="#222">轻敲腰部更痛</text>
+<text x="498" y="180" font-size="13" fill="#222">恶心呕吐、全身没力气</text>
+<text x="498" y="214" font-size="15" fill="#c33" font-weight="bold">→ 当天就医</text>
+<text x="498" y="238" font-size="13" fill="#c33">神志不清、血压低 → 120</text>
+<line x1="484" y1="160" x2="466" y2="160" stroke="#c33" stroke-width="1.2"/>
+<rect x="8" y="238" width="228" height="176" rx="8" fill="#f3f8fd" stroke="#b8d0e6" stroke-width="1.5"/>
+<text x="22" y="262" font-size="15" fill="#0b5cad" font-weight="bold">膀胱炎(下尿路)</text>
+<text x="22" y="286" font-size="13" fill="#222">尿频、尿急、小便灼痛</text>
+<text x="22" y="306" font-size="13" fill="#222">下腹正中发胀</text>
+<text x="22" y="326" font-size="13" fill="#222">尿浑浊、有味,有时带血</text>
+<text x="22" y="346" font-size="13" fill="#222">不发烧,或很低</text>
+<text x="22" y="384" font-size="15" fill="#0b5cad" font-weight="bold">→ 1-2天内就医</text>
+<line x1="236" y1="336" x2="316" y2="336" stroke="#0b5cad" stroke-width="1.2"/>
+<rect x="8" y="72" width="228" height="140" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="22" y="96" font-size="14" fill="#222" font-weight="bold">更要尽快就医的人</text>
+<text x="22" y="118" font-size="13" fill="#222">孕妇、男性、孩子</text>
+<text x="22" y="138" font-size="13" fill="#222">糖尿病、肾病、有结石</text>
+<text x="22" y="158" font-size="13" fill="#222">插着导尿管的人</text>
+<text x="22" y="178" font-size="13" fill="#222">老人(可能只是突然糊涂)</text>
+<rect x="484" y="290" width="228" height="124" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="498" y="314" font-size="14" fill="#222" font-weight="bold">在家</text>
+<text x="498" y="336" font-size="13" fill="#222">✓ 多喝水、不憋尿</text>
+<text x="498" y="358" font-size="13" fill="#222">✓ 抗生素按医嘱吃完</text>
+<text x="498" y="380" font-size="13" fill="#222">✗ 不吃以前剩下的抗生素</text>
+</svg>

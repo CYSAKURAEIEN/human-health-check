@@ -161,6 +161,8 @@ Day-to-day care:
 
 ⚠️ **Do not make fermented rice-flour or maize-flour products yourself (*suantangzi*, *chouchazi*, *diaojiangba* and similar)!** See [High-risk foods and food poisoning](#high-risk-foods-and-food-poisoning) below.
 
+For vinegar, maltose syrup and the risks of soy sauce and fermented pastes, see [Brewing, Sugar Making and Condiments](20-brewing-sugar-and-condiments.md).
+
 ---
 
 ## Smoking

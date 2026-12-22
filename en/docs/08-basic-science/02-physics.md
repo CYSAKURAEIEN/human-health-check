@@ -490,6 +490,8 @@ Application: two convex lenses together can make a telescope or a microscope
    and was the starting point of modern medicine)
 ```
 
+For the power of lenses, how to grind them, and calculations for telescopes and microscopes, see [Printing and Optics](../09-advanced-science-and-engineering/12-printing-and-optics.md).
+
 ### 6.5 Dispersion
 
 ```

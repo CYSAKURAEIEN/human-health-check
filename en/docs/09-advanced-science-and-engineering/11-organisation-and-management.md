@@ -165,6 +165,10 @@ Conclusions:
 ✓ Recalculate as the work goes on: a non-critical task that slips too far becomes critical too
 ```
 
+![Order of the jobs in building a granary, with the critical path](../../images/critical-path.svg)
+
+*Figure: the critical path A → B → E → F → H is in red, 23 days in all; the jobs in blue have slack*
+
 ### 2.4 Estimating durations and leaving a margin
 
 ```
@@ -610,6 +614,10 @@ When none of these appears, do not adjust the process because one or two bricks 
   "correcting" normal variation only makes the variation larger
 ```
 
+![Control chart of green brick weight, showing normal variation, 7 points in a row on one side and one point beyond a limit](../../images/control-chart.svg)
+
+*Figure: normal variation on the left needs no adjustment; 7 points in a row above the centre line in the middle and one point above the upper control limit on the right both mean stop and look for the cause*
+
 The control chart was introduced by Walter Shewhart of Bell Laboratories in the United States in 1924, and rests on the normal distribution (see [Mathematics – the normal distribution](../08-basic-science/01-mathematics.md#92-the-normal-distribution)).
 
 ### 7.4 Finding the cause: five whys, the fishbone diagram and the 80/20 rule
@@ -744,6 +752,8 @@ Disagreement in a community is normal; what must be prevented is disagreement tu
 7. Write it down and have both sides sign; set a time to come back and see how it is working
 8. If mediation fails, decide according to the rules the community has published in advance
 ```
+
+For calming a face-to-face conflict and mediating between neighbours, see [Community Safety and Dispute Resolution](../07-everyday-living-skills/21-community-safety-and-disputes.md).
 
 ### 9.3 Negotiation: look at interests, not positions
 
@@ -930,6 +940,7 @@ The Toyota Production System (Taiichi Ohno and others, 1950s-1970s):
 
 - ⏮️ [The Evolution of Thought and Political Institutions](10-evolution-of-thought-and-political-institutions.md) - why power must be supervised, the procedure for community deliberation, thinking tools
 - ⏮️ [Higher Mathematics](04-higher-mathematics.md) - statistical inference, sampling, optimisation
+- ⏭️ [Printing and Optics](12-printing-and-optics.md) - copying knowledge, making lenses and instruments
 - 🔗 [Record-keeping, Trade and Division of Labour](../07-everyday-living-skills/13-record-keeping-trade-and-division-of-labour.md) - bookkeeping, stock, rationing, skills registers, rotas, preventing mistakes and unfairness
 - 🔗 [From technology to industry](../11-rebuilding-the-industrial-revolution/12-from-technology-to-industry.md) - factory division of labour, bottleneck operations, standardisation, process cards, labour protection
 - 🔗 [Long-term Collapse Survival – rebuilding the community](../03-wilderness-survival/06-long-term-collapse-survival.md#rebuilding-the-community) - how to get organised in the first period after a disaster

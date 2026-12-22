@@ -174,6 +174,8 @@ If any one condition is not met → switch to another method of contraception at
 For: when no contraception was used, or contraception failed (condom broke or slipped off)
 
 ✓ Take the emergency contraceptive pill within 72 hours of intercourse; the sooner, the more effective
+✓ After 72 hours but within 5 days (120 hours), still go to hospital as soon as possible;
+  the doctor has other medicines or can fit a copper intrauterine device
 ✓ Available from pharmacies; take as the leaflet says
 ✓ If your next period is more than a week late after taking it, check whether you are pregnant
 
@@ -221,4 +223,5 @@ Other:
 
 ---
 
+**Next chapter**: [Abdominal, Urinary, Eye, Ear and Throat Problems](18-abdominal-urinary-eye-ear-and-throat-problems.md)
 **Back**: [Chapter index](README.md) | [Main contents](../../README.md)

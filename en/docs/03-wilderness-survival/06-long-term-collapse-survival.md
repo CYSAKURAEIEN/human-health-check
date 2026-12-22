@@ -293,6 +293,8 @@ Defusing conflict:
 
 For carbon monoxide poisoning, see [Home and Traffic Accidents – Carbon monoxide poisoning](../01-first-aid-and-family-health/07-home-and-traffic-accidents.md#carbon-monoxide-poisoning); for fire prevention, see [Fire – Fire prevention](../02-disaster-response/04-fire.md#preventing-fires); for open-flame lighting, see [Lighting and Energy – Safety rules for open-flame lighting](../07-everyday-living-skills/06-lighting-and-energy.md#safety-rules-for-lighting-with-a-naked-flame); for staying safe in war, see [Human-made Disasters – War and armed conflict](../02-disaster-response/05-man-made-disasters.md#war-and-armed-conflict).
 
+For how to prevent theft, run watches and patrols, receive outsiders and calm conflicts, see [Community Safety and Dispute Resolution](../07-everyday-living-skills/21-community-safety-and-disputes.md).
+
 ## Middle stage (1-6 months)
 
 If supplies have still not returned after a month, you need to switch from "using up stores" to "producing for yourself". Stores buy you time; the aim is to harvest the first crop before the stores run out.
@@ -699,6 +701,8 @@ At community level:
 ```
 
 For details, see [Infectious Disease at Home](../01-first-aid-and-family-health/15-infectious-disease-at-home.md) (especially [Home isolation](../01-first-aid-and-family-health/15-infectious-disease-at-home.md#isolating-at-home), [Making household disinfectant](../01-first-aid-and-family-health/15-infectious-disease-at-home.md#making-household-disinfectant) and [Diarrhoeal infections](../01-first-aid-and-family-health/15-infectious-disease-at-home.md#diarrhoeal-infections)); for handling bodies, see [Handling the Dead after a Disaster – People who died of infectious disease](../02-disaster-response/07-handling-the-dead-after-disasters.md#people-who-died-of-infectious-diseases).
+
+For how a community responds to a pandemic, see [Large-scale, Long-lasting Disasters](../02-disaster-response/08-large-scale-long-term-disasters.md).
 
 ### Social collapse
 

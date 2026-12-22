@@ -250,6 +250,8 @@ Steps for setting the gradient:
 
 For how to bring water in see [Water Sources and Water Supply – Conveying and lifting water](../07-everyday-living-skills/10-water-supply.md#carrying-and-lifting-water).
 
+For the cross-section and flow of field channels and for drainage ditches, see [Irrigation, Drainage and Field Water Works](../04-farming-and-animal-husbandry/10-irrigation-and-drainage.md).
+
 ---
 
 ## 5. Drawing maps

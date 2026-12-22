@@ -758,4 +758,5 @@ For calculating work and power see [Physics – Work and power](../08-basic-scie
 
 ---
 
+**Next chapter**: [Mosquito and Rodent Control](19-mosquito-and-rodent-control.md)
 **Back to**: [Part contents](README.md) | [Main contents](../../README.md)

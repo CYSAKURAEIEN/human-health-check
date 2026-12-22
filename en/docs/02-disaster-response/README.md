@@ -13,6 +13,7 @@ This part covers prevention, response and self-rescue for all kinds of natural a
 5. [Man-made disasters](05-man-made-disasters.md) - War and air-raid sirens, chemical leaks and sheltering in place, nuclear and radiation accidents, terrorist attacks, crowd crushes, large-scale power and water cuts
 6. [Emergency communication and finding family](06-emergency-communication-and-family-reunification.md) - Family communication plan, texts first, saving phone battery, walkie-talkies, searching after being separated
 7. [Handling the dead after disasters](07-handling-the-dead-after-disasters.md) - Misconceptions about bodies and disease, protection, identification and records, temporary storage, temporary burial as a last resort
+8. [Large-scale, long-lasting disasters](08-large-scale-long-term-disasters.md) - The pace from days 0-3 to after 3 months, pandemics, solar storms and electromagnetic pulses, volcanic winter, early signs of famine and working out the grain, long supply cuts, staying or leaving
 
 ## ⚠️ Basic principles of disaster response
 

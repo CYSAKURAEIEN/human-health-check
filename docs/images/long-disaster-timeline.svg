@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-label="0-3天: 救人、灭火、接满水、确认信息。第1-2周: 盘点、定配给、推举负责人、列慢性病人名单。第3周-3个月: 供水、厕所、垃圾、种快熟蔬菜、诊所学校。3个月以后: 生产粮食、盐、肥皂、工具,留种子、教学徒。消耗储备逐渐减少,自己生产逐渐增加" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>大范围长期灾害: 应对的节奏</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">大范围长期灾害: 应对的节奏</text>
+<path d="M8,56 H164 L180,82 L164,108 H8 L22,82 Z" fill="#fbd9d9" stroke="#999" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="92" y="87" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">0-3天</text>
+<rect x="8" y="118" width="170" height="148" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="18" y="142" font-size="15" fill="#c33" font-weight="bold">保命、弄清情况</text>
+<text x="18" y="166" font-size="13" fill="#222">救人、灭火</text>
+<text x="18" y="187" font-size="13" fill="#222">接满能存的水</text>
+<text x="18" y="208" font-size="13" fill="#222">听官方消息</text>
+<text x="18" y="229" font-size="13" fill="#222">先吃易坏的食物</text>
+<path d="M186,56 H342 L358,82 L342,108 H186 L200,82 Z" fill="#fde8c8" stroke="#999" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="270" y="87" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">第1-2周</text>
+<rect x="186" y="118" width="170" height="148" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="196" y="142" font-size="15" fill="#c33" font-weight="bold">清点、立规矩</text>
+<text x="196" y="166" font-size="13" fill="#222">盘点水、粮、药、人</text>
+<text x="196" y="187" font-size="13" fill="#222">按"撑到下季收成"</text>
+<text x="196" y="208" font-size="13" fill="#222">定配给</text>
+<text x="196" y="229" font-size="13" fill="#222">慢性病人列名单</text>
+<path d="M364,56 H520 L536,82 L520,108 H364 L378,82 Z" fill="#d8e6f4" stroke="#999" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="448" y="87" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">第3周-3个月</text>
+<rect x="364" y="118" width="170" height="148" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="374" y="142" font-size="15" fill="#c33" font-weight="bold">恢复基本系统</text>
+<text x="374" y="166" font-size="13" fill="#222">供水、厕所、垃圾</text>
+<text x="374" y="187" font-size="13" fill="#222">种快熟蔬菜</text>
+<text x="374" y="208" font-size="13" fill="#222">诊所、学校、值班</text>
+<text x="374" y="229" font-size="13" fill="#222">和邻近社区联络</text>
+<path d="M542,56 H698 L714,82 L698,108 H542 L556,82 Z" fill="#d9ecd3" stroke="#999" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="626" y="87" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">3个月以后</text>
+<rect x="542" y="118" width="170" height="148" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="552" y="142" font-size="15" fill="#c33" font-weight="bold">自己生产</text>
+<text x="552" y="166" font-size="13" fill="#222">粮食、盐、燃料、肥皂</text>
+<text x="552" y="187" font-size="13" fill="#222">留种子</text>
+<text x="552" y="208" font-size="13" fill="#222">教学徒、写手册</text>
+<text x="552" y="229" font-size="13" fill="#222">恢复交易和记账</text>
+<path d="M8,382 V290 L712,372 V382 Z" fill="#fbd9d9" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M8,382 V378 L712,296 V382 Z" fill="#bfe0b5" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.8"/>
+<text x="24" y="330" font-size="15" fill="#c33" font-weight="bold">消耗储备</text>
+<text x="700" y="350" font-size="15" fill="#2e7d32" text-anchor="end" font-weight="bold">自己生产</text>
+<line x1="8" y1="382" x2="712" y2="382" stroke="#555" stroke-width="2"/>
+<rect x="8" y="394" width="704" height="38" rx="10" fill="#fdf3f3" stroke="#e6b8b8" stroke-width="1.5"/>
+<text x="360" y="418" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">外援可能不来: 储备按"撑到下一季收成"算,种子粮任何时候都不吃</text>
+</svg>

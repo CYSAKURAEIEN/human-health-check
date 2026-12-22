@@ -177,6 +177,8 @@ Knowledge that exists only in a few people's heads is very fragile
 
 For paper and ink see [Pottery, Glass and Papermaking – Papermaking](../07-everyday-living-skills/11-pottery-glass-and-papermaking.md#papermaking); for teaching and preserving records see [Education and Knowledge Preservation](../07-everyday-living-skills/12-education-and-knowledge-preservation.md).
 
+For woodblock and movable type printing and for grinding lenses, see [Printing and Optics](12-printing-and-optics.md).
+
 ### 3.6 People
 
 ```

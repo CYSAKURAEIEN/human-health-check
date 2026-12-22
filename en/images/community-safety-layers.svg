@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="From outside in: 1 neighbours who know each other and contact with nearby villages; 2 lights, sound doors and windows, one main entrance; 3 registration and patrols in pairs; 4 stores split up and double-locked. Call 110 while you can; protect people, not property; no traps that injure" font-family="'Noto Sans','Noto Sans CJK SC',Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Four layers of community safety</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Four layers of community safety</text>
+<circle cx="200" cy="232" r="178" fill="#eaf4e4" stroke="#888" stroke-width="1.6"/>
+<circle cx="200" cy="232" r="134" fill="#e3eefa" stroke="#888" stroke-width="1.6"/>
+<circle cx="200" cy="232" r="90" fill="#fdf0d8" stroke="#888" stroke-width="1.6"/>
+<circle cx="200" cy="232" r="46" fill="#fbdcdc" stroke="#888" stroke-width="1.6"/>
+<text x="200" y="76" font-size="18" fill="#2e7d32" text-anchor="middle" font-weight="bold">1</text>
+<text x="200" y="120" font-size="18" fill="#0b5cad" text-anchor="middle" font-weight="bold">2</text>
+<text x="200" y="164" font-size="18" fill="#a66f00" text-anchor="middle" font-weight="bold">3</text>
+<text x="200" y="208" font-size="18" fill="#c33" text-anchor="middle" font-weight="bold">4</text>
+<path d="M180,236 L200,218 L220,236 V260 H180 Z" fill="#fff" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="193" y="244" width="14" height="16" rx="1" fill="#b98a55" stroke="#333" stroke-width="1.5"/>
+<circle cx="138" cy="266" r="5" fill="#fbeadb" stroke="#333" stroke-width="2"/>
+<path d="M138,271 v14 m0,0 l-4,9 m4,-9 l4,9" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="150" cy="266" r="5" fill="#fbeadb" stroke="#333" stroke-width="2"/>
+<path d="M150,271 v14 m0,0 l-4,9 m4,-9 l4,9" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="254" cy="262" r="5" fill="#fbeadb" stroke="#333" stroke-width="2"/>
+<path d="M254,267 v14 m0,0 l-4,9 m4,-9 l4,9" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="266" cy="262" r="5" fill="#fbeadb" stroke="#333" stroke-width="2"/>
+<path d="M266,267 v14 m0,0 l-4,9 m4,-9 l4,9" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M90,274 V252" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="90" cy="248" r="6" fill="#f7dd84" stroke="#a66f00" stroke-width="1.5"/>
+<path d="M312,270 V248" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="312" cy="244" r="6" fill="#f7dd84" stroke="#a66f00" stroke-width="1.5"/>
+<rect x="188" y="358" width="24" height="16" fill="#fff" stroke="none"/>
+<text x="200" y="372" font-size="12" fill="#0b5cad" text-anchor="middle" font-weight="bold">gate</text>
+<path d="M39,262 L50,252 L61,262 V275 H39 Z" fill="#fff" stroke="#333" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M329,266 L340,256 L351,266 V279 H329 Z" fill="#fff" stroke="#333" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M89,348 L100,338 L111,348 V361 H89 Z" fill="#fff" stroke="#333" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M283,350 L294,340 L305,350 V363 H283 Z" fill="#fff" stroke="#333" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="396" y="66" width="6" height="70" fill="#2e7d32"/>
+<text x="412" y="82" font-size="15" fill="#2e7d32" font-weight="bold">1 Know each other</text>
+<text x="412" y="104" font-size="12.5" fill="#222">One contact for every ten households</text>
+<text x="412" y="124" font-size="12.5" fill="#222">Greet strangers politely: "Can I help?"</text>
+<rect x="396" y="152" width="6" height="70" fill="#0b5cad"/>
+<text x="412" y="168" font-size="15" fill="#0b5cad" font-weight="bold">2 Lit, with clear edges</text>
+<text x="412" y="190" font-size="12.5" fill="#222">Lights, locked doors, one main entrance</text>
+<text x="412" y="210" font-size="12.5" fill="#222">Fire exits must open from inside</text>
+<rect x="396" y="238" width="6" height="70" fill="#a66f00"/>
+<text x="412" y="254" font-size="15" fill="#a66f00" font-weight="bold">3 Someone is watching</text>
+<text x="412" y="276" font-size="12.5" fill="#222">Registration point; always two on watch</text>
+<text x="412" y="296" font-size="12.5" fill="#222">Watch, call, light up, note; do not chase</text>
+<rect x="396" y="324" width="6" height="70" fill="#c33"/>
+<text x="412" y="340" font-size="15" fill="#c33" font-weight="bold">4 Stores</text>
+<text x="412" y="362" font-size="12.5" fill="#222">Two or three places; two locks, two keyholders</text>
+<text x="412" y="382" font-size="12.5" fill="#222">Count daily; do not show how much you have</text>
+<rect x="8" y="422" width="704" height="40" rx="10" fill="#fdf3f3" stroke="#e6b8b8" stroke-width="1.5"/>
+<text x="360" y="447" font-size="13" fill="#c33" text-anchor="middle" font-weight="bold">Call 110 while you can · protect people, not property · no traps or electric fences that injure</text>
+</svg>
