@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" role="img" aria-label="Floor at least 1 m above the ground; on every post a sheet-metal disc or upturned cone at least 60 cm across, at least 80 cm above the ground; nothing within 1 m all round; take the ladder away when not in use; gaps under 6 mm" font-family="'Noto Sans','Noto Sans CJK SC',Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>A rat-proof granary</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">A rat-proof granary</text>
+<line x1="20" y1="400" x2="440" y2="400" stroke="#8a6a4a" stroke-width="3"/>
+<rect x="113" y="226" width="14" height="174" fill="#c39a63" stroke="#333" stroke-width="2"/>
+<path d="M112,246 L74,278 H166 L128,246 Z" fill="#cfd6dc" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="323" y="226" width="14" height="174" fill="#c39a63" stroke="#333" stroke-width="2"/>
+<path d="M322,246 L284,278 H376 L338,246 Z" fill="#cfd6dc" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="84" y="212" width="282" height="16" rx="2" fill="#a9805a" stroke="#333" stroke-width="2"/>
+<rect x="96" y="112" width="258" height="100" rx="2" fill="#ead2a8" stroke="#333" stroke-width="2"/>
+<line x1="126" y1="114" x2="126" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<line x1="156" y1="114" x2="156" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<line x1="186" y1="114" x2="186" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<line x1="216" y1="114" x2="216" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<line x1="246" y1="114" x2="246" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<line x1="276" y1="114" x2="276" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<line x1="306" y1="114" x2="306" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<line x1="336" y1="114" x2="336" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<path d="M70,114 L225,56 L380,114 Z" fill="#d9b56a" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="200" y="134" width="50" height="78" rx="2" fill="#b98a55" stroke="#333" stroke-width="2"/>
+<circle cx="240" cy="174" r="3" fill="#333" stroke="#333" stroke-width="2"/>
+<path d="M34,400 V230" fill="none" stroke="#0b5cad" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#ablue)" marker-end="url(#ablue)"/>
+<text x="12" y="216" font-size="14" fill="#0b5cad" font-weight="bold">≥1 m</text>
+<path d="M192,400 V280" fill="none" stroke="#c33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#ared)" marker-end="url(#ared)"/>
+<text x="200" y="336" font-size="14" fill="#c33" font-weight="bold">at least 80 cm</text>
+<path d="M74,292 H166" fill="none" stroke="#c33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#ared)" marker-end="url(#ared)"/>
+<text x="46" y="314" font-size="14" fill="#c33" font-weight="bold">≥60 cm</text>
+<path d="M280,392 q4,-18 28,-16 q14,2 18,14 l-6,4 H284 Z" fill="#8a8a8a" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M282,390 q-22,2 -30,-10" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="318" cy="384" r="1.5" fill="#111" stroke="#111" stroke-width="1"/>
+<path d="M130,424 H20 M320,424 H430" fill="none" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M344,418 H430" fill="none" stroke="#555" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#agray)" marker-end="url(#agray)"/>
+<text x="300" y="440" font-size="13" fill="#555" text-anchor="middle">Nothing within 1 m, not against a wall</text>
+<text x="456" y="68" font-size="15" fill="#c33" font-weight="bold">Rat guard</text>
+<text x="456" y="88" font-size="13" fill="#222">Metal disc or cone on every post</text>
+<text x="456" y="106" font-size="13" fill="#222">Rats climb, and jump about 60 cm up</text>
+<text x="456" y="144" font-size="15" fill="#c33" font-weight="bold">Ladder</text>
+<text x="456" y="164" font-size="13" fill="#222">Taken away when not in use</text>
+<text x="456" y="202" font-size="15" fill="#c33" font-weight="bold">Close the gaps</text>
+<text x="456" y="222" font-size="13" fill="#222">Mice pass 6 mm, brown rats 12 mm</text>
+<text x="456" y="240" font-size="13" fill="#222">Use metal mesh or cement, not foam alone</text>
+<text x="456" y="278" font-size="15" fill="#c33" font-weight="bold">Inside</text>
+<text x="456" y="298" font-size="13" fill="#222">Steel drums, jars, heavy lids</text>
+<text x="456" y="316" font-size="13" fill="#222">Seed and drugs in the tightest one</text>
+<rect x="456" y="330" width="256" height="96" rx="8" fill="#f3f8fd" stroke="#b8d0e6" stroke-width="1.5"/>
+<text x="468" y="354" font-size="15" fill="#0b5cad" font-weight="bold">Block first, then trap</text>
+<text x="468" y="376" font-size="13" fill="#222">Traps along walls, 10-20 a room</text>
+<text x="468" y="396" font-size="13" fill="#222">Wet dead rats with bleach first</text>
+<text x="468" y="416" font-size="13" fill="#222">Many dead: do not touch, report</text>
+<text x="360" y="466" font-size="12" fill="#777" text-anchor="middle">Sizes are indicative, not to scale</text>
+</svg>

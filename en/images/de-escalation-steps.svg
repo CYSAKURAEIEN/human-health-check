@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" role="img" aria-label="1 Keep about 1.5-2 m away, at 45°, hands visible, a way out for both. 2 Lower and slow your voice, short sentences. 3 Let them finish. 4 Say back what they mean and feel. 5 Offer two workable choices. 6 Set a limit. If you see a weapon, drunken loss of control or a threat to kill: back away, close a door, call 110" font-family="'Noto Sans','Noto Sans CJK SC',Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Face to face: calming a conflict</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Face to face: calming a conflict</text>
+<line x1="20" y1="190" x2="460" y2="190" stroke="#999" stroke-width="2"/>
+<circle cx="110" cy="104" r="12" fill="#fbeadb" stroke="#333" stroke-width="2"/>
+<path d="M96,120 h28 l4,40 h-36 Z" fill="#f3c9c9" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M102,160 V190 M118,160 V190" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M96,122 L78,104 L84,84 M124,122 L142,108" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="330" cy="104" r="12" fill="#fbeadb" stroke="#333" stroke-width="2"/>
+<path d="M316,120 h28 l4,40 h-36 Z" fill="#cfe4f5" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M322,160 V190 M338,160 V190" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M318,122 L298,132 L286,124 M344,122 L352,140 L340,146" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M142,204 H310" fill="none" stroke="#0b5cad" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#ablue)" marker-end="url(#ablue)"/>
+<text x="226" y="224" font-size="14" fill="#0b5cad" text-anchor="middle" font-weight="bold">About 1.5-2 m, at 45°</text>
+<rect x="410" y="96" width="44" height="94" rx="2" fill="#fff" stroke="#333" stroke-width="2"/>
+<circle cx="420" cy="146" r="3" fill="#333" stroke="#333" stroke-width="2"/>
+<line x1="368" y1="110" x2="404" y2="110" stroke="#2e7d32" stroke-width="2" marker-end="url(#agreen)"/>
+<text x="432" y="84" font-size="13" fill="#2e7d32" text-anchor="middle">way out</text>
+<path d="M196,74 H312 Q320,74 320,82 V96 L312,102 L304,112 L296,104 H196 Q188,104 188,96 V82 Q188,74 196,74 Z" fill="#fff" stroke="#555" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="254" y="94" font-size="12" fill="#222" text-anchor="middle">Go on, I'm listening</text>
+<rect x="476" y="60" width="236" height="164" rx="8" fill="#fdf3f3" stroke="#e6b8b8" stroke-width="1.5"/>
+<text x="488" y="84" font-size="15" fill="#c33" font-weight="bold">⚠️ Leave and get help</text>
+<text x="488" y="108" font-size="13" fill="#222">Knife, stick or bottle in hand</text>
+<text x="488" y="128" font-size="13" fill="#222">Threat to kill</text>
+<text x="488" y="148" font-size="13" fill="#222">Drunk, out of control</text>
+<text x="488" y="168" font-size="13" fill="#222">→ Back away slowly, close</text>
+<text x="488" y="188" font-size="13" fill="#222">   a door, call 110</text>
+<text x="488" y="208" font-size="13" fill="#222">Robbery: hand it over</text>
+<rect x="8" y="240" width="228" height="92" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="20" y="264" font-size="14" fill="#0b5cad" font-weight="bold">1 Stand</text>
+<text x="20" y="290" font-size="13" fill="#222">Hands visible, move slowly</text>
+<text x="20" y="308" font-size="13" fill="#222">Do not block or point</text>
+<rect x="246" y="240" width="228" height="92" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="258" y="264" font-size="14" fill="#0b5cad" font-weight="bold">2 Lower your voice</text>
+<text x="258" y="290" font-size="13" fill="#222">Slower and lower than theirs</text>
+<text x="258" y="308" font-size="13" fill="#222">One short sentence at a time</text>
+<rect x="484" y="240" width="228" height="92" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="496" y="264" font-size="14" fill="#0b5cad" font-weight="bold">3 Let them finish</text>
+<text x="496" y="290" font-size="13" fill="#222">No interrupting, no arguing</text>
+<text x="496" y="308" font-size="13" fill="#222">Others stand back, quiet</text>
+<rect x="8" y="342" width="228" height="92" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="20" y="366" font-size="14" fill="#0b5cad" font-weight="bold">4 Say it back</text>
+<text x="20" y="392" font-size="13" fill="#222">"You mean ..., right?"</text>
+<text x="20" y="410" font-size="13" fill="#222">"I would be angry too"</text>
+<rect x="246" y="342" width="228" height="92" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="258" y="366" font-size="14" fill="#0b5cad" font-weight="bold">5 Offer two choices</text>
+<text x="258" y="392" font-size="13" fill="#222">"Check the book together now,</text>
+<text x="258" y="410" font-size="13" fill="#222">or I fetch the person in charge"</text>
+<rect x="484" y="342" width="228" height="92" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="496" y="366" font-size="14" fill="#0b5cad" font-weight="bold">6 Set a limit</text>
+<text x="496" y="392" font-size="13" fill="#222">"I want to help you,</text>
+<text x="496" y="410" font-size="13" fill="#222">but no breaking things"</text>
+<rect x="8" y="446" width="704" height="44" rx="10" fill="#fdf9ee" stroke="#e3cf9a" stroke-width="1.5"/>
+<text x="360" y="473" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">❌ Do not say "Calm down!", "Those are the rules", "Or else ..."; never mock someone in public</text>
+</svg>

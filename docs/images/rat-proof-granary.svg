@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" role="img" aria-label="仓底离地1 m以上;每根柱子装直径60 cm以上的铁皮圆盘或倒锥形挡鼠板,离地至少80 cm;四周1 m内不放东西、不靠墙;梯子不用时搬走;缝隙小于6 mm" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>防鼠粮仓</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">防鼠粮仓</text>
+<line x1="20" y1="400" x2="440" y2="400" stroke="#8a6a4a" stroke-width="3"/>
+<rect x="113" y="226" width="14" height="174" fill="#c39a63" stroke="#333" stroke-width="2"/>
+<path d="M112,246 L74,278 H166 L128,246 Z" fill="#cfd6dc" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="323" y="226" width="14" height="174" fill="#c39a63" stroke="#333" stroke-width="2"/>
+<path d="M322,246 L284,278 H376 L338,246 Z" fill="#cfd6dc" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="84" y="212" width="282" height="16" rx="2" fill="#a9805a" stroke="#333" stroke-width="2"/>
+<rect x="96" y="112" width="258" height="100" rx="2" fill="#ead2a8" stroke="#333" stroke-width="2"/>
+<line x1="126" y1="114" x2="126" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<line x1="156" y1="114" x2="156" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<line x1="186" y1="114" x2="186" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<line x1="216" y1="114" x2="216" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<line x1="246" y1="114" x2="246" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<line x1="276" y1="114" x2="276" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<line x1="306" y1="114" x2="306" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<line x1="336" y1="114" x2="336" y2="210" stroke="#c39a63" stroke-width="1.5"/>
+<path d="M70,114 L225,56 L380,114 Z" fill="#d9b56a" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="200" y="134" width="50" height="78" rx="2" fill="#b98a55" stroke="#333" stroke-width="2"/>
+<circle cx="240" cy="174" r="3" fill="#333" stroke="#333" stroke-width="2"/>
+<path d="M34,400 V230" fill="none" stroke="#0b5cad" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#ablue)" marker-end="url(#ablue)"/>
+<text x="12" y="216" font-size="14" fill="#0b5cad" font-weight="bold">≥1 m</text>
+<path d="M192,400 V280" fill="none" stroke="#c33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#ared)" marker-end="url(#ared)"/>
+<text x="200" y="336" font-size="14" fill="#c33" font-weight="bold">至少80 cm</text>
+<path d="M74,292 H166" fill="none" stroke="#c33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#ared)" marker-end="url(#ared)"/>
+<text x="46" y="314" font-size="14" fill="#c33" font-weight="bold">≥60 cm</text>
+<path d="M280,392 q4,-18 28,-16 q14,2 18,14 l-6,4 H284 Z" fill="#8a8a8a" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M282,390 q-22,2 -30,-10" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="318" cy="384" r="1.5" fill="#111" stroke="#111" stroke-width="1"/>
+<path d="M130,424 H20 M320,424 H430" fill="none" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M344,418 H430" fill="none" stroke="#555" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#agray)" marker-end="url(#agray)"/>
+<text x="300" y="440" font-size="13" fill="#555" text-anchor="middle">四周1 m内不放东西、不靠墙</text>
+<text x="456" y="68" font-size="15" fill="#c33" font-weight="bold">挡鼠板</text>
+<text x="456" y="88" font-size="13" fill="#222">铁皮圆盘或倒锥形,每根柱子都要</text>
+<text x="456" y="106" font-size="13" fill="#222">老鼠会爬,也能跳起约60 cm</text>
+<text x="456" y="144" font-size="15" fill="#c33" font-weight="bold">梯子</text>
+<text x="456" y="164" font-size="13" fill="#222">不用时搬走</text>
+<text x="456" y="202" font-size="15" fill="#c33" font-weight="bold">堵缝</text>
+<text x="456" y="222" font-size="13" fill="#222">小家鼠能钻6 mm的缝,褐家鼠12 mm</text>
+<text x="456" y="240" font-size="13" fill="#222">用铁丝网、水泥,不只用泡沫胶</text>
+<text x="456" y="278" font-size="15" fill="#c33" font-weight="bold">里面</text>
+<text x="456" y="298" font-size="13" fill="#222">铁桶、大缸、水泥仓,盖重盖</text>
+<text x="456" y="316" font-size="13" fill="#222">种子粮、药品放最严实的</text>
+<rect x="456" y="330" width="256" height="96" rx="8" fill="#f3f8fd" stroke="#b8d0e6" stroke-width="1.5"/>
+<text x="468" y="354" font-size="15" fill="#0b5cad" font-weight="bold">先堵再灭</text>
+<text x="468" y="376" font-size="13" fill="#222">夹子贴墙放,一间屋10-20个</text>
+<text x="468" y="396" font-size="13" fill="#222">死鼠先用消毒液喷湿再捡</text>
+<text x="468" y="416" font-size="13" fill="#222">成批死鼠: 不碰,立即报告</text>
+<text x="360" y="466" font-size="12" fill="#777" text-anchor="middle">尺寸示意,不按比例</text>
+</svg>

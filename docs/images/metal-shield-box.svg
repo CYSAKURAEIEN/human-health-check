@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="带盖铁桶或铁皮饼干盒,盖子和桶身大面积紧密接触,接缝用铝箔胶带贴紧;内衬纸板或布,设备不碰金属。放收音机、对讲机、备用手机、U盘,断开充电线。把开着的手机放进去打电话,接不通说明屏蔽有效,只能粗略判断。微波炉、冰箱不合适" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>存放备用电子设备的金属盒</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">存放备用电子设备的金属盒</text>
+<path d="M70,120 H290 V310 Q180,330 70,310 Z" fill="#cfd6dc" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M88,132 H272 V298 Q180,314 88,298 Z" fill="#fbf4e4" stroke="#b08a4a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M62,96 H298 V120 H62 Z" fill="#b8c0c6" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M62,120 H298" fill="none" stroke="#f5c542" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M160,96 q20,-18 40,0" fill="none" stroke="#333" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="106" y="196" width="66" height="46" rx="4" fill="#dbe7f3" stroke="#333" stroke-width="2"/>
+<circle cx="124" cy="220" r="11" fill="#fff" stroke="#333" stroke-width="2"/>
+<line x1="146" y1="212" x2="162" y2="212" stroke="#333" stroke-width="2"/>
+<line x1="146" y1="222" x2="162" y2="222" stroke="#333" stroke-width="2"/>
+<path d="M160,196 L176,164" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="190" y="180" width="26" height="66" rx="5" fill="#dbe7f3" stroke="#333" stroke-width="2"/>
+<path d="M196,180 V154" fill="none" stroke="#333" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="228" y="196" width="30" height="50" rx="5" fill="#dbe7f3" stroke="#333" stroke-width="2"/>
+<rect x="120" y="262" width="44" height="18" rx="3" fill="#dbe7f3" stroke="#333" stroke-width="2"/>
+<rect x="164" y="266" width="14" height="10" rx="1" fill="#999" stroke="#333" stroke-width="1.5"/>
+<rect x="98" y="252" width="164" height="0.5" rx="0" fill="none" stroke="#d9c9a0" stroke-width="1"/>
+<line x1="300" y1="118" x2="340" y2="100" stroke="#777" stroke-width="1.2"/>
+<text x="346" y="104" font-size="15" fill="#c33" font-weight="bold">盖子和桶身紧密接触</text>
+<text x="346" y="124" font-size="13" fill="#222">金属要连续,缝隙越短越好</text>
+<line x1="274" y1="156" x2="340" y2="156" stroke="#777" stroke-width="1.2"/>
+<text x="346" y="160" font-size="15" fill="#0b5cad" font-weight="bold">内衬纸板或布</text>
+<text x="346" y="180" font-size="13" fill="#222">设备不碰到金属</text>
+<line x1="262" y1="212" x2="340" y2="212" stroke="#777" stroke-width="1.2"/>
+<text x="346" y="216" font-size="15" fill="#0b5cad" font-weight="bold">收音机、对讲机、备用手机、U盘</text>
+<text x="346" y="236" font-size="13" fill="#222">断开充电线</text>
+<text x="346" y="78" font-size="13" fill="#a66f00">接缝贴铝箔胶带</text>
+<rect x="338" y="254" width="374" height="76" rx="10" fill="#f3f8fd" stroke="#b8d0e6" stroke-width="1.5"/>
+<text x="352" y="278" font-size="14" fill="#0b5cad" font-weight="bold">检验: 把开着的手机放进去打电话</text>
+<text x="352" y="300" font-size="13" fill="#222">接不通 → 屏蔽有效(只能粗略判断)</text>
+<text x="352" y="320" font-size="13" fill="#c33">✗ 微波炉、冰箱不合适</text>
+<rect x="8" y="344" width="704" height="46" rx="10" fill="#fdf9ee" stroke="#e3cf9a" stroke-width="1.5"/>
+<text x="360" y="372" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">更要紧的: 纸质的地图、电话本、说明书各留一份,不要只依赖电子设备</text>
+</svg>

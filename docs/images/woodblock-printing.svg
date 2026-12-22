@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" role="img" aria-label="1 开板: 梨木、枣木板厚2-3 cm,刨平。2 写样反贴: 纸字面朝下贴在板上。3 刻去空白,深约1-2 mm。4 刷墨均匀。5 铺纸,用干刷刷背。6 揭起晾干。一人一天约印500-1500张" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>雕版印刷: 六步</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">雕版印刷: 六步</text>
+<rect x="8" y="52" width="228" height="194" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="20" y="76" font-size="15" fill="#0b5cad" font-weight="bold">1 开板</text>
+<text x="20" y="192" font-size="13" fill="#222">梨木、枣木,厚2-3 cm</text>
+<text x="20" y="210" font-size="13" fill="#222">泡水、阴干、两面刨平</text>
+<rect x="246" y="52" width="228" height="194" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="258" y="76" font-size="15" fill="#0b5cad" font-weight="bold">2 写样反贴</text>
+<text x="258" y="192" font-size="13" fill="#222">字面朝下贴在板上</text>
+<text x="258" y="210" font-size="13" fill="#222">干后搓薄,露出反字</text>
+<rect x="484" y="52" width="228" height="194" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="496" y="76" font-size="15" fill="#0b5cad" font-weight="bold">3 刻</text>
+<text x="496" y="192" font-size="13" fill="#222">留下笔画,铲掉空白</text>
+<text x="496" y="210" font-size="13" fill="#222">深约1-2 mm</text>
+<rect x="8" y="256" width="228" height="194" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="20" y="280" font-size="15" fill="#0b5cad" font-weight="bold">4 刷墨</text>
+<text x="20" y="396" font-size="13" fill="#222">棕刷画圈刷匀</text>
+<text x="20" y="414" font-size="13" fill="#222">笔画间不积墨</text>
+<rect x="246" y="256" width="228" height="194" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="258" y="280" font-size="15" fill="#0b5cad" font-weight="bold">5 铺纸、刷背</text>
+<text x="258" y="396" font-size="13" fill="#222">对准边框放下</text>
+<text x="258" y="414" font-size="13" fill="#222">干刷在纸背轻刷</text>
+<rect x="484" y="256" width="228" height="194" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="496" y="280" font-size="15" fill="#0b5cad" font-weight="bold">6 揭起、晾干</text>
+<text x="496" y="396" font-size="13" fill="#222">字是正的</text>
+<text x="496" y="414" font-size="13" fill="#222">一人一天约500-1500张</text>
+<path d="M57,88 H187 V146 H57 Z" fill="#c39a63" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M57,146 H187 V158 H57 Z" fill="#a07a48" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64,100 q58,8 116,0 M64,118 q58,8 116,0 M64,134 q58,6 116,0" fill="none" stroke="#a07a48" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M295,88 H425 V146 H295 Z" fill="#c39a63" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M295,146 H425 V158 H295 Z" fill="#a07a48" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="299" y="90" width="122" height="54" rx="1" fill="#fbf8ee" stroke="#888" stroke-width="1"/>
+<g transform="translate(329 130) scale(-1 1)"><text x="0" y="0" font-size="38" font-weight="bold" fill="#8a8a8a" text-anchor="middle">山</text></g>
+<g transform="translate(391 130) scale(-1 1)"><text x="0" y="0" font-size="38" font-weight="bold" fill="#8a8a8a" text-anchor="middle">水</text></g>
+<path d="M533,88 H663 V146 H533 Z" fill="#e6cfa2" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M533,146 H663 V158 H533 Z" fill="#a07a48" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(567 130) scale(-1 1)"><text x="0" y="0" font-size="38" font-weight="bold" fill="#5a3a1a" text-anchor="middle">山</text></g>
+<g transform="translate(629 130) scale(-1 1)"><text x="0" y="0" font-size="38" font-weight="bold" fill="#5a3a1a" text-anchor="middle">水</text></g>
+<path d="M676,84 L652,112" fill="none" stroke="#555" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M57,292 H187 V350 H57 Z" fill="#c39a63" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M57,350 H187 V362 H57 Z" fill="#a07a48" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(91 334) scale(-1 1)"><text x="0" y="0" font-size="38" font-weight="bold" fill="#111" text-anchor="middle">山</text></g>
+<g transform="translate(153 334) scale(-1 1)"><text x="0" y="0" font-size="38" font-weight="bold" fill="#111" text-anchor="middle">水</text></g>
+<path d="M150,300 l26,-26" fill="none" stroke="#8a6a3a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="128" y="296" width="30" height="16" rx="4" fill="#333"/>
+<path d="M295,292 H425 V350 H295 Z" fill="#c39a63" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M295,350 H425 V362 H295 Z" fill="#a07a48" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M291,286 H429 V346 H291 Z" fill="#fbf8ee" stroke="#888" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="342" y="304" width="40" height="18" rx="6" fill="#b98a55" stroke="#333" stroke-width="1.5"/>
+<path d="M320,334 H404" fill="none" stroke="#0b5cad" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#ablue)" marker-end="url(#ablue)"/>
+<path d="M540,300 H662 V366 q-60,-10 -122,0 Z" fill="#fbf8ee" stroke="#888" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(570 345)"><text x="0" y="0" font-size="38" font-weight="bold" fill="#111" text-anchor="middle">山</text></g>
+<g transform="translate(632 345)"><text x="0" y="0" font-size="38" font-weight="bold" fill="#111" text-anchor="middle">水</text></g>
+<line x1="528" y1="298" x2="674" y2="298" stroke="#777" stroke-width="2"/>
+<rect x="8" y="462" width="704" height="48" rx="10" fill="#fdf9ee" stroke="#e3cf9a" stroke-width="1.5"/>
+<text x="360" y="491" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">几百份以上、内容不改用雕版;内容常变用活字;短文件几十到两三百份用油印</text>
+</svg>

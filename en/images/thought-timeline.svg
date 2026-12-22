@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640" role="img" aria-label="About 1754 BC Code of Hammurabi; about 600-300 BC Axial Age; 508 BC Athenian democracy; 221 BC Qin unifies China; 476 fall of the Western Roman Empire; 1215 Magna Carta; about 1350-1600 Renaissance; about 1450 movable type; 1517 Reformation; 1543-1687 Scientific Revolution; 1648 Peace of Westphalia; 1688-1689 Glorious Revolution; about 1680-1800 Enlightenment; 1776 Declaration of Independence; 1789 French Revolution; 1848 revolutions; 1911 Xinhai Revolution; 1948 Universal Declaration of Human Rights" font-family="'Noto Sans','Noto Sans CJK SC',Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Timeline of thought and institutions</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Timeline of thought and institutions</text>
+<text x="360" y="54" font-size="13" fill="#555" text-anchor="middle">Left: ideas and knowledge    Right: institutions and events    (spacing not to scale)</text>
+<rect x="8" y="70" width="704" height="136" rx="8" fill="#f7f1e4"/>
+<rect x="8" y="212" width="704" height="64" rx="8" fill="#eef0ea"/>
+<rect x="8" y="282" width="704" height="124" rx="8" fill="#e8f0f8"/>
+<rect x="8" y="412" width="704" height="108" rx="8" fill="#fdf0dc"/>
+<rect x="8" y="526" width="704" height="104" rx="8" fill="#f3eaf3"/>
+<text x="18" y="87" font-size="12" fill="#777" font-weight="bold">Ancient</text>
+<text x="18" y="229" font-size="12" fill="#777" font-weight="bold">Medieval</text>
+<text x="18" y="299" font-size="12" fill="#777" font-weight="bold">Renaissance, science</text>
+<text x="18" y="429" font-size="12" fill="#777" font-weight="bold">Enlightenment, revolution</text>
+<text x="18" y="543" font-size="12" fill="#777" font-weight="bold">Modern</text>
+<rect x="357" y="70" width="6" height="560" fill="#999"/>
+<circle cx="360" cy="92" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="92" x2="384" y2="92" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="97" font-size="12.5" fill="#222">c. 1754 BC  Code of Hammurabi</text>
+<circle cx="360" cy="124" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<line x1="336" y1="124" x2="354" y2="124" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="330" y="129" font-size="12.5" fill="#222" text-anchor="end">Axial Age: Greece, pre-Qin China  c. 600-300 BC</text>
+<circle cx="360" cy="140" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="140" x2="384" y2="140" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="145" font-size="12.5" fill="#222">508 BC  Democracy in Athens</text>
+<circle cx="360" cy="164" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="164" x2="384" y2="164" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="169" font-size="12.5" fill="#222">509-27 BC  Roman Republic</text>
+<circle cx="360" cy="188" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="188" x2="384" y2="188" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="193" font-size="12.5" fill="#222">221 BC  Qin unifies China</text>
+<circle cx="360" cy="230" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="230" x2="384" y2="230" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="235" font-size="12.5" fill="#222">476  Fall of the Western Roman Empire</text>
+<circle cx="360" cy="248" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<line x1="336" y1="248" x2="354" y2="248" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="330" y="253" font-size="12.5" fill="#222" text-anchor="end">Baghdad's House of Wisdom  9th century</text>
+<circle cx="360" cy="264" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="264" x2="384" y2="264" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="269" font-size="12.5" fill="#222">1215  Magna Carta in England</text>
+<circle cx="360" cy="312" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<line x1="336" y1="312" x2="354" y2="312" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="330" y="317" font-size="12.5" fill="#222" text-anchor="end">Renaissance  c. 1350-1600</text>
+<circle cx="360" cy="330" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<line x1="336" y1="330" x2="354" y2="330" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="330" y="335" font-size="12.5" fill="#222" text-anchor="end">Gutenberg's printing  c. 1450</text>
+<circle cx="360" cy="348" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="348" x2="384" y2="348" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="353" font-size="12.5" fill="#222">1517  Luther's Reformation</text>
+<circle cx="360" cy="368" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<line x1="336" y1="368" x2="354" y2="368" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="330" y="373" font-size="12.5" fill="#222" text-anchor="end">Scientific Revolution  1543-1687</text>
+<circle cx="360" cy="390" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="390" x2="384" y2="390" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="395" font-size="12.5" fill="#222">1648  Peace of Westphalia</text>
+<circle cx="360" cy="434" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="434" x2="384" y2="434" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="439" font-size="12.5" fill="#222">1688-1689  Glorious Revolution, Bill of Rights</text>
+<circle cx="360" cy="456" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<line x1="336" y1="456" x2="354" y2="456" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="330" y="461" font-size="12.5" fill="#222" text-anchor="end">Enlightenment  c. 1680-1800</text>
+<circle cx="360" cy="478" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="478" x2="384" y2="478" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="483" font-size="12.5" fill="#222">1776  American Declaration of Independence</text>
+<circle cx="360" cy="498" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="498" x2="384" y2="498" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="503" font-size="12.5" fill="#222">1789  French Revolution, Rights of Man</text>
+<circle cx="360" cy="544" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="544" x2="384" y2="544" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="549" font-size="12.5" fill="#222">1848  Revolutions in Europe</text>
+<circle cx="360" cy="562" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<line x1="336" y1="562" x2="354" y2="562" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="330" y="567" font-size="12.5" fill="#222" text-anchor="end">Mill's On Liberty; Darwin  1859</text>
+<circle cx="360" cy="580" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="580" x2="384" y2="580" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="585" font-size="12.5" fill="#222">1911  Xinhai Revolution ends the empire</text>
+<circle cx="360" cy="598" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="598" x2="384" y2="598" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="603" font-size="12.5" fill="#222">1914-1945  Two world wars</text>
+<circle cx="360" cy="616" r="6" fill="#c33" stroke="#fff" stroke-width="1.5"/>
+<line x1="366" y1="616" x2="384" y2="616" stroke="#c33" stroke-width="1.6"/>
+<text x="390" y="621" font-size="12.5" fill="#222">1948  Universal Declaration of Human Rights</text>
+</svg>

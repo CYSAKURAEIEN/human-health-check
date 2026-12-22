@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" role="img" aria-label="Top about 4-5 cm below the armpit; handgrip level with the wrist crease, elbow bent about 20-30°; tip about 15 cm to the side of the toes; the hands take the weight, never the armpit. Going up stairs the good leg goes first; going down the crutches and injured leg go first. A walking stick is held in the hand on the good side" font-family="'Noto Sans','Noto Sans CJK SC',Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Underarm crutches: size and weight-bearing</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Underarm crutches: size and weight-bearing</text>
+<circle cx="190" cy="96" r="24" fill="#fbeadb" stroke="#333" stroke-width="2"/>
+<path d="M182,118 V134 M198,118 V134" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M150,138 Q190,126 230,138 L224,272 H156 Z" fill="#dbe7f3" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M162,270 L164,440 H188 L190,284 L194,440 H218 L220,270 Z" fill="#c9d6e2" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M164,440 h26 v12 h-34 z M192,440 h26 l8,12 h-34 z" fill="#666" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M152,146 L138,204 L128,258" fill="none" stroke="#333" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M152,146 L138,204 L128,258" fill="none" stroke="#fbeadb" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M142,174 L128,262 L106,452" fill="none" stroke="#8a5a2a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M152,172 L128,170" fill="none" stroke="#8a5a2a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M140,262 L116,260" fill="none" stroke="#8a5a2a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="99" y="448" width="14" height="10" rx="3" fill="#333"/>
+<path d="M228,146 L242,204 L252,258" fill="none" stroke="#333" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M228,146 L242,204 L252,258" fill="none" stroke="#fbeadb" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M238,174 L252,262 L274,452" fill="none" stroke="#8a5a2a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M228,172 L252,170" fill="none" stroke="#8a5a2a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M240,262 L264,260" fill="none" stroke="#8a5a2a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="267" y="448" width="14" height="10" rx="3" fill="#333"/>
+<line x1="40" y1="460" x2="340" y2="460" stroke="#999" stroke-width="2"/>
+<line x1="254" y1="166" x2="330" y2="122" stroke="#c33" stroke-width="1.2"/>
+<text x="334" y="120" font-size="14" fill="#c33" font-weight="bold">About 4-5 cm below the armpit</text>
+<text x="334" y="140" font-size="13" fill="#c33">❌ Never hang by the armpit: nerve damage</text>
+<line x1="252" y1="204" x2="330" y2="196" stroke="#0b5cad" stroke-width="1.2"/>
+<text x="334" y="200" font-size="14" fill="#0b5cad" font-weight="bold">Elbow bent about 20-30°</text>
+<line x1="266" y1="260" x2="330" y2="252" stroke="#0b5cad" stroke-width="1.2"/>
+<text x="334" y="250" font-size="14" fill="#0b5cad" font-weight="bold">Handgrip level with the wrist crease</text>
+<text x="334" y="270" font-size="13" fill="#222">The hands take the weight</text>
+<path d="M222,474 H274" fill="none" stroke="#c33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#ared)" marker-end="url(#ared)"/>
+<text x="248" y="494" font-size="13" fill="#c33" text-anchor="middle">about 15 cm</text>
+<text x="334" y="320" font-size="13" fill="#222">Rubber tips; check for wear every week</text>
+<rect x="330" y="340" width="382" height="126" rx="8" fill="#f3f8fd" stroke="#b8d0e6" stroke-width="1.5"/>
+<text x="344" y="364" font-size="13" fill="#222">Up stairs: good leg first → then injured leg, crutches</text>
+<text x="344" y="390" font-size="13" fill="#222">Down stairs: crutches, injured leg → then good leg</text>
+<text x="344" y="418" font-size="13" fill="#222">Stick: in the hand on the good side,</text>
+<text x="344" y="436" font-size="13" fill="#222">moving with the bad leg</text>
+<text x="344" y="456" font-size="13" fill="#222">Flat non-slip shoes; stay off wet floors</text>
+<text x="360" y="524" font-size="13" fill="#555" text-anchor="middle">Home-made crutches: have a heavier person load them first to be sure they do not break</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" role="img" aria-label="开普勒式望远镜: 长焦距物镜f=1000 mm、短焦距目镜f=40 mm,倍数=f物÷f目=25倍,镜筒长约1040 mm,像是倒的。显微镜: 短焦距物镜把近处的小东西成放大的实像,再由目镜放大;倍数=镜筒长÷物镜焦距×25 cm÷目镜焦距,例160÷8×250÷25=200倍。绝对不能看太阳" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>望远镜和显微镜: 光怎样走</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">望远镜和显微镜: 光怎样走</text>
+<rect x="8" y="48" width="704" height="212" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="22" y="74" font-size="15" fill="#0b5cad" font-weight="bold">望远镜(开普勒式): 长焦物镜 + 短焦目镜</text>
+<line x1="30" y1="150" x2="690" y2="150" stroke="#bbb" stroke-width="1" stroke-dasharray="6 4"/>
+<path d="M130,104 Q148,150 130,196 Q112,150 130,104 Z" fill="#d5ecf5" stroke="#0b5cad" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M560,128 Q576,150 560,172 Q544,150 560,128 Z" fill="#d5ecf5" stroke="#0b5cad" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M30,114 L130,114 L505,150 L560,155.3 L640,155.3" fill="none" stroke="#e0932a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M30,150 L130,150 L505,150 L560,150.0 L640,150.0" fill="none" stroke="#e0932a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M30,186 L130,186 L505,150 L560,144.7 L640,144.7" fill="none" stroke="#e0932a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="505" y1="140" x2="505" y2="160" stroke="#c33" stroke-width="2"/>
+<path d="M652,150 Q668,136 684,150 Q668,164 652,150 Z" fill="#fff" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="665" cy="150" r="5" fill="#5a3a1a" stroke="#333" stroke-width="2"/>
+<path d="M130,212 H505" fill="none" stroke="#555" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#agray)" marker-end="url(#agray)"/>
+<text x="318" y="232" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">f物 = 1000 mm</text>
+<path d="M505,212 H560" fill="none" stroke="#555" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#agray)" marker-end="url(#agray)"/>
+<text x="533" y="232" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">f目 = 40 mm</text>
+<text x="130" y="96" font-size="13" fill="#0b5cad" text-anchor="middle">物镜</text>
+<text x="560" y="120" font-size="13" fill="#0b5cad" text-anchor="middle">目镜</text>
+<text x="505" y="136" font-size="13" fill="#c33" text-anchor="middle">焦点</text>
+<text x="360" y="253" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">倍数 = 1000 ÷ 40 = 25倍;像是倒的</text>
+<rect x="8" y="270" width="704" height="212" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="22" y="296" font-size="15" fill="#0b5cad" font-weight="bold">显微镜(复式): 短焦物镜 + 目镜</text>
+<line x1="30" y1="372" x2="690" y2="372" stroke="#bbb" stroke-width="1" stroke-dasharray="6 4"/>
+<path d="M150,350 Q164,372 150,394 Q136,372 150,350 Z" fill="#d5ecf5" stroke="#0b5cad" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M560,342 Q576,372 560,402 Q544,372 560,342 Z" fill="#d5ecf5" stroke="#0b5cad" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="100" y1="372" x2="100" y2="363" stroke="#2e7d32" stroke-width="3" marker-end="url(#agreen)"/>
+<line x1="500" y1="372" x2="500" y2="430" stroke="#2e7d32" stroke-width="3" marker-end="url(#agreen)"/>
+<path d="M100,364 L150,364 L500,424" fill="none" stroke="#e0932a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100,364 L150,372 L500,424" fill="none" stroke="#e0932a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100,364 L150,380 L500,424" fill="none" stroke="#e0932a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M500,424 L560,392 L640,368 M500,424 L560,372 L640,350" fill="none" stroke="#e0932a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M652,362 Q668,348 684,362 Q668,376 652,362 Z" fill="#fff" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="665" cy="362" r="5" fill="#5a3a1a" stroke="#333" stroke-width="2"/>
+<text x="98" y="396" font-size="13" fill="#2e7d32" text-anchor="middle">样品</text>
+<text x="150" y="340" font-size="13" fill="#0b5cad" text-anchor="middle">物镜 f = 8 mm</text>
+<text x="514" y="434" font-size="13" fill="#2e7d32">放大的实像</text>
+<text x="560" y="332" font-size="13" fill="#0b5cad" text-anchor="middle">目镜 f = 25 mm</text>
+<path d="M150,440 H500" fill="none" stroke="#555" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#agray)" marker-end="url(#agray)"/>
+<text x="250" y="434" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">镜筒长约160 mm</text>
+<text x="360" y="470" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">倍数 = (160 ÷ 8) × (250 ÷ 25) = 20 × 10 = 200倍</text>
+<rect x="8" y="492" width="704" height="58" rx="10" fill="#fdf3f3" stroke="#e6b8b8" stroke-width="1.5"/>
+<text x="360" y="516" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">☠️ 绝对不能用望远镜看太阳: 一瞬间就会烧坏眼睛;看日食把像投在白纸上</text>
+<text x="360" y="538" font-size="12" fill="#777" text-anchor="middle">光路示意,不按比例</text>
+</svg>

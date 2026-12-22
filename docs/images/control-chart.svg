@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img" aria-label="中线2.50 kg,上控制限2.65 kg,下控制限2.35 kg。左段正常波动不要调整;中段连续7个点都在中线上方,查原因;右段一个点超出上控制限,停下来查" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>控制图: 砖坯重量</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">控制图: 砖坯重量</text>
+<rect x="100" y="95" width="600" height="210" fill="#f1f8ee"/>
+<line x1="100" y1="95.00000000000006" x2="700" y2="95.00000000000006" stroke="#c33" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="94" y="99" font-size="12.5" fill="#c33" text-anchor="end" font-weight="bold">上限 2.65</text>
+<line x1="100" y1="200.0" x2="700" y2="200.0" stroke="#2e7d32" stroke-width="2"/>
+<text x="94" y="204" font-size="12.5" fill="#2e7d32" text-anchor="end" font-weight="bold">中线 2.50</text>
+<line x1="100" y1="304.99999999999994" x2="700" y2="304.99999999999994" stroke="#c33" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="94" y="309" font-size="12.5" fill="#c33" text-anchor="end" font-weight="bold">下限 2.35</text>
+<text x="94" y="60" font-size="12" fill="#555" text-anchor="end">kg</text>
+<line x1="100" y1="58" x2="100" y2="330" stroke="#333" stroke-width="1.8"/>
+<line x1="100" y1="330" x2="704" y2="330" stroke="#333" stroke-width="1.8"/>
+<text x="700" y="348" font-size="12.5" fill="#555" text-anchor="end">时间(每班抽样)</text>
+<path d="M118.0,186.0 L146.5,221.0 L175.0,193.0 L203.5,165.0 L232.0,228.0 L260.5,207.0 L289.0,179.0 L317.5,242.0 L346.0,214.0 L374.5,179.0 L403.0,165.0 L431.5,186.0 L460.0,158.0 L488.5,172.0 L517.0,151.0 L545.5,179.0 L574.0,221.0 L602.5,200.0 L631.0,235.0 L659.5,67.0 L688.0,207.0" fill="none" stroke="#555" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="118.0" cy="186.0" r="5" fill="#0b5cad" stroke="#fff" stroke-width="1.2"/>
+<circle cx="146.5" cy="221.0" r="5" fill="#0b5cad" stroke="#fff" stroke-width="1.2"/>
+<circle cx="175.0" cy="193.0" r="5" fill="#0b5cad" stroke="#fff" stroke-width="1.2"/>
+<circle cx="203.5" cy="165.0" r="5" fill="#0b5cad" stroke="#fff" stroke-width="1.2"/>
+<circle cx="232.0" cy="228.0" r="5" fill="#0b5cad" stroke="#fff" stroke-width="1.2"/>
+<circle cx="260.5" cy="207.0" r="5" fill="#0b5cad" stroke="#fff" stroke-width="1.2"/>
+<circle cx="289.0" cy="179.0" r="5" fill="#0b5cad" stroke="#fff" stroke-width="1.2"/>
+<circle cx="317.5" cy="242.0" r="5" fill="#0b5cad" stroke="#fff" stroke-width="1.2"/>
+<circle cx="346.0" cy="214.0" r="5" fill="#0b5cad" stroke="#fff" stroke-width="1.2"/>
+<circle cx="374.5" cy="179.0" r="5" fill="#a66f00" stroke="#fff" stroke-width="1.2"/>
+<circle cx="403.0" cy="165.0" r="5" fill="#a66f00" stroke="#fff" stroke-width="1.2"/>
+<circle cx="431.5" cy="186.0" r="5" fill="#a66f00" stroke="#fff" stroke-width="1.2"/>
+<circle cx="460.0" cy="158.0" r="5" fill="#a66f00" stroke="#fff" stroke-width="1.2"/>
+<circle cx="488.5" cy="172.0" r="5" fill="#a66f00" stroke="#fff" stroke-width="1.2"/>
+<circle cx="517.0" cy="151.0" r="5" fill="#a66f00" stroke="#fff" stroke-width="1.2"/>
+<circle cx="545.5" cy="179.0" r="5" fill="#a66f00" stroke="#fff" stroke-width="1.2"/>
+<circle cx="574.0" cy="221.0" r="5" fill="#0b5cad" stroke="#fff" stroke-width="1.2"/>
+<circle cx="602.5" cy="200.0" r="5" fill="#0b5cad" stroke="#fff" stroke-width="1.2"/>
+<circle cx="631.0" cy="235.0" r="5" fill="#0b5cad" stroke="#fff" stroke-width="1.2"/>
+<circle cx="659.5" cy="67.0" r="7" fill="#c33" stroke="#fff" stroke-width="1.2"/>
+<circle cx="688.0" cy="207.0" r="5" fill="#0b5cad" stroke="#fff" stroke-width="1.2"/>
+<rect x="364" y="140" width="192" height="62" rx="10" fill="none" stroke="#a66f00" stroke-width="1.8"/>
+<text x="232" y="324" font-size="13" fill="#0b5cad" text-anchor="middle" font-weight="bold">正常波动: 不要去调整</text>
+<text x="460" y="232" font-size="13" fill="#a66f00" text-anchor="middle" font-weight="bold">连续7个点在同一侧</text>
+<text x="460" y="250" font-size="13" fill="#a66f00" text-anchor="middle" font-weight="bold">→ 查原因</text>
+<text x="644" y="72" font-size="13" fill="#c33" text-anchor="end" font-weight="bold">超出控制限 → 停下来查</text>
+<rect x="8" y="358" width="704" height="64" rx="10" fill="#f3f8fd" stroke="#b8d0e6" stroke-width="1.5"/>
+<text x="22" y="382" font-size="14" fill="#0b5cad" font-weight="bold">控制限 = 平均 ± 3 × 标准差 = 2.50 ± 3 × 0.05 kg</text>
+<text x="22" y="408" font-size="14" fill="#222">连续6个点一直上升或一直下降,也要查;正常时约每370个点才碰巧超出一次</text>
+</svg>

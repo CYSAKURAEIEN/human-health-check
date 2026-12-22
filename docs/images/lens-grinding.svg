@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="玻璃在上、凹模在下,中间是水和磨料;前后推约三分之一直径,同时转动玻璃、绕着磨具走。磨料从粗到细: 80-120目、220、400、600、1000目,每次换级前彻底洗净;最后用沥青盘加铁红抛光。平凸透镜 f 约等于 2R" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>磨一片凸透镜</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">磨一片凸透镜</text>
+<path d="M60,250 V196 H70 Q190,262 310,196 H320 V250 Z" fill="#9aa7b0" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="190" y="284" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">凹模(铸铁或陶),曲率半径 R</text>
+<path d="M98,176 H282 Q190,246 98,176 Z" fill="#d5ecf5" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M96,190 Q190,252 284,190" fill="none" stroke="#a66f00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5"/>
+<text x="190" y="170" font-size="14" fill="#0b5cad" text-anchor="middle" font-weight="bold">玻璃</text>
+<path d="M130,128 H250" fill="none" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#ared)" marker-end="url(#ared)"/>
+<text x="190" y="120" font-size="13" fill="#c33" text-anchor="middle">前后推约1/3直径</text>
+<path d="M136,146 A60,14 0 0 0 244,146" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agreen)"/>
+<text x="256" y="148" font-size="13" fill="#2e7d32">同时转动</text>
+<line x1="296" y1="200" x2="330" y2="176" stroke="#a66f00" stroke-width="1.2"/>
+<text x="300" y="170" font-size="13" fill="#a66f00">磨料 + 水</text>
+<text x="190" y="84" font-size="13" fill="#555" text-anchor="middle">玻璃在上,人绕着磨具慢慢走</text>
+<rect x="400" y="60" width="312" height="232" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="414" y="84" font-size="15" fill="#0b5cad" font-weight="bold">从粗到细</text>
+<rect x="414" y="100" width="284" height="38" rx="6" fill="#e8d3b0"/>
+<text x="424" y="116" font-size="13" fill="#222" font-weight="bold">80-120目</text>
+<text x="424" y="132" font-size="12" fill="#555">磨出形状</text>
+<rect x="414" y="146" width="284" height="38" rx="6" fill="#f3e7d0"/>
+<text x="424" y="162" font-size="13" fill="#222" font-weight="bold">220 → 400 → 600 → 1000目</text>
+<text x="424" y="178" font-size="12" fill="#555">每级磨到上一级的坑消失</text>
+<rect x="414" y="192" width="284" height="38" rx="6" fill="#e3eefa"/>
+<text x="424" y="208" font-size="13" fill="#222" font-weight="bold">沥青盘 + 铁红</text>
+<text x="424" y="224" font-size="12" fill="#555">抛到完全透明</text>
+<text x="414" y="260" font-size="13" fill="#c33" font-weight="bold">⚠️ 每次换级前: 玻璃、磨具、手、桌子</text>
+<text x="414" y="279" font-size="13" fill="#c33" font-weight="bold">都彻底洗净,一粒粗砂就会划花</text>
+<rect x="8" y="302" width="704" height="72" rx="10" fill="#f3f8fd" stroke="#b8d0e6" stroke-width="1.5"/>
+<text x="22" y="328" font-size="14" fill="#0b5cad" font-weight="bold">平凸透镜(玻璃 n ≈ 1.5): f ≈ 2 × R    例: 要 f = 50 cm → 磨成 R = 25 cm</text>
+<text x="22" y="356" font-size="14" fill="#222">量焦距: 移动白纸到太阳光斑最小,量纸到透镜的距离</text>
+<rect x="8" y="386" width="704" height="74" rx="10" fill="#fdf3f3" stroke="#e6b8b8" stroke-width="1.5"/>
+<text x="22" y="412" font-size="14" fill="#c33" font-weight="bold">⚠️ 一直用水湿磨、戴口罩: 干的玻璃粉尘会伤肺</text>
+<text x="22" y="440" font-size="14" fill="#c33">☠️ 只看纸上的光斑,任何时候都不透过镜片看太阳;凸透镜用完盖好,防聚光起火</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img" aria-label="Hardwood logs 10-15 cm across and 1-1.2 m long, bark left on. Holes 12-15 mm wide and 15-20 mm deep, rows 5-6 cm apart, holes 10-20 cm apart, staggered; fill with spawn, seal with wax or a bark plug; stack criss-cross and turn monthly. Shiitake fruits after about 8-12 months, wood ear after about 3-4 months" font-family="'Noto Sans','Noto Sans CJK SC',Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Inoculating logs: drill, fill, seal</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Inoculating logs: drill, fill, seal</text>
+<path d="M60,86 H470 V156 H60 Z" fill="#c39a63" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M60,86 H470 M60,156 H470" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="60" cy="121" rx="14" ry="35" fill="#ead2a8" stroke="#333" stroke-width="2"/>
+<ellipse cx="470" cy="121" rx="14" ry="35" fill="#ead2a8" stroke="#333" stroke-width="2"/>
+<ellipse cx="470" cy="121" rx="7" ry="18" fill="none" stroke="#a88a5a" stroke-width="1.2"/>
+<circle cx="108" cy="100" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="168" cy="100" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="228" cy="100" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="288" cy="100" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="348" cy="100" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="408" cy="100" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="138" cy="121" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="198" cy="121" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="258" cy="121" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="318" cy="121" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="378" cy="121" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="438" cy="121" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="108" cy="142" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="168" cy="142" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="228" cy="142" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="288" cy="142" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="348" cy="142" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<circle cx="408" cy="142" r="5" fill="#5a3a1a" stroke="#333" stroke-width="1"/>
+<path d="M108,176 H168" fill="none" stroke="#c33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#ared)" marker-end="url(#ared)"/>
+<text x="138" y="196" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">10-20 cm apart</text>
+<path d="M494,100 V121" fill="none" stroke="#c33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#ared)" marker-end="url(#ared)"/>
+<text x="504" y="116" font-size="14" fill="#c33" font-weight="bold">Rows 5-6 cm apart</text>
+<path d="M60,72 H470" fill="none" stroke="#555" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#agray)" marker-end="url(#agray)"/>
+<text x="265" y="64" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">1-1.2 m long; 10-15 cm across; bark left on</text>
+<rect x="8" y="212" width="344" height="132" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="22" y="236" font-size="15" fill="#0b5cad" font-weight="bold">One hole in section</text>
+<path d="M30,262 H92 V312 H122 V262 H184 V330 H30 Z" fill="#ead2a8" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M30,262 H92 V312 H122 V262 H184" fill="none" stroke="#8a6a3a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="94" y="272" width="26" height="38" fill="#fff" stroke="#999"/>
+<circle cx="100" cy="280" r="2.5" fill="#ddd" stroke="#888" stroke-width="1"/>
+<circle cx="113" cy="280" r="2.5" fill="#ddd" stroke="#888" stroke-width="1"/>
+<circle cx="100" cy="292" r="2.5" fill="#ddd" stroke="#888" stroke-width="1"/>
+<circle cx="113" cy="292" r="2.5" fill="#ddd" stroke="#888" stroke-width="1"/>
+<circle cx="100" cy="304" r="2.5" fill="#ddd" stroke="#888" stroke-width="1"/>
+<circle cx="113" cy="304" r="2.5" fill="#ddd" stroke="#888" stroke-width="1"/>
+<rect x="88" y="258" width="38" height="10" rx="3" fill="#f5c542" stroke="#a66f00"/>
+<text x="196" y="266" font-size="13" fill="#222">Wax or bark plug</text>
+<text x="196" y="286" font-size="13" fill="#222">Sawdust spawn</text>
+<text x="196" y="306" font-size="13" fill="#222">Hole 12-15 mm wide</text>
+<text x="196" y="326" font-size="13" fill="#222">15-20 mm deep</text>
+<line x1="128" y1="262" x2="192" y2="262" stroke="#a66f00" stroke-width="1.2"/>
+<line x1="122" y1="290" x2="192" y2="283" stroke="#777" stroke-width="1.2"/>
+<rect x="368" y="212" width="344" height="132" rx="8" fill="none" stroke="#ddd" stroke-width="1.5"/>
+<text x="382" y="236" font-size="15" fill="#0b5cad" font-weight="bold">Stack criss-cross</text>
+<circle cx="400" cy="322" r="8" fill="#ead2a8" stroke="#6a4a2a" stroke-width="2"/>
+<circle cx="434" cy="322" r="8" fill="#ead2a8" stroke="#6a4a2a" stroke-width="2"/>
+<circle cx="468" cy="322" r="8" fill="#ead2a8" stroke="#6a4a2a" stroke-width="2"/>
+<circle cx="502" cy="322" r="8" fill="#ead2a8" stroke="#6a4a2a" stroke-width="2"/>
+<path d="M392,304 H510" fill="none" stroke="#6a4a2a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M392,304 H510" fill="none" stroke="#c39a63" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="400" cy="286" r="8" fill="#ead2a8" stroke="#6a4a2a" stroke-width="2"/>
+<circle cx="434" cy="286" r="8" fill="#ead2a8" stroke="#6a4a2a" stroke-width="2"/>
+<circle cx="468" cy="286" r="8" fill="#ead2a8" stroke="#6a4a2a" stroke-width="2"/>
+<circle cx="502" cy="286" r="8" fill="#ead2a8" stroke="#6a4a2a" stroke-width="2"/>
+<path d="M392,268 H510" fill="none" stroke="#6a4a2a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M392,268 H510" fill="none" stroke="#c39a63" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<text x="532" y="262" font-size="13" fill="#222">Cover with branches</text>
+<text x="532" y="284" font-size="13" fill="#222">Turn once a month</text>
+<text x="532" y="306" font-size="13" fill="#222">Spray when dry</text>
+<rect x="8" y="356" width="704" height="64" rx="10" fill="#fdf9ee" stroke="#e3cf9a" stroke-width="1.5"/>
+<text x="22" y="380" font-size="13" fill="#222" font-weight="bold">✓ Oak, chinquapin, sweetgum and other hardwoods   ✗ no pine, fir or cypress</text>
+<text x="22" y="404" font-size="13" fill="#222">Shiitake: from about 8-12 months, for 3-5 years; wood ear: from about 3-4 months</text>
+</svg>

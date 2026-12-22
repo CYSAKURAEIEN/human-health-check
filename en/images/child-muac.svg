@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img" aria-label="Measure at the midpoint between the tip of the shoulder and the tip of the elbow of the left arm, arm hanging relaxed, tape touching the skin but not tight. 12.5 cm or more is generally normal; 11.5-12.5 cm is moderate malnutrition, give extra meals and check again every 1-2 weeks; under 11.5 cm is severe, take to medical care at once. Pitting swelling of both feet is also treated as severe" font-family="'Noto Sans','Noto Sans CJK SC',Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Arm circumference: a quick check for malnutrition (6 months-5 years)</title>
+<defs><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker></defs>
+<text x="360" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Arm circumference: a quick check for malnutrition (6 months-5 years)</text>
+<path d="M96,74 C150,70 196,88 206,120 L214,212 C216,232 214,262 210,290 L204,372 H172 L170,290 C160,262 160,236 162,212 L156,150 C130,140 100,150 96,160" fill="#fbeadb" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="192" cy="96" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<circle cx="214" cy="252" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="204" y="86" font-size="13" fill="#c33">Tip of shoulder</text>
+<text x="226" y="278" font-size="13" fill="#c33">Tip of elbow</text>
+<path d="M157,166 Q184,180 210,166 L212,180 Q184,194 158,180 Z" fill="#f5c542" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M246,98 h12 v74 h-12 M246,252 h12 v-78" fill="none" stroke="#0b5cad" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="266" y="170" font-size="14" fill="#0b5cad" font-weight="bold">Midpoint</text>
+<text x="266" y="190" font-size="13" fill="#0b5cad">measure here</text>
+<text x="22" y="206" font-size="13" fill="#222">Arm hanging loose</text>
+<text x="22" y="224" font-size="13" fill="#222">Tape touching</text>
+<text x="22" y="242" font-size="13" fill="#222">the skin, not</text>
+<text x="22" y="260" font-size="13" fill="#222">tight</text>
+<rect x="376" y="78" width="336" height="58" rx="8" fill="#fff" stroke="#ccc" stroke-width="1.5"/>
+<rect x="376" y="78" width="16" height="58" fill="#7cc47c"/>
+<text x="404" y="102" font-size="16" fill="#2e7d32" font-weight="bold">12.5 cm or more</text>
+<text x="404" y="124" font-size="13" fill="#222">Generally normal</text>
+<rect x="376" y="148" width="336" height="58" rx="8" fill="#fff" stroke="#ccc" stroke-width="1.5"/>
+<rect x="376" y="148" width="16" height="58" fill="#f5d76a"/>
+<text x="404" y="172" font-size="16" fill="#a66f00" font-weight="bold">11.5-12.5 cm</text>
+<text x="404" y="194" font-size="13" fill="#222">Moderate: extra meals, recheck in 1-2 weeks</text>
+<rect x="376" y="218" width="336" height="58" rx="8" fill="#fff" stroke="#ccc" stroke-width="1.5"/>
+<rect x="376" y="218" width="16" height="58" fill="#ee8a8a"/>
+<text x="404" y="242" font-size="16" fill="#c33" font-weight="bold">Under 11.5 cm</text>
+<text x="404" y="264" font-size="13" fill="#222">Severe: medical care at once, life at risk</text>
+<rect x="376" y="300" width="336" height="78" rx="8" fill="#fdf3f3" stroke="#e6b8b8" stroke-width="1.5"/>
+<text x="390" y="324" font-size="14" fill="#c33" font-weight="bold">⚠️ Pitting swelling of both feet</text>
+<text x="390" y="346" font-size="13" fill="#222">Always severe, however plump → medical care</text>
+<text x="390" y="366" font-size="13" fill="#c33">❌ Do not suddenly give large meals</text>
+<text x="360" y="412" font-size="13" fill="#555" text-anchor="middle">Quick to do: every child in a shelter can be checked in a short time</text>
+</svg>
