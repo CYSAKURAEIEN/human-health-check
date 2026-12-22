@@ -48,6 +48,6 @@
 <text x="20" y="290" font-size="12" fill="#777">Cross-section, not to scale</text>
 <rect x="8" y="314" width="704" height="106" rx="10" fill="#f3f8fd" stroke="#b8d0e6" stroke-width="1.5"/>
 <text x="22" y="340" font-size="13" fill="#0b5cad" font-weight="bold">Aim: no water in the ditches a few hours after rain; you can walk without sinking</text>
-<text x="22" y="366" font-size="13" fill="#222">Roots of wheat, rape and beans start to die after 1-3 days under water; paddy rice is the exception</text>
+<text x="22" y="366" font-size="13" fill="#222">Roots of wheat, rape and beans are harmed by 2-5 days under water; paddy rice is the exception</text>
 <text x="22" y="392" font-size="13" fill="#222">If the river can rise above the outlet, fit a flap gate that closes by itself</text>
 </svg>
