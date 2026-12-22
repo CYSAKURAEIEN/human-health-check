@@ -46,7 +46,8 @@ Preparing (from 3 months before):
 ✓ Stop smoking and alcohol; the partner too
 ✓ Get chronic illness under control: diabetes, high blood pressure, thyroid disease, epilepsy;
   ask a doctor whether the present medicines can go on in pregnancy (❌ do not stop them suddenly on your own)
-✓ Catch up on vaccines: live vaccines such as rubella and chickenpox must be given before pregnancy
+✓ Catch up on vaccines: live vaccines such as rubella (MMR) and chickenpox must be given before pregnancy;
+  avoid becoming pregnant for 3 months afterwards (follow the vaccine leaflet)
 ✓ Avoid cat faeces and raw meat (toxoplasmosis)
 
 Confirming:
@@ -66,12 +67,13 @@ Confirming:
 | Weeks 6-13 | Confirm dates and heartbeat; test blood group, anaemia, blood sugar, hepatitis, syphilis, HIV; blood pressure, weight |
 | Weeks 14-19 | Blood pressure, weight, height of the womb; Down's syndrome screening |
 | Weeks 20-24 | Ultrasound scan of the baby's structure |
-| Weeks 24-28 | Screening for gestational diabetes; anaemia test |
-| Weeks 28-36 | Every 2 weeks: blood pressure, urine protein, height of the womb, position of the baby, heartbeat |
-| Week 37 onwards | Once a week |
+| Weeks 25-28 | Screening for gestational diabetes (at weeks 24-28); anaemia test |
+| Weeks 29-32 | Blood pressure, urine protein, height of the womb, position of the baby, heartbeat |
+| Weeks 33-36 | As above; agree on the place and manner of birth |
+| Week 37 onwards | Once a week, as above |
 
 ```
-The World Health Organization advises at least 8 contacts during pregnancy.
+The World Health Organization advises at least 8 contacts during pregnancy; with high blood pressure, diabetes, twins and so on, more as the doctor arranges.
 
 When medical staff are short, the items least able to be skipped:
 1. Blood pressure + urine protein (finds pre-eclampsia)
@@ -280,7 +282,7 @@ Preparing formula safely:
 
 ```
 1. Wash hands; clean bottles, teats and cups with water and a brush, then boil for 15 minutes or more
-2. Boil the water, let it cool to about 70°C (no more than 30 minutes), then add it to the powder
+2. Boil the water, let it cool for no more than 30 minutes (still at 70°C or above), then add it to the powder
    → powdered formula is not sterile; water at 70°C or above kills the bacteria in it
 3. Follow the tin: water first, then level scoops of powder
    ❌ Too strong causes dehydration and diarrhoea; too weak causes malnutrition
@@ -290,7 +292,7 @@ Preparing formula safely:
 ✓ With no water or power, feeding from a cup is safer than a bottle, as a cup is easy to clean: sit the
   baby upright, touch the rim to the lower lip and let the baby sip; do not pour it in
 ✓ It takes a lot of clean water and fuel, so count them in your stocks:
-  a baby under 6 months drinks about 150 mL/kg of milk a day
+  a baby under 6 months drinks about 150-200 mL/kg of milk a day
 ```
 
 For where clean water comes from see [Water Sources and Water Supply](../07-everyday-living-skills/10-water-supply.md#purification-from-muddy-water-to-drinking-water).
@@ -386,7 +388,8 @@ For the danger of suddenly eating again see [Starting to eat again after long st
 Also:
 ✓ Vaccinations on time (see Infectious Disease at Home - Vaccines); keep the record with you
 ✓ Talk, tell stories and play with the child every day; this is the most important "food" for the mind
-✓ Sunlight; vitamin D 400 IU (10 μg) a day from a few days after birth to 2 years
+✓ Sunlight; vitamin D 400 IU (10 μg) a day from within 1 week of birth
+  to at least 2 years, preferably longer; for premature, low-weight or twin babies the doctor sets the dose
 ```
 
 For vaccines see [Infectious Disease at Home - Vaccines](15-infectious-disease-at-home.md#vaccines); for preventing drowning, falls and suffocation see [Child Safety](14-child-safety.md).
@@ -403,7 +406,7 @@ For vaccines see [Infectious Disease at Home - Vaccines](15-infectious-disease-a
 5. For fever and pain in pregnancy choose paracetamol, not ibuprofen; no alcohol or tobacco
 6. Breastfeeding: mouth wide, chin against the breast, no pain; 6 or more wet nappies a day means enough
 7. Keep feeding with mastitis; no better after 24 hours, see a doctor
-8. Mix formula with water at about 70°C, in strict proportion, and use within 2 hours
+8. Mix formula with water at 70°C or above (then cool it before feeding), in strict proportion, and use within 2 hours
 9. Start other food at 6 full months, iron-rich first, thick, varied, from 2-3 meals a day
 10. Before 1 year: no salt or sugar, no honey, no cow's milk in place of breast milk or formula
 11. Arm circumference under 11.5 cm or swollen feet → severe malnutrition, to a doctor at once

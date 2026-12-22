@@ -293,7 +293,8 @@ If someone tells you they have been beaten or assaulted:
 ✓ Listen, believe, do not blame: "It is not your fault. Thank you for telling me."
 ✓ Safety first: somewhere else to sleep, and do not tell the attacker where they are
 ✓ Ask what they want to do, and let them decide
-✓ To hospital as soon as possible: within 72 hours HIV and unwanted pregnancy can be prevented; have wounds treated
+✓ To hospital as soon as possible: medicine to prevent HIV is best started within 24 hours and no later than 72 hours;
+  emergency contraception as early as possible and within 5 days; have wounds treated
 ✓ If they want to go to the police: do not wash or change clothes first; put clothes taken off in a paper bag (not plastic)
 ✓ Note the time, place and words, and photograph injuries
 ❌ Do not "mediate" in domestic violence or have the victim talk face to face with the attacker
@@ -355,7 +356,7 @@ For ways of thinking see [The Evolution of Thought and Political Institutions](.
 8. A weapon, or someone drunk and out of control → back off, close the door, 110
 9. Broken rules: find out, hear the explanation, decide as a group, keep records, allow an appeal
 10. No beating, no withholding food, no punishing the family
-11. Domestic violence and sexual assault: believe, protect, medical care within 72 hours, no mediation
+11. Domestic violence and sexual assault: believe, protect, medical care as soon as possible (best within 24 hours, no later than 72), no mediation
 12. Publish news every day and there will naturally be fewer rumours
 ```
 

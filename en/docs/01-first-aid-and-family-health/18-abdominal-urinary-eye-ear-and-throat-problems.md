@@ -124,7 +124,8 @@ While watching:
 ```
 In children, think also of:
 - Intussusception (mostly 3 months to 3 years): bouts of crying with legs drawn up, then seems
-  fine, then cries again; vomiting; later "redcurrant jelly" stools → emergency at once
+  fine, then cries again; vomiting → emergency at once
+  ("redcurrant jelly" stools come late and most children never have them; do not wait for them)
 - Appendicitis: the child cannot explain; often just will not walk, walks bent over, will not eat, has a fever
 - Testicular torsion: when a boy says "my tummy hurts", always ask about and look at the scrotum;
   sudden severe pain and swelling on one side → emergency at once; after 6 hours the
@@ -297,7 +298,7 @@ Already diagnosed, the same as last time, and no danger signs:
 ### Prevention
 
 ```
-✓ Water: enough to pass 2-2.5 L of urine a day, pale yellow (drink more in hot weather and with heavy work)
+✓ Water: drink about 2.5-3 L a day, enough to pass 2-2.5 L of pale yellow urine (drink more in hot weather and with heavy work)
 ✓ Little salt; moderate meat; eat calcium-rich food as normal (do not avoid calcium for fear of stones)
 ✓ Blanch spinach, amaranth and other vegetables high in oxalate before eating; go easy on strong tea
 ```
@@ -426,9 +427,9 @@ See a doctor (antibiotics may be needed):
 Earwax falls out by itself; the ear does not need to be "cleaned out".
 
 If it is blocked:
-✓ 2-3 drops of warm vegetable oil or normal saline, lie on the side for 5 minutes, twice a day
+✓ 2-3 drops of warm olive oil or normal saline, lie on the side for 5-10 minutes, 3-4 times a day
   for 3-5 days, to soften it so it comes out by itself
-✓ Still blocked → ask a doctor to remove it
+✓ Still blocked after 5 days → ask a doctor to remove it
 
 ❌ Put nothing in the ear if it runs pus, the eardrum has ever burst, or the ear has been operated on
 ❌ Do not dig with cotton buds or ear picks: it pushes the wax further in; do not use "ear candles"

@@ -137,8 +137,8 @@ Stick: in the hand on the good side, moving forward together with the bad leg
 Sitting correctly:
 ✓ Sit well back, hips against the backrest, knees and hips at about 90°, feet on the footrests, not dangling
 ✓ Foam cushion 5-10 cm thick (paralysed people need a special pressure-relief cushion)
-✓ Relieve pressure: every 15-30 minutes for 30 seconds or more: push up on both hands,
-  or lean forward, or lean to the left and right; a helper may assist
+✓ Relieve pressure: every 15-30 minutes for about 2 minutes: lean forward onto a table or your knees,
+  or lean to the left and right; a helper may assist; pushing up on both hands is hard to hold for 2 minutes, so use it only as an extra
 
 The person pushing:
 ✓ Put the brakes on whenever you stop (both sides)
@@ -175,7 +175,7 @@ Purpose: to reduce swelling and give the shape a prosthesis needs. Start when th
    ❌ Do not wind straight round and round (it acts like a tourniquet and swells the end more)
 2. Tightest at the end, looser further up, finishing above the next joint
 3. No creases in the skin, nothing bulging out
-4. Rewrap every 3-4 hours, and wear it at night too; pain, numbness or purple colour while sleeping → loosen it
+4. Rewrap every 4-6 hours, or at once if it loosens or slips, and wear it at night too; pain, numbness or purple colour while sleeping → loosen it
 5. Wash the bandage daily; wash the stump daily with warm water and soap, dry it and look for broken skin
 
 → Usually kept up until a prosthesis is fitted and the stump has stopped changing size (a few months to a year)
@@ -237,10 +237,10 @@ For immobilising and moving the casualty at the scene see [Bone and Joint Injuri
 ### Four things that can kill
 
 ```
-1. Pressure sores: turn at least every 2 hours, relieve pressure every 15-30 minutes when sitting;
+1. Pressure sores: turn at least every 2 hours, relieve pressure every 15-30 minutes for about 2 minutes when sitting;
    look at the buttocks and heels with a mirror every day; since pain cannot be felt, the eyes must do the checking
 2. Retained urine and urinary infection: if the bladder cannot empty itself, intermittent catheterisation
-   (every 4-6 hours) or an indwelling catheter is usual, taught by a nurse who provides sterile supplies; pass 1.5 L or more of urine a day
+   (every 4-6 hours, no more than about 500 mL each time; if more, shorten the interval) or an indwelling catheter is usual, taught by a nurse who provides sterile supplies; pass 1.5 L or more of urine a day
    ❌ Do not press hard on the bladder to empty it (urine flows back and harms the kidneys)
 3. Blood clots: move early, raise the legs; one calf suddenly swollen, or chest pain and shortness of breath → emergency
 4. Autonomic dysreflexia (in people injured at chest level or above):
@@ -354,7 +354,7 @@ For the carer's own exhaustion see [Elder Care - Looking after the carer](13-eld
 3. Crutches: top 4-5 cm below the armpit, weight on the hands, not in the armpits
 4. Upstairs good leg first, downstairs bad leg first; stick in the hand on the good side
 5. Bandage a stump in slanting figures of "8", tightest at the end; no pillow under the knee for long; lie face down daily
-6. Paraplegia: turn every 2 hours, relieve pressure every 15-30 minutes when sitting, catheter care, prevent clots
+6. Paraplegia: turn every 2 hours, relieve pressure every 15-30 minutes for about 2 minutes when sitting, catheter care, prevent clots
 7. Injury at chest level or above with sudden severe headache and sweating → sit up, check catheter and bowels, call 120
 8. No hot-water bottles against skin without feeling
 9. After a stroke do not pull the affected arm; the first 3 months bring the fastest recovery

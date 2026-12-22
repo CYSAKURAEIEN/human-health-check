@@ -130,7 +130,7 @@ For drying out paddies see [Grain Crops - Field management](../04-farming-and-an
 Fever after visiting an affected area, or while the disease is spreading locally:
 
 Malaria: chills and shivering → high fever → heavy sweating, perhaps every other day or two, perhaps every day
-  ⚠️ Falciparum malaria can go from fever to coma and death within 24-48 hours
+  ⚠️ Falciparum malaria left untreated can lead to coma and death within 24 hours
   → get a blood test (malaria rapid test) on the same day as the fever, and tell the doctor where you have been
   → mention it with any fever within 1 year of returning from a malaria area
 
@@ -244,7 +244,7 @@ Rat poison (last resort):
 ⚠️ Cats, dogs, owls and chickens are poisoned by eating dead rats; pick up dead rats every day
 
 Dealing with dead rats:
-1. Wear gloves; first wet the rat and the area with bleach diluted 1:10 (about 5 minutes);
+1. Wear gloves; first wet the rat and the area with freshly diluted bleach (1 part bleach to 9 parts water; about 5 minutes);
    ❌ do not sweep or vacuum directly (it throws virus into the air)
 2. Tie up in two bags and bury 50 cm deep or more, or burn
 3. Wash hands, change clothes
