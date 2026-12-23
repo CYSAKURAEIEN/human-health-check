@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img" aria-label="论证图。前提①井离厕所只有10 m,和前提②井至少要离厕所30 m,用括号连在一起,共同支持结论④这口井的水不能直接喝。前提③喝过的三家人都拉肚子,单独支持④。④和省略的前提⑥煮开能杀死病菌合在一起,支持最后的结论⑤先煮开再喝。推翻①或②中的一条,这条支持就断了,但③还在" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>论证图: 前提怎样支持结论</title>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0b5cad"/></marker>
+</defs>
+<text x="360" y="28" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">论证图: 前提怎样支持结论</text>
+<rect x="20" y="50" width="200" height="54" rx="8" fill="#f4f8fd" stroke="#0b5cad" stroke-width="2"/>
+<text x="120.0" y="73" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">① 前提</text>
+<text x="120.0" y="93" font-size="13" fill="#222" text-anchor="middle">离厕所只有10 m</text>
+<rect x="240" y="50" width="200" height="54" rx="8" fill="#f4f8fd" stroke="#0b5cad" stroke-width="2"/>
+<text x="340.0" y="73" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">② 前提</text>
+<text x="340.0" y="93" font-size="13" fill="#222" text-anchor="middle">至少要离厕所30 m</text>
+<rect x="500" y="50" width="200" height="54" rx="8" fill="#f4f8fd" stroke="#0b5cad" stroke-width="2"/>
+<text x="600.0" y="73" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">③ 前提</text>
+<text x="600.0" y="93" font-size="13" fill="#222" text-anchor="middle">喝过的三家都拉肚子</text>
+<path d="M120 104 V122 H340 V104" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<path d="M230 122 L290 186" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#ar)"/>
+<path d="M600 104 L440 186" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="172" y="150" font-size="13" fill="#c33" text-anchor="middle">合起来才支持</text>
+<text x="585" y="150" font-size="13" fill="#c33" text-anchor="middle">单独就能支持</text>
+<rect x="240" y="190" width="250" height="54" rx="8" fill="#fff8e6" stroke="#c98a00" stroke-width="2"/>
+<text x="365.0" y="213" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">④ 中间结论</text>
+<text x="365.0" y="233" font-size="13" fill="#222" text-anchor="middle">这口井的水不能直接喝</text>
+<rect x="500" y="190" width="200" height="54" rx="8" fill="#fafafa" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="600.0" y="213" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">⑥ 省略的前提</text>
+<text x="600.0" y="233" font-size="13" fill="#222" text-anchor="middle">煮开能杀死病菌</text>
+<path d="M365 244 V262 H600 V244" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<path d="M482 262 L400 306" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="240" y="310" width="250" height="54" rx="8" fill="#eef8ee" stroke="#2c7a2c" stroke-width="2"/>
+<text x="365.0" y="333" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">⑤ 最后的结论</text>
+<text x="365.0" y="353" font-size="13" fill="#222" text-anchor="middle">先煮开再喝</text>
+<text x="360" y="392" font-size="14" fill="#222" text-anchor="middle">推翻①或②: 左边的支持断了,③还在</text>
+<text x="360" y="415" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">理由不成立,不等于结论就是假的</text>
+</svg>

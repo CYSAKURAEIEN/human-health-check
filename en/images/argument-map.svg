@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img" aria-label="Argument map. Premise 1, the well is only 10 m from the latrine, and premise 2, a well must be at least 30 m from a latrine, are joined by a bracket and together support conclusion 4, this well water must not be drunk as it is. Premise 3, three families who drank it have diarrhoea, supports 4 on its own. 4 together with the unstated premise 6, boiling kills germs, supports the final conclusion 5, boil it before drinking. Knock out 1 or 2 and that support is broken, but 3 still stands" font-family="Arial,'Helvetica Neue',Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Argument map: how premises support a conclusion</title>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0b5cad"/></marker>
+</defs>
+<text x="360" y="28" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Argument map: how premises support a conclusion</text>
+<rect x="20" y="50" width="200" height="54" rx="8" fill="#f4f8fd" stroke="#0b5cad" stroke-width="2"/>
+<text x="120.0" y="73" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">① Premise</text>
+<text x="120.0" y="93" font-size="13" fill="#222" text-anchor="middle">Only 10 m from the latrine</text>
+<rect x="240" y="50" width="200" height="54" rx="8" fill="#f4f8fd" stroke="#0b5cad" stroke-width="2"/>
+<text x="340.0" y="73" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">② Premise</text>
+<text x="340.0" y="93" font-size="13" fill="#222" text-anchor="middle">Must be at least 30 m away</text>
+<rect x="500" y="50" width="200" height="54" rx="8" fill="#f4f8fd" stroke="#0b5cad" stroke-width="2"/>
+<text x="600.0" y="73" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">③ Premise</text>
+<text x="600.0" y="93" font-size="13" fill="#222" text-anchor="middle">3 families who drank are ill</text>
+<path d="M120 104 V122 H340 V104" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<path d="M230 122 L290 186" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#ar)"/>
+<path d="M600 104 L440 186" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="172" y="150" font-size="13" fill="#c33" text-anchor="middle">Only together</text>
+<text x="585" y="150" font-size="13" fill="#c33" text-anchor="middle">On its own</text>
+<rect x="240" y="190" width="250" height="54" rx="8" fill="#fff8e6" stroke="#c98a00" stroke-width="2"/>
+<text x="365.0" y="213" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">④ Intermediate conclusion</text>
+<text x="365.0" y="233" font-size="13" fill="#222" text-anchor="middle">Do not drink this water as it is</text>
+<rect x="500" y="190" width="200" height="54" rx="8" fill="#fafafa" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="600.0" y="213" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">⑥ Unstated premise</text>
+<text x="600.0" y="233" font-size="13" fill="#222" text-anchor="middle">Boiling kills germs</text>
+<path d="M365 244 V262 H600 V244" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<path d="M482 262 L400 306" stroke="#0b5cad" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="240" y="310" width="250" height="54" rx="8" fill="#eef8ee" stroke="#2c7a2c" stroke-width="2"/>
+<text x="365.0" y="333" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">⑤ Final conclusion</text>
+<text x="365.0" y="353" font-size="13" fill="#222" text-anchor="middle">Boil it before drinking</text>
+<text x="360" y="392" font-size="14" fill="#222" text-anchor="middle">Refute ① or ②: the left support breaks, ③ still stands</text>
+<text x="360" y="415" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">A bad reason does not make the conclusion false</text>
+</svg>

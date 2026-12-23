@@ -167,6 +167,7 @@ The mathematics, physics, chemistry, biology and medicine that have most shaped 
 - **Weather observation and forecasting**: reading clouds, air pressure and wind, the Beaufort scale, frost, home-made instruments and a weather diary
 - **Surveying and mapping**: survey ropes, ranging poles and home-made angle-measuring instruments, contour lines with an A-frame, triangulation, levelling and setting canal gradients, traverse surveys and drawing maps, coordinates, calculating areas and recording boundaries
 - **Rebuilding measurement standards**: calibrating the second by the stars, fixing the metre from a seconds pendulum and the size of the Earth, fixing the kilogram with water, fixed points of temperature, ready-made references in the ruins, how big each unit really is, calibrating electrical units, preserving the standards, units in old books
+- **Logic**: premises and conclusions, common fallacies, syllogisms and Venn diagrams, truth tables and derivation, quantifiers, analogy, finding causes with Mill's five methods, testing hypotheses, judging probability, exercises with answers
 
 ### [IX. Advanced Science and Engineering](docs/09-advanced-science-and-engineering/README.md)
 
@@ -339,6 +340,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 | How much water crops need, water standing in the fields | [Irrigation](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#how-much-water-crops-really-need), [drainage](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#drainage-three-grades-of-ditch) |
 | Many mosquitoes, rats in the house | [Mosquitoes](docs/07-everyday-living-skills/19-mosquito-and-rodent-control.md#step-one-stop-them-breeding), [rats](docs/07-everyday-living-skills/19-mosquito-and-rodent-control.md#rats-and-mice-block-first-then-kill) |
 | Someone making trouble, strangers arriving | [Calming conflict](docs/07-everyday-living-skills/21-community-safety-and-disputes.md#face-to-face-conflict-bringing-the-heat-down), [receiving people from outside](docs/07-everyday-living-skills/21-community-safety-and-disputes.md#receiving-people-from-outside) (if there is danger, leave first and call 110) |
+| Not sure whether to believe a claim | [When you hear a claim](docs/08-basic-science/10-logic.md#141-when-you-hear-a-claim), [Common fallacies](docs/08-basic-science/10-logic.md#4-common-fallacies) |
 | Cannot read near print, no glasses | [Spectacles](docs/09-advanced-science-and-engineering/12-printing-and-optics.md#8-spectacles) |
 | The salt has run out | [Salt making](docs/07-everyday-living-skills/15-salt-making.md#salt-from-seawater-the-basic-idea) |
 | How to tie knots | [Common knots](docs/07-everyday-living-skills/17-rope-and-knots.md#common-knots) |
@@ -353,7 +355,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 
 <!-- 示意图目录开始: 由 tools/build_figure_index.py 生成,不要手工编辑 -->
 
-287 diagrams in all (291 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
+290 diagrams in all (294 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
 
 ### I. First Aid and Family Health Handbook
 
@@ -478,6 +480,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Weather Observation and Forecasting](docs/08-basic-science/07-weather-observation-and-forecasting.md)**: [Reading the clouds](docs/08-basic-science/07-weather-observation-and-forecasting.md#21-the-main-clouds)
 - **[Surveying and Mapping](docs/08-basic-science/08-surveying-and-mapping.md)**: [Triangulation](docs/08-basic-science/08-surveying-and-mapping.md#32-steps) · [Simple levels](docs/08-basic-science/08-surveying-and-mapping.md#42-simple-levels)
 - **[Rebuilding Measurement Standards](docs/08-basic-science/09-rebuilding-measurement-standards.md)**: [Fixing the metre with a seconds pendulum](docs/08-basic-science/09-rebuilding-measurement-standards.md#31-with-a-seconds-pendulum-recommended)
+- **[Logic](docs/08-basic-science/10-logic.md)**: [Argument map: how premises support a conclusion](docs/08-basic-science/10-logic.md#22-argument-maps) · [The four categorical propositions and contradiction](docs/08-basic-science/10-logic.md#51-four-basic-forms) · [Testing syllogisms with Venn diagrams](docs/08-basic-science/10-logic.md#62-testing-with-three-circles)
 
 ### IX. Advanced Science and Engineering
 

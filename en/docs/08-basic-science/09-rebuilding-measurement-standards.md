@@ -564,6 +564,7 @@ For converting Chinese market and imperial units see [Measurement and the Scient
 ## Related chapters
 
 - ⏮️ [Surveying and Mapping](08-surveying-and-mapping.md)
+- ⏭️ [Logic](10-logic.md) - how to judge whether a conclusion stands up
 - 🔗 [Measurement and the Scientific Method](00-measurement-and-scientific-method.md) - unit conversion, measuring without instruments
 - 🔗 [Advanced Celestial Navigation](../09-advanced-science-and-engineering/09-celestial-navigation.md) - finding direction, measuring latitude, timekeeping
 - 🔗 [Advanced Chemistry – Electrochemistry](../09-advanced-science-and-engineering/05-advanced-chemistry.md#5-electrochemistry) - cells and electrolysis

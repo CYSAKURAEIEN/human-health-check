@@ -980,7 +980,7 @@ China's ancient Nine Chapters on the Mathematical Art (compiled around the 1st c
 → the two traditions each have strengths: one stresses proof, the other algorithms
 ```
 
-For logic in everyday reasoning (common logical errors) see [Evolution of thought and political institutions – thinking tools](../09-advanced-science-and-engineering/10-evolution-of-thought-and-political-institutions.md#13-thinking-tools-how-to-tell-right-from-wrong).
+For arguments, fallacies, syllogisms, truth tables and how to find causes see [Logic](10-logic.md); for where the thinking tools came from see [Evolution of thought and political institutions – thinking tools](../09-advanced-science-and-engineering/10-evolution-of-thought-and-political-institutions.md#13-thinking-tools-how-to-tell-right-from-wrong).
 
 ---
 

@@ -50,6 +50,8 @@ Why it matters:
 - Many things are coincidences
 ```
 
+For how to work back from results to causes and how to test hypotheses see [Logic – finding causes](10-logic.md#11-induction-2-finding-causes).
+
 ### 1.3 Records
 
 ```

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-label="Testing three syllogisms with Venn diagrams of three overlapping circles, S top left, P top right, M below. Left: all M are P, all S are M, so all S are P; after shading M outside P and S outside M, all that is left of S lies inside P: valid. Middle: all P are M, all S are M, so all S are P; after shading, a clear patch of S inside M but outside P remains, marked with a question mark: invalid. Right: all M are P, some S are M, so some S are P; after shading M outside P the cross falls where all three circles overlap: valid" font-family="Arial,'Helvetica Neue',Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Testing syllogisms with Venn diagrams</title>
+<defs>
+<pattern id="ht" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#e3e8ee"/><path d="M0 0 V7" stroke="#5a6b7d" stroke-width="2.4"/></pattern>
+<mask id="mM0" maskUnits="userSpaceOnUse" x="5" y="115" width="230" height="210"><rect x="5" y="115" width="230" height="210" fill="#fff"/><circle cx="120" cy="250" r="62" fill="#000"/></mask>
+<mask id="mP0" maskUnits="userSpaceOnUse" x="5" y="115" width="230" height="210"><rect x="5" y="115" width="230" height="210" fill="#fff"/><circle cx="155" cy="190" r="62" fill="#000"/></mask>
+<mask id="mM1" maskUnits="userSpaceOnUse" x="245" y="115" width="230" height="210"><rect x="245" y="115" width="230" height="210" fill="#fff"/><circle cx="360" cy="250" r="62" fill="#000"/></mask>
+<mask id="mP1" maskUnits="userSpaceOnUse" x="245" y="115" width="230" height="210"><rect x="245" y="115" width="230" height="210" fill="#fff"/><circle cx="395" cy="190" r="62" fill="#000"/></mask>
+<mask id="mM2" maskUnits="userSpaceOnUse" x="485" y="115" width="230" height="210"><rect x="485" y="115" width="230" height="210" fill="#fff"/><circle cx="600" cy="250" r="62" fill="#000"/></mask>
+<mask id="mP2" maskUnits="userSpaceOnUse" x="485" y="115" width="230" height="210"><rect x="485" y="115" width="230" height="210" fill="#fff"/><circle cx="635" cy="190" r="62" fill="#000"/></mask>
+</defs>
+<text x="360" y="28" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Testing syllogisms with Venn diagrams</text>
+<rect x="6" y="42" width="228" height="386" rx="10" fill="none" stroke="#2c7a2c" stroke-width="1.5"/>
+<text x="120" y="64" font-size="14" fill="#222" text-anchor="middle">All M are P</text>
+<text x="120" y="84" font-size="14" fill="#222" text-anchor="middle">All S are M</text>
+<text x="120" y="104" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">∴ All S are P</text>
+<circle cx="120" cy="250" r="62" fill="url(#ht)" mask="url(#mP0)"/>
+<circle cx="85" cy="190" r="62" fill="url(#ht)" mask="url(#mM0)"/>
+<circle cx="85" cy="190" r="62" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<circle cx="155" cy="190" r="62" fill="none" stroke="#2c7a2c" stroke-width="2.5"/>
+<circle cx="120" cy="250" r="62" fill="none" stroke="#c98a00" stroke-width="2.5"/>
+<text x="26" y="150" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">S</text>
+<text x="214" y="150" font-size="17" fill="#2c7a2c" text-anchor="middle" font-weight="bold">P</text>
+<text x="188" y="298" font-size="17" fill="#c98a00" text-anchor="middle" font-weight="bold">M</text>
+<text x="120" y="352" font-size="14" fill="#555" text-anchor="middle">AAA-1</text>
+<text x="120" y="378" font-size="18" fill="#2c7a2c" text-anchor="middle" font-weight="bold">✓ Valid</text>
+<text x="120" y="404" font-size="13" fill="#222" text-anchor="middle">What is left of S is inside P</text>
+<rect x="246" y="42" width="228" height="386" rx="10" fill="none" stroke="#c33" stroke-width="1.5"/>
+<text x="360" y="64" font-size="14" fill="#222" text-anchor="middle">All P are M</text>
+<text x="360" y="84" font-size="14" fill="#222" text-anchor="middle">All S are M</text>
+<text x="360" y="104" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">∴ All S are P</text>
+<circle cx="395" cy="190" r="62" fill="url(#ht)" mask="url(#mM1)"/>
+<circle cx="325" cy="190" r="62" fill="url(#ht)" mask="url(#mM1)"/>
+<circle cx="325" cy="190" r="62" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<circle cx="395" cy="190" r="62" fill="none" stroke="#2c7a2c" stroke-width="2.5"/>
+<circle cx="360" cy="250" r="62" fill="none" stroke="#c98a00" stroke-width="2.5"/>
+<text x="266" y="150" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">S</text>
+<text x="454" y="150" font-size="17" fill="#2c7a2c" text-anchor="middle" font-weight="bold">P</text>
+<text x="428" y="298" font-size="17" fill="#c98a00" text-anchor="middle" font-weight="bold">M</text>
+<text x="324" y="232" font-size="22" fill="#c33" text-anchor="middle" font-weight="bold">?</text>
+<text x="360" y="352" font-size="14" fill="#555" text-anchor="middle">AAA-2</text>
+<text x="360" y="378" font-size="18" fill="#c33" text-anchor="middle" font-weight="bold">✗ Invalid</text>
+<text x="360" y="404" font-size="13" fill="#222" text-anchor="middle">S at "?" may lie outside P</text>
+<rect x="486" y="42" width="228" height="386" rx="10" fill="none" stroke="#2c7a2c" stroke-width="1.5"/>
+<text x="600" y="64" font-size="14" fill="#222" text-anchor="middle">All M are P</text>
+<text x="600" y="84" font-size="14" fill="#222" text-anchor="middle">Some S are M</text>
+<text x="600" y="104" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">∴ Some S are P</text>
+<circle cx="600" cy="250" r="62" fill="url(#ht)" mask="url(#mP2)"/>
+<circle cx="565" cy="190" r="62" fill="none" stroke="#0b5cad" stroke-width="2.5"/>
+<circle cx="635" cy="190" r="62" fill="none" stroke="#2c7a2c" stroke-width="2.5"/>
+<circle cx="600" cy="250" r="62" fill="none" stroke="#c98a00" stroke-width="2.5"/>
+<text x="506" y="150" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">S</text>
+<text x="694" y="150" font-size="17" fill="#2c7a2c" text-anchor="middle" font-weight="bold">P</text>
+<text x="668" y="298" font-size="17" fill="#c98a00" text-anchor="middle" font-weight="bold">M</text>
+<path d="M592 206 L608 222 M592 222 L608 206" stroke="#c33" stroke-width="3.5"/>
+<text x="600" y="352" font-size="14" fill="#555" text-anchor="middle">AII-1</text>
+<text x="600" y="378" font-size="18" fill="#2c7a2c" text-anchor="middle" font-weight="bold">✓ Valid</text>
+<text x="600" y="404" font-size="13" fill="#222" text-anchor="middle">The cross is in both S and P</text>
+</svg>
