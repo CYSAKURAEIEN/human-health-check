@@ -27,8 +27,7 @@ This chapter covers the 30 most commonly used root and rhizome medicines, groupe
    "List of Wild Medicinal Species under State Key Protection".
    Almost everything on sale is cultivated; do not dig wild plants
 5. Doses are the usual adult daily doses in the Chinese Pharmacopoeia
-   (2020 edition) (prepared slices, decocted in water; the current edition
-   is 2025 — the wording of the current edition prevails).
+   (2025 edition) (prepared slices, decocted in water).
    They are only there to warn you "do not exceed this"; whether to use
    a herb, and how much, is decided under the guidance of a TCM practitioner
 6. Renshen, Dangshen, Danshen, Baishao, Chishao, Nanshashen, Beishashen and
@@ -98,7 +97,7 @@ This group contains the most commonly used *qi* tonics. They have very low toxic
 - **Harvesting and processing**: Cultivated garden ginseng is usually dug in autumn after 5-6 years of growth, washed and sun-dried or oven-dried as "sun-dried ginseng" (*shengshaishen*); steamed and then dried it becomes "red ginseng" (*hongshen*, a separate Pharmacopoeia entry)
 - **Storage**: High in sugar and starch, so it easily absorbs moisture, moulds and is attacked by insects; seal it and keep it in a cool, dry place; small amounts can be kept in the fridge
 - **Actions**: Greatly tonifies primal *qi*, restores the pulse and rescues from collapse, tonifies the spleen and benefits the lungs, generates fluids and nourishes blood, calms the mind and benefits intelligence
-- **Dose**: 3-9 g, decocted separately and added to the decoction; or ground to powder and swallowed, 2 g a time, twice a day (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-9 g, decocted separately and added to the decoction; or ground to powder and swallowed, 2 g a time, twice a day (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Do not use together with *Lilu* (false hellebore) or *Wulingzhi* (flying squirrel droppings); not suitable for fever, excess patterns, or yin deficiency with flaring fire; people with high blood pressure or insomnia, or who are taking diabetes medicines or anticoagulants such as warfarin, should ask a doctor before use; do not give children tonics on your own initiative
 - 🛡️ **Protection note**: Wild ginseng is a Class II species on the "List of Wild Medicinal Species under State Key Protection", and wild species of the genus *Panax* are also on the 2021 "List of Wild Plants under State Key Protection" (the wording of the lists prevails for the class). **Wild ginseng must not be dug or traded**; what proper pharmacies sell is garden ginseng or forest-grown mountain ginseng, and that is enough
 
@@ -119,7 +118,7 @@ This group contains the most commonly used *qi* tonics. They have very low toxic
 - **Harvesting and processing**: Dug in autumn after 3-4 years of cultivation, washed, sun-dried or dried at low temperature
 - **Storage**: As for ginseng, easily attacked by insects and damp; seal and keep out of light
 - **Actions**: Tonifies *qi* and nourishes yin, clears heat and generates fluids
-- **Dose**: 3-6 g, decocted separately and added to the decoction (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-6 g, decocted separately and added to the decoction (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Do not use together with *Lilu* (false hellebore); it is cool in nature, so not suitable for people with a cold, weak spleen and stomach or diarrhoea; ask a doctor before using it with diabetes medicines or anticoagulants
 - 🛡️ **Protection note**: Wild American ginseng occurs only in North America and is listed in Appendix II of the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES); in China only cultivated plants exist
 
@@ -136,7 +135,7 @@ This group contains the most commonly used *qi* tonics. They have very low toxic
 - **Harvesting and processing**: Dug in autumn after 2-3 years of cultivation, washed and sun-dried; traditionally, when half-dry the roots are rubbed and rolled several times so that the skin sticks tightly to the flesh and does not puff up hollow, then dried completely
 - **Storage**: High in sugar, so it is **prone to damp, mould, insect damage and oiling (turning soft and sticky)**; seal once fully dry, keep somewhere cool and check often
 - **Actions**: Strengthens the spleen and benefits the lungs, nourishes blood and generates fluids
-- **Dose**: 9-30 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-30 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Do not use together with *Lilu* (false hellebore); not suitable on its own for excess or heat patterns
 - 🛡️ **Protection note**: Wild Sichuan *Dangshen* is on the 2021 "List of Wild Plants under State Key Protection" (the wording of the list prevails); do not dig wild *Dangshen*. For growing it see [Medicinal plants](../04-farming-and-animal-husbandry/04-medicinal-plants.md)
 
@@ -153,7 +152,7 @@ This group contains the most commonly used *qi* tonics. They have very low toxic
 - **Harvesting and processing**: Dug in spring and autumn; remove fine roots and the root head, sun-dry; cultivated plants are usually grown for 2-3 years or more
 - **Storage**: Easily moulds in damp and is attacked by insects; tie in bundles and keep somewhere ventilated and dry
 - **Actions**: Tonifies *qi* and raises yang, consolidates the exterior and stops sweating, promotes urination and reduces swelling, generates fluids and nourishes blood, moves stagnation and unblocks painful obstruction, draws out toxins and expels pus, closes sores and promotes healing
-- **Dose**: 9-30 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-30 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Not suitable for fever from external infection, early-stage hot toxic sores, or yin deficiency with flaring fire; people with autoimmune disease, or taking immunosuppressants after organ transplant, should ask a doctor before use
 
 ### 1.5 Gancao (liquorice root)
@@ -169,7 +168,7 @@ This group contains the most commonly used *qi* tonics. They have very low toxic
 - **Harvesting and processing**: Dug in spring and autumn, fine roots removed, sun-dried; cultivated plants are usually grown for 3-4 years
 - **Storage**: Easily attacked by insects and damp; keep somewhere dry
 - **Actions**: Tonifies the spleen and *qi*, clears heat and removes toxins, expels phlegm and stops cough, relieves spasm and pain, harmonises the other herbs
-- **Dose**: 2-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 2-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Do not use together with *Haizao* (Sargassum), *Jingdaji* (Euphorbia pekinensis), *Hongdaji* (Knoxia), *Gansui* (Euphorbia kansui) or *Yuanhua* (Daphne genkwa). **Long-term or large-dose use can cause oedema, raised blood pressure and low blood potassium** (in severe cases muscle weakness and abnormal heart rhythm); people with high blood pressure, heart disease, kidney disease or low potassium should use it with caution; ask a doctor before using it with diuretics, digoxin or steroids. Pregnant women should not take it long term or in large amounts
 - 🛡️ **Protection note**: *Gancao* is a Class II species on the "List of Wild Medicinal Species under State Key Protection", and wild liquorice (*G. uralensis*, *G. inflata*, *G. glabra*) is also on the 2021 "List of Wild Plants under State Key Protection"; in 2000 the State Council issued a specific notice to stop indiscriminate digging of liquorice (which turns grassland into desert). **Do not dig wild liquorice**; most of what is on sale is cultivated
 
@@ -186,7 +185,7 @@ This group contains the most commonly used *qi* tonics. They have very low toxic
 - **Harvesting and processing**: Dig in winter when the lower leaves have turned yellow and withered and the upper leaves have become brittle; remove soil, oven-dry or sun-dry, then remove the fine roots
 - **Storage**: **Prone to oiling and insect damage**; keep somewhere cool and dry, away from heat
 - **Actions**: Strengthens the spleen and tonifies *qi*, dries damp and promotes urination, stops sweating, calms the foetus
-- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Use with caution in yin deficiency with dryness and thirst, or depleted body fluids; "calming the foetus" must also be judged by a doctor — bleeding or abdominal pain in pregnancy needs a doctor first
 
 ### 1.7 Shanyao (Chinese yam)
@@ -202,7 +201,7 @@ This group contains the most commonly used *qi* tonics. They have very low toxic
 - **Harvesting and processing**: Dig in winter after the stems and leaves have withered; cut off the root head, wash, remove the skin and fine roots, then dry ("hairy *Shanyao*"); or cut into thick slices while fresh and dry ("*Shanyao* slices"). The mucus of fresh yam can make the hands itch; wear gloves when peeling
 - **Storage**: Rich in starch, so **very easily attacked by insects and mould**; seal once fully dry
 - **Actions**: Tonifies the spleen and nourishes the stomach, generates fluids and benefits the lungs, tonifies the kidneys and secures essence
-- **Dose**: 15-30 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner); eating it as food in normal everyday amounts is safe
+- **Dose**: 15-30 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner); eating it as food in normal everyday amounts is safe
 - **Cautions**: Do not use much in cases of excess damp with abdominal fullness, or food stagnation; avoid if allergic to yam
 
 ---
@@ -224,7 +223,7 @@ This group is mostly related to menstruation, bleeding and blood stasis. **Blood
 - **Harvesting and processing**: Dig at the end of autumn, remove fine roots and soil, let some of the moisture evaporate, tie into small bundles, put them on racks and dry them slowly over smoke from a fire
 - **Storage**: **Prone to oiling, insect damage and mould**; seal and keep somewhere cool and dry, and check often in summer
 - **Actions**: Tonifies and activates blood, regulates menstruation and relieves pain, moistens the intestines and relieves constipation
-- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Not suitable for diarrhoea or excess damp with abdominal fullness; use with caution in heavy periods or a tendency to bleed; pregnant women use only under a doctor's guidance; using it together with anticoagulants such as warfarin may increase the risk of bleeding
 
 ### 2.2 Baishao (white peony root)
@@ -240,7 +239,7 @@ This group is mostly related to menstruation, bleeding and blood stasis. **Blood
 - **Harvesting and processing**: In summer and autumn dig the roots of plants cultivated for 3-4 years, wash, remove the head, tail and fine roots, boil in boiling water and then peel (or peel and then boil), and sun-dry
 - **Storage**: Protect from damp and insects; keep somewhere dry
 - **Actions**: Nourishes blood and regulates menstruation, preserves yin and stops sweating, softens the liver and relieves pain, calms liver yang
-- **Dose**: 6-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Do not use together with *Lilu* (false hellebore); use with caution for abdominal pain from deficiency cold, or diarrhoea
 
 ### 2.3 Chishao (red peony root)
@@ -256,7 +255,7 @@ This group is mostly related to menstruation, bleeding and blood stasis. **Blood
 - **Harvesting and processing**: Dig in spring and autumn, remove the rhizome, fine roots and soil, sun-dry (not peeled, not boiled)
 - **Storage**: Protect from damp and insects
 - **Actions**: Clears heat and cools blood, disperses stasis and relieves pain
-- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Do not use together with *Lilu* (false hellebore); not suitable for absent periods due to blood cold; pregnant women, women with heavy periods and people who bleed easily use only under a doctor's guidance
 - 🛡️ **Protection note**: Most commercial *Chishao* is wild-collected, and wild stocks in Inner Mongolia and other producing areas have clearly declined; do not dig out whole patches, and follow local rules when digging
 
@@ -273,7 +272,7 @@ This group is mostly related to menstruation, bleeding and blood stasis. **Blood
 - **Harvesting and processing**: Dig in summer when the node discs on the stems stand out clearly and turn slightly purple; remove soil, sun-dry then oven-dry, and then remove the fine roots
 - **Storage**: Contains volatile oil, so it is **prone to oiling and insect damage**, and the aroma fades; seal and keep somewhere cool
 - **Actions**: Activates blood and moves *qi*, dispels wind and relieves pain
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Use with caution in yin deficiency with flaring fire, heavy periods or a tendency to bleed; use with caution in pregnancy, and only if a doctor decides; for recurrent headaches or a sudden severe headache see a doctor first to find the cause — do not rely on *Chuanxiong* for pain relief alone
 
 ### 2.5 Dihuang (rehmannia root)
@@ -290,7 +289,7 @@ This group is mostly related to menstruation, bleeding and blood stasis. **Blood
 - **Harvesting and processing**: Dig in autumn, remove the reed head, fine roots and soil, and use fresh (fresh *Dihuang*); or bake slowly until about 80% dry (raw *Dihuang*). Steaming to make prepared *Dihuang* is a processing (*paozhi*) step; see [Traditional Chinese medicine preparations](../06-pharmaceuticals/04-herbal-preparations.md)
 - **Storage**: Keep fresh *Dihuang* buried in sandy soil; raw and prepared *Dihuang* are high in sugar and **easily absorb moisture, mould and turn sticky** — seal and keep somewhere cool and dry
 - **Actions**: Fresh *Dihuang* clears heat and generates fluids, cools blood and stops bleeding; raw *Dihuang* clears heat and cools blood, nourishes yin and generates fluids; prepared *Dihuang* tonifies blood and nourishes yin, benefits essence and fills the marrow
-- **Dose**: Fresh *Dihuang* 12-30 g; raw *Dihuang* 10-15 g; prepared *Dihuang* 9-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: Fresh *Dihuang* 12-30 g; raw *Dihuang* 10-15 g; prepared *Dihuang* 9-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Not suitable for spleen deficiency with damp stagnation, abdominal fullness and loose stools; prepared *Dihuang* is rich and cloying and affects digestion, so use it with caution if you have poor appetite and abdominal bloating
 
 ### 2.6 Heshouwu (fleeceflower root)
@@ -306,7 +305,7 @@ This group is mostly related to menstruation, bleeding and blood stasis. **Blood
 - **Harvesting and processing**: Dig in autumn and winter when the leaves have withered; cut off both ends, wash, cut large ones into pieces, and dry
 - **Storage**: Protect from damp and insects; keep somewhere dry
 - **Actions**: Raw *Heshouwu* removes toxins, reduces abscesses, stops malaria attacks, moistens the intestines and relieves constipation; prepared *Heshouwu* tonifies the liver and kidneys, benefits essence and blood, darkens the hair and beard, strengthens sinews and bones, resolves turbidity and lowers blood lipids
-- **Dose**: *Heshouwu* 3-6 g; prepared *Heshouwu* 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: *Heshouwu* 3-6 g; prepared *Heshouwu* 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**:
 
 ```
@@ -340,7 +339,7 @@ This group is mostly related to menstruation, bleeding and blood stasis. **Blood
 - **Harvesting and processing**: Dig in spring and autumn, remove soil, dry
 - **Storage**: Protect from damp and mould; keep somewhere dry
 - **Actions**: Activates blood and removes stasis, unblocks the channels and relieves pain, clears the heart and relieves restlessness, cools blood and reduces abscesses
-- **Dose**: 10-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 10-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Do not use together with *Lilu* (false hellebore); use with caution in pregnancy, heavy periods or a tendency to bleed; **using it together with anticoagulant or antiplatelet drugs such as warfarin or aspirin may increase the risk of bleeding**; people with coronary heart disease or chest pain must not use *Danshen* in place of hospital treatment — if chest pain starts, call 120 at once
 
 ### 2.8 Sanqi (notoginseng)
@@ -377,7 +376,7 @@ For a detailed comparison see [Gynura (Tusanqi) vs *Sanqi*](09-toxic-herbs-and-p
 - **Harvesting and processing**: Grown for 3 years or more and dug in autumn before flowering; wash, separate main root, branch roots and rhizome, dry
 - **Storage**: Hard, and keeps fairly well; protect from damp and insects. Keep *Sanqi* powder sealed; do not leave it open for long
 - **Actions**: Disperses stasis and stops bleeding, reduces swelling and relieves pain
-- **Dose**: 3-9 g; ground to powder and swallowed, 1-3 g a time; an appropriate amount for external use (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-9 g; ground to powder and swallowed, 1-3 g a time; an appropriate amount for external use (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **Use with caution in pregnancy**; using it with anticoagulant or antiplatelet drugs such as warfarin may affect clotting; major bleeding (vomiting blood, blood in the stool, heavy bleeding from an injury) needs a doctor at once — do not rely on *Sanqi* alone to stop it
 - 🛡️ **Protection note**: Wild species of the genus *Panax* are on the 2021 "List of Wild Plants under State Key Protection" (the wording of the list prevails for the class); all *Sanqi* on sale is cultivated
 
@@ -400,7 +399,7 @@ All the herbs in this group are very bitter and cold in nature. The common warni
 - **Harvesting and processing**: Dug in autumn after 4-6 years of cultivation; remove fine roots and soil, dry, and knock off the remaining fine roots
 - **Storage**: Keeps fairly well; protect from damp
 - **Actions**: Clears heat and dries damp, purges fire and removes toxins
-- **Dose**: 2-5 g; an appropriate amount for external use (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 2-5 g; an appropriate amount for external use (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Very bitter and very cold — must not be used in a cold, weak spleen and stomach; do not take it long term; **newborns and children with glucose-6-phosphate dehydrogenase deficiency (favism) must not be given** *Huanglian* or medicines containing *Huanglian* or berberine (haemolysis has been reported); pregnant women use only under a doctor's guidance
 - 🛡️ **Protection note**: *Huanglian* is a Class II species on the "List of Wild Medicinal Species under State Key Protection", and all wild species of the genus *Coptis* are on the 2021 "List of Wild Plants under State Key Protection". **Do not dig wild *Huanglian***; what is on sale is cultivated
 
@@ -417,7 +416,7 @@ All the herbs in this group are very bitter and cold in nature. The common warni
 - **Harvesting and processing**: Dig in spring and autumn (after 2-3 years of cultivation), remove fine roots and soil, sun-dry, knock off the coarse bark, then sun-dry completely. Keep it out of rain and damp
 - **Storage**: Protect from damp; when damp it easily turns green and moulds
 - **Actions**: Clears heat and dries damp, purges fire and removes toxins, stops bleeding, calms the foetus
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Not suitable for a cold, weak spleen and stomach with poor appetite and loose stools; "calming the foetus" must be judged by a doctor — bleeding or abdominal pain in pregnancy needs a doctor first; liver damage and allergy have occasionally been reported — stop if you feel unwell while using it
 - 🛡️ **Protection note**: *Huangqin* is a Class III species on the "List of Wild Medicinal Species under State Key Protection"; digging wild plants requires a permit as the rules state; use cultivated plants first. For growing it see [Medicinal plants](../04-farming-and-animal-husbandry/04-medicinal-plants.md)
 
@@ -434,7 +433,7 @@ All the herbs in this group are very bitter and cold in nature. The common warni
 - **Harvesting and processing**: Dig in autumn, remove soil, sun-dry
 - **Storage**: Easily attacked by insects and damp; keep somewhere dry
 - **Actions**: Clears heat and removes toxins, cools blood and soothes the throat
-- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Use with caution in a cold, weak spleen and stomach; **do not drink it long term as a "cold-prevention" drink**; allergic reactions occasionally occur. *Banlangen* cannot replace vaccines or antiviral treatment; people at high risk from influenza (older people, pregnant women, people with chronic disease) who develop a fever should see a doctor promptly
 
 ---
@@ -456,7 +455,7 @@ This group is used for colds with fever, headache and body aches, rheumatic pain
 - **Harvesting and processing**: Dig in autumn and winter, cut into thick slices or small pieces while fresh, and dry (large roots are extremely hard to cut once dry)
 - **Storage**: Contains starch, so it is **easily attacked by insects and mould**; seal once fully dry
 - **Actions**: Releases the muscles and brings down fever, generates fluids and quenches thirst, vents rashes, raises yang and stops diarrhoea, unblocks the channels and collaterals, relieves alcohol intoxication
-- **Dose**: 10-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 10-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Use with caution in stomach cold or spleen-deficiency diarrhoea; people taking blood-pressure or diabetes medicines should ask a doctor before use. Eating kudzu starch as food in normal everyday amounts is safe
 
 ### 4.2 Chaihu (bupleurum root)
@@ -472,7 +471,7 @@ This group is used for colds with fever, headache and body aches, rheumatic pain
 - **Harvesting and processing**: Dig in spring and autumn, remove stems, leaves and soil, dry
 - **Storage**: Protect from damp and insects
 - **Actions**: Disperses and brings down fever, soothes the liver and relieves constraint, raises yang *qi*
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Must not be used, or use with caution, in yin deficiency with yang hyperactivity, internal stirring of liver wind, yin deficiency with flaring fire, or counterflow (rising) *qi*; do not take it long term or in large amounts; allergic reactions have been reported to *Chaihu* injection and other preparations — never use them on your own
 
 ### 4.3 Fangfeng (saposhnikovia root)
@@ -482,13 +481,13 @@ This group is used for colds with fever, headache and body aches, rheumatic pain
 - **Distribution and habitat**: Steppe, hills and dry hillsides in Heilongjiang, Jilin, Inner Mongolia, Hebei, Shanxi and elsewhere; plants from the northeast are traditionally called "*Guan Fangfeng*" and are of the best quality; now mostly cultivated
 - **Key identification features**:
   - Plant: Perennial herb 30-80 cm tall; **a single stem that forks repeatedly in twos from the base**, with many spreading branches, so the whole plant looks like a broom; basal leaves clustered, twice or almost three times deeply pinnately divided, with narrow segments; **compound umbels of white flowers**
-  - Crude drug: Long-conical or long-cylindrical, 15-30 cm long; greyish-brown or brown, rough, with lengthwise wrinkles and many transverse lenticel-like bumps; **the root head has clear, dense rings, some with remains of brown hair-like leaf bases** (traditionally called an "earthworm head")
+  - Crude drug: Long-conical or long-cylindrical, 6-30 cm long; pale yellow to brown, rough, with lengthwise wrinkles and many transverse lenticel-like bumps; **the root head has clear, dense rings, some with remains of brown hair-like leaf bases** (traditionally called an "earthworm head")
   - Cross-section: **Light, loose, breaks easily**; cross-section uneven, bark brownish-yellow to brown with cracks (a "chrysanthemum heart"), wood yellow; distinctive smell, taste slightly sweet
 - **Look-alikes**: In the past roots of many carrot-family plants, such as *Shui Fangfeng*, *Chuan Fangfeng* and *Yun Fangfeng*, have been mixed in; even more important is not to dig water hemlock and similar plants by mistake in the wild. After flowering and fruiting the root becomes woody and hollow and is no good as medicine
 - **Harvesting and processing**: In spring and autumn dig the roots of plants that **have not yet sent up a flowering stem**; remove fine roots and soil, sun-dry
 - **Storage**: Easily attacked by insects; keep somewhere dry
 - **Actions**: Dispels wind and releases the exterior, overcomes damp and relieves pain, stops spasms
-- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Not suitable for yin and blood deficiency, or stirring of wind in febrile disease; convulsions such as from tetanus need a doctor at once — do not rely on *Fangfeng* to "stop spasms"
 - 🛡️ **Protection note**: *Fangfeng* is a Class III species on the "List of Wild Medicinal Species under State Key Protection", and its wild stocks have clearly declined through overharvesting; digging wild plants requires a permit as the rules state; use cultivated plants first
 
@@ -505,7 +504,7 @@ This group is used for colds with fever, headache and body aches, rheumatic pain
 - **Harvesting and processing**: Dig in spring and autumn, remove fine roots and soil, sun-dry
 - **Storage**: Contains volatile oil, so it is **prone to oiling and insect damage**, and the aroma fades; seal and keep somewhere cool
 - **Actions**: Releases the exterior and dispels cold, dispels wind and damp, relieves pain
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Use with caution in yin and blood deficiency, or headache from yin deficiency; large doses easily cause vomiting — people with a weak spleen and stomach should not use much
 - 🛡️ **Protection note**: *Qianghuo* is a Class III species on the "List of Wild Medicinal Species under State Key Protection", and wild *Notopterygium incisum* and *N. franchetii* are also on the 2021 "List of Wild Plants under State Key Protection" (the wording of the list prevails). Stocks recover very slowly; **do not dig wild *Qianghuo***
 
@@ -522,7 +521,7 @@ This group is used for colds with fever, headache and body aches, rheumatic pain
 - **Harvesting and processing**: Dig in early spring when the shoots have just come up, or in late autumn when stems and leaves have withered; remove fine roots and soil, oven-dry until half-dry, pile up for 2-3 days until soft, then oven-dry completely
 - **Storage**: **Prone to oiling, insect damage and softening in damp**; seal and keep somewhere cool and dry
 - **Actions**: Dispels wind and damp, unblocks painful obstruction and relieves pain
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Use with caution in yin deficiency with dry blood; it contains furanocoumarins, so avoid strong sunlight while using it (photosensitivity reactions are possible); red, swollen, hot, painful joints, fever, or long-lasting joint pain need a doctor first to find the cause
 
 ### 4.6 Baizhi (Dahurian angelica root)
@@ -538,7 +537,7 @@ This group is used for colds with fever, headache and body aches, rheumatic pain
 - **Harvesting and processing**: Dig between summer and autumn when the leaves turn yellow; remove fine roots and soil, sun-dry or dry at low temperature
 - **Storage**: Very powdery, so it is **very easily attacked by insects and mould**; traditionally one of the hardest medicines to store — seal once fully dry and check often
 - **Actions**: Releases the exterior and dispels cold, dispels wind and relieves pain, opens the nose, dries damp and stops vaginal discharge, reduces swelling and expels pus
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Must not be used in yin deficiency with blood heat; **it contains photosensitising furanocoumarins — after taking it or applying it, avoid strong sunlight** to prevent photosensitive dermatitis; recurrent headaches or sinusitis need a doctor to find the cause
 
 ### 4.7 Shengma (cimicifuga rhizome)
@@ -554,7 +553,7 @@ This group is used for colds with fever, headache and body aches, rheumatic pain
 - **Harvesting and processing**: Dig in autumn, remove soil, sun-dry until the fine roots are dry, singe off or remove the fine roots, then sun-dry completely
 - **Storage**: Protect from damp and insects
 - **Actions**: Releases the exterior and vents rashes, clears heat and removes toxins, raises yang *qi*
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Must not be used once a measles rash has fully come out, or in yin deficiency with flaring fire or liver-yang hyperactivity; **overdose can cause adverse effects such as headache, nausea and vomiting, and dizziness** — do not exceed the dose; pregnant women use only under a doctor's guidance
 
 ---
@@ -574,7 +573,7 @@ This group is used for colds with fever, headache and body aches, rheumatic pain
 - **Harvesting and processing**: Dig in spring and autumn, remove soil, sun-dry, knock off the fine roots
 - **Storage**: Contains volatile oil, so it is **prone to oiling** and the aroma fades; seal and keep somewhere cool
 - **Actions**: Dries damp and strengthens the spleen, dispels wind and cold, brightens the eyes
-- **Dose**: 3-9 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-9 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Warm and drying in nature; must not be used in yin deficiency with internal heat, heavy sweating, or a dry mouth and tongue
 
 ### 5.2 Tianma (gastrodia tuber)
@@ -590,7 +589,7 @@ This group is used for colds with fever, headache and body aches, rheumatic pain
 - **Harvesting and processing**: Dig from the start of winter (*Lidong*) to before *Qingming* the following year; wash at once, **steam right through**, then spread out and dry at low temperature (if not steamed through it easily moulds or goes hollow)
 - **Storage**: Protect from damp and insects; keep somewhere dry
 - **Actions**: Calms wind and stops spasms, calms liver yang, dispels wind and unblocks the collaterals
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Do not eat it long term in large amounts as a health food; **dizziness, headache, numbness of the limbs and convulsions can be signs of serious emergencies such as high blood pressure, stroke or epilepsy** — see a doctor first, do not rely on *Tianma* alone; for a sudden drooping mouth, weakness on one side of the body or slurred speech, call 120 at once
 - 🛡️ **Protection note**: Wild *Tianma* is on the 2021 "List of Wild Plants under State Key Protection" (Class II; the wording of the list prevails). **Do not dig wild *Tianma***; all that is on sale is cultivated
 
@@ -607,7 +606,7 @@ This group is used for colds with fever, headache and body aches, rheumatic pain
 - **Harvesting and processing**: Dig in spring and autumn, wash, remove fine roots, peel while fresh or leave unpeeled, and dry
 - **Storage**: Easily attacked by insects and damp; keep somewhere dry
 - **Actions**: Opens the lungs, soothes the throat, expels phlegm, expels pus
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **Too large a dose can cause nausea and vomiting**; not suitable for long-standing cough from yin deficiency or coughing up blood; use with caution with a stomach ulcer. A cough lasting more than 3 weeks, coughing up blood, chest pain or shortness of breath needs a doctor
 
 ### 5.4 Nanshashen (adenophora root)
@@ -623,7 +622,7 @@ This group is used for colds with fever, headache and body aches, rheumatic pain
 - **Harvesting and processing**: Dig in spring and autumn, remove fine roots, wash, scrape off the coarse bark while fresh, wash again and dry
 - **Storage**: Loose in texture, so it is **easily attacked by insects and damp**; keep somewhere dry
 - **Actions**: Nourishes yin and clears the lungs, benefits the stomach and generates fluids, resolves phlegm, tonifies *qi*
-- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Do not use together with *Lilu* (false hellebore); not suitable for wind-cold cough, copious thin phlegm, or a cold, weak spleen and stomach
 
 ### 5.5 Beishashen (glehnia root)
@@ -633,13 +632,13 @@ This group is used for colds with fever, headache and body aches, rheumatic pain
 - **Distribution and habitat**: Grows wild on **sandy beaches by the sea** along the coasts of Liaoning, Hebei, Shandong, Jiangsu, Zhejiang, Fujian, Taiwan and Guangdong; the medicine is mainly cultivated in Laiyang (Shandong), Hebei, Inner Mongolia and elsewhere
 - **Key identification features**:
   - Plant: Small perennial herb 5-20 cm tall, **the whole plant covered in white soft hairs**, with a long, thin root reaching deep into the sand; leaves mostly basal, **thick**, ternately divided, segments serrated; compound umbels of white flowers; fruit nearly spherical, **densely covered in long brown soft hairs, with corky wing-like ridges**
-  - Crude drug: **Long, thin and cylindrical**, occasionally branched, 15-45 cm long, 0.4-1.2 cm across; pale yellowish-white, slightly rough (peeled), the whole length with fine lengthwise wrinkles and grooves and brownish-yellow dot-like fine-root scars; slightly thinner at the top, a little thicker in the middle, tapering below
+  - Crude drug: **Long, thin and cylindrical**, occasionally branched, 12-45 cm long, 0.4-1.8 cm across; pale yellowish-white, slightly rough (yellowish-brown if not peeled), the whole length with fine lengthwise wrinkles and grooves and brownish-yellow dot-like fine-root scars; slightly thinner at the top, a little thicker in the middle, tapering below
   - Cross-section: **Brittle, breaks easily**; bark light yellowish-white, wood yellow; distinctive smell, taste slightly sweet
 - **Look-alikes**: Different family from *Nanshashen* (see [5.4](#54-nanshashen-adenophora-root)); in the wild it occurs only on sandy seashores — do not collect "*Beishashen*" found inland
 - **Harvesting and processing**: Dig in summer and autumn, remove fine roots, wash, let dry a little, scald in boiling water, then peel and dry; or wash and dry directly
 - **Storage**: Easily attacked by insects and damp; keep somewhere dry
 - **Actions**: Nourishes yin and clears the lungs, benefits the stomach and generates fluids
-- **Dose**: 5-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Do not use together with *Lilu* (false hellebore); not suitable for wind-cold cough, a cold, weak spleen and stomach, or heavy phlegm-damp
 - 🛡️ **Protection note**: Wild *Shanhucai* (glehnia) is a wild plant under state key protection (the wording of the 2021 list prevails), and destruction of beach habitat has left very few wild populations. **Do not dig wild *Shanhucai***; what is on sale is cultivated
 

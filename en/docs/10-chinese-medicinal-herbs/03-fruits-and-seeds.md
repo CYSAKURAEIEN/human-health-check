@@ -109,7 +109,7 @@ Most herbs in this group are "both food and medicine", and they are the most lik
 - **Harvesting and processing**: pick in summer and autumn when the fruit is red; dry with hot air, then remove the stalks; or air until the skin wrinkles, then sun-dry and remove the stalks
 - **Storage**: high in sugar, **very prone to oiling (sticky and black), insect damage and mould**; seal and keep in a cool place; refrigerate small amounts
 - **Actions**: nourishes liver and kidney, benefits essence and brightens the eyes
-- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner); eating small amounts as ordinary food is generally safe
+- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner); eating small amounts as ordinary food is generally safe
 - **Cautions**: people with a fever from an external illness or with diarrhoea from spleen deficiency should not eat much; **in people taking warfarin**, goji has been reported to raise the risk of bleeding (raised INR) – ask a doctor first; people with diabetes should watch the sugar content
 - For the root bark, *Digupi*, see [Barks, stems and woods – *Digupi*](06-barks-stems-and-woods.md#22-digupi-goji-root-bark)
 
@@ -125,7 +125,7 @@ Most herbs in this group are "both food and medicine", and they are the most lik
 - **Harvesting and processing**: pick in winter when the fruit is ripe, remove twigs and leaves, steam briefly or scald briefly in boiling water, then dry; or dry directly
 - **Storage**: keep dry; protect from mould and insects
 - **Actions**: nourishes liver and kidney, brightens the eyes and darkens the hair
-- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: cool in nature; not suitable for people with a cold, weak digestion or diarrhoea
 
 ### 1.3 Tusizi (dodder seed)
@@ -141,7 +141,7 @@ Most herbs in this group are "both food and medicine", and they are the most lik
 - **Harvesting and processing**: in autumn when the fruit is ripe, collect the plants, sun-dry, thresh out the seeds and remove impurities. Do not collect from hosts that have been sprayed with pesticide or are themselves poisonous
 - **Storage**: keep dry; the seeds are tiny, so protect them from damp
 - **Actions**: tonifies liver and kidney, secures essence and reduces urination, calms the foetus, brightens the eyes, stops diarrhoea; externally, dispels wind and removes skin blemishes
-- **Dose**: 6-12 g; an appropriate amount externally (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g; an appropriate amount externally (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in people with yin deficiency with excess fire or dry, hard stools; "calming the foetus" must be decided by a doctor – with bleeding or abdominal pain in pregnancy, see a doctor first
 
 ### 1.4 Buguzhi (psoralea fruit)
@@ -156,7 +156,7 @@ Most herbs in this group are "both food and medicine", and they are the most lik
 - **Harvesting and processing**: in autumn when the fruit is ripe, cut the fruiting heads, sun-dry, rub out the fruit and remove impurities
 - **Storage**: keep dry; protect from oiling and from insects
 - **Actions**: warms the kidney and assists yang, helps the kidney grasp qi and calms wheezing, warms the spleen and stops diarrhoea; externally, dispels wind and removes skin blemishes
-- **Dose**: 6-10 g; externally, a 20%-30% tincture painted on the affected area (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-10 g; externally, a 20%-30% tincture painted on the affected area (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Risks** (important):
   - **Liver damage**: *Buguzhi* and patent medicines containing it (preparations for osteoporosis, vitiligo, hair loss, etc.) have been reported to cause liver damage, and the national drug regulator has issued a risk warning about it. Do not take it long-term; people with liver disease must not use it; if tiredness, poor appetite, dark urine or yellowing of the skin or whites of the eyes appear while taking it, stop at once and see a doctor
   - **Photosensitivity**: it contains psoralen and other furanocoumarins; going into the sun after taking it or applying it can cause **solar dermatitis**: red patches, burning pain, blisters and pigmentation. Avoid sunlight while using it externally or internally
@@ -174,7 +174,7 @@ Most herbs in this group are "both food and medicine", and they are the most lik
 - **Harvesting and processing**: pick in autumn when the fruit is ripe; sun-dry
 - **Storage**: high in sugar, **prone to mould, insect damage and oiling**; seal once thoroughly dry and keep in a cool, dry place
 - **Actions**: tonifies the middle and boosts qi, nourishes blood and calms the mind
-- **Dose**: 6-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner); everyday eating as food is safe
+- **Dose**: 6-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner); everyday eating as food is safe
 - **Cautions**: people with heavy damp, abdominal bloating or a lot of phlegm should not eat much; people with diabetes should watch the sugar content. **Jujube stones are sharp and hard: remove the stone before giving jujubes to young children**, to prevent choking or injury to the digestive tract
 
 ### 1.6 Baibiandou (white hyacinth bean)
@@ -190,7 +190,7 @@ Most herbs in this group are "both food and medicine", and they are the most lik
 - **Harvesting and processing**: in autumn and winter, pick the ripe fruit, sun-dry, take out the seeds and sun-dry again
 - **Storage**: prone to insect damage (bean weevils); seal and keep dry
 - **Actions**: strengthens the spleen and resolves damp, harmonises the middle and relieves summer heat
-- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner); boil long enough when decocting, and always cook thoroughly when used as food
+- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner); boil long enough when decocting, and always cook thoroughly when used as food
 - **Cautions**: avoid in people allergic to beans
 
 ---
@@ -211,7 +211,7 @@ Astringent herbs are used for conditions where things "slip out and cannot be he
 - **Harvesting and processing**: at the end of autumn or start of winter, when the skin turns red, pick the fruit; bake over a gentle fire or scald briefly in boiling water, **remove the stones promptly**, then dry
 - **Storage**: high in sugar, prone to mould, insect damage and sticking together in lumps; seal and keep in a cool, dry place
 - **Actions**: tonifies liver and kidney, astringes and prevents collapse
-- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not suitable for people with damp-heat or difficult, painful urination
 
 ### 2.2 Wuweizi (schisandra berry)
@@ -227,7 +227,7 @@ Astringent herbs are used for conditions where things "slip out and cannot be he
 - **Harvesting and processing**: pick in autumn when the fruit is ripe; sun-dry, or steam then sun-dry; remove stalks and impurities
 - **Storage**: prone to oiling and mould; seal and keep in a cool place
 - **Actions**: astringes and secures, boosts qi and generates fluids, tonifies the kidney and calms the heart
-- **Dose**: 2-6 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 2-6 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not suitable for people with a fever from an external illness, a cough that has just started, or internal excess heat. **Schisandra affects how the body metabolises tacrolimus and other drugs** (raising blood levels); people taking immunosuppressants after an organ transplant, and anyone on other long-term prescription medicines, must ask a doctor first
 - 🛡️ **Protection note**: *Wuweizi* is on the List of Wild Medicinal Species under State Key Protection (Class III; the text of the list is authoritative). Leave seed and vines on wild plants; do not pull up whole vines; use cultivated material first
 
@@ -243,7 +243,7 @@ Astringent herbs are used for conditions where things "slip out and cannot be he
 - **Harvesting and processing**: pick in summer when the fruit is nearly ripe, dry at low heat, then **keep covered until it turns black**
 - **Storage**: keep dry; protect from mould
 - **Actions**: astringes the lung and the intestines, generates fluids, calms roundworms
-- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not suitable for people with an external pathogen (a cold with fever) or internal excess heat and accumulation; people with excess stomach acid should use little. **The kernel inside the stone contains amygdalin: do not crack it open and eat it raw**
 
 ### 2.4 Jinyingzi (Cherokee rose hip)
@@ -258,7 +258,7 @@ Astringent herbs are used for conditions where things "slip out and cannot be he
 - **Harvesting and processing**: pick in October–November when the fruit is ripe and red, dry, and remove the bristles. Before use, cut lengthwise and remove all the achenes and hairs (this is called "*Jinyingzi* flesh") – **the hairs irritate the throat, and if not removed completely they cause coughing and an itchy throat**
 - **Storage**: keep dry; protect from mould and insects
 - **Actions**: secures essence and reduces urination, stops uterine bleeding and vaginal discharge, astringes the intestines and stops diarrhoea
-- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not suitable for people with excess fire or damp-heat; wear gloves when picking, to guard against the prickles and bristles
 
 ### 2.5 Fupenzi (Chinese raspberry)
@@ -273,7 +273,7 @@ Astringent herbs are used for conditions where things "slip out and cannot be he
 - **Harvesting and processing**: in early summer, when the fruit turns from green to greenish-yellow, pick it, remove stalks and leaves, scald briefly in boiling water or steam briefly, take out and dry
 - **Storage**: keep dry; protect from mould and insects
 - **Actions**: boosts the kidney, secures essence and reduces urination, nourishes the liver and brightens the eyes
-- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not suitable for people with scanty dark urine or damp-heat
 
 ### 2.6 Lianzi (lotus seed)
@@ -288,7 +288,7 @@ Astringent herbs are used for conditions where things "slip out and cannot be he
 - **Harvesting and processing**: in autumn when the fruit is ripe, cut the seed heads, take out the fruits, remove the fruit wall and dry; or remove the plumule and then dry
 - **Storage**: prone to insect damage and mould; seal and keep dry
 - **Actions**: tonifies the spleen and stops diarrhoea, stops vaginal discharge, boosts the kidney and secures essence, nourishes the heart and calms the mind
-- **Dose**: 6-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner); everyday eating as food is safe
+- **Dose**: 6-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner); everyday eating as food is safe
 - **Cautions**: people with dry, hard stools or abdominal bloating should not eat much
 
 ### 2.7 Qianshi (euryale seed)
@@ -303,7 +303,7 @@ Astringent herbs are used for conditions where things "slip out and cannot be he
 - **Harvesting and processing**: at the end of autumn or start of winter, collect the ripe fruit, remove the fruit wall, take out the seeds, wash, remove the hard shell (outer seed coat) and sun-dry. Both fruit and leaves have hard prickles: wear gloves. **Harvesting is done in the water: beware of drowning, and never go into the water alone**
 - **Storage**: rich in starch, prone to insect damage and mould
 - **Actions**: boosts the kidney and secures essence, tonifies the spleen and stops diarrhoea, removes damp and stops vaginal discharge
-- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not suitable for people with difficult urination or bowel movements, food stagnation with bloating, or constipation
 
 ### 2.8 Suanzaoren (sour jujube seed)
@@ -318,7 +318,7 @@ Astringent herbs are used for conditions where things "slip out and cannot be he
 - **Harvesting and processing**: at the end of autumn or start of winter, collect the ripe fruit, remove the flesh and the stone shell, collect the seeds and sun-dry
 - **Storage**: rich in oil, **prone to oiling and insect damage**; seal, keep in a cool place, do not store for long
 - **Actions**: nourishes the heart and tonifies the liver, calms the mind, stops sweating, generates fluids
-- **Dose**: 10-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 10-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in people with excess pathogens or pent-up fire; **taken with sleeping pills or sedatives it can increase drowsiness** – ask a doctor first. With long-term insomnia, see a doctor to find the cause
 
 ---
@@ -340,7 +340,7 @@ Qi-regulating herbs are mostly pungent, aromatic and dispersing, and are used fo
 - **Making your own**: you can make it from left-over tangerine peel, but the peel of fruit bought in shops may have **pesticide residues and wax**; choose home-grown fruit or fruit you know is unwaxed, wash it, then dry it; do not use peel that has gone mouldy
 - **Storage**: prone to damp, mould and insect damage; dry thoroughly, seal, keep in a ventilated, dry place, and air it in the sun from time to time
 - **Actions**: regulates qi and strengthens the spleen, dries damp and resolves phlegm
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in people with qi deficiency, a dry cough from yin deficiency, or vomiting of blood
 
 ### 3.2 Qingpi (green tangerine peel)
@@ -355,7 +355,7 @@ Qi-regulating herbs are mostly pungent, aromatic and dispersing, and are used fo
 - **Harvesting and processing**: in May–June, collect young fruit that has dropped by itself and sun-dry (*Ge Qingpi*); in July–August, pick unripe fruit, cut the peel lengthwise into four down to the base, remove all the flesh and sun-dry (*Sihua Qingpi*)
 - **Storage**: keep dry; protect from mould
 - **Actions**: soothes the liver and breaks up qi, dispels accumulation and stagnation
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: strong qi-breaking action; use with caution in people with qi deficiency or heavy sweating; **use with caution in pregnancy**
 
 ### 3.3 Zhishi (immature bitter orange)
@@ -370,7 +370,7 @@ Qi-regulating herbs are mostly pungent, aromatic and dispersing, and are used fo
 - **Harvesting and processing**: in May–June, collect fruit that has dropped by itself, remove impurities, cut across the middle into two halves, and sun-dry or dry at low heat; dry small ones whole
 - **Storage**: keep dry; protect from mould and insects
 - **Actions**: breaks up qi and dispels accumulation, resolves phlegm and relieves fullness
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **use with caution in pregnancy**; use with caution in people with weak digestion. *Zhishi* contains synephrine and similar substances, which can raise blood pressure and speed up the heart; **people with high blood pressure or heart disease must ask a doctor first**, and must not take slimming products containing "bitter orange extract"
 
 ### 3.4 Zhiqiao (bitter orange)
@@ -384,7 +384,7 @@ Qi-regulating herbs are mostly pungent, aromatic and dispersing, and are used fo
 - **Harvesting and processing**: pick in July while the peel is still green, cut across the middle into two halves, and sun-dry or dry at low heat
 - **Storage**: keep dry; protect from mould and insects
 - **Actions**: regulates qi and loosens the middle, moves stagnation and relieves bloating
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **use with caution in pregnancy**; use with caution in people with weak digestion; for high blood pressure and heart disease, as for *Zhishi*
 
 ### 3.5 Shanzha (hawthorn fruit)
@@ -399,7 +399,7 @@ Qi-regulating herbs are mostly pungent, aromatic and dispersing, and are used fo
 - **Harvesting and processing**: pick in autumn when the fruit is ripe; slice and dry
 - **Storage**: prone to insect damage and mould
 - **Actions**: aids digestion and strengthens the stomach, moves qi and disperses stasis, resolves turbidity and lowers blood lipids
-- **Dose**: 9-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **people with excess stomach acid or a stomach ulcer should not eat much**, nor eat a lot on an empty stomach; pregnant women should not eat large amounts; **eating large amounts of hawthorn together with persimmons on an empty stomach has been reported to cause stomach stones (bezoars)**. People taking statins to lower cholesterol must not replace them with hawthorn or add hawthorn on their own
 
 ### 3.6 Laifuzi (radish seed)
@@ -414,7 +414,7 @@ Qi-regulating herbs are mostly pungent, aromatic and dispersing, and are used fo
 - **Harvesting and processing**: in summer when the fruit is ripe, cut the plants, sun-dry, rub out the seeds, remove impurities and sun-dry again
 - **Storage**: prone to oiling and insect damage
 - **Actions**: aids digestion and relieves bloating, descends qi and resolves phlegm
-- **Dose**: 5-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in people with qi deficiency and no food stagnation or phlegm; traditional experience holds that it should not be used together with *Renshen* (ginseng)
 
 ### 3.7 Chuanlianzi (toosendan fruit)
@@ -454,7 +454,7 @@ Most herbs in this group are cool in nature and are used for fever, sore throat,
 - **Harvesting and processing**: in September–November, when the fruit is ripe and reddish-yellow, pick it, remove the stalks and impurities, steam until the steam rises or scald briefly in boiling water, take out and dry
 - **Storage**: keep dry; protect from mould
 - **Actions**: drains fire and relieves irritability, clears heat and drains damp, cools the blood and removes toxins; externally, reduces swelling and relieves pain
-- **Dose**: 6-10 g; externally, an appropriate amount of the raw herb ground to powder and applied as a paste (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-10 g; externally, an appropriate amount of the raw herb ground to powder and applied as a paste (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: cold in nature; not suitable for people with spleen deficiency and loose stools. **Not for long-term use**: mesenteric phlebosclerotic colitis has been reported after taking preparations containing gardenia for a long time (several years)
 
 ### 4.2 Lianqiao (forsythia fruit)
@@ -472,7 +472,7 @@ Most herbs in this group are cool in nature and are used for fever, sore throat,
 - **Harvesting and processing**: in autumn, when the fruit is just ripe and still greenish, pick it, remove impurities, **steam it through and sun-dry** (*Qingqiao*); when the fruit is fully ripe, pick and sun-dry (*Laoqiao*)
 - **Storage**: keep dry
 - **Actions**: clears heat and removes toxins, reduces swelling and dissipates lumps, disperses wind-heat
-- **Dose**: 6-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in people with a cold, weak digestion or fever from qi deficiency
 - 🛡️ **Protection note**: *Lianqiao* is on the List of Wild Medicinal Species under State Key Protection (Class III; the text of the list is authoritative). *Qingqiao* fetches a high price, and "rushing the green" – picking too early – damages the resource; do not harvest before the proper season, and pick only part of the fruit
 
@@ -489,7 +489,7 @@ Most herbs in this group are cool in nature and are used for fever, sore throat,
 - **Harvesting and processing**: in autumn, collect the ripe fruit, sun-dry, thresh out the seeds and remove impurities
 - **Storage**: keep dry; protect from mould and insects
 - **Actions**: clears heat and brightens the eyes, moistens the intestines and relieves constipation
-- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **⚠️ Do not drink it as a tea long-term**: *Juemingzi* contains anthraquinones, which are laxative. Drinking large amounts steeped in water for a long time can cause **diarrhoea, abdominal pain and electrolyte disturbance**; long-term use of anthraquinone laxatives is linked to melanosis coli; isolated cases of liver damage have also been reported. Claims that it "lowers blood pressure, aids weight loss and improves eyesight" are no substitute for proper treatment
 - **Cautions**: not suitable for people with spleen deficiency and loose stools, or low blood pressure; pregnant women should not drink it long-term
 
@@ -505,7 +505,7 @@ Most herbs in this group are cool in nature and are used for fever, sore throat,
 - **Harvesting and processing**: in autumn when the fruit is ripe, collect the fruiting heads, sun-dry, knock out the fruit, remove impurities and sun-dry again. The hooked bracts and fine bristles irritate the skin: wear gloves
 - **Storage**: prone to oiling and insect damage
 - **Actions**: disperses wind-heat, opens the lung and brings out rashes, removes toxins and soothes the throat
-- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: cold in nature and loosens the bowels; use with caution in people with spleen deficiency and loose stools
 
 ![Comparison of burdock fruit and cocklebur fruit](../../images/burdock-vs-cocklebur.svg)
@@ -524,7 +524,7 @@ Most herbs in this group are cool in nature and are used for fever, sore throat,
 - **Harvesting and processing**: pick in autumn when the fruit is ripe, remove impurities and sun-dry
 - **Storage**: keep dry; protect from mould
 - **Actions**: disperses wind-heat, clears the head and eyes
-- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution for headache and dizziness caused by blood deficiency; with repeated severe headaches, see a doctor first to find the cause
 
 ### 4.6 Luohanguo (monk fruit)
@@ -539,7 +539,7 @@ Most herbs in this group are cool in nature and are used for fever, sore throat,
 - **Harvesting and processing**: pick in autumn when the fruit turns from light green to deep green, air for a few days, then dry at low heat
 - **Storage**: the skin is thin and brittle, so handle gently; prone to mould when damp; seal and keep dry
 - **Actions**: clears heat and moistens the lung, soothes the throat and restores the voice, lubricates the intestines and relieves constipation
-- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in people with a cold, weak digestion or diarrhoea
 
 ### 4.7 Pangdahai (malva nut)
@@ -554,7 +554,7 @@ Most herbs in this group are cool in nature and are used for fever, sore throat,
 - **Harvesting and processing**: collect the seeds when the fruit is ripe and splits open; sun-dry
 - **Storage**: keep dry; protect from mould and insects
 - **Actions**: clears heat and moistens the lung, soothes the throat and restores the voice, moistens the intestines and relieves constipation
-- **Dose**: 2-3 seeds, steeped in boiling water and drunk, or decocted (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 2-3 seeds, steeped in boiling water and drunk, or decocted (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **do not drink it as a tea long-term**: it is cold in nature and loosens the bowels, and long-term use can cause diarrhoea and loss of appetite, especially in people with a cold, weak digestion; allergic reactions have been reported. Not suitable for a sore throat or hoarseness caused by a wind-cold common cold. **If hoarseness has not improved after 2 weeks, go to hospital to have your larynx examined** – do not keep relying on *Pangdahai*
 
 ---
@@ -576,7 +576,7 @@ Most herbs in this group are cool in nature and are used for fever, sore throat,
 - **Harvesting and processing**: pick in summer and autumn when the fruit is ripe; sun-dry or dry at low heat
 - **Storage**: contains volatile oil; **seal to stop the aroma escaping**; do not store for long
 - **Actions**: resolves damp and opens the appetite, warms the spleen and stops diarrhoea, regulates qi and calms the foetus
-- **Dose**: 3-6 g, **added near the end** (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-6 g, **added near the end** (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in people with yin deficiency with dry blood or strong internal fire-heat; "calming the foetus" must be decided by a doctor
 
 ### 5.2 Doukou (round cardamom)
@@ -593,13 +593,13 @@ Most herbs in this group are cool in nature and are used for fever, sore throat,
 - **Harvesting and processing**: pick when the fruit is ripe; sun-dry
 - **Storage**: as for *Sharen*: seal so the aroma does not escape
 - **Actions**: resolves damp and moves qi, warms the middle and stops vomiting, opens the appetite and aids digestion
-- **Dose**: 3-6 g, **added near the end** (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-6 g, **added near the end** (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in people with yin deficiency and dry blood
 
 ### 5.3 Caoguo (tsaoko fruit)
 
-- **Caoguo (Caoguoren, Laokou)**: Chinese 草果; *Amomum tsao-ko* Crevost et Lemaire
-- **Source**: the dried ripe fruit of *Amomum tsao-ko* Crevost et Lemaire (tsaoko), Zingiberaceae
+- **Caoguo (Caoguoren, Laokou)**: Chinese 草果; *Amomum tsaoko* Crevost et Lemaire
+- **Source**: the dried ripe fruit of *Amomum tsaoko* Crevost et Lemaire (tsaoko), Zingiberaceae
 - **Distribution and habitat**: shady, damp places under forest in valleys in Yunnan, Guangxi and Guizhou; mostly cultivated; also a common spice
 - **Key identification features**:
   - Plant: perennial clump-forming herb, 2-3 m tall; leaves in two rows, long-elliptical; flower spikes rise from the rhizome; capsules densely clustered in spikes, red when ripe
@@ -608,7 +608,7 @@ Most herbs in this group are cool in nature and are used for fever, sore throat,
 - **Harvesting and processing**: pick in autumn when the fruit is ripe, remove impurities, and sun-dry or dry at low heat
 - **Storage**: seal against damp and loss of aroma
 - **Actions**: dries damp and warms the middle, checks malaria and dispels phlegm
-- **Dose**: 3-6 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-6 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in people with yin deficiency, blood deficiency, or no cold-damp. "Checking malaria" is an ancient use: **malaria must be treated by a doctor with antimalarial drugs**; *Caoguo* will not cure it
 
 ### 5.4 Yiyiren (coix seed)
@@ -623,7 +623,7 @@ Most herbs in this group are cool in nature and are used for fever, sore throat,
 - **Harvesting and processing**: in autumn when the fruit is ripe, cut the plants, sun-dry, thresh out the fruit, sun-dry again, remove the husks, the yellowish-brown seed coat and impurities, and collect the kernels
 - **Storage**: rich in starch, **very prone to insect damage and mould**; **do not eat any that is mouldy, yellowed or smells musty** (it may contain aflatoxin, which damages the liver and causes cancer)
 - **Actions**: promotes urination and drains damp, strengthens the spleen and stops diarrhoea, relieves painful obstruction, expels pus, removes toxins and dissipates lumps
-- **Dose**: 9-30 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner); eating small amounts as a grain is generally safe
+- **Dose**: 9-30 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner); eating small amounts as a grain is generally safe
 - **Cautions**: **use with caution in pregnancy**; people short of body fluids or with dry, hard stools should not use much
 
 ### 5.5 Cheqianzi (plantain seed)
@@ -639,7 +639,7 @@ Most herbs in this group are cool in nature and are used for fever, sore throat,
 - **Harvesting and processing**: in summer and autumn when the seeds are ripe, collect the spikes, sun-dry, rub out the seeds and remove impurities. Plantain by the road may be contaminated by exhaust, dust and herbicides; collect in clean places
 - **Storage**: the seeds are tiny and easily mixed with soil and sand; keep dry
 - **Actions**: clears heat, promotes urination and relieves painful urination, drains damp and stops diarrhoea, brightens the eyes, dispels phlegm
-- **Dose**: 9-15 g, **wrapped in cloth for decoction** (put in a gauze bag before boiling; otherwise the mucilage makes the decoction thick and it burns easily) (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g, **wrapped in cloth for decoction** (put in a gauze bag before boiling; otherwise the mucilage makes the decoction thick and it burns easily) (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in people with kidney deficiency and seminal emission, or no damp-heat; people taking diuretics should ask a doctor first. With frequent or painful urination or blood in the urine, see a doctor first. For the whole plant, see [Whole herbs – *Cheqiancao*](04-whole-herbs.md#32-cheqiancao-plantain)
 
 ### 5.6 Mugua (Chinese flowering quince)
@@ -654,7 +654,7 @@ Most herbs in this group are cool in nature and are used for fever, sore throat,
 - **Harvesting and processing**: in summer and autumn when the fruit is greenish-yellow, pick it, scald in boiling water until the skin turns greyish-white, cut in half lengthwise and sun-dry (the skin wrinkles as it dries)
 - **Storage**: keep dry; protect from mould and insects
 - **Actions**: relaxes the sinews and frees the channels, harmonises the stomach and resolves damp
-- **Dose**: 6-9 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-9 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not suitable for people with pent-up internal heat or scanty dark urine; use with caution in people with excess stomach acid
 
 ---
@@ -696,7 +696,7 @@ Interior-warming herbs are warm or hot and pungent, and are used for cold pain i
 - **Harvesting and processing**: in autumn when the fruit is just ripe, cut the plants, sun-dry, thresh out the fruit and remove impurities
 - **Storage**: seal; protect from loss of aroma and from insects
 - **Actions**: dispels cold and relieves pain, regulates qi and harmonises the stomach
-- **Dose**: 3-6 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-6 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in people with yin deficiency with excess fire. A hernia or a painful, swollen testicle needs a doctor first to rule out an emergency (such as testicular torsion or a strangulated hernia)
 
 ### 6.3 Huajiao (Sichuan pepper)
@@ -712,7 +712,7 @@ Interior-warming herbs are warm or hot and pungent, and are used for cold pain i
 - **Harvesting and processing**: pick ripe fruit in autumn, sun-dry, and remove the seeds and impurities. Wear gloves when picking, to guard against the prickles
 - **Storage**: seal; protect from loss of aroma and from damp
 - **Actions**: warms the middle and relieves pain, kills parasites and relieves itching
-- **Dose**: 3-6 g; externally, an appropriate amount, decocted for fumigating and washing (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-6 g; externally, an appropriate amount, decocted for fumigating and washing (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in people with yin deficiency with excess fire; pregnant women should not use much. When fumigating and washing, take care not to scald yourself; do not use on broken skin
 
 ---
@@ -736,7 +736,7 @@ All the herbs in this group are oil-rich seeds that moisten the intestines and r
 - **Harvesting and processing**: in summer, collect ripe fruit, remove the flesh and the stone shell, take out the seeds and sun-dry
 - **Storage**: rich in oil, **very prone to oiling and insect damage**; keep cool, dark and sealed, and do not store for long; store separately, out of reach of children
 - **Actions**: descends qi, stops cough and calms wheezing, moistens the intestines and relieves constipation
-- **Dose**: 5-10 g; when the raw herb is used in a decoction, it is **added near the end** (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner). **Do not take too much internally**
+- **Dose**: 5-10 g; when the raw herb is used in a decoction, it is **added near the end** (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner). **Do not take too much internally**
 - **Cautions**: **do not eat it raw**, and do not crack apricot stones yourself to eat the kernels; babies and children must not use it on their own; use with caution in pregnant women and people with loose stools. If the symptoms above appear after eating it by mistake, call 120 at once
 
 ### 7.2 Taoren (peach kernel)
@@ -752,7 +752,7 @@ All the herbs in this group are oil-rich seeds that moisten the intestines and r
 - **Harvesting and processing**: after the fruit is ripe, collect it, remove the flesh and the stone shell, take out the seeds and sun-dry
 - **Storage**: as for *Kuxingren*, very prone to oiling; keep cool, dark and sealed
 - **Actions**: activates blood and dispels stasis, moistens the intestines and relieves constipation, stops cough and calms wheezing
-- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **use with caution in pregnancy** (it activates blood); people with heavy periods, a tendency to bleed, or taking anticoagulants or antiplatelet drugs should ask a doctor first; not suitable for people with loose stools
 
 ### 7.3 Zisuzi (perilla fruit)
@@ -767,7 +767,7 @@ All the herbs in this group are oil-rich seeds that moisten the intestines and r
 - **Harvesting and processing**: pick in autumn when the fruit is ripe, remove impurities and sun-dry
 - **Storage**: rich in oil, **prone to oiling** and turning rancid; seal, keep cool and dark
 - **Actions**: descends qi and resolves phlegm, stops cough and calms wheezing, moistens the intestines and relieves constipation
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in people with spleen deficiency and loose stools. With wheezing or difficulty breathing, see a doctor first
 - For the leaf, *Zisuye*, see [Flowers and leaves – *Zisuye*](05-flowers-and-leaves.md#42-zisuye-perilla-leaf)
 
@@ -783,7 +783,7 @@ All the herbs in this group are oil-rich seeds that moisten the intestines and r
 - **Harvesting and processing**: pick in autumn when the fruit is ripe, remove impurities and sun-dry
 - **Storage**: rich in oil, **very prone to oiling**; seal, keep cool and dark
 - **Actions**: moistens the intestines and relieves constipation
-- **Dose**: 10-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 10-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **do not eat large amounts**: eating a large amount of hemp seed at once (especially roasted with the shell on) has been reported to cause poisoning, with nausea, vomiting, diarrhoea, numbness of the limbs, restlessness or drowsiness, and in severe cases coma. Not suitable for people with spleen deficiency and diarrhoea. With long-term constipation, see a doctor to find the cause
 
 ---
@@ -804,7 +804,7 @@ All the herbs in this group are oil-rich seeds that moisten the intestines and r
 - **Harvesting and processing**: pick in autumn when the skin turns purplish-black, remove impurities and dry
 - **Storage**: prone to oiling and insect damage; store separately, out of reach of children (the kernels taste sweet, so children easily eat too many)
 - **Actions**: kills worms and dispels accumulation
-- **Dose**: *Shijunzi* 9-12 g, crushed and decocted; *Shijunzi* kernel 6-9 g, mostly in pills and powders or used alone, taken in 1-2 doses. Children: 1-1.5 kernels per year of age, roasted until fragrant and chewed, **total no more than 20 kernels a day** (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: *Shijunzi* 9-12 g, crushed and decocted; *Shijunzi* kernel 6-9 g, mostly in pills and powders or used alone, taken in 1-2 doses. Children: 1-1.5 kernels per year of age, roasted until fragrant and chewed, **total no more than 20 kernels a day** (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **do not drink strong tea while taking it** (taken together they easily cause hiccups). **An overdose** can cause hiccups (that will not stop), dizziness, nausea, vomiting and diarrhoea, and in severe cases convulsions; do not eat much, and do not eat large amounts of the raw kernels. Before deworming a child, see a doctor for a diagnosis
 
 ### 8.2 Binglang (areca nut)
@@ -820,7 +820,7 @@ All the herbs in this group are oil-rich seeds that moisten the intestines and r
 - **Harvesting and processing**: from late spring to early autumn, collect ripe fruit, boil in water and dry, remove the fruit wall, take out the seeds and dry
 - **Storage**: prone to insect damage and mould; keep dry
 - **Actions**: kills worms, dispels accumulation, moves qi, promotes urination, checks malaria
-- **Dose**: 3-10 g; for expelling tapeworms and fasciolopsis (giant intestinal fluke), 30-60 g (Chinese Pharmacopoeia, 2020 edition; **must be used under a doctor's guidance**). The large deworming dose may be used only for a short time, never long-term
+- **Dose**: 3-10 g; for expelling tapeworms and fasciolopsis (giant intestinal fluke), 30-60 g (Chinese Pharmacopoeia, 2025 edition; **must be used under a doctor's guidance**). The large deworming dose may be used only for a short time, never long-term
 - **Cautions**: overdose can cause drooling, vomiting, diarrhoea, a slow heartbeat and convulsions; **pregnant women and children must not use it on their own**; not suitable for people with spleen deficiency and loose stools or sinking qi from qi deficiency; use with caution in people with heart disease or asthma
 
 ---

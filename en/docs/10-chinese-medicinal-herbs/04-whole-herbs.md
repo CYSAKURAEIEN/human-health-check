@@ -28,7 +28,7 @@ This chapter covers 32 common whole-herb medicines (the part used is the whole p
    blood pressure or heart disease must not use it
 4. Asarum (Xixin): use only the root and rhizome (the aerial parts contain
    more aristolochic acid).
-   It is slightly toxic and the dose is very small; do not collect or use
+   Too much is poisonous and the dose is very small; do not collect or use
    it yourself
 5. Qinghao cannot replace antimalarial drugs: artemisinin is extracted and
    purified from sweet wormwood;
@@ -43,8 +43,7 @@ This chapter covers 32 common whole-herb medicines (the part used is the whole p
    aspirin must ask a doctor before using any blood-moving or
    bleeding-stopping herb
 8. Doses are the usual adult daily doses in the Chinese Pharmacopoeia
-   (2020 edition) (prepared slices, decocted in water;
-   the current edition is 2025; the current edition's text prevails).
+   (2025 edition) (prepared slices, decocted in water).
    They are given only as a reminder "not to exceed"; whether to use a
    herb and how much is decided under the guidance of a TCM practitioner
 9. Whole herbs by roads and field edges easily pick up pesticides, heavy
@@ -91,7 +90,7 @@ The "Toxicity / protection" column gives toxicity noted in the Pharmacopoeia, th
 | *Yinyanghuo* (epimedium) | Leaf | Tonifies kidney yang, strengthens sinews and bones | Liver injury has been reported | [5.3](#53-yinyanghuo-epimedium) |
 | *Roucongrong* (cistanche) | Fleshy stem with scale leaves | Tonifies kidney yang, moistens the intestines to relieve constipation | 🛡️ Wild cistanche is protected | [5.4](#54-roucongrong-cistanche) |
 | *Suoyang* (cynomorium) | Fleshy stem | Tonifies kidney yang, moistens the intestines to relieve constipation | Wild resources are scarce | [5.5](#55-suoyang-cynomorium) |
-| *Xixin* (asarum) | Root and rhizome | Releases the exterior and dispels cold, relieves pain | ⚠️ Slightly toxic; aerial parts contain aristolochic acid | [5.6](#56-xixin-asarum) |
+| *Xixin* (asarum) | Root and rhizome | Releases the exterior and dispels cold, relieves pain | ⚠️ Too much is poisonous; aerial parts contain aristolochic acid | [5.6](#56-xixin-asarum) |
 
 ---
 
@@ -115,7 +114,7 @@ Most herbs in this group are aromatic plants of the mint family (Lamiaceae) and 
 - **Harvesting and processing**: in summer and autumn, when stems and leaves are lush or the flowers have opened to the third whorl, cut on sunny days in several rounds; dry in the sun or in the shade. Shade-drying keeps the scent better
 - **Storage**: contains volatile oil, so **the scent fades the longer it is kept**; seal, keep out of light, store in a cool place, and generally keep no longer than 1 year
 - **Actions**: disperses wind-heat, clears the head and eyes, benefits the throat, vents rashes, soothes the liver and moves *qi*
-- **Dose**: 3-6 g, **added near the end** (put it in when the other herbs are almost done and boil for only a few minutes) (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-6 g, **added near the end** (put it in when the other herbs are almost done and boil for only a few minutes) (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not advisable for weak people who sweat a lot; **do not apply peppermint oil or cooling balm near the nostrils of babies and young children** (it can cause laryngeal spasm and difficulty breathing); taking large amounts while breastfeeding may reduce milk (experience)
 - For growing, see [Medicinal Plants – Mint](../04-farming-and-animal-husbandry/04-medicinal-plants.md#bohe-mint)
 
@@ -132,13 +131,13 @@ Most herbs in this group are aromatic plants of the mint family (Lamiaceae) and 
 - **Harvesting and processing**: cut when the branches and leaves are lush; **sun by day and sweat by night** (spread in the sun during the day, heap it up and cover it at night), repeating until dry
 - **Storage**: contains volatile oil; seal and keep in a cool, dry place to stop the scent escaping
 - **Actions**: aromatically transforms turbidity, harmonises the middle and stops vomiting, releases the exterior and relieves summer heat
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not advisable with yin deficiency and excess fire; for vomiting and diarrhoea with fever and thirst in summer, replace fluids first (see [Diarrhoeal infectious diseases](../01-first-aid-and-family-health/15-infectious-disease-at-home.md#diarrhoeal-infections)); dehydration, high fever or listlessness need a doctor
 
 ### 1.3 Jingjie (schizonepeta)
 
-- **Jingjie (Xiangjingjie, Jiasu)**: Chinese 荆芥; *Schizonepeta tenuisfolia* Briq.
-- **Source**: the dried aerial parts of schizonepeta, *Schizonepeta tenuisfolia* Briq. (Lamiaceae); the flower spikes used alone are called "*Jingjiesui*"
+- **Jingjie (Xiangjingjie, Jiasu)**: Chinese 荆芥; *Schizonepeta tenuifolia* Briq.
+- **Source**: the dried aerial parts of schizonepeta, *Schizonepeta tenuifolia* Briq. (Lamiaceae); the flower spikes used alone are called "*Jingjiesui*"
 - **Distribution and habitat**: mainly from Jiangsu, Zhejiang, Jiangxi, Hebei and elsewhere, mostly cultivated; occasionally wild on hillsides and by roads
 - **Key identification features**:
   - Plant: annual herb, 60-100 cm tall; stem square, with short soft hairs; **leaves opposite, pinnately divided deep into 3-5 lobes, the lobes narrow and strap-like** (clearly different from mint and Korean mint); **spikes of whorled flowers at the branch tips**, small pale purple flowers
@@ -148,7 +147,7 @@ Most herbs in this group are aromatic plants of the mint family (Lamiaceae) and 
 - **Harvesting and processing**: in summer and autumn, cut **when flowering has reached the top and the spikes are still green**; remove impurities and dry in the sun
 - **Storage**: contains volatile oil; seal and keep in a cool, dry place
 - **Actions**: releases the exterior and disperses wind, vents rashes, disperses sores
-- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not advisable for spontaneous sweating from exterior deficiency or for headache from yin deficiency; a rash with fever, difficulty breathing or facial swelling needs a doctor
 
 ### 1.4 Xiangru (mosla)
@@ -164,7 +163,7 @@ Most herbs in this group are aromatic plants of the mint family (Lamiaceae) and 
 - **Harvesting and processing**: in summer, when stems and leaves are lush and in full flower, cut on a sunny day, remove impurities and **dry in the shade**
 - **Storage**: contains volatile oil; seal and keep in a cool place
 - **Actions**: induces sweating to release the exterior, transforms damp and harmonises the middle
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: it is a fairly strong sweating herb; **do not use it for exterior deficiency with heavy sweating, or for heat illness with profuse sweating**. In heat illness with dizziness, weakness, very high body temperature or confusion, cool the person, replace fluids and get to a doctor first; do not rely on *Xiangru* alone
 
 ### 1.5 Peilan (fortune's boneset)
@@ -180,7 +179,7 @@ Most herbs in this group are aromatic plants of the mint family (Lamiaceae) and 
 - **Harvesting and processing**: cut twice in summer and autumn, remove impurities and dry in the sun
 - **Storage**: seal and keep in a cool, dry place to stop the scent escaping
 - **Actions**: aromatically transforms damp, awakens the spleen and opens the appetite, releases the exterior and relieves summer heat
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: research has found that *Peilan* contains **pyrrolizidine alkaloids** (which can damage the liver; the same class as the toxic constituents of *Gynura japonica*, *Jusanqi*), so **do not take it for long or in large amounts**; do not substitute other wild *Eupatorium* species; people with liver disease and pregnant women must not use it
 
 ### 1.6 Mahuang (ephedra)
@@ -221,7 +220,7 @@ This group contains the commonest weeds by roads and fields, and many of them ar
 - **Harvesting and processing**: from spring to autumn, **when the flowers first open**, dig up the whole plant with its root, remove impurities, wash and dry in the sun; young leaves can be picked at any time as a wild vegetable
 - **Storage**: easily gets damp and mouldy; once thoroughly dry, keep in a ventilated, dry place
 - **Actions**: clears heat and removes toxins, reduces swelling and dissipates lumps, promotes urination and relieves painful urination
-- **Dose**: 10-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 10-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: too large a dose can cause diarrhoea; not for people allergic to daisy-family plants; a red, hot, painful, swollen breast with fever (mastitis) or a lump that does not go down needs a doctor
 - For growing, see [Medicinal Plants – Dandelion](../04-farming-and-animal-husbandry/04-medicinal-plants.md#pugongying-dandelion)
 
@@ -238,7 +237,7 @@ This group contains the commonest weeds by roads and fields, and many of them ar
 - **Harvesting and processing**: collect the whole plant in spring and autumn, remove impurities and dry in the sun
 - **Storage**: keep in a ventilated, dry place; protect from damp
 - **Actions**: clears heat and removes toxins, cools the blood and reduces swelling
-- **Dose**: 15-30 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 15-30 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in people with a cold, weak constitution; boils and abscesses with spreading redness and swelling, red streaks or fever need a doctor (they may need to be cut and drained and treated with antibiotics)
 
 ### 2.3 Yuxingcao (houttuynia)
@@ -255,14 +254,14 @@ This group contains the commonest weeds by roads and fields, and many of them ar
 - **Harvesting and processing**: the fresh herb can be cut all year; for the dried herb, cut in summer when stems and leaves are lush and there are many flower spikes, remove impurities and dry in the sun
 - **Storage**: protect the dried herb from damp and seal it; the fishy smell gradually fades
 - **Actions**: clears heat and removes toxins, reduces abscesses and expels pus, promotes urination and relieves painful urination
-- **Dose**: 15-25 g, **not boiled for long**; double the dose for the fresh herb, decocted or taken as juice; for external use, a suitable amount, pounded and applied, or boiled for steaming and washing (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 15-25 g, **not boiled for long**; double the dose for the fresh herb, decocted or taken as juice; for external use, a suitable amount, pounded and applied, or boiled for steaming and washing (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: people with deficiency-cold should not take much; **severe allergic reactions have been reported with houttuynia injections**, which are different from oral slices; never use any injection yourself; a cough with high fever, shortness of breath, or pus or blood in the sputum needs a doctor
 - For growing, see [Medicinal Plants – Houttuynia](../04-farming-and-animal-husbandry/04-medicinal-plants.md#yuxingcao-fish-mint)
 
 ### 2.4 Baijiangcao (patrinia)
 
 - **Baijiangcao (Baijiang, Huanghuabaijiang, Kucai)**: Chinese 败酱草; *Patrinia scabiosifolia* Fisch. ex Trev., *P. villosa* (Thunb.) Juss.
-- **Source**: **not included in Volume I of the 2020 edition of the Chinese Pharmacopoeia**; according to local standards and traditional use: the dried whole plant of **yellow patrinia** *Patrinia scabiosifolia* Fisch. ex Trev. or **white patrinia** *P. villosa* (Thunb.) Juss. (Valerianaceae; merged into Caprifoliaceae in newer classifications). **In many parts of northern China, field sow thistle (*Qumaicai*, Asteraceae) is customarily used as "*Baijiangcao*" (*Beibaijiang*, northern Baijiang)**; the two are completely different plants
+- **Source**: **not included in Volume I of the 2025 edition of the Chinese Pharmacopoeia**; according to local standards and traditional use: the dried whole plant of **yellow patrinia** *Patrinia scabiosifolia* Fisch. ex Trev. or **white patrinia** *P. villosa* (Thunb.) Juss. (Valerianaceae; merged into Caprifoliaceae in newer classifications). **In many parts of northern China, field sow thistle (*Qumaicai*, Asteraceae) is customarily used as "*Baijiangcao*" (*Beibaijiang*, northern Baijiang)**; the two are completely different plants
 - **Distribution and habitat**: yellow and white patrinia grow on grassy hillsides, woodland edges, roadsides and in thickets in most of China
 - **Key identification features**:
   - Plant (yellow patrinia): perennial herb up to 1-2 m tall; basal leaves in a cluster, stem leaves **opposite, pinnately divided deeply or right to the midrib**; **large, flat-topped terminal clusters densely packed with many small yellow flowers** (white patrinia has white flowers and leaves mostly undivided or 3-lobed)
@@ -288,7 +287,7 @@ This group contains the commonest weeds by roads and fields, and many of them ar
 - **Harvesting and processing**: collect in summer and autumn, remove root remnants and impurities, wash, **then steam briefly or scald in boiling water before drying in the sun** (it is fleshy and juicy, so it is very hard to dry directly and rots easily)
 - **Storage**: the dried herb easily gets damp and mouldy; seal once thoroughly dry
 - **Actions**: clears heat and removes toxins, cools the blood and stops bleeding, stops dysentery
-- **Dose**: 9-15 g; for external use, a suitable amount, pounded and applied to the affected area (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner); eating it as a wild vegetable in everyday amounts is safe
+- **Dose**: 9-15 g; for external use, a suitable amount, pounded and applied to the affected area (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner); eating it as a wild vegetable in everyday amounts is safe
 - **Cautions**: cold in nature; people with a cold, weak digestion or diarrhoea should eat little; pregnant women should not eat large amounts or use it as medicine; it contains a fair amount of oxalic acid, so people with kidney stones should not eat much; diarrhoea with high fever, pus and blood in the stool or severe dehydration needs a doctor
 - For growing and eating, see [Medicinal Plants – Purslane](../04-farming-and-animal-husbandry/04-medicinal-plants.md#machixian-purslane)
 
@@ -309,13 +308,13 @@ This group contains the commonest weeds by roads and fields, and many of them ar
 - **Harvesting and processing**: cut in early autumn when stems and leaves are lush and dry in the sun; the leaves contain more active constituents than the stems, so keep as many leaves as possible when harvesting
 - **Storage**: the leaves crumble easily, so handle gently; keep in a dry place
 - **Actions**: clears heat and removes toxins, cools the blood, reduces swelling
-- **Dose**: 6-9 g; for external use, a suitable amount (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-9 g; for external use, a suitable amount (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: bitter and cold, it harms the stomach, so **do not take much or for long**; not advisable with a cold, weak digestion; it can cause rashes and other allergic reactions, and severe allergic reactions have been reported with andrographis-type injections; use with caution in pregnancy
 
 ### 2.7 Baihuasheshecao (oldenlandia)
 
 - **Baihuasheshecao (Sheshecao, Eryelü)**: Chinese 白花蛇舌草; *Hedyotis diffusa* Willd.
-- **Source**: **not included in Volume I of the 2020 edition of the Chinese Pharmacopoeia**; according to local standards: the dried whole plant of *Hedyotis diffusa* Willd. (Rubiaceae) (some local standards also include *Hedyotis tenelliflora*)
+- **Source**: **not included in Volume I of the 2025 edition of the Chinese Pharmacopoeia**; according to local standards: the dried whole plant of *Hedyotis diffusa* Willd. (Rubiaceae) (some local standards also include *Hedyotis tenelliflora*)
 - **Distribution and habitat**: field banks, paddy edges, damp open ground and roadsides south of the Yangtze
 - **Key identification features**:
   - Plant: annual, **slender, sprawling** herb, 20-50 cm tall, branching from the base; **leaves opposite, stalkless, linear**, 1-3 cm long and only 1-3 mm wide, the stipules joined at the base
@@ -341,7 +340,7 @@ This group contains the commonest weeds by roads and fields, and many of them ar
 - **Harvesting and processing**: dig up in summer and autumn when stems and leaves are lush, wash and dry in the sun
 - **Storage**: keep in a ventilated, dry place
 - **Actions**: clears heat and removes toxins, resolves stasis and promotes urination
-- **Dose**: 15-30 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 15-30 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not advisable in pregnancy (it resolves stasis); use with caution in blood deficiency. Like *Baihuasheshecao*, **it cannot replace proper cancer treatment**
 
 ### 2.9 Xiakucao (self-heal spike)
@@ -356,7 +355,7 @@ This group contains the commonest weeds by roads and fields, and many of them ar
 - **Harvesting and processing**: collect in summer when the fruit spikes turn reddish brown, remove impurities and dry in the sun
 - **Storage**: keep in a ventilated, dry place; protect from damp and insects
 - **Actions**: clears the liver and drains fire, brightens the eyes, dissipates lumps and reduces swelling
-- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: cold in nature; use with caution with a weak digestion; **if you feel a lump in the neck or breast, do not treat it yourself with a "lump-dissipating" herb; go to hospital first to find out what it is**; it has been reported to lower blood pressure, so people taking blood pressure medicines should ask a doctor first
 - For growing and more on identification in the wild, see [Medicinal Plants – Self-heal](../04-farming-and-animal-husbandry/04-medicinal-plants.md#xiakucao-self-heal)
 
@@ -373,7 +372,7 @@ This group contains the commonest weeds by roads and fields, and many of them ar
 - **Harvesting and processing**: cut in summer **before the flower spikes appear** and dry in the sun
 - **Storage**: keep in a ventilated, dry place
 - **Actions**: clears heat and drains fire, relieves restlessness and thirst, promotes urination and relieves painful urination
-- **Dose**: 6-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not advisable for weak people with cold; use with caution in pregnancy (experience); frequent, painful urination with fever, back pain or blood in the urine needs a doctor
 
 ### 2.11 Qinghao (sweet wormwood)
@@ -389,7 +388,7 @@ This group contains the commonest weeds by roads and fields, and many of them ar
 - **Harvesting and processing**: cut in autumn **in full flower**, remove old stems and **dry in the shade** (artemisinin does not stand high temperatures; do not dry in strong sun or by baking)
 - **Storage**: seal and keep in a cool, dry place
 - **Actions**: clears deficiency heat, relieves steaming-bone fever, relieves summer heat, checks malaria, relieves jaundice
-- **Dose**: 6-12 g, **added near the end** (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g, **added near the end** (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution with a weak digestion or diarrhoea
 - ⚠️ **Cannot replace antimalarial drugs**: the antimalarial drug artemisinin is **extracted and purified** from sweet wormwood and then made into artemisinin-class medicines (artesunate, artemether and others), which must be used together with other antimalarial drugs. **A decoction of *Qinghao* contains extremely little artemisinin, and what it contains is unstable; it cannot treat malaria**. Fever and chills after being in a malaria area must be seen by a doctor as soon as possible for a blood test
 
@@ -412,7 +411,7 @@ This group is used for jaundice, difficulty passing urine, urinary stones and th
 - **Harvesting and processing**: collect in spring when the seedlings are 6-10 cm tall, or cut in autumn from when the flower buds are formed until the flowers first open; remove impurities and old stems and dry in the sun
 - **Storage**: *Mianyinchen* is light and soft and easily gets damp, cakes and goes mouldy; keep in a dry place and do not crush it
 - **Actions**: clears damp-heat, benefits the gallbladder and relieves jaundice
-- **Dose**: 6-15 g; for external use, a suitable amount, boiled for steaming and washing (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-15 g; for external use, a suitable amount, boiled for steaming and washing (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution for a sallow yellow complexion from blood deficiency; **jaundice must be seen by a doctor to find its cause**; do not give newborns with jaundice a *Yinchen* decoction yourself
 
 ### 3.2 Cheqiancao (plantain)
@@ -429,7 +428,7 @@ This group is used for jaundice, difficulty passing urine, urinary stones and th
 - **Harvesting and processing**: dig up the whole plant in summer, remove soil and dry in the sun
 - **Storage**: keep in a ventilated, dry place; protect from damp
 - **Actions**: clears heat, promotes urination and relieves painful urination, expels phlegm, cools the blood, detoxifies
-- **Dose**: 9-30 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-30 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: it promotes urination, so pregnant women, people with poor kidney function and people taking diuretics should ask a doctor first; frequent, painful urination with fever, back pain or blood in the urine needs a doctor
 - For growing and more on identification in the wild, see [Medicinal Plants – Plantain](../04-farming-and-animal-husbandry/04-medicinal-plants.md#cheqiancao-plantain)
 
@@ -450,7 +449,7 @@ This group is used for jaundice, difficulty passing urine, urinary stones and th
 - **Harvesting and processing**: collect in summer and autumn, remove impurities and dry in the sun
 - **Storage**: keep in a ventilated, dry place
 - **Actions**: drains damp and relieves jaundice, promotes urination and relieves painful urination, removes toxins and reduces swelling
-- **Dose**: 15-60 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 15-60 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in diarrhoea from spleen deficiency. **Renal colic with fever, little or no urine, a large stone, or only one kidney must be seen by a doctor**; do not rely on drinking *Jinqiancao* to "pass the stone". Obstruction with infection can quickly become life-threatening
 
 ---
@@ -472,7 +471,7 @@ This group relates to menstruation, bleeding and blood stasis. **Blood-moving he
 - **Harvesting and processing**: for the fresh herb, cut from the seedling stage in spring until early summer before flowering; for the dried herb, cut in summer **when stems and leaves are lush and the flowers are not yet open or just opening**, and dry in the sun, or cut into sections and dry in the sun
 - **Storage**: keep in a ventilated, dry place; protect from damp
 - **Actions**: moves blood and regulates menstruation, promotes urination and reduces swelling, clears heat and removes toxins
-- **Dose**: 9-30 g; fresh herb 12-40 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-30 g; fresh herb 12-40 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **not in pregnancy** (the Pharmacopoeia says "use with caution in pregnancy"; it stimulates the uterus, so this book is stricter); not for people with heavy periods or a bleeding tendency; **kidney damage has been reported with large or long-term use, so people with poor kidney function must not use it**; not for people taking anticoagulant or antiplatelet drugs; heavy bleeding, fever or abdominal pain after childbirth needs a doctor
 - For growing and more on identification in the wild, see [Medicinal Plants – Motherwort](../04-farming-and-animal-husbandry/04-medicinal-plants.md#yimucao-chinese-motherwort)
 
@@ -489,7 +488,7 @@ This group relates to menstruation, bleeding and blood stasis. **Blood-moving he
 - **Harvesting and processing**: cut in summer and autumn when stems and leaves are lush and dry in the sun
 - **Storage**: keep in a ventilated, dry place
 - **Actions**: moves blood and regulates menstruation, dispels stasis and reduces abscesses, drains water and reduces swelling
-- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **not in pregnancy** (it moves blood); use with caution in blood deficiency without stasis; people taking anticoagulants should ask a doctor first. Eating *Disun* as a vegetable in everyday amounts is safe
 
 ### 4.3 Xianhecao (hairy agrimony)
@@ -505,7 +504,7 @@ This group relates to menstruation, bleeding and blood stasis. **Blood-moving he
 - **Harvesting and processing**: cut in summer and autumn when stems and leaves are lush, remove impurities and dry
 - **Storage**: keep in a ventilated, dry place
 - **Actions**: astringes and stops bleeding, checks malaria, stops dysentery, removes toxins, tonifies deficiency
-- **Dose**: 6-12 g; for external use, a suitable amount (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g; for external use, a suitable amount (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: heavy bleeding, repeated bleeding and bleeding of unknown cause (such as black stools, coughing up blood or blood in the urine) must be seen by a doctor; "checking malaria" likewise cannot replace antimalarial drugs. For stopping bleeding from injuries, see [Wound and Injury Care](../01-first-aid-and-family-health/02-wounds-and-injuries.md)
 
 ### 4.4 Xiaoji (field thistle)
@@ -521,7 +520,7 @@ This group relates to menstruation, bleeding and blood stasis. **Blood-moving he
 - **Harvesting and processing**: cut in summer and autumn when in flower, remove impurities and dry in the sun
 - **Storage**: keep in a ventilated, dry place
 - **Actions**: cools the blood and stops bleeding, disperses stasis, removes toxins and reduces abscesses
-- **Dose**: 5-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution with a cold, weak digestion or no stasis; **blood in the urine or stool, or repeated nosebleeds, must be seen by a doctor to find the cause**
 
 ### 4.5 Daji (Japanese thistle)
@@ -538,7 +537,7 @@ This group relates to menstruation, bleeding and blood stasis. **Blood-moving he
 - **Harvesting and processing**: cut the aerial parts in summer and autumn when in flower, remove impurities and dry in the sun
 - **Storage**: keep in a ventilated, dry place
 - **Actions**: cools the blood and stops bleeding, disperses stasis, removes toxins and reduces abscesses
-- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: as for *Xiaoji*
 
 ### 4.6 Mohanlian (eclipta)
@@ -554,7 +553,7 @@ This group relates to menstruation, bleeding and blood stasis. **Blood-moving he
 - **Harvesting and processing**: cut when in flower and dry in the sun
 - **Storage**: keep in a ventilated, dry place
 - **Actions**: nourishes and tonifies liver and kidney, cools the blood and stops bleeding
-- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution with a cold, weak digestion or loose stools; for any bleeding, find the cause first
 
 ---
@@ -575,7 +574,7 @@ This group comes from mixed sources: *Shenjincao* is a fern ally, *Shihu* is an 
 - **Harvesting and processing**: collect in summer and autumn when stems and leaves are lush, remove impurities and dry in the sun; cut only some of the creeping stems; do not strip a whole patch
 - **Storage**: keep in a ventilated, dry place
 - **Actions**: dispels wind and damp, relaxes the sinews and frees the channels
-- **Dose**: 3-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in pregnancy; joints that are red, hot, painful and swollen, swelling or deformity after an injury, and back or leg pain with numbness or weakness in the legs need a doctor
 
 ### 5.2 Shihu (dendrobium)
@@ -592,14 +591,14 @@ This group comes from mixed sources: *Shenjincao* is a fern ally, *Shihu* is an 
 - **Harvesting and processing**: can be harvested all year (cultivated plants). For fresh use, remove roots and soil; for dried use, remove impurities, scald briefly in boiling water or warm until soft, then rub while drying by heat or in the sun until the leaf sheaths are rubbed off, and dry
 - **Storage**: protect the dried herb from damp and insects; fresh *Shihu* can be kept planted in damp sand
 - **Actions**: benefits the stomach and generates fluids, nourishes yin and clears heat
-- **Dose**: 6-12 g; fresh herb 15-30 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g; fresh herb 15-30 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not advisable with a thick, greasy tongue coating, abdominal bloating or loose stools; not advisable at the start of a warm-febrile disease before body fluids are damaged
 - 🛡️ **Protection note**: the 2021 *List of Wild Plants under State Key Protection* puts **all wild species of the genus *Dendrobium*** under Class II state protection, with *D. flexicaule* and *D. huoshanense* under Class I; all orchids are also listed in CITES Appendix II; and *Shihu* is also on the *List of Wild Medicinal Species under State Key Protection* (grades as given in the text of the lists). **Do not dig up, buy or sell wild *Shihu***, including plants picked "while you happen to be passing" from trees or rock faces
 
 ### 5.3 Yinyanghuo (epimedium)
 
 - **Yinyanghuo (Xianlingpi, Sanzhijiuyecao)**: Chinese 淫羊藿; *Epimedium brevicornu* Maxim., *E. sagittatum* (Sieb. et Zucc.) Maxim., *E. pubescens* Maxim., *E. koreanum* Nakai
-- **Source**: the dried leaves of *Epimedium brevicornu* Maxim., *E. sagittatum* (Sieb. et Zucc.) Maxim., *E. pubescens* Maxim. or *E. koreanum* Nakai (Berberidaceae) (the 2020 edition of the Pharmacopoeia uses only the leaves; *Wushan yinyanghuo* is a separate entry)
+- **Source**: the dried leaves of *Epimedium brevicornu* Maxim., *E. sagittatum* (Sieb. et Zucc.) Maxim., *E. pubescens* Maxim. or *E. koreanum* Nakai (Berberidaceae) (the 2025 edition of the Pharmacopoeia uses only the leaves; *Wushan yinyanghuo* is a separate entry)
 - **Distribution and habitat**: hillside woodland floors, thickets and shady, damp places in Shaanxi, Gansu, Shanxi, Sichuan, Hubei, North-East China and elsewhere
 - **Key identification features**:
   - Plant: perennial herb, 20-60 cm tall, with a hard rhizome; **stem leaves mostly twice-ternate, 9 leaflets in all ("three branches, nine leaves")**, while *E. sagittatum* is once-ternate; **leaflets ovate or arrow-shaped with a heart-shaped base; the bases of the side leaflets are clearly lopsided (the outer side ear-like)**, the edges finely toothed with bristle-like teeth, nearly leathery; flowers small, spurred, white or pale yellow
@@ -608,7 +607,7 @@ This group comes from mixed sources: *Shenjincao* is a fern ally, *Shihu* is an 
 - **Harvesting and processing**: collect in summer and autumn when stems and leaves are lush; dry in the sun or in the shade
 - **Storage**: keep in a dry place; protect from damp and mould
 - **Actions**: tonifies kidney yang, strengthens sinews and bones, dispels wind-damp
-- **Dose**: 6-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not advisable with yin deficiency and excess fire; **liver injury has been reported with epimedium and with Chinese patent medicines containing it**, so do not take it for long or in large amounts, and people with liver disease must not use it; do not take it for long periods as a "virility supplement"; sexual problems can be a sign of diabetes or cardiovascular disease, so see a doctor first
 
 ### 5.4 Roucongrong (cistanche)
@@ -624,7 +623,7 @@ This group comes from mixed sources: *Shenjincao* is a fern ally, *Shihu* is an 
 - **Harvesting and processing**: dig up in spring just as the shoots break the ground, or in autumn before the ground freezes; remove the stem tip, cut into sections and dry in the sun
 - **Storage**: high in sugar, so it **easily absorbs moisture, goes mouldy and gets insect-eaten**; seal once thoroughly dry
 - **Actions**: tonifies kidney yang, benefits essence and blood, moistens the intestines to relieve constipation
-- **Dose**: 6-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not advisable with yin deficiency and excess fire or diarrhoea; not advisable for constipation from excess heat; do not take it for long periods as a "virility supplement"
 - 🛡️ **Protection note**: wild cistanche is on the 2021 *List of Wild Plants under State Key Protection* and on the *List of Wild Medicinal Species under State Key Protection* (grades as given in the text of the lists). **Digging up wild cistanche is illegal and also destroys the saxaul woodland that holds the sand in place**; choose cultivated herb when buying
 
@@ -640,7 +639,7 @@ This group comes from mixed sources: *Shenjincao* is a fern ally, *Shihu* is an 
 - **Harvesting and processing**: dig up in spring, remove the flower spike, cut into sections and dry in the sun
 - **Storage**: protect from damp and insects
 - **Actions**: tonifies kidney yang, benefits essence and blood, moistens the intestines to relieve constipation
-- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not advisable with yin deficiency and excess fire, diarrhoea from spleen deficiency, or constipation from excess heat; do not take it yourself for long periods "for virility"
 - 🛡️ **Resource note**: wild *Suoyang* has declined through over-digging, and digging it also destroys desert vegetation; some regions have local protection rules. Digging wild plants is not encouraged; use cultivated herb or herb from proper channels
 
@@ -653,12 +652,12 @@ This group comes from mixed sources: *Shenjincao* is a fern ally, *Shihu* is an 
   - Plant: **a small herb growing flat against the ground**; usually 1-2 leaves, **heart- or kidney-shaped, on long stalks**; **flowers single at the base of the leaf stalks, pressed against the ground, purplish brown, pot- or bell-shaped**, often hidden under fallen leaves; the whole plant has a pungent smell
   - Dried herb: often curled into clumps; rhizome horizontal, irregularly cylindrical, with ring-like nodes and bowl-shaped stem scars at the branch tips; roots thin and long, dense on the nodes, 10-20 cm long and about 0.1 cm across, greyish yellow; brittle, broken surface yellowish white or white; **pungent, fragrant smell; taste pungent and numbing on the tongue**
 - **Look-alikes**: related species such as *Duheng* (*A. forbesii*) and *Tuxixin* are often used as *Xixin*; other plants of the birthwort family (climbing *Aristolochia* species) also contain aristolochic acid. **"*Xixin*" collected in the mountains is often the whole plant with leaves, and may be another species**
-- **Why only the root**: aristolochic acid is concentrated in the aerial parts (the leaves), so from the 2005 edition of the Pharmacopoeia the part used for *Xixin* was changed to the root and rhizome only, and the 2020 edition keeps this. Aristolochic acid can cause irreversible kidney damage and cancer; see [*Xixin*: use only the root and rhizome](09-toxic-herbs-and-poisonous-look-alikes.md#33-xixin-use-only-the-root-and-rhizome) and [Herbs containing aristolochic acid](09-toxic-herbs-and-poisonous-look-alikes.md#3-herbs-containing-aristolochic-acid)
+- **Why only the root**: aristolochic acid is concentrated in the aerial parts (the leaves), so from the 2005 edition of the Pharmacopoeia the part used for *Xixin* was changed to the root and rhizome only, and the 2025 edition keeps this. Aristolochic acid can cause irreversible kidney damage and cancer; see [*Xixin*: use only the root and rhizome](09-toxic-herbs-and-poisonous-look-alikes.md#33-xixin-use-only-the-root-and-rhizome) and [Herbs containing aristolochic acid](09-toxic-herbs-and-poisonous-look-alikes.md#3-herbs-containing-aristolochic-acid)
 - **Harvesting and processing**: dig up in summer when the fruits are ripe or in early autumn, **remove all aerial parts** and soil, and dry in the shade
 - **Storage**: contains volatile oil; seal and keep in a cool, dry place
 - **Actions**: releases the exterior and dispels cold, dispels wind and relieves pain, opens the nasal passages, warms the lungs and transforms fluid retention
-- **Dose**: 1-3 g; as a powder, 0.5-1 g per dose; for external use, a suitable amount (Chinese Pharmacopoeia, 2020 edition). **The dose is very small; it may only be prescribed by a TCM practitioner, never used on your own**. The ancients long warned that *Xixin* must not be used in large amounts; overdose can cause headache, vomiting, restlessness, convulsions and depressed breathing
-- **Cautions**: **the Pharmacopoeia marks it as slightly toxic**; do not use it together with *Lilu* (false hellebore); not for pregnant or breastfeeding women, children or people with kidney disease; not for *qi* deficiency with heavy sweating, headache from yin deficiency, or dry cough without phlegm; do not use the whole *Xixin* plant with leaves; if the poisoning symptoms above appear, call 120 at once
+- **Dose**: 1-3 g; as a powder, 0.5-1 g per dose; for external use, a suitable amount (Chinese Pharmacopoeia, 2025 edition). **The dose is very small; it may only be prescribed by a TCM practitioner, never used on your own**. The ancients long warned that *Xixin* must not be used in large amounts; overdose can cause headache, vomiting, restlessness, convulsions and depressed breathing
+- **Cautions**: the 2025 Pharmacopoeia gives *Xixin* no toxicity mark, but **too much is poisonous and this book treats it as a toxic herb**; do not use it together with *Lilu* (false hellebore); not for pregnant or breastfeeding women, children or people with kidney disease; not for *qi* deficiency with heavy sweating, headache from yin deficiency, or dry cough without phlegm; do not use the whole *Xixin* plant with leaves; if the poisoning symptoms above appear, call 120 at once
 - 🛡️ **Protection note**: *Xixin* is on the *List of Wild Medicinal Species under State Key Protection* (grade as given in the text of the list); do not dig up wild plants
 
 ---
@@ -716,7 +715,7 @@ Before collecting whole herbs, confirm each point:
 □ Dandelion: one hollow flower stalk carries only one flower
 □ Ephedra is state-controlled: do not collect or use it; forbidden with
   high blood pressure or heart disease
-□ Xixin: use only the root and rhizome; slightly toxic; the aerial parts
+□ Xixin: use only the root and rhizome; too much is poisonous; the aerial parts
   contain aristolochic acid; do not collect or use it yourself
 □ A Qinghao decoction cannot treat malaria; malaria must be seen by a doctor
 □ Wild Shihu and cistanche are state-protected; use only cultivated herb

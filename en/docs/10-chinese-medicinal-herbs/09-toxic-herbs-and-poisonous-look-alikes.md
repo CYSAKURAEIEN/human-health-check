@@ -46,7 +46,7 @@
 
 ## Quick reference to the herbs in this chapter
 
-"Pharmacopoeia toxicity" is the toxicity noted for the herb in Volume I of the Chinese Pharmacopoeia (2020 edition); "not included" means the herb is not in the main text of Volume I of the 2020 edition. The current edition is 2025; the wording of the current edition prevails for toxicity notes and inclusion. "Danger" is this book's rough rating of the consequences of collecting or using the herb by mistake: the more ☠️, the more dangerous.
+"Pharmacopoeia toxicity" is the toxicity noted for the herb in Volume I of the Chinese Pharmacopoeia (2025 edition); "not included" means the herb is not among the herb monographs of Volume I of the 2025 edition. "Danger" is this book's rough rating of the consequences of collecting or using the herb by mistake: the more ☠️, the more dangerous.
 
 | Herb | Toxic part | Main toxic constituents | Pharmacopoeia toxicity | Danger | See |
 |------|---------|-------------|---------|---------|-----|
@@ -731,8 +731,8 @@ Aristolochic acid occurs mainly in plants of the genus *Aristolochia* (birthwort
 
 *Xixin* (asarum) is the dried root and rhizome of *Asarum heterotropoides* var. *mandshuricum*, *A. sieboldii* var. *seoulense* or *A. sieboldii* (birthwort family).
 
-- In the past the whole *Xixin* plant was often used as medicine. Research found that **aristolochic acid is concentrated mainly in the aerial parts (the leaves)**, while the root and rhizome contain very little, so from the 2005 edition of the Pharmacopoeia the medicinal part of *Xixin* was changed to **the root and rhizome only**, and the 2020 edition keeps this
-- The Pharmacopoeia itself marks *Xixin* as "slightly toxic"; it contains volatile oil (safrole and others), and too much can cause headache, vomiting, restlessness, convulsions and depressed breathing
+- In the past the whole *Xixin* plant was often used as medicine. Research found that **aristolochic acid is concentrated mainly in the aerial parts (the leaves)**, while the root and rhizome contain very little, so from the 2005 edition of the Pharmacopoeia the medicinal part of *Xixin* was changed to **the root and rhizome only**, and the 2025 edition keeps this
+- The 2025 Pharmacopoeia gives *Xixin* no toxicity mark, but it contains volatile oil (safrole and others), and too much can cause headache, vomiting, restlessness, convulsions and depressed breathing
 - "*Xixin*" you collect yourself in the mountains is often the whole plant with leaves, and may be another species of the genus (*Duheng*, *Tuxixin* and others): **do not collect or use it yourself**
 
 ### 3.4 How to recognise plants of the birthwort family

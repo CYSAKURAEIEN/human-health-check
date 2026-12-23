@@ -36,9 +36,7 @@ This chapter covers 26 commonly used bark and stem/wood medicines, in five group
    Class II wild plants under state protection; do not fell wild trees.
    Most "old agarwood" and "Hainan huanghuali" you can buy is not genuine
 6. Doses are the usual adult daily doses in the Chinese Pharmacopoeia
-   (2020 edition) (prepared slices, decocted in water;
-   the current edition is 2025 — the wording of the current edition
-   prevails).
+   (2025 edition) (prepared slices, decocted in water).
    They are only there to warn you "do not exceed this"; whether to use
    a herb, and how much, is decided under the guidance of a TCM
    practitioner
@@ -132,7 +130,7 @@ Sustainable bark stripping (taking Duzhong, Houpo and Huangbo as examples):
 - **Harvesting and processing**: Strip in April-June, scrape off the coarse outer bark, pile up to "sweat" until the inner bark turns purplish-brown, and sun-dry; for the stripping method see the start of this section — **do not ring-bark**
 - **Storage**: Does not spoil easily; keep in a ventilated, dry place, away from damp
 - **Actions**: Tonifies liver and kidney, strengthens sinews and bones, calms the foetus
-- **Dose**: 6-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Use with caution in yin deficiency with flaring fire (experience); if abdominal pain or vaginal bleeding occurs during pregnancy, you must first go to hospital to find the cause, and not rely only on "foetus-calming herbs"; *Duzhong* lowers blood pressure somewhat, so people taking blood-pressure medicines should ask a doctor first
 - 🛡️ **Protection note**: Wild *Duzhong* is on the "List of Wild Medicinal Species under State Key Protection" (the wording of the list prevails for the class); almost all the medicine now comes from cultivation; do not collect from wild trees
 
@@ -148,7 +146,7 @@ Sustainable bark stripping (taking Duzhong, Houpo and Huangbo as examples):
 - **Harvesting and processing**: Strip in April-June; dry root bark and branch bark in the shade; boil trunk bark briefly in boiling water, then pile it in a shady, damp place to "sweat" until the inner surface turns purplish-tan or brownish-tan, steam it soft, take it out, roll it into tubes and dry; for the stripping method see the start of this section
 - **Storage**: Contains volatile oil; keep in a cool, dry place so the fragrance does not escape
 - **Actions**: Dries damp and resolves phlegm, sends *qi* down and relieves fullness
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Use with caution in pregnancy; not suitable for weak people or those short of body fluids (experience); the flower of *Houpo* ("*Houpohua*") is a separate medicine
 - 🛡️ **Protection note**: *Houpo* (including notched-leaf *Houpo*) is Class II on the 2021 "List of Wild Plants under State Key Protection", and wild *Houpo* is also on the "List of Wild Medicinal Species under State Key Protection"; **do not strip wild trees**; use only cultivated bark
 
@@ -164,7 +162,7 @@ Sustainable bark stripping (taking Duzhong, Houpo and Huangbo as examples):
 - **Harvesting and processing**: Strip the bark, remove the coarse outer bark and sun-dry; for the stripping method see the start of this section — **do not ring-bark**
 - **Storage**: Keep in a ventilated, dry place, away from damp and mould
 - **Actions**: Clears heat and dries damp, purges fire and relieves steaming bone, removes toxins and treats sores
-- **Dose**: 3-12 g; for external use, a suitable amount (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-12 g; for external use, a suitable amount (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Cold in nature and bitter in taste, so **not suitable for people with a cold, weak spleen and stomach, poor appetite and diarrhoea**; contains berberine, so use with caution in people with glucose-6-phosphate dehydrogenase deficiency (favism) and in newborns
 - 🛡️ **Protection note**: *Phellodendron amurense* and *P. chinense* are both Class II on the 2021 "List of Wild Plants under State Key Protection", and wild *Huangbo* is also on the "List of Wild Medicinal Species under State Key Protection"; **do not strip wild trees**; use only cultivated bark
 
@@ -180,7 +178,7 @@ Sustainable bark stripping (taking Duzhong, Houpo and Huangbo as examples):
 - **Harvesting and processing**: Usually stripped in autumn and dried in the shade; likewise strip only from branches and trunks pruned or thinned in plantations — **do not ring-bark**
 - **Storage**: Contains volatile oil; **seal, keep out of light and store somewhere cool**; the fragrance fades the longer it is kept
 - **Actions**: Replenishes fire and assists yang, guides fire back to its source, dispels cold and relieves pain, warms and unblocks the channels
-- **Dose**: 1-5 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 1-5 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **Use with caution in people with a tendency to bleed and in pregnancy; should not be used together with *Chishizhi* (red halloysite)** (Pharmacopoeia); do not use in yin deficiency with flaring fire or with fever (experience); cassia-type barks contain coumarin, and eating large amounts for a long time (including as a spice or health supplement) may harm the liver
 
 ### 1.5 Qinpi (ash bark)
@@ -196,7 +194,7 @@ Sustainable bark stripping (taking Duzhong, Houpo and Huangbo as examples):
 - **Harvesting and processing**: Strip in spring and autumn and sun-dry; strip bark from pruned branches first
 - **Storage**: Keep in a ventilated, dry place
 - **Actions**: Clears heat and dries damp, astringes and stops dysentery, stops vaginal discharge, brightens the eyes
-- **Dose**: 6-12 g; for external use, a suitable amount, decocted and used to wash the affected area (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g; for external use, a suitable amount, decocted and used to wash the affected area (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Not suitable for people with a cold, weak spleen and stomach (experience); red, swollen, painful eyes or failing eyesight need a doctor first — do not wash your eyes with a herbal liquid on your own
 
 ### 1.6 Hehuanpi (silk tree bark)
@@ -211,7 +209,7 @@ Sustainable bark stripping (taking Duzhong, Houpo and Huangbo as examples):
 - **Harvesting and processing**: Strip in summer and autumn and sun-dry; street trees in cities are managed by the parks department — do not strip their bark at will
 - **Storage**: Keep in a ventilated, dry place
 - **Actions**: Relieves constraint and calms the mind, activates blood and reduces swelling
-- **Dose**: 6-12 g; for external use, a suitable amount, ground to powder, mixed and applied (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g; for external use, a suitable amount, ground to powder, mixed and applied (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Use with caution in pregnancy (experience); insomnia or low mood lasting more than two weeks needs a doctor — "mind-calming herbs" cannot replace treatment for depression or anxiety; *Hehuanhua* (silk tree flower) is a separate medicine
 
 ---
@@ -232,7 +230,7 @@ Root-bark medicines are the bark stripped from roots after digging, with the woo
 - **Harvesting and processing**: Dig the roots in autumn, remove the fine roots and soil, strip the root bark and sun-dry ("*Liandanpi*"); or scrape off the coarse outer bark, remove the woody core and sun-dry ("*Guadanpi*")
 - **Storage**: Contains paeonol, which evaporates easily; **seal and keep in a cool, dry place**
 - **Actions**: Clears heat and cools blood, activates blood and resolves stasis
-- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **Use with caution in pregnancy** (Pharmacopoeia); not suitable for heavy periods (experience); people taking anticoagulants should ask a doctor first
 - 🛡️ **Protection note**: Wild tree peonies of the genus *Paeonia*, such as *P. rockii*, *P. ostii*, *P. qiui* and *P. ludlowii*, are on the 2021 "List of Wild Plants under State Key Protection" (the wording of the list prevails for the class); use only cultivated tree peony for the medicine — **do not dig wild tree peonies in the mountains**
 
@@ -248,7 +246,7 @@ Root-bark medicines are the bark stripped from roots after digging, with the woo
 - **Harvesting and processing**: Dig the roots in early spring or after autumn, wash, strip the root bark and sun-dry; dig only cultivated plants or old plants removed in renewal
 - **Storage**: Keep in a ventilated, dry place, away from damp
 - **Actions**: Cools blood and relieves steaming bone, clears the lungs and lowers fire
-- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Not suitable for fever from an external wind-cold illness, or for loose stools from a cold, weak spleen and stomach (experience); a long-lasting low fever, night sweats and weight loss need checking first for tuberculosis and other causes
 
 ### 2.3 Sangbaipi (white mulberry root bark)
@@ -263,7 +261,7 @@ Root-bark medicines are the bark stripped from roots after digging, with the woo
 - **Harvesting and processing**: Dig the roots from late autumn when the leaves fall until before the buds open the next spring, **scrape off the yellowish-brown coarse bark**, split lengthwise, strip the root bark and sun-dry; take it only from old mulberry trees dug out when a cultivated mulberry field is renewed
 - **Storage**: Easily absorbs moisture, moulds and is attacked by insects; keep in a ventilated, dry place
 - **Actions**: Drains the lungs and calms wheezing, promotes urination and reduces swelling
-- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Not suitable for lung deficiency without fire, or for wind-cold cough (experience); wheezing with a tight chest, blue lips or worsening swelling must be seen by a doctor; mulberry leaf, mulberry twig and mulberry fruit are each separate medicines
 
 ### 2.4 Baixianpi (dittany root bark)
@@ -278,7 +276,7 @@ Root-bark medicines are the bark stripped from roots after digging, with the woo
 - **Harvesting and processing**: Dig the roots in spring and autumn, remove soil and coarse bark, strip the root bark and dry
 - **Storage**: Keep in a ventilated, dry place, away from damp
 - **Actions**: Clears heat and dries damp, dispels wind and removes toxins
-- **Dose**: 5-10 g; for external use, a suitable amount, as a decoction for washing or as a powder to apply (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g; for external use, a suitable amount, as a decoction for washing or as a powder to apply (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **There are many reports from China and abroad of liver damage caused by taking *Baixianpi* (and Chinese patent medicines containing it) by mouth**; people with liver disease must not use it; do not take it yourself long term or in large amounts; if tiredness, poor appetite, dark urine or yellow skin or eyes appear while taking it, stop at once and see a doctor; not suitable for people with a cold, weak spleen and stomach
 
 ### 2.5 Wujiapi (acanthopanax root bark)
@@ -297,7 +295,7 @@ Root-bark medicines are the bark stripped from roots after digging, with the woo
 - **Harvesting and processing**: Dig the roots in summer and autumn, wash, strip the root bark and sun-dry
 - **Storage**: Keep in a ventilated, dry place, away from damp and insects
 - **Actions**: Dispels wind and damp, tonifies liver and kidney, strengthens sinews and bones, promotes urination and reduces swelling
-- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Use with caution in yin deficiency with flaring fire (experience); *Ciwujia* (Siberian ginseng, *Eleutherococcus senticosus*) is a separate medicine, using the root and rhizome or the stem
 
 ![Wujiapi and Xiangjiapi compared: plant, root bark and smell](../../images/acanthopanax-vs-periploca.svg)
@@ -320,8 +318,8 @@ This group is young twigs with their bark and woody vine stems, mostly collected
 - **Look-alikes**: Young twigs of other plants of the laurel family have a weaker smell and no sweetness; look for "red bark, square pith, sweet and pungent"
 - **Harvesting and processing**: Collect in spring and summer, remove the leaves and sun-dry, or slice and sun-dry; take pruned branches from cultivated cassia trees without harming the main trunk
 - **Storage**: Contains volatile oil; seal and keep in a cool, dry place
-- **Actions**: Induces sweating and releases the muscles, warms and unblocks the channels, assists yang and transforms *qi*, calms surging *qi* and sends counterflow down
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Actions**: Induces sweating and releases the muscles, warms and unblocks the channels, assists yang and transforms *qi*, calms surging and directs *qi* downwards
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **Use with caution in pregnancy** (Pharmacopoeia); not suitable for fever with thirst, a sore, swollen throat or a tendency to bleed (experience)
 
 ### 3.2 Sangzhi (mulberry twig)
@@ -334,7 +332,7 @@ This group is young twigs with their bark and woody vine stems, mostly collected
 - **Harvesting and processing**: Collect in late spring and early summer, remove the leaves and sun-dry, or slice while fresh and sun-dry; branches pruned from mulberry fields in winter can also be used
 - **Storage**: Keep in a ventilated, dry place, away from mould and insects
 - **Actions**: Dispels wind and damp, benefits the joints
-- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: A joint that suddenly becomes red, swollen, hot and painful (gout, septic arthritis), or deformed joints, need a doctor first to find the cause
 
 ### 3.3 Jixueteng (spatholobus stem)
@@ -352,7 +350,7 @@ This group is young twigs with their bark and woody vine stems, mostly collected
 - **Harvesting and processing**: Collect in autumn and winter, remove branches and leaves, slice and sun-dry
 - **Storage**: Keep in a ventilated, dry place
 - **Actions**: Activates and tonifies blood, regulates menstruation and relieves pain, relaxes the sinews and unblocks the collaterals
-- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Use with caution in pregnancy; not suitable for heavy periods or a tendency to bleed; people taking anticoagulants should ask a doctor first (experience); "tonifying blood" is no substitute for finding and treating the cause of anaemia
 
 ### 3.4 Daxueteng (sargentodoxa stem)
@@ -367,7 +365,7 @@ This group is young twigs with their bark and woody vine stems, mostly collected
 - **Harvesting and processing**: Collect in autumn and winter, remove side branches, cut into sections and dry
 - **Storage**: Keep in a ventilated, dry place
 - **Actions**: Clears heat and removes toxins, activates blood, dispels wind and relieves pain
-- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **Use with caution in pregnancy** (Pharmacopoeia); TCM uses it for "intestinal abscess", but **constant pain in the lower right abdomen with fever (possibly appendicitis) must be seen by a doctor** — do not rely only on herbs
 
 ### 3.5 Rendongteng (honeysuckle stem)
@@ -385,7 +383,7 @@ This group is young twigs with their bark and woody vine stems, mostly collected
 - **Harvesting and processing**: Cut in autumn and winter and sun-dry; branches pruned from cultivated honeysuckle are a good source
 - **Storage**: Keep in a ventilated, dry place
 - **Actions**: Clears heat and removes toxins, disperses wind and unblocks the collaterals
-- **Dose**: 9-30 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-30 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Not suitable for people with a cold, weak spleen and stomach or frequent diarrhoea (experience)
 
 ### 3.6 Shouwuteng (fleeceflower stem)
@@ -400,7 +398,7 @@ This group is young twigs with their bark and woody vine stems, mostly collected
 - **Harvesting and processing**: Cut in autumn and winter, remove the remaining leaves, tie in bundles or cut into sections while fresh, and dry
 - **Storage**: Keep in a ventilated, dry place
 - **Actions**: Nourishes blood and calms the mind, dispels wind and unblocks the collaterals
-- **Dose**: 9-15 g; for external use, a suitable amount, decocted and used to wash the affected area (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g; for external use, a suitable amount, decocted and used to wash the affected area (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: There are many reports of *Heshouwu* causing **liver damage**; *Shouwuteng* comes from the same plant, and although its risk is lower, **do not take it yourself long term or in large amounts**; people with liver disease must not use it; if tiredness, yellow urine or yellow eyes appear while taking it, stop at once and see a doctor; long-lasting insomnia needs a doctor to find the cause
 
 ### 3.7 Gouteng (uncaria stem with hooks)
@@ -414,7 +412,7 @@ This group is young twigs with their bark and woody vine stems, mostly collected
 - **Harvesting and processing**: Collect in autumn and winter, **remove the leaves and cut into sections** (each section with a hook), and sun-dry; cut only the branch sections with hooks, do not pull up the vine by the roots
 - **Storage**: Keep in a ventilated, dry place
 - **Actions**: Calms wind and stops convulsions, clears heat and calms the liver
-- **Dose**: 3-12 g, **added near the end** (long boiling destroys the active constituents) (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-12 g, **added near the end** (long boiling destroys the active constituents) (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Use with caution in people with a cold, weak spleen and stomach (experience); *Gouteng* lowers blood pressure somewhat, so people taking blood-pressure medicines should ask a doctor first; **a child with high fever and convulsions, or an adult with sudden headache and dizziness, a drooping mouth or eye, or weakness in a limb (possibly a stroke): call 120 at once**
 
 ### 3.8 Luoshiteng (star jasmine stem)
@@ -429,7 +427,7 @@ This group is young twigs with their bark and woody vine stems, mostly collected
 - **Harvesting and processing**: Cut from winter to the following spring, remove impurities and sun-dry
 - **Storage**: Keep in a ventilated, dry place
 - **Actions**: Dispels wind and unblocks the collaterals, cools blood and reduces swelling
-- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Plants of the oleander family often contain toxic constituents, so **do not exceed the dose or take it long term** (experience); not suitable in pregnancy; oleander itself is highly poisonous, see [Oleander](09-toxic-herbs-and-poisonous-look-alikes.md#415-jiazhutao-oleander)
 
 ### 3.9 Chuanmutong (clematis stem)
@@ -439,7 +437,7 @@ This group is young twigs with their bark and woody vine stems, mostly collected
 - **Distribution and habitat**: Forest edges on hillsides and scrub in Sichuan, Guizhou, Hunan, Hubei, Shaanxi, Gansu and elsewhere
 - **Key identification features**:
   - Plant: Woody vine (genus *Clematis*); **leaves opposite**, with three leaflets; Armand's clematis is an evergreen vine with leathery leaflets and white flowers; mountain clematis is a deciduous vine with white or pink-tinged flowers; **the achenes have long feathery tails at the tip**, in clusters like white pompoms
-  - Crude drug: Long and cylindrical, slightly twisted, 2-3.5 cm across; surface yellowish-brown or yellowish-tan, with lengthwise grooves and ridges; nodes mostly swollen, with leaf scars and side-branch scars; remaining bark tears easily; very hard, not easy to snap; slices 2-4 mm thick, **with ragged edges; remaining bark yellowish-brown, wood pale yellowish-brown or pale yellow with yellowish-white radiating lines and cracks, packed with vessel pores between them; pith rather small**, off-white or yellowish-brown, occasionally hollow; faint smell, taste bland
+  - Crude drug: Long and cylindrical, slightly twisted, 50-100 cm long, 1-5 cm across; surface yellowish-brown or yellowish-tan, with lengthwise grooves and ridges; nodes mostly swollen, with leaf scars and side-branch scars; remaining bark tears easily; very hard, not easy to snap; slices 2-4 mm thick, **with ragged edges; remaining bark yellowish-brown, wood pale yellowish-brown or pale yellow with yellowish-white radiating lines and cracks, packed with vessel pores between them; pith rather small**, off-white or yellowish-brown, occasionally hollow; faint smell, taste bland
 - **Look-alikes (deadly)**: ***Guanmutong*** — the vine stem of *Aristolochia manshuriensis* (birthwort family), which **contains aristolochic acid**. Before 2003 it was widely used as "*Mutong*" and caused a wave of cases of aristolochic acid nephropathy (kidney failure); **from 2003 the state withdrew its medicinal standard**. Kidney damage from aristolochic acid is irreversible, and it also causes urothelial cancer:
   - The broken surface of *Guanmutong* is **yellow, with many vessel pores arranged in several neat rings and radiating rays, like a spider's web**; rubbing the remaining coarse bark gives a **camphor-like smell**, taste bitter
   - The broken surface of *Chuanmutong* is pale yellowish-brown, with irregular lines and cracks; faint smell, taste bland
@@ -448,7 +446,7 @@ This group is young twigs with their bark and woody vine stems, mostly collected
 - **Harvesting and processing**: Collect in spring and autumn, remove the coarse bark and sun-dry, or cut into thin slices while fresh and sun-dry
 - **Storage**: Keep in a ventilated, dry place
 - **Actions**: Promotes urination and relieves painful urination, clears the heart and relieves restlessness, unblocks menstruation and promotes milk flow
-- **Dose**: 3-6 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-6 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Use with caution in pregnancy; not suitable for depleted essence, absence of damp-heat, or passing too much urine (experience); frequent, painful urination with fever, back pain or blood in the urine needs a doctor
 
 ---
@@ -471,7 +469,7 @@ These two medicines are neither "bark" nor "wood": *Tongcao* is the pith at the 
 - **Harvesting and processing**: Cut the stems in autumn, cut into sections, **take out the pith while fresh**, straighten it and sun-dry
 - **Storage**: Light, fragile and easily absorbs moisture; **pack in boxes or cloth bags and keep somewhere dry, protected from crushing and damp**
 - **Actions**: Clears heat and promotes urination, frees the *qi* and promotes milk flow
-- **Dose**: 3-5 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-5 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **Use with caution in pregnancy** (Pharmacopoeia); a red, swollen, hot, painful breast with a hard lump and fever (mastitis) needs a doctor
 
 ### 4.2 Zhuru (bamboo shavings)
@@ -486,7 +484,7 @@ These two medicines are neither "bark" nor "wood": *Tongcao* is the pith at the 
 - **Harvesting and processing**: Can be collected and prepared all year round: take a fresh culm, remove the outer skin, and **scrape the slightly green middle layer into strands** ("loose *Zhuru*", *san zhuru*), or shave it into thin strips and tie them in bundles ("neat *Zhuru*", *qi zhuru*); dry in the shade; when cutting bamboo choose old culms of 3 years or more, not new ones
 - **Storage**: Easily absorbs moisture and goes mouldy; **keep somewhere dry, away from damp and insects**
 - **Actions**: Clears heat and resolves phlegm, relieves restlessness, stops vomiting
-- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Not suitable for vomiting from stomach cold (experience); **frequent, severe vomiting in early pregnancy, vomiting even water, passing little urine and losing weight (hyperemesis gravidarum) must be treated in hospital with a drip**; vomiting with severe abdominal pain, headache or fever also needs the cause found first
 
 ---
@@ -522,7 +520,7 @@ The bottom line for this group:
 - **Harvesting and processing**: Usually felled in autumn; remove the white sapwood and dry; use cultivated trees
 - **Storage**: Does not spoil easily; keep somewhere dry
 - **Actions**: Activates blood and removes stasis, reduces swelling and relieves pain
-- **Dose**: 3-9 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-9 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **Use with caution in pregnancy** (Pharmacopoeia); not suitable for heavy periods or a tendency to bleed; people taking anticoagulants should ask a doctor first (experience); for swelling and pain from an injury, first deal with it as in [First Aid and Family Health](../01-first-aid-and-family-health/README.md); a fracture needs a doctor
 
 ### 5.2 Jiangxiang (dalbergia heartwood)
@@ -538,7 +536,7 @@ The bottom line for this group:
 - **Harvesting and processing**: Can be collected all year round; remove the sapwood and dry in the shade; **use only wood from legal cultivation with proof of origin**
 - **Storage**: Keep in a cool, dry place so the fragrance does not escape
 - **Actions**: Resolves stasis and stops bleeding, regulates *qi* and relieves pain
-- **Dose**: 9-15 g, **added near the end**; for external use, a suitable amount, ground to a fine powder and applied to the affected area (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g, **added near the end**; for external use, a suitable amount, ground to a fine powder and applied to the affected area (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Use with caution in pregnancy; not suitable for yin deficiency with flaring fire or a tendency to bleed (experience); chest pain or chest tightness that does not ease (possibly a heart attack): **call 120 at once** — do not delay by relying on "*qi*-regulating, pain-relieving" herbs
 - 🛡️ **Protection note**: *Dalbergia odorifera* is Class II on the 2021 "List of Wild Plants under State Key Protection"; wild trees have been poached almost to extinction because of the "*huanghuali*" craze. **Do not fell or buy wild *Dalbergia odorifera***, and do not buy "medicine" from rosewood or collectors' markets
 
@@ -554,7 +552,7 @@ The bottom line for this group:
 - **Harvesting and processing**: After felling, cut the wood into sections and remove the bark and sapwood; from cultivated trees
 - **Storage**: Seal and keep in a cool, dry place so the fragrance does not escape
 - **Actions**: Moves *qi* and warms the middle, opens the appetite and relieves pain
-- **Dose**: 2-5 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 2-5 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Not suitable for yin deficiency with flaring fire or a tendency to bleed (experience); do not take sandalwood essential oil by mouth, and do not put large amounts directly on the skin
 - 🛡️ **Resource note**: Sandalwood has declined sharply through over-felling in its native range, and India and other countries strictly control its felling and export; medicinal use in China relies on cultivation
 
@@ -568,7 +566,7 @@ The bottom line for this group:
   - **How "resin forms" (*jiexiang*)**: Healthy *Aquilaria* wood is white and has no fragrance; **only after the trunk is injured (by lightning, insects, knife cuts or fungal infection) does the wood around the wound secrete resin, which over many years builds up to form the blackish-brown, fragrant "*Chenxiang*"**. So the medicine is "wood containing resin", not a whole block of wood
   - Crude drug: Irregular chunks, slices or helmet-shaped pieces, some in small fragments; surface uneven, with knife marks, occasionally with holes; **showing a pattern of blackish-brown resin alternating with yellowish-white wood**; the surfaces of holes and hollows mostly look like rotten wood; fairly firm, broken surface splintery; **aromatic smell, taste bitter**
   - **Fire test**: When lit it **gives thick smoke and a strong fragrance, and black oily matter oozes out**
-- **Artificial resin induction**: Medicinal *Chenxiang* now comes mainly from cultivated *Aquilaria sinensis*, using methods such as drilling holes, inoculating with fungal agents and infusing liquids to promote resin formation (the Chinese Pharmacopoeia, 2020 edition, requires an alcohol-soluble extract content of not less than 10%; artificially induced material may be used as medicine as long as it meets the quality standard). This is the right way to protect wild trees
+- **Artificial resin induction**: Medicinal *Chenxiang* now comes mainly from cultivated *Aquilaria sinensis*, using methods such as drilling holes, inoculating with fungal agents and infusing liquids to promote resin formation (the Chinese Pharmacopoeia, 2025 edition, requires an alcohol-soluble extract content of not less than 10%; artificially induced material may be used as medicine as long as it meets the quality standard). This is the right way to protect wild trees
 - **Fakes (many)**:
   - Glue or oil injection: Agarwood oil, rosin, pigments and the like are injected into, or used to soak, ordinary wood or low-resin *Aquilaria* wood, to make it heavier and darker; when cut, the colour differs inside and out, and in the fire test it gives black smoke and a pungent smell of burning glue
   - Other woods carved and dyed black and passed off as it; "sinking in water" does not prove it is *Chenxiang* (wood injected with heavy material also sinks)
@@ -576,7 +574,7 @@ The bottom line for this group:
 - **Harvesting and processing**: Can be collected all year round; cut out the resin-containing wood, remove the parts without resin, and dry in the shade
 - **Storage**: Seal and keep in a cool, dry place so the fragrance does not escape
 - **Actions**: Moves *qi* and relieves pain, warms the middle and stops vomiting, helps the kidneys grasp *qi* and calms wheezing
-- **Dose**: 1-5 g, **added near the end** (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 1-5 g, **added near the end** (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Use with caution in yin deficiency with flaring fire, or *qi* deficiency with sinking (experience); **it is expensive — do not pay high prices for "old agarwood" as a health product**; worsening wheezing and breathlessness or chest pain need a doctor
 - 🛡️ **Protection note**: **All species of the genus *Aquilaria* have been listed in Appendix II of CITES (the Convention on International Trade in Endangered Species of Wild Fauna and Flora) since 2004**, and international trade needs a permit; *Tuchenxiang* (*Aquilaria sinensis*) is Class II on the 2021 "List of Wild Plants under State Key Protection". Wild *Aquilaria sinensis* has become very rare because of "cutting for resin" and "felling trees to look for resin"; **do not fell, cut or buy wild *Aquilaria sinensis***
 

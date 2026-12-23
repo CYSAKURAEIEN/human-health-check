@@ -9,8 +9,7 @@ This chapter continues Chapter 01, "Roots and Rhizomes (Part 1)". General method
 ```
 1. This chapter is an identification reference, not a guide to using medicines.
    The amounts are the usual daily adult amounts in the Chinese Pharmacopoeia
-   (2020 edition) (the current edition is the 2025 edition; the current text
-   takes precedence), given only as a reminder "not to take too much".
+   (2025 edition), given only as a reminder "not to take too much".
    Whether to use a herb and how much: decide under the guidance of a
    TCM practitioner
 
@@ -43,7 +42,7 @@ This chapter continues Chapter 01, "Roots and Rhizomes (Part 1)". General method
 
 ## Quick reference table for this chapter
 
-"Toxicity/protection" column: "toxic" follows the Chinese Pharmacopoeia (2020 edition); 🛡️ means the wild plant is protected by national law or scarce, so do not dig it from the wild.
+"Toxicity/protection" column: "toxic" follows the Chinese Pharmacopoeia (2025 edition); 🛡️ means the wild plant is protected by national law or scarce, so do not dig it from the wild.
 
 | Herb | Part used | Main actions | Toxicity/protection | See |
 |------|---------|---------|----------|-----|
@@ -287,7 +286,7 @@ Most of this group are rhizomes, root tubers and bulbs of plants in the lily fam
 - **Distribution and habitat**: Zhejiang, Fujian, Hunan, Hubei, Guangdong, Guangxi, Sichuan, Guizhou, Yunnan; **grows on old tree trunks or on rocks**
 - **Key identification features**:
   - Plant: an epiphytic fern; the rhizome is fleshy, creeping, densely covered with brownish-yellow scales; it has two kinds of fronds: **withered-looking yellow-brown, stalkless "sterile fronds" shaped like oak leaves** that press against the rhizome (they collect fallen leaves and humus), and green, deeply pinnately lobed "fertile fronds" with round spore clusters on the underside on both sides of the midrib
-  - Dried herb: flat, long strips, often curved and branched, 5-15 cm long, 1-1.5 cm wide; surface densely covered with small dark brown scales, soft like hair (brownish where singed); round leaf scars on both sides and on top
+  - Dried herb: flat, long strips, often curved and branched, 4-20 cm long, 1-2 cm wide; surface densely covered with small dark brown scales, soft like hair (brownish where singed); round leaf scars on both sides and on top
   - Light, brittle, breaks easily; **cut surface reddish-brown, with yellow dot-like vascular bundles arranged in a ring**; faint smell; taste bland, slightly astringent
 - **Harvesting and processing**: can be gathered all year; remove the soil and dry, or also singe off the hairs (scales)
 - **Storage**: protect from damp and insects
@@ -312,10 +311,10 @@ Most of this group invigorate blood or move qi, and **many are forbidden or to b
   - Dried herb: irregular flattened balls, 0.5-1.5 cm in diameter; surface yellow or yellowish-brown, with irregular net-like wrinkles; a slightly sunken stem scar at the top, often a knobbly bump at the bottom
   - Hard and brittle; **cut surface yellow, horn-like, with a waxy lustre**; faint smell; bitter taste
 - **Look-alikes**: there are many *Corydalis* species, many containing alkaloids and poisonous, with tubers of similar appearance; do not dig and use "Yuanhu" found in the wild yourself; use the genuine cultivated herb
-- **Harvesting and processing**: dig in early summer when the stems and leaves have withered, remove the fibrous roots, wash, boil until no white core remains, take out and sun-dry
+- **Harvesting and processing**: dig in early summer when the stems and leaves have withered, remove the fibrous roots, wash, boil or steam until no white core remains, take out and sun-dry
 - **Storage**: protect from damp and insects
 - **Actions**: invigorates blood, moves qi, relieves pain. Used for pain in the chest, flanks and abdomen, chest obstruction with heart pain, absent or painful periods, stasis after childbirth, and swelling and pain from knocks and falls
-- **Dose**: 3-10 g; ground to powder and swallowed, 1.5-3 g each time (use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g; ground to powder and swallowed, 1.5-3 g each time (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: pregnant women should ask a doctor before use; do not combine it yourself with sedatives, sleeping pills or painkillers (all depress the central nervous system); for severe or persistent abdominal pain see a doctor first to find the cause, and do not mask it with painkillers
 
 ### 3.2 Yujin (curcuma root tuber)
@@ -325,7 +324,7 @@ Most of this group invigorate blood or move qi, and **many are forbidden or to b
 - **Distribution and habitat**: Rui'an in Zhejiang (Wenyujin), Sichuan (Huangsiyujin), Guangxi (Guiyujin); all cultivated
 - **Key identification features**:
   - Plant: tall herbs of the ginger family with large, long-elliptic leaves; **the tips of the fibrous roots swell into spindle-shaped tubers**, and these tubers are *Yujin*
-  - Wenyujin: oblong or ovoid, slightly flattened, tapering at both ends, 3.5-7 cm long; surface greyish-brown or greyish-tan with lengthwise wrinkles; firm; **cut surface greyish-brown, horn-like**, endodermis ring distinct; faintly fragrant; taste slightly bitter
+  - Wenyujin: oblong or ovoid, slightly flattened, tapering at both ends, 2.5-8.5 cm long; surface greyish-brown or greyish-tan with lengthwise wrinkles; firm; **cut surface greyish-brown, horn-like**, endodermis ring distinct; faintly fragrant; taste slightly bitter
   - Huangsiyujin: spindle-shaped, **cut surface orange-yellow**, the outer part brownish-yellow to brownish-red; aromatic; taste pungent and hot
 - **Same plant, different medicines**: the rhizome of turmeric is "*Jianghuang*", its root tuber is "Huangsiyujin"; the rhizome of *C. wenyujin* is "*Ezhu*" (Wen'ezhu) or "Pianjianghuang", its root tuber is "Wenyujin"
 - **Harvesting and processing**: dig in winter after the stems and leaves have withered, remove the soil and fine roots, steam or boil until cooked through, and dry

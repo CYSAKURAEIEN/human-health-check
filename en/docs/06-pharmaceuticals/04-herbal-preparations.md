@@ -25,9 +25,8 @@ How to read this chapter:
   and see the doctor first; this chapter is for reference when medicines cannot be
   bought and no doctor can be found
 - The amounts given in this chapter are the usual range of dried herb per day for an adult,
-  according to the 2020 edition of the Chinese Pharmacopoeia,
-  consistent with the chapter on medicinal plants
-  (the current edition is the 2025 edition; the current text takes precedence);
+  according to the 2025 edition of the Chinese Pharmacopoeia,
+  consistent with the chapter on medicinal plants;
   they are only a reminder "not to exceed the dose"; whether to use a herb and how much
   should follow the guidance of a TCM practitioner
 - Children, older people, pregnant and breastfeeding women, people with liver or
@@ -1082,7 +1081,7 @@ The toxic herbs you will meet in this chapter and in common folk remedies: **do 
 | *Zhusha*, *Xionghuang*, *Huangdan* (contain mercury, arsenic, lead) | Heavy-metal poisoning; the damage is hard to reverse | Do not take by mouth, do not give to children; do not make plasters containing red lead |
 | *Guanmutong* (Aristolochia manshuriensis), *Guangfangji* (Aristolochia fangchi), *Qingmuxiang* (Aristolochia debilis root), *Madouling* (Aristolochia fruit, birthwort) | Aristolochic acid causes kidney failure and cancer | Do not gather plants yourself whose names contain "*mutong*" or "*fangji*" |
 | *Heshouwu* (especially raw) | Liver damage | Do not take it on your own for long periods; people with liver disease should not use it |
-| *Xixin* | Marked slightly toxic in the Pharmacopoeia; too much can cause fits and depressed breathing | Use only the root and rhizome, not the whole plant with leaves (the leaves contain aristolochic acid); the dose is very small; only on the prescription of a TCM practitioner |
+| *Xixin* | The dose is very small; too much can cause fits and depressed breathing | Use only the root and rhizome, not the whole plant with leaves (the leaves contain aristolochic acid); the dose is very small; only on the prescription of a TCM practitioner |
 | *Shanglu*, *Mantuoluo* (*Yangjinhua*, Datura metel flower), *Gansui*, *Daji*, *Yuanhua*, *Badou*, *Banmao* | Highly toxic or violently purgative | Do not use |
 
 ```

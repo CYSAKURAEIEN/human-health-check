@@ -22,7 +22,7 @@ What this chapter cannot do:
 
 For prescriptions, decoction methods, processing and incompatibilities see [Chinese Herbal Preparations](../06-pharmaceuticals/04-herbal-preparations.md); they are not repeated here. For eating wild plants or poisonous mushrooms by mistake see [Poisonous Mushrooms and Wild Plant Poisoning](../03-wilderness-survival/09-poisonous-mushrooms-and-wild-plants.md).
 
-**How to read the doses in this chapter**: the "usual dose" given for each plant is the usual adult daily range of the dried herb in the Chinese Pharmacopoeia (checked against the 2020 edition; the current edition is 2025, and its text takes precedence). It is there only to remind you "do not exceed this", not to invite you to treat yourself. **Whether to use a herb, and how much, follows the Pharmacopoeia and the guidance of a TCM practitioner**; children, older people and frail people need smaller doses, which a doctor must decide.
+**How to read the doses in this chapter**: the "usual dose" given for each plant is the usual adult daily range of the dried herb in the Chinese Pharmacopoeia (checked against the 2025 edition). It is there only to remind you "do not exceed this", not to invite you to treat yourself. **Whether to use a herb, and how much, follows the Pharmacopoeia and the guidance of a TCM practitioner**; children, older people and frail people need smaller doses, which a doctor must decide.
 
 ---
 

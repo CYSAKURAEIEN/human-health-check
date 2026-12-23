@@ -35,9 +35,7 @@ This chapter covers 18 common animal medicines, 7 protected-animal medicines and
    do not use a white crystal of unknown origin as Mangxiao — nitrite and
    saltpetre look similar
 7. Doses are the usual adult daily doses in the Chinese Pharmacopoeia
-   (2020 edition)
-   (the current edition is 2025 — the wording of the current edition
-   prevails).
+   (2025 edition).
    They are only there to warn you "do not exceed this"; whether to use
    a medicine, and how much, is decided under the guidance of a TCM
    practitioner
@@ -112,7 +110,7 @@ Shells are hard, so in a decoction most of them are **decocted first** (boiled f
 - **Harvesting and processing**: On the farm, trained staff saw off the velvet in summer and autumn; after processing it is dried in the shade or oven-dried. Sawing velvet requires anaesthesia and restraint, with a risk of bleeding and of injury to people, so it may only be done by trained farm staff
 - **Storage**: Seal and keep in a cool, dry place; **protect from insects** (the General Principles mention storing it with *Huajiao* (Sichuan pepper), see [Common pests and what to do](./00-general-principles.md#63-common-pests-and-what-to-do))
 - **Actions**: Strengthens kidney yang, replenishes essence and blood, strengthens sinews and bones, regulates the *chong* and *ren* vessels, draws out toxins from sores
-- **Dose**: 1-2 g, ground to powder and taken mixed with water (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 1-2 g, ground to powder and taken mixed with water (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Warm and hot in nature: not suitable for people with fever, yin deficiency with flaring fire (hot palms and soles, dry mouth, night sweats), high blood pressure or bleeding (experience); **start with a small amount** — a sudden large dose can cause dizziness, nosebleeds and so on (experience). Do not drink "deer velvet steeped in liquor" in large amounts over a long time
 
 ### 1.2 Ejiao (donkey-hide gelatin)
@@ -128,13 +126,13 @@ Shells are hard, so in a decoction most of them are **decocted first** (boiled f
 - **Harvesting and processing**: Made in factories; you cannot make *Ejiao* of medicinal quality yourself. This book does not describe how to boil the gelatin
 - **Storage**: Keep closed in a cool, dry place; **it does not tolerate damp or heat**: damp makes it soft and mouldy, too dry and it cracks
 - **Actions**: Tonifies blood and nourishes yin, moistens dryness, stops bleeding
-- **Dose**: 3-9 g, **melted and added** (dissolved in boiling water or yellow rice wine and stirred into the decoction, not boiled with the other herbs) (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-9 g, **melted and added** (dissolved in boiling water or yellow rice wine and stirred into the decoction, not boiled with the other herbs) (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: It is rich and cloying, and not suitable for people with **indigestion, bloating, loose stools or a thick, greasy tongue coating** (experience). **Anaemia needs its cause found first** — iron-deficiency anaemia needs iron, blood loss needs the bleeding stopped; *Ejiao* cannot replace tests and treatment, see [Nutrition and nutritional deficiency diseases](../07-everyday-living-skills/02-nutrition-and-deficiency-diseases.md)
 
 ### 1.3 Guijia (tortoise shell)
 
-- **Guijia (Guiban, Guike)**: Chinese 龟甲; *Chinemys reevesii* (Gray)
-- **Source**: The upper shell (carapace) and lower shell (plastron) of the Reeves' turtle *Chinemys reevesii* (Gray) (Testudinidae, tortoise family)
+- **Guijia (Guiban, Guike)**: Chinese 龟甲; *Mauremys reevesii* (Gray)
+- **Source**: The upper shell (carapace) and lower shell (plastron) of the Reeves' turtle *Mauremys reevesii* (Gray) (*Chinemys reevesii* in older editions of the Pharmacopoeia) (Testudinidae, tortoise family)
 - 🛡️ **The wild Reeves' turtle is a Class II wild animal under state key protection** (2021 list, "wild populations only"); the medicine should come from captive breeding. **Do not catch wild turtles and do not buy wild turtles**; most other turtle species (especially the golden coin turtle, the big-headed turtle and others) are also protected animals, and their shells must not be used as *Guijia*
 - **Distribution and habitat**: Farmed throughout the Yangtze basin and areas to the south
 - **Key identification features**:
@@ -145,13 +143,13 @@ Shells are hard, so in a decoction most of them are **decocted first** (boiled f
 - **Harvesting and processing**: After a farmed turtle is slaughtered, the shell is removed, the remaining flesh cleaned off, and the shell sun-dried (the Pharmacopoeia also describes scalding in boiling water before removing skin and flesh; not covered here)
 - **Storage**: Keep in a dry place; protect from insects
 - **Actions**: Nourishes yin and subdues yang, benefits the kidneys and strengthens bones, nourishes blood and tonifies the heart, secures menstruation and stops uterine bleeding
-- **Dose**: 9-24 g, **decocted first** (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-24 g, **decocted first** (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Cool in nature: not suitable for people with a cold, deficient spleen and stomach or with diarrhoea; caution in pregnancy (experience)
 
 ### 1.4 Biejia (turtle shell)
 
-- **Biejia (Jiayuke, Tuanyujia)**: Chinese 鳖甲; *Trionyx sinensis* Wiegmann
-- **Source**: The upper shell of the Chinese softshell turtle *Trionyx sinensis* Wiegmann (Trionychidae, softshell turtle family)
+- **Biejia (Jiayuke, Tuanyujia)**: Chinese 鳖甲; *Pelodiscus sinensis* (Wiegmann)
+- **Source**: The upper shell of the Chinese softshell turtle *Pelodiscus sinensis* (Wiegmann) (*Trionyx sinensis* in older editions of the Pharmacopoeia) (Trionychidae, softshell turtle family)
 - **Distribution and habitat**: Softshell turtles are widely farmed everywhere, and the medicine mainly comes from farmed turtles
 - **Key identification features**:
   - **Elliptical or ovate, domed on the back**, 10-15 cm long, 9-14 cm wide
@@ -162,13 +160,13 @@ Shells are hard, so in a decoction most of them are **decocted first** (boiled f
 - **Harvesting and processing**: All year round; after slaughter the upper shell is removed, the remaining flesh cleaned off, and the shell sun-dried (the Pharmacopoeia also describes scalding in boiling water before removing skin and flesh)
 - **Storage**: Keep in a dry place; protect from insects
 - **Actions**: Nourishes yin and subdues yang, brings down fever and relieves steaming-bone fever, softens hardness and dissipates lumps
-- **Dose**: 9-24 g, **decocted first** (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-24 g, **decocted first** (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Not suitable for people with a cold, deficient spleen and stomach, poor appetite and loose stools; caution in pregnancy (experience)
 
 ### 1.5 Muli (oyster shell)
 
-- **Muli (Haoke, Haolizike)**: Chinese 牡蛎; *Ostrea gigas* Thunberg, *O. talienwhanensis* Crosse, *O. rivularis* Gould
-- **Source**: The shell of the Pacific oyster *Ostrea gigas* Thunberg, the Dalian Bay oyster *O. talienwhanensis* Crosse or the Jinjiang oyster *O. rivularis* Gould (Ostreidae, oyster family)
+- **Muli (Haoke, Haolizike)**: Chinese 牡蛎; *Crassostrea gigas* (Thunberg), *C. talienwhanensis* (Crosse), *C. ariakensis* (Wakiya)
+- **Source**: The shell of the Pacific oyster *Crassostrea gigas* (Thunberg), the Dalian Bay oyster *C. talienwhanensis* (Crosse) or the Jinjiang oyster *C. ariakensis* (Wakiya) (Ostreidae, oyster family); older editions of the Pharmacopoeia place them in the genus *Ostrea*, with the Jinjiang oyster as *O. rivularis*
 - **Distribution and habitat**: The intertidal zone and shallow seas along the coast; today oysters are farmed in large numbers, and the shells left over after eating oysters are the raw material
 - **Key identification features**:
   - Pacific oyster: **long and plate-like**, with the dorsal and ventral edges almost parallel, 10-50 cm long; the right valve is smaller, with thick, hard scales arranged in layers or layered lines; the outside of the valve is flat or has a few hollows, pale purple, greyish-white or yellowish-brown; **the inside is porcelain-white**, with no small teeth on either side of the hinge; the left valve is deeply cupped, with coarser scales than the right valve
@@ -179,13 +177,13 @@ Shells are hard, so in a decoction most of them are **decocted first** (boiled f
 - **Harvesting and processing**: All year round; **remove the flesh, wash and sun-dry**. Oyster shells left over from your own meals can simply be scrubbed clean and sun-dried for use as raw material; for calcining see [TCM preparations – calcining](../06-pharmaceuticals/04-herbal-preparations.md#calcining)
 - **Storage**: Keep in a dry place
 - **Actions**: Heavily settles and calms the mind, subdues yang and tonifies yin, softens hardness and dissipates lumps; calcined *Muli* astringes and secures, controls acid and relieves pain
-- **Dose**: 9-30 g, **decocted first** (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-30 g, **decocted first** (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Cool and astringent in nature; people who are weak with cold, or constipated, should not use much (experience). If stomach pain with acid reflux goes on for a long time, get checked for a stomach ulcer and *Helicobacter pylori*; do not rely only on calcined *Muli* to "control acid"
 
 ### 1.6 Zhenzhu (pearl)
 
-- **Zhenzhu (Zhenzhu, written 真珠)**: Chinese 珍珠; *Pteria martensii* (Dunker), *Hyriopsis cumingii* (Lea), *Cristaria plicata* (Leach)
-- **Source**: Pearls formed under stimulation in the Akoya pearl oyster *Pteria martensii* (Dunker) (Pteriidae, pearl oyster family), or in the triangle sail mussel *Hyriopsis cumingii* (Lea) or the cockscomb pearl mussel *Cristaria plicata* (Leach) (Unionidae, freshwater mussel family), and other bivalves
+- **Zhenzhu (Zhenzhu, written 真珠)**: Chinese 珍珠; *Pinctada fucata* (Dunker), *Hyriopsis cumingii* (Lea), *Cristaria plicata* (Leach)
+- **Source**: Pearls formed under stimulation in the Akoya pearl oyster *Pinctada fucata* (Dunker) (*Pteria martensii* in older editions of the Pharmacopoeia) (Pteriidae, pearl oyster family), or in the triangle sail mussel *Hyriopsis cumingii* (Lea) or the cockscomb pearl mussel *Cristaria plicata* (Leach) (Unionidae, freshwater mussel family), and other bivalves
 - **Distribution and habitat**: Seawater pearls come from Guangdong, Guangxi and Hainan; freshwater pearls from Zhejiang, Jiangsu, Hunan and elsewhere. **Almost all are cultured pearls**
 - **Key identification features**:
   - **Roughly spherical, oblong, ovate or rod-shaped**, 1.5-8 mm across
@@ -195,13 +193,13 @@ Shells are hard, so in a decoction most of them are **decocted first** (boiled f
 - **Harvesting and processing**: Taken out of the animal, washed and dried; for medicinal use it is **ground under water (*shuifei*) or ground into a very fine powder** (powder that is not fine enough irritates the stomach and intestines)
 - **Storage**: Keep closed
 - **Actions**: Calms the mind and settles fright, brightens the eyes and clears corneal opacity, removes toxins and promotes healing of flesh, moistens the skin and removes spots
-- **Dose**: 0.1-0.3 g, **mostly used in pills and powders**; an appropriate amount for external use (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 0.1-0.3 g, **mostly used in pills and powders**; an appropriate amount for external use (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Generally not used in decoctions; claims that "pearl powder whitens the skin" or "pearl powder supplements calcium" are exaggerated — you do not need something this expensive to get calcium
 
 ### 1.7 Shijueming (abalone shell)
 
-- **Shijueming (Baoyuke, Jiukongluo, Qianliguang — do not confuse with Qianliguang, the daisy-family herb)**: Chinese 石决明; *Haliotis diversicolor* Reeve, *H. discus hannai* Ino, *H. ovina* Gmelin, *H. ruber* (Leach), *H. asinina* Linnaeus, *H. laevigata* (Donovan)
-- **Source**: The shell of the variously coloured abalone *Haliotis diversicolor* Reeve, the Japanese abalone *H. discus hannai* Ino, the sheep's ear abalone *H. ovina* Gmelin, the Australian blacklip abalone *H. ruber* (Leach), the donkey's ear abalone *H. asinina* Linnaeus or the greenlip abalone *H. laevigata* (Donovan) (Haliotidae, abalone family)
+- **Shijueming (Baoyuke, Jiukongluo, Qianliguang — do not confuse with Qianliguang, the daisy-family herb)**: Chinese 石决明; *Haliotis diversicolor* Reeve, *H. discus hannai* Ino, *H. ovina* Gmelin, *H. rubra* Leach, *H. asinina* Linnaeus, *H. laevigata* (Donovan)
+- **Source**: The shell of the variously coloured abalone *Haliotis diversicolor* Reeve, the Japanese abalone *H. discus hannai* Ino, the sheep's ear abalone *H. ovina* Gmelin, the Australian blacklip abalone *H. rubra* Leach, the donkey's ear abalone *H. asinina* Linnaeus or the greenlip abalone *H. laevigata* (Donovan) (Haliotidae, abalone family)
 - **Distribution and habitat**: Rocky reefs along the coast; today mostly the shells of farmed abalone
 - **Key identification features**:
   - Variously coloured abalone: **long-ovate, roughly ear-shaped when seen from inside**, 7-9 cm long; surface dark red, with many irregular spiral ribs and fine, dense growth lines; **starting from the top of the spire, a row of 20-odd wart-like bumps runs to the right, the last 6-9 of which are open holes**, with the hole openings level with the shell surface
@@ -211,13 +209,13 @@ Shells are hard, so in a decoction most of them are **decocted first** (boiled f
 - **Harvesting and processing**: Caught in summer and autumn; **remove the flesh, wash and dry**. Shells left over from eating abalone can simply be scrubbed clean and sun-dried
 - **Storage**: Keep in a dry place
 - **Actions**: Calms the liver and subdues yang, clears the liver and brightens the eyes
-- **Dose**: 6-20 g, **decocted first** (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-20 g, **decocted first** (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Cool in nature; use with caution in people with a cold, deficient spleen and stomach, poor appetite and loose stools (experience). **For dizziness, headache or blurred vision, measure the blood pressure and have the eyes checked first** — high blood pressure and glaucoma must be treated as diseases
 
 ### 1.8 Haipiaoxiao (cuttlefish bone)
 
-- **Haipiaoxiao (Wuzeigu, Moyugu)**: Chinese 海螵蛸; *Sepiella maindroni* de Rochebrune, *Sepia esculenta* Hoyle
-- **Source**: The dried internal shell of the spineless cuttlefish *Sepiella maindroni* de Rochebrune or the golden cuttlefish *Sepia esculenta* Hoyle (Sepiidae, cuttlefish family)
+- **Haipiaoxiao (Wuzeigu, Moyugu)**: Chinese 海螵蛸; *Sepiella maindroni* Rochebrune, *Sepia esculenta* Hoyle
+- **Source**: The dried internal shell of the spineless cuttlefish *Sepiella maindroni* Rochebrune or the golden cuttlefish *Sepia esculenta* Hoyle (Sepiidae, cuttlefish family)
 - **Distribution and habitat**: Coastal; cuttlefish is a common seafood, and the "cuttlebone" taken out when cleaning a cuttlefish is the raw material
 - **Key identification features**:
   - Spineless cuttlefish: **flat, long-elliptical, thick in the middle and thin at the edges**, 9-14 cm long, 2.5-3.5 cm wide; on the back a porcelain-white ridge-like bulge, slightly reddish on both sides; the belly side is white, with fine, dense wavy transverse layer lines from the tail end to the middle; **the tail is fairly wide and flat, without a bone spine**
@@ -227,7 +225,7 @@ Shells are hard, so in a decoction most of them are **decocted first** (boiled f
 - **Harvesting and processing**: Collect the bone-like internal shell of the cuttlefish, **wash and dry**
 - **Storage**: Keep in a dry place; protect from damp
 - **Actions**: Astringes and stops bleeding, secures essence and stops vaginal discharge, controls acid and relieves pain, absorbs damp and heals sores
-- **Dose**: 5-10 g; an appropriate amount for external use, ground to powder and applied to the affected area (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g; an appropriate amount for external use, ground to powder and applied to the affected area (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Astringent in nature; constipated people should not use much (experience). **For stopping bleeding externally it is only suitable for small wounds that are oozing**; for large wounds or heavy bleeding, first apply direct pressure as described in [Wounds and injuries](../01-first-aid-and-family-health/02-wounds-and-injuries.md), and do not sprinkle medicine powder into deep wounds
 
 ## 2. Insects, worms and others
@@ -249,8 +247,8 @@ Common reminders for insect and worm medicines:
 
 ### 2.1 Chantui (cicada slough)
 
-- **Chantui (Chanyi, Zhiliaoke, Chantui written 蝉退)**: Chinese 蝉蜕; *Cryptotympana pustulata* Fabricius
-- **Source**: The skin shed by the nymph of the black cicada *Cryptotympana pustulata* Fabricius (Cicadidae, cicada family) when the adult emerges
+- **Chantui (Chanyi, Zhiliaoke, Chantui written 蝉退)**: Chinese 蝉蜕; *Cryptotympana atrata* (Fabricius)
+- **Source**: The skin shed by the nymph of the black cicada *Cryptotympana atrata* (Fabricius) (*C. pustulata* in older editions of the Pharmacopoeia) (Cicadidae, cicada family) when the adult emerges
 - **Distribution and habitat**: Found in most parts of the country; in summer the nymphs crawl out of the ground at night and the adults emerge on **tree trunks, shrub branches and the bases of walls**, leaving the empty shells behind
 - **Key identification features**:
   - **Roughly elliptical and curved**, about 3.5 cm long and about 2 cm wide; **surface yellowish-brown, translucent and glossy**
@@ -261,7 +259,7 @@ Common reminders for insect and worm medicines:
 - **Harvesting and processing**: Collected in summer and autumn; **remove mud and sand, sun-dry**. This is one of the few animal medicines you can safely collect yourself: just pick them off tree trunks, without harming any animal. Do not collect from trees that have been sprayed with pesticide or from dusty places by roads
 - **Storage**: Keep in a dry place; **do not crush** (very easily crushed)
 - **Actions**: Disperses wind-heat, soothes the throat, vents rashes, brightens the eyes and clears corneal opacity, relieves spasms
-- **Dose**: 3-6 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-6 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Caution in pregnancy (traditional experience). **A child with fever, a rash or convulsions must see a doctor first** — it may be measles, meningitis or the like; see [Common illnesses](../01-first-aid-and-family-health/01-common-illnesses.md)
 
 ### 2.2 Jiangcan (stiff silkworm)
@@ -278,7 +276,7 @@ Common reminders for insect and worm medicines:
 - **Harvesting and processing**: Mostly produced in spring and autumn by drying silkworms that died of white muscardine infection. White muscardine spreads through a silkworm house, so **do not deliberately infect your silkworms "to make *Jiangcan*"** — it will destroy the whole batch
 - **Storage**: Keep in a dry place; **protect from insects**
 - **Actions**: Calms wind and stops spasms, dispels wind and relieves pain, resolves phlegm and dissipates lumps
-- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: A few people have been reported to have allergic reactions after taking it; **people allergic to silkworm pupae should not use it** (experience)
 
 ### 2.3 Dilong (earthworm)
@@ -294,7 +292,7 @@ Common reminders for insect and worm medicines:
 - **Harvesting and processing**: *Guang Dilong* is caught from spring to autumn, *Hu Dilong* in summer; **slit the belly open promptly, remove the internal organs and mud, wash, and sun-dry or dry at low temperature**. **Do not dig earthworms from polluted soil (near factories, mining areas, rubbish dumps, main roads)** — earthworms accumulate heavy metals
 - **Storage**: Keep in a ventilated, dry place; **protect from mould and insects**
 - **Actions**: Clears heat and settles fright, unblocks the channels, relieves wheezing, promotes urination
-- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Cold in nature; caution in people with a cold, deficient spleen and stomach; a few people are allergic; caution in pregnancy (experience). **High fever with convulsions and an asthma attack are emergencies**: get to a doctor first
 
 ### 2.4 Quanxie (scorpion)
@@ -312,7 +310,7 @@ Common reminders for insect and worm medicines:
 - **Storage**: Keep in a dry place; **protect from insects**; salted scorpions easily absorb damp again
 - **Toxicity**: Marked "**toxic**" in the Pharmacopoeia. Scorpion venom is mainly a neurotoxin; too large a dose can cause headache, dizziness, raised blood pressure, palpitations and restlessness, and in severe cases difficulty breathing; it can also cause allergic rashes (experience)
 - **Actions**: Calms wind and stops spasms, unblocks the channels and relieves pain, attacks toxins and dissipates lumps
-- **Dose**: 3-6 g (Chinese Pharmacopoeia, 2020 edition); **use only under the guidance of a TCM practitioner**; do not increase the dose yourself, and do not eat "fried scorpions" or drink "scorpion liquor" in large amounts
+- **Dose**: 3-6 g (Chinese Pharmacopoeia, 2025 edition); **use only under the guidance of a TCM practitioner**; do not increase the dose yourself, and do not eat "fried scorpions" or drink "scorpion liquor" in large amounts
 - **Cautions**: **Forbidden in pregnancy**; caution in children, weak people and people with blood deficiency (experience). For stings by live scorpions see [Wounds and injuries – insect bites and stings](../01-first-aid-and-family-health/02-wounds-and-injuries.md#insect-bites-and-stings)
 
 ### 2.5 Wugong (centipede)
@@ -330,7 +328,7 @@ Common reminders for insect and worm medicines:
 - **Storage**: Keep in a dry place; **protect from mould and insects**
 - **Toxicity**: Marked "**toxic**" in the Pharmacopoeia. An overdose can cause nausea, vomiting, abdominal pain, palpitations and a slowed heart rate, and in severe cases difficulty breathing; **there are also reports of it causing haemolysis, anaphylactic shock and liver damage**
 - **Actions**: Calms wind and stops spasms, unblocks the channels and relieves pain, attacks toxins and dissipates lumps
-- **Dose**: 3-5 g (Chinese Pharmacopoeia, 2020 edition); **use only under the guidance of a TCM practitioner**; do not make "centipede liquor" to drink yourself
+- **Dose**: 3-5 g (Chinese Pharmacopoeia, 2025 edition); **use only under the guidance of a TCM practitioner**; do not make "centipede liquor" to drink yourself
 - **Cautions**: **Forbidden in pregnancy**; caution in children, weak people and people with liver disease (experience)
 
 ### 2.6 Tubiechong (ground beetle)
@@ -353,13 +351,13 @@ Common reminders for insect and worm medicines:
 
 ### 2.7 Shuizhi (leech)
 
-- **Shuizhi (Mahuang)**: Chinese 水蛭; *Whitmania pigra* Whitman, *Hirudo nipponica* Whitman, *Whitmania acranulata* Whitman
-- **Source**: The dried whole body of the horse leech *Whitmania pigra* Whitman (Chinese 蚂蟥, *mahuang*), the Japanese medicinal leech *Hirudo nipponica* Whitman or the willow-leaf leech *Whitmania acranulata* Whitman (Hirudinidae, leech family)
+- **Shuizhi (Mahuang)**: Chinese 水蛭; *Whitmania pigra* Whitman, *Hirudo nipponia* Whitman, *Whitmania acranulata* Whitman
+- **Source**: The dried whole body of the horse leech *Whitmania pigra* Whitman (Chinese 蚂蟥, *mahuang*), the Japanese medicinal leech *Hirudo nipponia* Whitman or the willow-leaf leech *Whitmania acranulata* Whitman (*Whitmania*: Haemopidae; *Hirudo*: Hirudinidae)
 - **Distribution and habitat**: Rice fields, ponds and ditches; **what is on sale mostly comes from captive breeding**
 - **Key identification features**:
   - *Whitmania pigra*: **flat and spindle-shaped, with many rings**, 4-10 cm long, 0.5-2 cm wide; back blackish-brown or dark brown, slightly raised, **after soaking in water black spots can be seen arranged in 5 lengthwise stripes**; belly flat, brownish-yellow
   - **One sucker at each end**; the front sucker is inconspicuous, the rear sucker larger
-  - *Hirudo nipponica*: flattened long-cylindrical, the body mostly bent and twisted, 2-5 cm long, 0.2-0.3 cm wide
+  - *Hirudo nipponia*: flattened long-cylindrical, the body mostly bent and twisted, 2-5 cm long, 0.2-0.3 cm wide
   - *Whitmania acranulata*: long, narrow and flat, 5-12 cm long, 0.1-0.5 cm wide
   - Brittle, breaks easily, **broken surface gelatinous**; faint fishy smell
 - **Fakes**: **Injecting or soaking with alum, salt, magnesium sulphate, mud slurry or glue to add weight** is the most common way *Shuizhi* is faked (experience: white crystals or mud and sand in the broken surface, an astringent, salty taste, and it feels unusually heavy in the hand); the Pharmacopoeia has requirements for ash and "antithrombin activity" for *Shuizhi*, which cannot be tested at home
@@ -367,7 +365,7 @@ Common reminders for insect and worm medicines:
 - **Storage**: Keep in a dry place; **protect from insects**
 - **Toxicity**: Marked "**slightly toxic**" in the Pharmacopoeia. Hirudin has a very strong **anticoagulant effect**, and an overdose can cause bleeding (from the gums, under the skin, from the digestive tract)
 - **Actions**: Breaks up blood and unblocks menstruation, expels stasis and dissolves masses
-- **Dose**: 1-3 g (Chinese Pharmacopoeia, 2020 edition; use only under the guidance of a TCM practitioner)
+- **Dose**: 1-3 g (Chinese Pharmacopoeia, 2025 edition; use only under the guidance of a TCM practitioner)
 - **Cautions**: **Forbidden in pregnancy**; not for use during menstruation, or by people with bleeding disorders or recent surgery or injury; **people taking anticoagulant or antiplatelet drugs such as warfarin, aspirin or clopidogrel must not use it at the same time** (the bleeding risks add up, see [General principles – taking herbs with Western medicines](./00-general-principles.md#75-taking-herbs-with-western-medicines)). For bites by live leeches in the wild see [Wasps, ticks and dangerous animals – land leeches](../03-wilderness-survival/10-wasps-ticks-and-dangerous-animals.md#land-leeches)
 
 ### 2.8 Fengmi (honey)
@@ -388,13 +386,13 @@ Common reminders for insect and worm medicines:
 - **Harvesting and processing**: From spring to autumn the beekeeper extracts the honey from the hives and **filters** it. Do not poke wild bee nests to get honey — besides the danger of stings, the nectar sources of wild nests cannot be controlled
 - **Storage**: **Seal** and keep in a cool place; honey absorbs moisture, and if left open for a long time it absorbs water, ferments, turns sour and bubbles — do not eat fermented honey; do not store it long term in metal containers
 - **Actions**: Tonifies the middle, moistens dryness, relieves pain, removes toxins; used externally, promotes healing of flesh and sores
-- **Dose**: 15-30 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 15-30 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: People with diabetes must count it in their sugar intake; it is not a "blood-sugar-lowering food". People with damp obstruction and fullness in the middle, or with diarrhoea, should not eat much (experience)
 
 ### 2.9 Fengfang (wasp nest)
 
-- **Fengfang (Lufengfang, Mafengwo)**: Chinese 蜂房; *Polistes olivaceous* (DeGeer), *P. japonicus* Saussure, *Parapolybia varia* Fabricius
-- **Source**: The nest of the paper wasps *Polistes olivaceous* (DeGeer), *P. japonicus* Saussure or *Parapolybia varia* Fabricius (Vespidae, wasp family)
+- **Fengfang (Lufengfang, Mafengwo)**: Chinese 蜂房; *Polistes olivaceus* (DeGeer), *P. jokahamae* Radoszkowski, *Parapolybia varia* (Fabricius)
+- **Source**: The nest of the paper wasps *Polistes olivaceus* (DeGeer), *P. jokahamae* Radoszkowski or *Parapolybia varia* (Fabricius) (Vespidae, wasp family)
 - **Distribution and habitat**: All over the country; paper wasp nests hang under eaves, on tree branches and in thickets
 - **Key identification features**:
   - **Disc-shaped or irregular flat lumps**, some like a lotus seed head, of varying size; surface greyish-white or greyish-brown
@@ -405,7 +403,7 @@ Common reminders for insect and worm medicines:
 - **⚠️ Harvest**: The Pharmacopoeia specifies collecting in autumn and winter, sun-drying, or steaming briefly, removing dead wasps and pupae, and sun-drying. **Wasp (paper wasp, hornet) stings can kill**: people attacked by a swarm can die of anaphylactic shock or of haemolysis and acute kidney failure caused by the venom. Only collect abandoned nests **in deep winter, when the colony has left the nest and you have made sure there are no live wasps inside**; **do not poke a nest that has wasps in it**. For what to do after a sting see [Wasps, ticks and dangerous animals – wasps (hornets)](../03-wilderness-survival/10-wasps-ticks-and-dangerous-animals.md#wasps-hornets)
 - **Storage**: Keep in a ventilated, dry place; **do not crush; protect from insects**
 - **Actions**: Attacks toxins and kills parasites, dispels wind and relieves pain
-- **Dose**: 3-5 g; an appropriate amount for external use, ground to powder and mixed with oil to apply to the affected area, or boiled in water as a mouthwash or to wash the affected area (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-5 g; an appropriate amount for external use, ground to powder and mixed with oil to apply to the affected area, or boiled in water as a mouthwash or to wash the affected area (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Caution in people with weak *qi* and blood; not for people allergic to bee or wasp venom (experience)
 
 ### 2.10 Jineijin (chicken gizzard lining)
@@ -421,7 +419,7 @@ Common reminders for insect and worm medicines:
 - **Harvesting and processing**: **After killing a chicken, take out the gizzard and peel off the inner lining at once**, wash and dry. Peel it while fresh — once it has been left for a while it is hard to peel; do not soak it in water too long while peeling, or the active components are lost (experience). Use only healthy chickens, never chickens that died of disease
 - **Storage**: Keep in a dry place; **protect from insects**
 - **Actions**: Strengthens the stomach and promotes digestion, secures essence and stops emissions, relieves painful urination and dissolves stones
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Mild in nature; it works better ground to powder and swallowed (experience). **When a child has poor appetite, weight loss or abdominal pain for a long time, find the cause** (parasites, malnutrition and so on); do not rely only on digestive medicines. "Dissolving stones" cannot replace investigation and treatment of stones
 
 ## 3. Protected-animal medicines: bans and substitutes
@@ -490,7 +488,7 @@ For protection levels, the text of the 2021 "List of Wild Animals under State Ke
 ### 3.5 Shexiang (musk)
 
 - 🚫 **Law**: The forest musk deer, alpine musk deer, Siberian musk deer and other musk deer are all **Class I wild animals under state key protection**; **hunting musk deer for musk is illegal**. Natural musk today comes only from approved farms (taken from live animals) and is used only in a small number of state-designated Chinese patent medicines; individuals may not buy or sell it
-- The 2020 edition of the Chinese Pharmacopoeia still includes musk, but **the great majority of "natural musk" on the market is fake or illegal**
+- The 2025 edition of the Chinese Pharmacopoeia still includes musk, but **the great majority of "natural musk" on the market is fake or illegal**
 - **Substitute**: **Artificial musk**, approved for use in Chinese patent medicines since the 1990s; most Chinese patent medicines containing musk now use artificial musk
 - Reminder: musk has a very strong blood-activating effect and is **forbidden in pregnancy**; pregnant women must ask a doctor first before using any Chinese patent medicine containing musk or artificial musk (including plasters stuck on the skin)
 
@@ -502,7 +500,7 @@ For protection levels, the text of the 2021 "List of Wild Animals under State Ke
 
 ### 3.7 Lingyangjiao (saiga antelope horn)
 
-- 🚫 **Law**: The saiga antelope is a **Class I wild animal under state key protection** and has died out in the wild in China; international trade is controlled under CITES. The 2020 edition of the Chinese Pharmacopoeia still includes saiga antelope horn, but its sources are limited to state stocks and legal imports, and it is **used only in designated Chinese patent medicines**
+- 🚫 **Law**: The saiga antelope is a **Class I wild animal under state key protection** and has died out in the wild in China; international trade is controlled under CITES. The 2025 edition of the Chinese Pharmacopoeia still includes saiga antelope horn, but its sources are limited to state stocks and legal imports, and it is **used only in designated Chinese patent medicines**
 - "Saiga antelope horn" on the market is mostly goat horn, Mongolian gazelle horn and the like passed off; the Tibetan antelope, Mongolian gazelle, goitred gazelle and others are also protected animals, so **do not buy the horn of any antelope**
 - **Substitute**: In TCM, goat horn and similar are sometimes used instead, with a weaker effect, **decided by a TCM practitioner**. High fever with convulsions is an emergency: get to a doctor first
 
@@ -547,7 +545,7 @@ Common reminders for mineral medicines:
 - **Harvesting and processing**: After mining, remove other stones, mud and sand
 - **Storage**: Keep in a dry place
 - **Actions**: Raw *Shigao* clears heat and drains fire, relieves restlessness and thirst; calcined *Shigao*, used externally, absorbs damp, promotes healing of flesh, heals sores and stops bleeding
-- **Dose**: Raw *Shigao* 15-60 g, **decocted first**; calcined *Shigao* an appropriate amount for external use, ground to powder and sprinkled on the affected area (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: Raw *Shigao* 15-60 g, **decocted first**; calcined *Shigao* an appropriate amount for external use, ground to powder and sprinkled on the affected area (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: A very cold medicine: not suitable for people with **a cold, deficient spleen and stomach, poor appetite and loose stools, or without excess heat** (experience). For a high fever that will not come down, see a doctor first to find the cause, see [Common illnesses](../01-first-aid-and-family-health/01-common-illnesses.md)
 
 ### 4.2 Huashi (talc)
@@ -564,7 +562,7 @@ Common reminders for mineral medicines:
 - **Harvesting and processing**: After mining, remove mud, sand and other stones; medicinal talc powder must be extremely fine and is processed by pharmaceutical factories
 - **Storage**: Keep in a dry place
 - **Actions**: Promotes urination and relieves painful urination, clears heat and relieves summer heat; used externally, dispels damp and heals sores
-- **Dose**: 10-20 g, **decocted first** (talc powder in a decoction is wrapped in cloth for decoction); an appropriate amount for external use (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 10-20 g, **decocted first** (talc powder in a decoction is wrapped in cloth for decoction); an appropriate amount for external use (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Cold and slippery in nature: **caution in pregnancy**; not suitable for people with spleen deficiency, seminal emissions or frequent urination (experience). **Do not inhale talc powder**, and do not dust large amounts of powder near a baby's mouth and nose; do not dust powder on the female genital area long term (a reminder from experience). Frequent or painful urination, or blood in the urine, needs a doctor to check for urinary tract infection and stones
 
 ### 4.3 Mangxiao (mirabilite)
@@ -586,14 +584,14 @@ Common reminders for mineral medicines:
 - **Harvesting and processing**: Refined by pharmaceutical factories; this book does not describe the refining method
 - **Storage**: **Keep closed, below 30°C**, and protect from weathering (once it has weathered and lost water, the dose is no longer accurate)
 - **Actions**: Purges and relieves constipation, moistens dryness and softens hardness, clears fire and reduces swelling
-- **Dose**: 6-12 g, **generally not decocted**: dissolve it in the finished decoction and take; an appropriate amount for external use (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g, **generally not decocted**: dissolve it in the finished decoction and take; an appropriate amount for external use (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **Caution in pregnancy**; **should not be used together with *Liuhuang* (sulphur) or *Sanleng* (bur-reed rhizome)** (Pharmacopoeia); caution in weak people, the elderly and people with a cold, deficient spleen and stomach (experience). **Do not use laxatives for abdominal pain of unknown cause** — in appendicitis or bowel obstruction a laxative can cause perforation, see [Acute symptoms](../01-first-aid-and-family-health/05-acute-symptoms.md)
 
 ### 4.4 Longgu (dragon bone)
 
 - **Longgu (Bai Longgu, Hua Longgu)**: Chinese 龙骨; fossil bones of ancient mammals. The fossil teeth of ancient mammals are called *Longchi* ("dragon teeth")
 - **Source**: Fossil bones of ancient mammals such as three-toed horses (*Hipparion*), rhinoceroses, deer, cattle and elephants, or fossil elephant incisors
-- ⚠️ **Pharmacopoeia**: **Part I of the Chinese Pharmacopoeia (2020 edition) does not include *Longgu***; quality standards are in some provincial local standards, which differ from place to place
+- ⚠️ **Pharmacopoeia**: **Part I of the Chinese Pharmacopoeia (2025 edition) does not include *Longgu***; quality standards are in some provincial local standards, which differ from place to place
 - 🛡️ **Law**: Vertebrate fossils are protected under the "Regulations on the Protection of Fossils"; **fossils of important scientific value may not be dug up, bought or sold privately**; if you find a fossil bed, report it to the local authority. In the past, large numbers of precious fossils and oracle bones were ground into medicine powder as "dragon bone"
 - **Key identification features**:
   - Bone-shaped or broken into irregular lumps of varying size
@@ -620,7 +618,7 @@ Common reminders for mineral medicines:
 - **Harvesting and processing**: After mining, remove other stones
 - **Storage**: Keep in a dry place
 - **Actions**: Settles fright and calms the mind, calms the liver and subdues yang, sharpens hearing and brightens the eyes, helps the kidneys grasp *qi* and relieves wheezing
-- **Dose**: 9-30 g, **decocted first** (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-30 g, **decocted first** (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: Heavy and hard to digest, **not suitable for large amounts or long-term use**; caution in people with a weak spleen and stomach (experience). Insomnia, ringing in the ears or dizziness that goes on for a long time needs its cause found
 
 ### 4.6 Zheshi (haematite)
@@ -637,7 +635,7 @@ Common reminders for mineral medicines:
 - **Harvesting and processing**: After mining, remove other stones
 - **Storage**: Keep in a dry place
 - **Actions**: Calms the liver and subdues yang, heavily settles and directs counterflow downwards, cools blood and stops bleeding
-- **Dose**: 9-30 g, **decocted first** (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-30 g, **decocted first** (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **Caution in pregnancy** (Pharmacopoeia); *Zheshi* from some places contains impurities such as arsenic, so it is **not suitable for long-term use** (experience). Vomiting blood is an emergency: see a doctor at once
 
 ![Haematite compared with cinnabar, red lead and realgar: do not identify red minerals by colour](../../images/hematite-vs-red-toxic-minerals.svg)
@@ -657,7 +655,7 @@ Common reminders for mineral medicines:
 - **Harvesting and processing**: After mining, wash, sun-dry and remove other stones; the medicinal form is an extremely fine powder ground under water (*shuifei*), or calcined and then ground under water
 - **Storage**: Keep in a dry place
 - **Actions**: Removes toxins, brightens the eyes and clears corneal opacity, absorbs damp, relieves itching and heals sores
-- **Dose**: **External use only**, an appropriate amount (Chinese Pharmacopoeia, 2020 edition); not taken by mouth
+- **Dose**: **External use only**, an appropriate amount (Chinese Pharmacopoeia, 2025 edition); not taken by mouth
 - **Cautions**: Not for large areas of broken, weeping skin; **keep out of the eyes** (eye conditions are treated by a doctor). The common **calamine lotion** is a Western topical anti-itch medicine that can be used for insect bites and itchy eczema, see [Wounds and injuries – insect bites and stings](../01-first-aid-and-family-health/02-wounds-and-injuries.md#insect-bites-and-stings)
 
 ### 4.8 Baifan (alum)
@@ -674,14 +672,14 @@ Common reminders for mineral medicines:
 - **Harvesting and processing**: Processed in factories; this book does not describe the refining method. For using alum to clear water see [Water supply – multi-stage treatment](../07-everyday-living-skills/10-water-supply.md#multi-stage-treatment)
 - **Storage**: Keep in a dry place
 - **Actions**: Used externally, removes toxins and kills parasites, dries damp and relieves itching; taken by mouth, stops bleeding and diarrhoea and expels wind-phlegm; *Kufan* absorbs damp and heals sores, stops bleeding and removes rotten tissue
-- **Dose**: 0.6-1.5 g; an appropriate amount for external use, ground to powder and applied, or dissolved in water to wash the affected area (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 0.6-1.5 g; an appropriate amount for external use, ground to powder and applied, or dissolved in water to wash the affected area (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **⚠️ Cautions**: **Contains aluminium**; aluminium building up in the body may damage the nervous system and bones, so it is **not suitable for long-term use or large amounts**; people with poor kidney function, children and pregnant women should not take it by mouth (experience). Large amounts taken by mouth can cause burning pain in the mouth and throat, vomiting, diarrhoea and even collapse. **Do not eat large amounts of foods made with alum, such as fried dough sticks (*youtiao*) and glass noodles, over a long time either**
 
 ### 4.9 Pengsha (borax)
 
 - **Pengsha (Yueshi, Pengsha written 蓬砂)**: Chinese 硼砂; borax, mainly sodium tetraborate (Na₂B₄O₇·10H₂O)
 - **Source**: Crystals refined from borax ore, mainly sodium tetraborate (Na₂B₄O₇·10H₂O)
-- ⚠️ **Pharmacopoeia**: As far as the editors know, **Part I of the Chinese Pharmacopoeia (2020 edition) has no separate entry for borax as a medicinal material**, but it does include external-use formulas containing borax (such as *Bingpengsan*); quality standards are in ministry or local standards (the wording of the Pharmacopoeia prevails)
+- ⚠️ **Pharmacopoeia**: **Part I of the Chinese Pharmacopoeia (2025 edition) has no separate entry for borax as a medicinal material**, but it does include external-use formulas containing borax (such as *Bingpengsan*); quality standards are in ministry or local standards (the wording of the Pharmacopoeia prevails)
 - **Key identification features**:
   - Irregular lumps of varying size; **colourless and transparent or white and translucent**, with a glassy lustre; left in the air for a long time it easily weathers into white powder
   - Light, brittle, crumbles easily; no smell, taste sweet then slightly salty, its solution in water is alkaline
