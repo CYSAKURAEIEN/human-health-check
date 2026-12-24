@@ -17,6 +17,7 @@ This part covers how to grow and raise common edible and useful plants and anima
 9. [Firewood and woodland management](09-firewood-and-woodland-management.md) - how much wood you burn and its heating value, drying wood, firewood yield from woodland, coppice rotation, tree planting, protecting forests, other fuels, saving fuel, safe tree felling
 10. [Irrigation, drainage and field water works](10-irrigation-and-drainage.md) - crop water needs, looking at the soil, plants and sky, whether the source is enough, channels, lifting water, four kinds of surface irrigation, saving water, three-ditch drainage, salty land, ponds and cisterns, rules for running the water
 11. [Beekeeping and mushroom growing](11-beekeeping-and-mushrooms.md) - colonies and hives, catching swarms, management through the year, diseases and pests, taking honey, stings and honey safety; spawn, oyster mushrooms, shiitake and wood ear on logs, safety with edible fungi
+12. [Fibre crops and silkworms](12-fibre-crops-and-silkworms.md) - how much to grow, cotton (sowing, topping, picking, ginning), ramie, flax and retting, mulberry, raising silkworms, cocoons, reeling and silk wadding, silkworm diseases, keeping seed and the year's calendar
 
 ## 🌱 Growing basics
 

@@ -719,7 +719,7 @@ Mix well
 | Hands | Soap and running water for at least 20 seconds | 75% alcohol rubbed in until dry | Chlorine disinfectant |
 | Wounds | Rinse with clean water or saline, then apply povidone-iodine | 3% hydrogen peroxide once if very dirty; 0.02% potassium permanganate | Alcohol or tincture of iodine inside the wound; chlorine disinfectant |
 | Intact skin (before an injection or incision) | Povidone-iodine, or tincture of iodine then alcohol to remove it | 75% alcohol | Chlorine disinfectant |
-| Metal instruments | Boil for 15 minutes | Soak in 75% alcohol for 30 minutes | Chlorine disinfectant (corrosive) |
+| Metal instruments | Boil for 20 minutes | Soak in 75% alcohol for 30 minutes | Chlorine disinfectant (corrosive) |
 | Tableware, towels | Boil for 15 minutes | Soak in 500 mg/L chlorine for 30 minutes | — |
 | Tables, door handles | Wipe with 500 mg/L chlorine | Wipe with 75% alcohol (small areas) | — |
 | Vomit, faeces | Cover with 5000-10000 mg/L chlorine for 30 minutes | Cover with quicklime | Alcohol |
@@ -877,7 +877,7 @@ For detailed treatment see [Poisoning – swallowing cleaning products and disin
 ### Physical disinfection:
 
 **Boiling:**
-- Instruments: boil for 15 minutes
+- Instruments: boil for 20 minutes
 - Gauze: boil for 30 minutes
 - Kills most pathogens
 

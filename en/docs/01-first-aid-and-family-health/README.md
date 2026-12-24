@@ -19,20 +19,23 @@ This part covers first aid, dealing with common illnesses and injuries, and long
 
 9. [Common illnesses](01-common-illnesses.md) - colds, fever and fever-medicine doses, diarrhoea, judging dehydration and rehydration, vomiting, food poisoning, constipation, headache, cough; when each group of people should see a doctor
 10. [Stockpiling medicines for chronic illness](08-chronic-medication-stockpile.md) - the risks of stopping medicines suddenly, long-term prescriptions, storing insulin, medication information cards
-11. [Dental problems](09-dental-problems.md) - toothache, danger signs of a dental abscess, knocked-out teeth, bleeding after an extraction
-12. [Mental health](10-mental-health.md) - normal reactions after a crisis, psychological first aid, suicide risk, grief, children's mental health
-13. [Infectious disease at home](15-infectious-disease-at-home.md) - home isolation, making up "84" bleach (sodium hypochlorite) solution, diarrhoeal and respiratory infections, vaccines
-14. [Skin conditions and parasites](16-skin-conditions-and-parasites.md) - scabies, head lice, bedbugs, ringworm, impetigo, prickly heat and eczema
-15. [Abdominal, urinary, eye, ear and throat problems](18-abdominal-urinary-eye-ear-and-throat-problems.md) - danger signs of abdominal pain, abdominal pain by location, appendicitis, urinary infections, stones, urinary retention, red eye, middle ear infection, sore throat, sinusitis
+11. [Living with long-term illness](21-living-with-long-term-illness.md) - measuring blood pressure at home, targets and monitoring for high blood pressure and diabetes, checking the feet daily, asthma and inhaler technique, COPD, daily weighing in heart failure, kidney disease and gout, when medicine runs out, a record sheet
+12. [Dental problems](09-dental-problems.md) - toothache, danger signs of a dental abscess, knocked-out teeth, bleeding after an extraction
+13. [Mental health](10-mental-health.md) - normal reactions after a crisis, psychological first aid, suicide risk, grief, children's mental health
+14. [Infectious disease at home](15-infectious-disease-at-home.md) - home isolation, making up "84" bleach (sodium hypochlorite) solution, diarrhoeal and respiratory infections, vaccines
+15. [Skin conditions and parasites](16-skin-conditions-and-parasites.md) - scabies, head lice, bedbugs, ringworm, impetigo, prickly heat and eczema
+16. [Abdominal, urinary, eye, ear and throat problems](18-abdominal-urinary-eye-ear-and-throat-problems.md) - danger signs of abdominal pain, abdominal pain by location, appendicitis, urinary infections, stones, urinary retention, red eye, middle ear infection, sore throat, sinusitis
+17. [Cancer warning signs and end-of-life care](22-cancer-warning-signs-and-end-of-life-care.md) - signs to get checked, screening, prevention, fever during chemotherapy, pain and breathlessness, how to talk, the last days, after a death, the carers
+18. [Community clinic and nursing](23-community-clinic-and-nursing.md) - layout, hand washing, red-yellow-green triage, asking and examining, records, cleaning and sterilising instruments, sterile dressings, needle-stick injuries, nursing people who stay, giving and storing drugs, training health workers
 
 ### Special groups
 
-16. [Emergency childbirth and newborn care](11-emergency-childbirth-and-newborn-care.md) - danger signs in pregnancy, delivering a baby when there is no time to reach hospital, the newborn's golden minute, postpartum haemorrhage
-17. [Pregnancy care and infant feeding](19-pregnancy-care-and-infant-feeding.md) - antenatal checks, folic acid, iron and calcium, medicines in pregnancy, baby movements, breastfeeding and expressing milk, when there is no breast milk, complementary food from 6 months, growth charts and upper arm circumference
-18. [Elder care](13-elder-care.md) - preventing falls, what to do after a fall, care for the bedridden (pressure sores, feeding), dementia and wandering
-19. [Child safety](14-child-safety.md) - preventing drowning, falls, accidental swallowing, choking and scalds; car safety; preventing children getting lost
-20. [Menstrual hygiene and contraception](17-menstrual-hygiene-and-contraception.md) - menstrual products, home-made cloth pads, toxic shock syndrome, contraception, emergency contraception
-21. [Rehabilitation and assistive devices](20-rehabilitation-and-assistive-devices.md) - joint movements, crutches and wheelchairs, bandaging after an amputation and phantom limb pain, simple prostheses, care after spinal cord injury, rehabilitation of one-sided paralysis, impaired sight and hearing, adapting the home
+19. [Emergency childbirth and newborn care](11-emergency-childbirth-and-newborn-care.md) - danger signs in pregnancy, delivering a baby when there is no time to reach hospital, the newborn's golden minute, postpartum haemorrhage
+20. [Pregnancy care and infant feeding](19-pregnancy-care-and-infant-feeding.md) - antenatal checks, folic acid, iron and calcium, medicines in pregnancy, baby movements, breastfeeding and expressing milk, when there is no breast milk, complementary food from 6 months, growth charts and upper arm circumference
+21. [Elder care](13-elder-care.md) - preventing falls, what to do after a fall, care for the bedridden (pressure sores, feeding), dementia and wandering
+22. [Child safety](14-child-safety.md) - preventing drowning, falls, accidental swallowing, choking and scalds; car safety; preventing children getting lost
+23. [Menstrual hygiene and contraception](17-menstrual-hygiene-and-contraception.md) - menstrual products, home-made cloth pads, toxic shock syndrome, contraception, emergency contraception
+24. [Rehabilitation and assistive devices](20-rehabilitation-and-assistive-devices.md) - joint movements, crutches and wheelchairs, bandaging after an amputation and phantom limb pain, simple prostheses, care after spinal cord injury, rehabilitation of one-sided paralysis, impaired sight and hearing, adapting the home
 
 ## ⚠️ Important reminders
 

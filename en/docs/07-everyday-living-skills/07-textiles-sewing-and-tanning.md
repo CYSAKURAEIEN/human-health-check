@@ -134,7 +134,7 @@ How to backstitch:
 |------|----------|------|
 | Cotton | Grow it; pick the fluff from the bolls | Soft and absorbs sweat; seeds must be removed |
 | Sheep's wool | Shear in spring (see [Livestock](../04-farming-and-animal-husbandry/06-livestock.md)) | Warm, and stays warm when wet; must be washed |
-| Bast fibres (ramie, hemp, flax) | Grow them; strip the bark from the stems | Strong and hard-wearing; must be retted |
+| Bast fibres (ramie, hemp, flax) | Grow them; strip the bark from the stems | Strong and hard-wearing; flax and hemp must be retted, ramie is scraped |
 | Rabbit fur | Comb or shear Angora rabbits | Extremely soft and warm; short fibres, often blended with wool |
 
 ⚠️ Growing hemp (cannabis) is controlled in China and allowed only for legally approved industrial uses; do not grow it yourself. Use ramie or flax instead.
@@ -163,13 +163,18 @@ How to backstitch:
 
 **Bast fibres**:
 ```
-1. Cut the stalks and soak them in a pond for 1-3 weeks (retting) so the bark
-   separates from the woody core
-   - Retting smells; do not ret in a drinking-water source
-2. Strip off the bark and dry it in the sun
+1. Flax: pull up with the roots and ret in a separate pool for about 4-12 days
+   (faster in warmer water), or spread on grass to dew-ret for 2-6 weeks, so that
+   the fibre separates from the woody core
+   - Retting smells; do not ret in a drinking-water source or fish pond
+   Ramie: no long retting; soak for 1-3 hours on the day it is cut, then strip and
+   scrape off the green skin
+2. Dry in the sun
 3. Beat it with a wooden club and scrape away the waste, leaving the fibre
 4. Comb it into long, fine fibres
 ```
+
+For growing cotton, ramie and flax, raising silkworms and reeling silk see [Fibre Crops and Silkworms](../04-farming-and-animal-husbandry/12-fibre-crops-and-silkworms.md).
 
 ### Spinning with a drop spindle (the simplest tool)
 

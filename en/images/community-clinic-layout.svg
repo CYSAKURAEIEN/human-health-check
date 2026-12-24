@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" role="img" aria-label="Clinic floor plan: hand washing and triage at the main door; other patients go to waiting, examination and treatment; people with fever and cough or diarrhoea go to separate isolation rooms on the left; ward beds at least 1 m apart, drug cupboard locked; instruments move one way from dirty to clean" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Layout of a simple clinic</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="360.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Layout of a simple clinic</text>
+<rect x="20" y="56" width="560" height="400" rx="0" fill="#fafafa" stroke="#333" stroke-width="3" />
+<rect x="24" y="60" width="136" height="190" rx="0" fill="#fdeceb" stroke="#555" stroke-width="1.5" />
+<text x="92.0" y="82" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">Isolation: fever,</text>
+<text x="92.0" y="99" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">cough</text>
+<rect x="24" y="254" width="136" height="198" rx="0" fill="#fdf3e2" stroke="#555" stroke-width="1.5" />
+<text x="92.0" y="276" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">Isolation:</text>
+<text x="92.0" y="293" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">diarrhoea</text>
+<rect x="164" y="254" width="188" height="198" rx="0" fill="#eef5fb" stroke="#555" stroke-width="1.5" />
+<text x="258.0" y="276" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">Entrance: hand</text>
+<text x="258.0" y="293" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">washing, triage</text>
+<rect x="164" y="60" width="188" height="190" rx="0" fill="#eef7ee" stroke="#555" stroke-width="1.5" />
+<text x="258.0" y="82" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">Waiting</text>
+<text x="258.0" y="102" font-size="12" fill="#444" text-anchor="middle">chairs over 1 m apart</text>
+<rect x="356" y="254" width="220" height="96" rx="0" fill="#eef5fb" stroke="#555" stroke-width="1.5" />
+<text x="466.0" y="276" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">Examination</text>
+<text x="466.0" y="296" font-size="12" fill="#444" text-anchor="middle">one bed, good light, curtain</text>
+<rect x="356" y="354" width="220" height="98" rx="0" fill="#eef5fb" stroke="#555" stroke-width="1.5" />
+<text x="466.0" y="376" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">Treatment, dressings</text>
+<rect x="356" y="60" width="220" height="190" rx="0" fill="#f7f7ff" stroke="#555" stroke-width="1.5" />
+<text x="466.0" y="82" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">Ward</text>
+<text x="466.0" y="102" font-size="12" fill="#444" text-anchor="middle">beds at least 1 m apart</text>
+<rect x="376" y="120" width="38" height="76" rx="4" fill="#fff" stroke="#555" stroke-width="1.5" />
+<rect x="381" y="125" width="28" height="14" rx="3" fill="#dbe9f7" stroke="#555" stroke-width="1" />
+<rect x="444" y="120" width="38" height="76" rx="4" fill="#fff" stroke="#555" stroke-width="1.5" />
+<rect x="449" y="125" width="28" height="14" rx="3" fill="#dbe9f7" stroke="#555" stroke-width="1" />
+<rect x="512" y="120" width="38" height="76" rx="4" fill="#fff" stroke="#555" stroke-width="1.5" />
+<rect x="517" y="125" width="28" height="14" rx="3" fill="#dbe9f7" stroke="#555" stroke-width="1" />
+<rect x="484" y="206" width="84" height="36" rx="4" fill="#fff3c4" stroke="#a07800" stroke-width="2" />
+<text x="526" y="229.0" font-size="11.5" fill="#5a4300" text-anchor="middle">Drugs (locked)</text>
+<rect x="50" y="130" width="38" height="80" rx="4" fill="#fff" stroke="#555" stroke-width="1.5" />
+<rect x="55" y="135" width="28" height="14" rx="3" fill="#f6d5d2" stroke="#555" stroke-width="1" />
+<rect x="50" y="330" width="38" height="80" rx="4" fill="#fff" stroke="#555" stroke-width="1.5" />
+<rect x="55" y="335" width="28" height="14" rx="3" fill="#f6e3b8" stroke="#555" stroke-width="1" />
+<path d="M20,215 V240" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20,415 V440" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M236,456 H286" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M4,228 H40" fill="none" stroke="#c33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<path d="M4,428 H40" fill="none" stroke="#c33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<path d="M261,500 V462" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agreen)" />
+<text x="274" y="496.0" font-size="12.5" fill="#2e7d32" text-anchor="start">Main door: everyone washes hands, gets a colour</text>
+<circle cx="184" cy="330" r="11" fill="#cfe6f7" stroke="#0b5cad" stroke-width="2"/>
+<text x="202" y="335" font-size="12" fill="#222" text-anchor="start">wash</text>
+<rect x="196" y="366" width="76" height="24" rx="3" fill="#e7d3b5" stroke="#8a5a2b" stroke-width="1.5" />
+<text x="234" y="383" font-size="12" fill="#222" text-anchor="middle">triage</text>
+<circle cx="290" cy="378" r="7" fill="#d33" stroke="#333" stroke-width="1"/>
+<circle cx="310" cy="378" r="7" fill="#e8b800" stroke="#333" stroke-width="1"/>
+<circle cx="330" cy="378" r="7" fill="#2e9d46" stroke="#333" stroke-width="1"/>
+<path d="M184,316 V236" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<path d="M330,236 C350,262 330,300 372,306" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<path d="M176,410 H112" fill="none" stroke="#c33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<text x="170" y="430" font-size="12" fill="#c33" text-anchor="start">fever, diarrhoea</text>
+<rect x="362" y="404" width="60" height="40" rx="3" fill="#f3d9d6" stroke="#c33" stroke-width="1.5" />
+<text x="392" y="428" font-size="12" fill="#a22" text-anchor="middle">dirty</text>
+<rect x="434" y="404" width="60" height="40" rx="3" fill="#fdf3e2" stroke="#a07800" stroke-width="1.5" />
+<text x="464" y="428" font-size="12" fill="#5a4300" text-anchor="middle">steam</text>
+<rect x="506" y="404" width="60" height="40" rx="3" fill="#dff0df" stroke="#2e7d32" stroke-width="1.5" />
+<text x="536" y="428" font-size="12" fill="#2e7d32" text-anchor="middle">clean</text>
+<path d="M424,424 H432" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<path d="M496,424 H504" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<text x="464" y="397" font-size="12" fill="#444" text-anchor="middle">one-way flow</text>
+<rect x="590" y="56" width="122" height="400" rx="8" fill="#fff" stroke="#bbb" stroke-width="1.2" />
+<text x="600" y="80" font-size="14" fill="#222" text-anchor="start" font-weight="bold">Key</text>
+<path d="M600,100 H628" fill="none" stroke="#0b5cad" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="634" y="104" font-size="12" fill="#222" text-anchor="start">others</text>
+<path d="M600,124 H628" fill="none" stroke="#c33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="634" y="128" font-size="12" fill="#222" text-anchor="start">to isolate</text>
+<text x="600" y="160.0" font-size="12.5" fill="#222" text-anchor="start" font-weight="bold">Triage:</text>
+<circle cx="608" cy="182" r="7" fill="#d33" stroke="#333" stroke-width="1"/>
+<text x="622" y="186" font-size="12" fill="#222" text-anchor="start">at once</text>
+<circle cx="608" cy="206" r="7" fill="#e8b800" stroke="#333" stroke-width="1"/>
+<text x="622" y="210" font-size="12" fill="#222" text-anchor="start">within 1 h</text>
+<circle cx="608" cy="230" r="7" fill="#2e9d46" stroke="#333" stroke-width="1"/>
+<text x="622" y="234" font-size="12" fill="#222" text-anchor="start">can wait</text>
+<text x="600" y="276" font-size="12" fill="#222" text-anchor="start">Toilets and waste</text>
+<text x="600" y="292" font-size="12" fill="#222" text-anchor="start">pit outside, over</text>
+<text x="600" y="308" font-size="12" fill="#222" text-anchor="start">30 m away;</text>
+<text x="600" y="324" font-size="12" fill="#222" text-anchor="start">isolation rooms</text>
+<text x="600" y="340" font-size="12" fill="#222" text-anchor="start">have their own</text>
+<text x="600" y="356" font-size="12" fill="#222" text-anchor="start">toilet</text>
+<text x="600" y="390" font-size="12" fill="#222" text-anchor="start">Open windows;</text>
+<text x="600" y="406" font-size="12" fill="#222" text-anchor="start">washable floor</text>
+</svg>

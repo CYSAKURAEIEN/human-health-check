@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" role="img" aria-label="Six steps for instruments: soak in water, brush under water, rinse and inspect, steam under pressure or boil, dry, store with the date; pressure steam at 121°C 15-20 min unwrapped or 30 min wrapped; boiling for 20 min only disinfects" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Instruments: clean first, then sterilise</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="380.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Instruments: clean first, then sterilise</text>
+<rect x="12" y="52" width="356" height="250" rx="8" fill="#fff6f5" stroke="#e6b8b8" stroke-width="1.5" />
+<rect x="376" y="52" width="372" height="250" rx="8" fill="#f5fbf5" stroke="#a8cfa8" stroke-width="1.5" />
+<text x="24" y="76" font-size="14" fill="#c33" text-anchor="start" font-weight="bold">Dirty side: thick gloves and goggles</text>
+<text x="388" y="76" font-size="14" fill="#2e7d32" text-anchor="start" font-weight="bold">Clean side: washed hands</text>
+<path d="M24,130 L34,190 H110 L120,130" fill="#fff" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M27,144 L34,188 H110 L117,144 Z" fill="#f3c9c4" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64,172 l26,-14 M64,158 l26,14" fill="none" stroke="#555" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="59" cy="175" r="5" fill="none" stroke="#555" stroke-width="2.5"/>
+<circle cx="59" cy="155" r="5" fill="none" stroke="#555" stroke-width="2.5"/>
+<path d="M142,130 L152,190 H228 L238,130" fill="#fff" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M145,144 L152,188 H228 L235,144 Z" fill="#cfe6f7" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M182,172 l26,-14 M182,158 l26,14" fill="none" stroke="#555" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="177" cy="175" r="5" fill="none" stroke="#555" stroke-width="2.5"/>
+<circle cx="177" cy="155" r="5" fill="none" stroke="#555" stroke-width="2.5"/>
+<rect x="196" y="118" width="34" height="10" rx="2" fill="#e0b070" stroke="#8a5a2b" stroke-width="1.5" />
+<path d="M200,128 v7 M206,128 v7 M212,128 v7 M218,128 v7 M224,128 v7" fill="none" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="302" cy="152" r="26" fill="#eef6fc" stroke="#333" stroke-width="3"/>
+<path d="M320,172 l18,22" fill="none" stroke="#333" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M294,160 l20.8,-11.200000000000001 M294,148.8 l20.8,11.200000000000001" fill="none" stroke="#555" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="290.0" cy="162.4" r="4.0" fill="none" stroke="#555" stroke-width="2.5"/>
+<circle cx="290.0" cy="146.4" r="4.0" fill="none" stroke="#555" stroke-width="2.5"/>
+<rect x="396" y="130" width="84" height="62" rx="6" fill="#d5dbe1" stroke="#333" stroke-width="2" />
+<path d="M390,130 H486" fill="none" stroke="#333" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="430" y="112" width="16" height="14" rx="2" fill="#777" stroke="#333" stroke-width="1.5" />
+<path d="M438,106 q-6,-8 0,-14 q6,-6 0,-12" fill="none" stroke="#888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M412,204 q-8,-10 0,-14 q2,8 8,2 q6,8 -2,12 M438,204 q-8,-10 0,-14 q2,8 8,2 q6,8 -2,12 M462,204 q-8,-10 0,-14 q2,8 8,2 q6,8 -2,12" fill="#f2a33a" stroke="#c33" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M520,140 H600 M520,140 V190 M600,140 V190 M520,166 H600" fill="none" stroke="#777" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M552,160 l20.8,-11.200000000000001 M552,148.8 l20.8,11.200000000000001" fill="none" stroke="#555" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="548.0" cy="162.4" r="4.0" fill="none" stroke="#555" stroke-width="2.5"/>
+<circle cx="548.0" cy="146.4" r="4.0" fill="none" stroke="#555" stroke-width="2.5"/>
+<rect x="640" y="116" width="88" height="80" rx="4" fill="#eaf5ea" stroke="#2e7d32" stroke-width="2.5" />
+<path d="M640,142 H728" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="656" y="152" width="56" height="30" rx="3" fill="#fff" stroke="#555" stroke-width="1.5" />
+<text x="684" y="171" font-size="12" fill="#222" text-anchor="middle">date</text>
+<text x="684" y="134" font-size="12" fill="#2e7d32" text-anchor="middle">clean</text>
+<path d="M124,160 H140" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<path d="M242,160 H270" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<path d="M350,160 H388" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<path d="M490,160 H514" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<path d="M606,160 H634" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<text x="72" y="228.0" font-size="12.5" fill="#222" text-anchor="middle">1 Soak in water</text>
+<text x="72" y="244.5" font-size="12.5" fill="#222" text-anchor="middle">so blood does</text>
+<text x="72" y="261.0" font-size="12.5" fill="#222" text-anchor="middle">not dry</text>
+<text x="190" y="228.0" font-size="12.5" fill="#222" text-anchor="middle">2 Brush under</text>
+<text x="190" y="244.5" font-size="12.5" fill="#222" text-anchor="middle">water, hinges</text>
+<text x="190" y="261.0" font-size="12.5" fill="#222" text-anchor="middle">open</text>
+<text x="304" y="228.0" font-size="12.5" fill="#222" text-anchor="middle">3 Rinse, inspect;</text>
+<text x="304" y="244.5" font-size="12.5" fill="#222" text-anchor="middle">still dirty →</text>
+<text x="304" y="261.0" font-size="12.5" fill="#222" text-anchor="middle">start again</text>
+<text x="438" y="228.0" font-size="12.5" fill="#222" text-anchor="middle">4 Steam under</text>
+<text x="438" y="244.5" font-size="12.5" fill="#222" text-anchor="middle">pressure, or</text>
+<text x="438" y="261.0" font-size="12.5" fill="#222" text-anchor="middle">boil</text>
+<text x="560" y="228.0" font-size="12.5" fill="#222" text-anchor="middle">5 Let dry,</text>
+<text x="560" y="244.5" font-size="12.5" fill="#222" text-anchor="middle">do not touch</text>
+<text x="684" y="228.0" font-size="12.5" fill="#222" text-anchor="middle">6 Store, date;</text>
+<text x="684" y="244.5" font-size="12.5" fill="#222" text-anchor="middle">if wet, do it</text>
+<text x="684" y="261.0" font-size="12.5" fill="#222" text-anchor="middle">again</text>
+<rect x="12" y="314" width="736" height="104" rx="8" fill="#fbfbfb" stroke="#ccc" stroke-width="1.2" />
+<text x="26" y="338" font-size="13" fill="#2e7d32" text-anchor="start" font-weight="bold">Pressure steam 121°C: unwrapped 15-20 min, wrapped 30 min</text>
+<text x="520" y="338" font-size="13" fill="#2e7d32" text-anchor="start">→ sterile (for wounds)</text>
+<text x="26" y="362" font-size="13" fill="#2e7d32" text-anchor="start" font-weight="bold">Dry heat 160°C for 2 h, or 170°C for 1 h</text>
+<text x="520" y="362" font-size="13" fill="#2e7d32" text-anchor="start">→ sterile (metal, glass)</text>
+<text x="26" y="386" font-size="13" fill="#a05a00" text-anchor="start" font-weight="bold">Rolling boil for 20 min</text>
+<text x="520" y="386" font-size="13" fill="#a05a00" text-anchor="start">→ disinfected only, spores survive</text>
+<text x="26" y="408.0" font-size="12.5" fill="#555" text-anchor="start">All times start once the temperature is reached</text>
+</svg>

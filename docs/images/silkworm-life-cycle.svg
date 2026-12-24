@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-label="蚕从卵、1-3龄、4龄、5龄、茧和蛹到蛾的循环;孵出到上蔟约25天;5龄吃掉约85%的桑叶;一张蚕种约要桑叶500-650 kg,收鲜茧30-40 kg" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>蚕的一生</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="380.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">蚕的一生</text>
+<path d="M279.2,184.4 A100,100 0 0 1 318.2,206.9" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agreen)" />
+<path d="M347.4,257.5 A100,100 0 0 1 347.4,302.5" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agreen)" />
+<path d="M318.2,353.1 A100,100 0 0 1 279.2,375.6" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agreen)" />
+<path d="M220.8,375.6 A100,100 0 0 1 181.8,353.1" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agreen)" />
+<path d="M152.6,302.5 A100,100 0 0 1 152.6,257.5" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agreen)" />
+<path d="M181.8,206.9 A100,100 0 0 1 220.8,184.4" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agreen)" />
+<circle cx="224.0" cy="176.0" r="3.5" fill="#d9c9a0" stroke="#777" stroke-width="1"/>
+<circle cx="233.0" cy="176.0" r="3.5" fill="#d9c9a0" stroke="#777" stroke-width="1"/>
+<circle cx="242.0" cy="176.0" r="3.5" fill="#d9c9a0" stroke="#777" stroke-width="1"/>
+<circle cx="251.0" cy="176.0" r="3.5" fill="#d9c9a0" stroke="#777" stroke-width="1"/>
+<circle cx="260.0" cy="176.0" r="3.5" fill="#d9c9a0" stroke="#777" stroke-width="1"/>
+<circle cx="269.0" cy="176.0" r="3.5" fill="#d9c9a0" stroke="#777" stroke-width="1"/>
+<circle cx="278.0" cy="176.0" r="3.5" fill="#d9c9a0" stroke="#777" stroke-width="1"/>
+<circle cx="224.0" cy="185.0" r="3.5" fill="#d9c9a0" stroke="#777" stroke-width="1"/>
+<circle cx="233.0" cy="185.0" r="3.5" fill="#d9c9a0" stroke="#777" stroke-width="1"/>
+<circle cx="242.0" cy="185.0" r="3.5" fill="#d9c9a0" stroke="#777" stroke-width="1"/>
+<circle cx="251.0" cy="185.0" r="3.5" fill="#d9c9a0" stroke="#777" stroke-width="1"/>
+<circle cx="260.0" cy="185.0" r="3.5" fill="#d9c9a0" stroke="#777" stroke-width="1"/>
+<circle cx="269.0" cy="185.0" r="3.5" fill="#d9c9a0" stroke="#777" stroke-width="1"/>
+<circle cx="278.0" cy="185.0" r="3.5" fill="#d9c9a0" stroke="#777" stroke-width="1"/>
+<g transform="translate(336.60254037844385 230.0) rotate(0) scale(0.55)"><ellipse cx="-27.0" cy="-0.0" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="-18.0" cy="-2.5244129544236893" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="-9.0" cy="-2.727892280477045" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="0.0" cy="-0.4233600241796016" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="9.0" cy="2.2704074859237844" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="18.0" cy="2.8767728239894153" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><circle cx="26.0" cy="0" r="7" fill="#e6dcc0" stroke="#777" stroke-width="1.2"/><circle cx="29.0" cy="-2" r="1.3" fill="#222"/></g>
+<g transform="translate(336.6025403784439 330.0) rotate(0) scale(0.8)"><ellipse cx="-31.5" cy="-0.0" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="-22.5" cy="-2.5244129544236893" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="-13.5" cy="-2.727892280477045" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="-4.5" cy="-0.4233600241796016" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="4.5" cy="2.2704074859237844" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="13.5" cy="2.8767728239894153" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="22.5" cy="0.8382464945967776" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><circle cx="30.5" cy="0" r="7" fill="#e6dcc0" stroke="#777" stroke-width="1.2"/><circle cx="33.5" cy="-2" r="1.3" fill="#222"/></g>
+<g transform="translate(250.0 388.0) rotate(0) scale(1.05)"><ellipse cx="-36.0" cy="-0.0" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="-27.0" cy="-2.5244129544236893" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="-18.0" cy="-2.727892280477045" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="-9.0" cy="-0.4233600241796016" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="0.0" cy="2.2704074859237844" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="9.0" cy="2.8767728239894153" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="18.0" cy="0.8382464945967776" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><ellipse cx="27.0" cy="-1.9709597961563672" rx="7" ry="8" fill="#f6f2e4" stroke="#777" stroke-width="1.2"/><circle cx="35.0" cy="0" r="7" fill="#e6dcc0" stroke="#777" stroke-width="1.2"/><circle cx="38.0" cy="-2" r="1.3" fill="#222"/></g>
+<ellipse cx="163.39745962155615" cy="330.00000000000006" rx="30" ry="18" fill="#fffdf5" stroke="#777" stroke-width="2" />
+<ellipse cx="163.39745962155615" cy="330.00000000000006" rx="15" ry="8" fill="#c89a5a" stroke="#7a5520" stroke-width="1.2" />
+<path d="M163.39745962155615,230.0 q-34,-26 -38,2 q6,18 38,8 q32,10 38,-8 q-4,-28 -38,-2" fill="#f4efe0" stroke="#777" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="163.39745962155615" cy="234.0" rx="6" ry="14" fill="#e6dcc0" stroke="#777" stroke-width="1.5" />
+<text x="250" y="72" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">卵</text>
+<text x="250" y="91.0" font-size="12.5" fill="#444" text-anchor="middle">升到25°C</text>
+<text x="250" y="107.5" font-size="12.5" fill="#444" text-anchor="middle">约10-11天孵出</text>
+<text x="400" y="176" font-size="14" fill="#222" text-anchor="start" font-weight="bold">1-3龄</text>
+<text x="400" y="195.0" font-size="12.5" fill="#444" text-anchor="start">27→25°C,潮一点</text>
+<text x="400" y="211.5" font-size="12.5" fill="#444" text-anchor="start">嫩叶切碎</text>
+<text x="400" y="356" font-size="14" fill="#222" text-anchor="start" font-weight="bold">4龄</text>
+<text x="400" y="375.0" font-size="12.5" fill="#444" text-anchor="start">24-25°C</text>
+<text x="400" y="391.5" font-size="12.5" fill="#444" text-anchor="start">整片叶</text>
+<text x="250" y="452" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">5龄: 7-9天</text>
+<text x="250" y="471.0" font-size="12.5" fill="#444" text-anchor="middle">23-24°C,多通风</text>
+<text x="250" y="487.5" font-size="12.5" fill="#444" text-anchor="middle">吃掉八成多的叶</text>
+<text x="14" y="356" font-size="14" fill="#222" text-anchor="start" font-weight="bold">茧和蛹</text>
+<text x="14" y="375.0" font-size="12.5" fill="#444" text-anchor="start">2-3天结好</text>
+<text x="14" y="391.5" font-size="12.5" fill="#444" text-anchor="start">6-8天收</text>
+<text x="14" y="176" font-size="14" fill="#222" text-anchor="start" font-weight="bold">蛾</text>
+<text x="14" y="195.0" font-size="12.5" fill="#444" text-anchor="start">交配3-6小时</text>
+<text x="14" y="211.5" font-size="12.5" fill="#444" text-anchor="start">产卵400-500粒</text>
+<text x="250" y="276.0" font-size="12.5" fill="#2e7d32" text-anchor="middle">孵出到上蔟</text>
+<text x="250" y="294" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">约25天</text>
+<rect x="552" y="60" width="196" height="196" rx="8" fill="#fbfdfb" stroke="#a8cfa8" stroke-width="1.5" />
+<text x="564" y="84.0" font-size="13.5" fill="#222" text-anchor="start" font-weight="bold">一批吃多少桑叶</text>
+<text x="564" y="112.0" font-size="12.5" fill="#222" text-anchor="start">1-3龄 约5%</text>
+<rect x="564" y="118" width="9" height="16" rx="0" fill="#8fc98f" stroke="#333" stroke-width="1" />
+<text x="564" y="158.0" font-size="12.5" fill="#222" text-anchor="start">4龄 约10%-12%</text>
+<rect x="564" y="164" width="20" height="16" rx="0" fill="#5fae5f" stroke="#333" stroke-width="1" />
+<text x="564" y="204.0" font-size="12.5" fill="#222" text-anchor="start">5龄 约85%</text>
+<rect x="564" y="210" width="150" height="16" rx="0" fill="#2e7d32" stroke="#333" stroke-width="1" />
+<rect x="552" y="268" width="196" height="190" rx="8" fill="#fffdf5" stroke="#d9c48a" stroke-width="1.5" />
+<text x="564" y="292.0" font-size="13.5" fill="#222" text-anchor="start" font-weight="bold">要多少叶子</text>
+<text x="564" y="314.0" font-size="12.5" fill="#222" text-anchor="start">一张蚕种约20000-25000粒</text>
+<text x="564" y="330.5" font-size="12.5" fill="#222" text-anchor="start">桑叶 500-650 kg</text>
+<text x="564" y="347.0" font-size="12.5" fill="#222" text-anchor="start">→ 鲜茧 30-40 kg</text>
+<text x="564" y="363.5" font-size="12.5" fill="#222" text-anchor="start"></text>
+<text x="564" y="380.0" font-size="12.5" fill="#222" text-anchor="start">1000条蚕:</text>
+<text x="564" y="396.5" font-size="12.5" fill="#222" text-anchor="start">桑叶 25-30 kg</text>
+<text x="564" y="413.0" font-size="12.5" fill="#222" text-anchor="start">→ 鲜茧约1.5 kg</text>
+<text x="24" y="508.0" font-size="12.5" fill="#555" text-anchor="start">龄与龄之间是&quot;眠&quot;: 约1天不吃不动,不要碰,蜕完皮再喂</text>
+</svg>

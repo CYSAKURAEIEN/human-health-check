@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" role="img" aria-label="坐着量血压的正确姿势: 背靠椅背,双脚平放,手臂放在桌上,袖带中心和心脏一样高,下缘在肘窝上方2-3 cm,不说话;手臂低于心脏会偏高,高于心脏会偏低" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>坐着量血压: 袖带和心脏一样高</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="360.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">坐着量血压: 袖带和心脏一样高</text>
+<path d="M20,400 H470" fill="none" stroke="#888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M118,150 V400 M118,292 H232 M226,292 V400" fill="none" stroke="#8a5a2b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M268,236 H450 M430,236 V400 M300,236 V400" fill="none" stroke="#8a5a2b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M140,270 H250 V388 H286 V398 H226 V300 H140 Z" fill="#c9d8ea" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M132,140 Q128,210 132,288 H190 Q196,210 190,140 Q160,122 132,140 Z" fill="#dbe9f7" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="164" cy="92" r="30" fill="#fbeadb" stroke="#333" stroke-width="2"/>
+<path d="M190,88 l8,6 l-8,3" fill="#fbeadb" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M180,84 h5" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M168,150 L222,206 L330,216 Q346,218 344,226 Q342,232 330,231 L212,230 L150,176 Z" fill="#fbeadb" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M176,158 L212,195 L194,214 L158,180 Z" fill="#4a78b0" stroke="#1f3f66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M206,212 Q250,262 372,214" fill="none" stroke="#1f3f66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="362" y="186" width="70" height="46" rx="6" fill="#eef2f6" stroke="#333" stroke-width="2" />
+<text x="397" y="206" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">128</text>
+<text x="397" y="224" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">78</text>
+<path d="M172,188 c-7,-9 -18,0 0,14 c18,-14 7,-23 0,-14 Z" fill="#e05555" stroke="#a22" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20,186 H470" fill="none" stroke="#c33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="24" y="180" font-size="12" fill="#c33" text-anchor="start">心脏的高度</text>
+<circle cx="96" cy="214" r="10" fill="#fff" stroke="#0b5cad" stroke-width="2"/>
+<text x="96" y="218.5" font-size="12" fill="#0b5cad" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="262" cy="388" r="10" fill="#fff" stroke="#0b5cad" stroke-width="2"/>
+<text x="262" y="392.5" font-size="12" fill="#0b5cad" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="186" cy="172" r="10" fill="#fff" stroke="#0b5cad" stroke-width="2"/>
+<text x="186" y="176.5" font-size="12" fill="#0b5cad" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="300" cy="226" r="10" fill="#fff" stroke="#0b5cad" stroke-width="2"/>
+<text x="300" y="230.5" font-size="12" fill="#0b5cad" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="214" cy="84" r="10" fill="#fff" stroke="#0b5cad" stroke-width="2"/>
+<text x="214" y="88.5" font-size="12" fill="#0b5cad" text-anchor="middle" font-weight="bold">5</text>
+<rect x="484" y="60" width="226" height="250" rx="8" fill="#fbfdfb" stroke="#a8cfa8" stroke-width="1.5" />
+<text x="496" y="84" font-size="14" fill="#2e7d32" text-anchor="start" font-weight="bold">坐好</text>
+<text x="496" y="110" font-size="13" fill="#222" text-anchor="start">① 背靠椅背</text>
+<text x="496" y="141" font-size="13" fill="#222" text-anchor="start">② 双脚平放,不跷腿</text>
+<text x="496" y="172" font-size="13" fill="#222" text-anchor="start">③ 袖带中心和心脏一样高;</text>
+<text x="496" y="189" font-size="13" fill="#222" text-anchor="start">　 露出上臂,下缘在肘窝</text>
+<text x="496" y="206" font-size="13" fill="#222" text-anchor="start">　 上方2-3 cm</text>
+<text x="496" y="237" font-size="13" fill="#222" text-anchor="start">④ 手臂放在桌上,放松</text>
+<text x="496" y="268" font-size="13" fill="#222" text-anchor="start">⑤ 量的时候不说话</text>
+<rect x="484" y="322" width="226" height="122" rx="8" fill="#fffafa" stroke="#e6b8b8" stroke-width="1.5" />
+<text x="496" y="345" font-size="14" fill="#c33" text-anchor="start" font-weight="bold">会量错</text>
+<text x="496" y="367.0" font-size="12.5" fill="#222" text-anchor="start">手臂低于心脏 → 偏高</text>
+<text x="496" y="383.5" font-size="12.5" fill="#222" text-anchor="start">手臂高于心脏 → 偏低</text>
+<text x="496" y="400.0" font-size="12.5" fill="#222" text-anchor="start">跷腿、说话、憋尿 → 偏高</text>
+<text x="496" y="416.5" font-size="12.5" fill="#222" text-anchor="start">隔着厚衣服、袖带太小 → 偏高</text>
+<text x="24" y="430.0" font-size="12.5" fill="#222" text-anchor="start">量之前: 30分钟内不抽烟、不喝茶和咖啡,先上厕所,安静坐5分钟</text>
+<text x="24" y="450.0" font-size="12.5" fill="#222" text-anchor="start">连量2-3次,隔1分钟,取平均,马上记下来</text>
+</svg>
