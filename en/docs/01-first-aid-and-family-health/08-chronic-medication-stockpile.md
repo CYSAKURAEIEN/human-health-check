@@ -194,6 +194,8 @@ When you cannot see a doctor, being able to tell at home whether your condition 
 
 **Medicines that need regular blood tests to adjust the dose** (for example, warfarin needs regular clotting tests): going without the tests is also dangerous. Discuss with your doctor in advance what to do if you cannot have tests for a long time.
 
+For how to measure, what to aim for and when to see a doctor, see [Living with Long-term Illness](21-living-with-long-term-illness.md).
+
 ---
 
 ## When medicine is running out

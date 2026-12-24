@@ -29,11 +29,14 @@ First aid, dealing with common illnesses and injuries, and long-term health care
 **Common illnesses and long-term health**
 - **Common illnesses**: colds, fever and fever-medicine doses, diarrhoea and rehydration, vomiting, food poisoning, constipation, headache, cough
 - **Stockpiling medicines for chronic illness**: the risks of stopping medicines suddenly, long-term prescriptions, storing insulin, medication information cards
+- **Living with long-term illness**: measuring blood pressure at home, diabetes targets and foot care, inhaler technique in asthma, COPD, heart failure, kidney disease and gout, what to do when medicine runs out
 - **Dental problems**: toothache, danger signs of a dental abscess, knocked-out teeth, bleeding after an extraction
 - **Mental health**: normal reactions after a crisis, psychological first aid, suicide risk, grief, children's mental health
 - **Infectious disease at home**: home isolation, making up "84" bleach solution, diarrhoeal and respiratory infections, vaccines
 - **Skin conditions and parasites**: scabies, head lice, bedbugs, ringworm, impetigo
 - **Abdominal, urinary, eye, ear and throat problems**: danger signs and locations of abdominal pain, appendicitis, urinary infections and stones, being unable to pass urine, red eye, earache, sore throat, sinusitis
+- **Cancer warning signs and end-of-life care**: signs to get checked, screening and prevention, principles of pain relief, breathlessness and dry mouth, the last days, the carers
+- **Community clinic and nursing**: layout, triage, records, disinfecting and sterilising instruments, sterile dressings, nursing people who stay, looking after drugs, training health workers
 
 **Special groups**
 - **Emergency childbirth and newborn care**: danger signs in pregnancy, delivering a baby when there is no time to reach hospital, the newborn's golden minute, postpartum haemorrhage
@@ -95,6 +98,7 @@ How to grow and raise common edible and useful plants and animals.
 - **Firewood and woodland management**: how much wood a household and a kiln burn, heat value and drying, woodland yield, coppice rotation, tree planting, protecting forests, other fuels, saving fuel, felling safety
 - **Irrigation, drainage and field water works**: crop water needs, when to irrigate, channels and lifting water, furrow and border irrigation, saving water, three-ditch drainage, salty land, ponds and cisterns, rules for sharing water
 - **Beekeeping and mushroom growing**: hives, catching swarms, management through the year, taking honey, stings and honey safety; growing oyster mushrooms, shiitake and wood ear, and their safety
+- **Fibre crops and silkworms**: cotton, ramie, flax, mulberry and silkworms, reeling silk and silk wadding
 
 ### [V. Metallurgy](docs/05-metallurgy/README.md)
 
@@ -245,6 +249,7 @@ In case one day nobody knows how big these units really are, the "How to rebuild
 | Pa, kPa, MPa, GPa | pascal, and kilopascal, megapascal, gigapascal | Pressure, stress; 1 MPa = 1 N/mm² | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#71-mechanics-and-heat) |
 | atm | standard atmosphere | About 101 kPa, roughly equal to a 10.3 m column of water | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#71-mechanics-and-heat) |
 | mmHg | millimetre of mercury | Unit of blood pressure | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#71-mechanics-and-heat) |
+| mmol/L | millimole per litre | Concentration of blood sugar, blood lipids and so on; for blood sugar 1 mmol/L ≈ 18 mg/dL | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#73-chemistry-and-atoms) |
 | J, kJ, MJ | joule, and kilojoule, megajoule | Energy, heat | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#71-mechanics-and-heat) |
 | cal, kcal | calorie, kilocalorie (Chinese *daka*, "large calorie") | Food energy; 1 kcal ≈ 4.18 kJ | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#71-mechanics-and-heat) |
 | W, kW | watt, kilowatt | Power | [Rebuild](docs/08-basic-science/09-rebuilding-measurement-standards.md#71-mechanics-and-heat) |
@@ -310,6 +315,12 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 | Low blood sugar | [Low blood sugar](docs/01-first-aid-and-family-health/06-heart-stroke-and-sudden-illness.md#hypoglycaemia-low-blood-sugar) |
 | Epileptic seizure, convulsions | [Epileptic seizures](docs/01-first-aid-and-family-health/06-heart-stroke-and-sudden-illness.md#epileptic-seizures) |
 | Asthma attack | [Acute asthma attack](docs/01-first-aid-and-family-health/06-heart-stroke-and-sudden-illness.md#acute-asthma-attack) |
+| How to measure blood pressure at home; blood pressure suddenly very high | [Measuring at home](docs/01-first-aid-and-family-health/21-living-with-long-term-illness.md#how-to-measure-at-home), [suddenly very high](docs/01-first-aid-and-family-health/21-living-with-long-term-illness.md#suddenly-very-high-blood-pressure) (with headache, chest pain or weak limbs: call 120) |
+| Foot care in diabetes | [Look at the feet every day](docs/01-first-aid-and-family-health/21-living-with-long-term-illness.md#feet-look-at-them-every-day) |
+| A hard lump, blood in the stool or coughing blood: could it be cancer? | [Signs to get checked](docs/01-first-aid-and-family-health/22-cancer-warning-signs-and-end-of-life-care.md#signs-to-get-checked) |
+| Caring for a seriously ill or dying relative | [Pain](docs/01-first-aid-and-family-health/22-cancer-warning-signs-and-end-of-life-care.md#pain), [the last days](docs/01-first-aid-and-family-health/22-cancer-warning-signs-and-end-of-life-care.md#the-last-days) |
+| Many sick or injured people: who first? | [Triage](docs/01-first-aid-and-family-health/23-community-clinic-and-nursing.md#triage-who-is-seen-first) |
+| Pricked by a used needle | [Sharps and blood](docs/01-first-aid-and-family-health/23-community-clinic-and-nursing.md#sharps-blood-and-medical-waste) (wash at once, see a doctor quickly) |
 | Road accident | [At the scene of a road accident](docs/01-first-aid-and-family-health/07-home-and-traffic-accidents.md#at-the-scene-of-a-road-accident) |
 | An older person has fallen | [What to do after an older person falls](docs/01-first-aid-and-family-health/13-elder-care.md#what-to-do-after-an-older-person-falls) |
 | What to watch for in pregnancy | [Antenatal checks](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md#antenatal-checks) |
@@ -338,6 +349,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 | Feeling unwell after taking self-collected herbs or herbal wine | [General treatment of poisoning](docs/10-chinese-medicinal-herbs/09-toxic-herbs-and-poisonous-look-alikes.md#5-general-handling-of-poisoning) (call 120 at once and take the remaining herbs with you) |
 | How to save seed, and whether it will germinate | [Seed saving and breeding](docs/04-farming-and-animal-husbandry/08-seed-saving-and-breeding.md#germination-testing) |
 | How much water crops need, water standing in the fields | [Irrigation](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#how-much-water-crops-really-need), [drainage](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#drainage-three-grades-of-ditch) |
+| Where the material for clothes and quilts comes from | [Fibre crops and silkworms](docs/04-farming-and-animal-husbandry/12-fibre-crops-and-silkworms.md#which-one-to-grow) |
 | Many mosquitoes, rats in the house | [Mosquitoes](docs/07-everyday-living-skills/19-mosquito-and-rodent-control.md#step-one-stop-them-breeding), [rats](docs/07-everyday-living-skills/19-mosquito-and-rodent-control.md#rats-and-mice-block-first-then-kill) |
 | Someone making trouble, strangers arriving | [Calming conflict](docs/07-everyday-living-skills/21-community-safety-and-disputes.md#face-to-face-conflict-bringing-the-heat-down), [receiving people from outside](docs/07-everyday-living-skills/21-community-safety-and-disputes.md#receiving-people-from-outside) (if there is danger, leave first and call 110) |
 | Not sure whether to believe a claim | [When you hear a claim](docs/08-basic-science/10-logic.md#141-when-you-hear-a-claim), [Common fallacies](docs/08-basic-science/10-logic.md#4-common-fallacies) |
@@ -355,7 +367,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 
 <!-- 示意图目录开始: 由 tools/build_figure_index.py 生成,不要手工编辑 -->
 
-290 diagrams in all (294 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
+295 diagrams in all (300 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
 
 ### I. First Aid and Family Health Handbook
 
@@ -380,6 +392,8 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Abdominal, Urinary, Eye, Ear and Throat Problems](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md)**: [Abdominal pain by location](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md#abdominal-pain-by-location) · [Urinary infection: bladder or kidney?](docs/01-first-aid-and-family-health/18-abdominal-urinary-eye-ear-and-throat-problems.md#first-tell-whether-it-is-the-bladder-or-the-kidney)
 - **[Pregnancy Care and Infant Feeding](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md)**: [Breastfeeding: is the latch right?](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md#the-correct-latch) · [Arm circumference: a quick check for malnutrition (6 months-5 years)](docs/01-first-aid-and-family-health/19-pregnancy-care-and-infant-feeding.md#finding-malnutrition)
 - **[Rehabilitation and Assistive Devices](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md)**: [Underarm crutches: size and weight-bearing](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md#making-underarm-crutches) · [Bandaging a stump: a slanting figure of eight](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md#elastic-bandaging-shaping-the-stump-into-a-cone)
+- **[Living with Long-term Illness](docs/01-first-aid-and-family-health/21-living-with-long-term-illness.md)**: [Measuring blood pressure: cuff at heart level](docs/01-first-aid-and-family-health/21-living-with-long-term-illness.md#how-to-measure-at-home)
+- **[Community Clinic and Nursing](docs/01-first-aid-and-family-health/23-community-clinic-and-nursing.md)**: [Layout of a simple clinic](docs/01-first-aid-and-family-health/23-community-clinic-and-nursing.md#laying-out-the-place) · [Handwashing: when and how](docs/01-first-aid-and-family-health/23-community-clinic-and-nursing.md#washing-hands-the-cheapest-and-most-useful-measure) · [Instruments: clean first, then sterilise](docs/01-first-aid-and-family-health/23-community-clinic-and-nursing.md#steps)
 
 ### II. Disaster Response Handbook
 
@@ -420,6 +434,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Firewood and Woodland Management](docs/04-farming-and-animal-husbandry/09-firewood-and-woodland-management.md)**: [Coppice: how to cut, and cutting plot by plot in rotation](docs/04-farming-and-animal-husbandry/09-firewood-and-woodland-management.md#how-to-cut) · [Felling a tree: notch, hinge wood and escape routes](docs/04-farming-and-animal-husbandry/09-firewood-and-woodland-management.md#felling-trees)
 - **[Irrigation, Drainage and Field Water Works](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md)**: [Field channels: water in high, water out low (plan view)](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#channels-from-the-source-to-the-field) · [Three grades of ditch, each deeper than the last](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#drainage-three-grades-of-ditch)
 - **[Beekeeping and Mushroom Growing](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md)**: [A movable-frame hive](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md#the-hive) · [Oyster mushrooms: from straw to crop (about 40-60 days)](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md#adding-spawn-incubating-fruiting) · [Inoculating logs: drill, fill, seal](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md#growing-shiitake-and-wood-ear-on-logs)
+- **[Fibre Crops and Silkworms](docs/04-farming-and-animal-husbandry/12-fibre-crops-and-silkworms.md)**: [A year of cotton](docs/04-farming-and-animal-husbandry/12-fibre-crops-and-silkworms.md#picking-and-removing-the-seed) · [The life of a silkworm](docs/04-farming-and-animal-husbandry/12-fibre-crops-and-silkworms.md#raising-silkworms)
 
 ### V. Metallurgy
 

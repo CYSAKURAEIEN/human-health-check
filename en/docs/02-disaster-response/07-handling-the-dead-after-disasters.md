@@ -189,6 +189,8 @@ For making up disinfectant see [Infectious Disease at Home – Making household 
 ⚠️ The exact procedure varies from place to place; ask your residents' committee or village committee
 ```
 
+For care in the last stage of an illness and what the family can do before and after a death, see [Cancer Warning Signs and End-of-life Care](../01-first-aid-and-family-health/22-cancer-warning-signs-and-end-of-life-care.md).
+
 ---
 
 ## Caring for the bereaved and for yourself
