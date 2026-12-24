@@ -71,7 +71,7 @@ Every herb in the later chapters is written up in the same order:
 ```
 Standard name (alternative names)
 Source:                       family and genus, plant (animal, mineral) name,
-                              part used, according to the 2020 edition of
+                              part used, according to the 2025 edition of
                               the Chinese Pharmacopoeia
 Distribution and habitat:     in which regions and what surroundings it can be found
 Key identification features:  form of the plant + appearance of the dried herb
@@ -87,7 +87,7 @@ Cautions:                     pregnancy, children, liver and kidney disease,
 🛡️ Protection note:           species under state key protection or with restricted digging
 ```
 
-**How to read the doses**: the doses given in the later chapters are the usual **daily adult** doses of the herb in the Pharmacopoeia of the People's Republic of China (2020 edition) (generally of the dried herb, decocted in water and taken by mouth). They are only there to remind you "do not exceed this"; they are not an invitation to treat yourself (see [7.1](#71-what-the-pharmacopoeia-dose-means) for details). The edition now in force is the 2025 edition; this handbook has not yet been compared item by item with its text, so for actual use the current edition and the advice of a TCM practitioner take precedence.
+**How to read the doses**: the doses given in the later chapters are the usual **daily adult** doses of the herb in the Pharmacopoeia of the People's Republic of China (2025 edition) (generally of the dried herb, decocted in water and taken by mouth). They are only there to remind you "do not exceed this"; they are not an invitation to treat yourself (see [7.1](#71-what-the-pharmacopoeia-dose-means) for details). For how the doses were checked, and the few herbs that could not be checked, see 7.1; for actual use, the text of the Pharmacopoeia and the advice of a TCM practitioner take precedence.
 
 **How toxic Chinese medicines are written up**: for toxic herbs such as *Wutou* (aconite main root), *Fuzi* (processed aconite lateral root), *Maqianzi* (nux vomica), raw *Banxia* (pinellia tuber), *Tiannanxing* (arisaema tuber), *Leigongteng* (thunder god vine), *Zhusha* (cinnabar) and *Xionghuang* (realgar), this part **only describes how to recognise them, what poison they contain and what poisoning looks like**. It does not give detoxifying processing methods, directions for use or doses — at home you cannot tell whether the toxicity has been removed, so these medicines must only be prescribed by a doctor and obtained from a proper pharmacy.
 
@@ -737,7 +737,7 @@ When reading the doses in the later chapters, note:
    counts every time it appears
 ```
 
-**Editions of the Pharmacopoeia**: the Chinese Pharmacopoeia is revised about every 5 years. The 2025 edition was issued in March 2025 by the National Medical Products Administration and the National Health Commission, came into force on 1 October 2025 and replaced the 2020 edition. Volume I (Chinese medicines) of the 2025 edition contains 3069 monographs: 28 new, 420 revised and 19 no longer included (all of those dropped are Chinese patent medicines, none are herbs). For herbs and prepared slices, the main changes are standardised names and sources, added test items for prepared slices, and stricter tests for pesticide residues and other external contaminants. The sources, doses and toxicity notes for each herb in this handbook were checked against the 2020 edition, and the names, scientific names or doses of individual herbs may have been revised; **for actual use, the text of the current Pharmacopoeia and the advice of a TCM practitioner take precedence**.
+**Editions of the Pharmacopoeia**: the Chinese Pharmacopoeia is revised about every 5 years. The 2025 edition was issued in March 2025 by the National Medical Products Administration and the National Health Commission, came into force on 1 October 2025 and replaced the 2020 edition. Volume I (Chinese medicines) of the 2025 edition contains 3069 monographs: 28 new, 420 revised and 19 no longer included (all of those dropped are Chinese patent medicines, none are herbs). For herbs and prepared slices, the main changes are standardised names and sources, added test items for prepared slices, and stricter tests for pesticide residues and other external contaminants. The sources, doses, toxicity notes and cautions for each herb in this handbook were compared item by item with Volume I of the 2025 edition in December 2026: all the doses agree; the scientific names of *Muli*, *Zhenzhu*, *Guijia*, *Biejia*, *Chantui*, *Shuizhi*, *Fengfang*, *Dongchongxiacao* and some others have, and the new names are now used. The comparison used a text transcribed online, not the official printed book; **no 2025 text was found for *Yanhusuo*, *Tubiechong* and *Bingpian***: they were checked only against the 2020 text on the website of the Chinese Pharmacopoeia Commission, and their doses are still marked as the 2020 edition. **For actual use, the text of the Pharmacopoeia and the advice of a TCM practitioner take precedence**.
 
 ### 7.2 "Natural" does not mean "non-toxic"
 

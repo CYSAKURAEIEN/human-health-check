@@ -44,8 +44,7 @@ This chapter covers 23 common flower and leaf herbs (the part used is the flower
    damage the liver): do not take large amounts for long;
    not for pregnant women, breastfeeding women or children
 9. Doses are the usual adult daily doses in the Chinese Pharmacopoeia
-   (2020 edition) (prepared slices, decocted in water;
-   the current edition is 2025; the current edition's text prevails).
+   (2025 edition) (prepared slices, decocted in water).
    They are given only as a reminder "not to exceed"; whether to use a
    herb and how much is decided under the guidance of a TCM practitioner
 ```
@@ -104,7 +103,7 @@ The flowers in this group are mostly harvested in summer and autumn. The rule is
 - **Harvesting and processing**: in early summer, **before the flowers open** (when the buds turn from green to white and swell at the top), pick in the early morning; spread thinly to dry in the air or dry at a low temperature. **Do not turn them or rub them with your hands before they are dry**, or they turn black
 - **Storage**: easily absorbs moisture, loses colour and is attacked by insects; seal it and keep it in a cool, dry place
 - **Actions**: clears heat and removes toxins, disperses wind-heat
-- **Dose**: 6-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution if the spleen and stomach are cold and weak or the stools are loose (experience)
 - For growing, see [Medicinal Plants – Honeysuckle](../04-farming-and-animal-husbandry/04-medicinal-plants.md#jinyinhua-honeysuckle); for the vine stem *Rendongteng* see [Barks, Stems and Woods – *Rendongteng*](06-barks-stems-and-woods.md#35-rendongteng-honeysuckle-stem)
 
@@ -124,7 +123,7 @@ The flowers in this group are mostly harvested in summer and autumn. The rule is
 - **Harvesting and processing**: harvest in several rounds from September to November when the flowers are in full bloom; dry in the shade or over gentle heat, or fumigate or steam and then sun-dry (methods differ between producing areas)
 - **Storage**: easily gets damp, loses colour and is attacked by insects; seal, keep cool and out of light
 - **Actions**: disperses wind and clears heat, calms the liver and brightens the eyes, clears heat and removes toxins
-- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use less if the spleen and stomach are cold and weak (experience); people allergic to the daisy family (for example to mugwort or ragweed) may be allergic to it
 - For growing, see [Medicinal Plants – Chrysanthemum](../04-farming-and-animal-husbandry/04-medicinal-plants.md#juhua-chrysanthemum)
 
@@ -141,7 +140,7 @@ The flowers in this group are mostly harvested in summer and autumn. The rule is
 - **Harvesting and processing**: in autumn and winter, pick **when the flowers are just opening**; sun-dry, or steam and then sun-dry
 - **Storage**: protect from damp and insects; seal
 - **Actions**: clears heat and removes toxins, drains fire and calms the liver
-- **Dose**: 9-15 g; for external use, a suitable amount, boiled for washing or made into an ointment and applied (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g; for external use, a suitable amount, boiled for washing or made into an ointment and applied (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: bitter and cold; use with caution if the spleen and stomach are cold and weak, and do not drink it as tea for long periods (experience); use with caution if allergic to the daisy family
 
 ### 1.4 Huaihua (pagoda tree flower)
@@ -159,7 +158,7 @@ The flowers in this group are mostly harvested in summer and autumn. The rule is
 - **Harvesting and processing**: in summer, pick *Huaimi* **when the flower buds have formed** and *Huaihua* **when the flowers open**; dry promptly and remove stalks and impurities. For medicine *Huaimi* is better (higher in rutin)
 - **Storage**: protect from damp and mould; seal
 - **Actions**: cools the blood and stops bleeding, clears the liver and drains fire
-- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution if the spleen and stomach are cold and weak (experience); for blood in the stool or bleeding piles, the cause must be found first; do not rely on *Huaihua* alone to stop bleeding
 
 ---
@@ -185,7 +184,7 @@ Most of this group are **not to be used, or to be used with caution, in pregnanc
 - **Harvesting and processing**: in summer, pick in the early morning **when the flowers turn from yellow to red** (while the dew is on them the bract spines are soft and do not prick); dry in the shade or the sun, but do not leave them in strong sun too long
 - **Storage**: keep out of light, protect from damp and insects, seal; once damp it easily goes mouldy and darkens
 - **Actions**: moves blood and unblocks menstruation, disperses stasis and relieves pain
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **the Pharmacopoeia says "use with caution in pregnancy"**; this book advises pregnant women not to use it; not for people with heavy periods or a tendency to bleed; people taking anticoagulant or antiplatelet drugs ask a doctor first
 
 ### 2.2 Xihonghua (saffron)
@@ -195,7 +194,7 @@ Most of this group are **not to be used, or to be used with caution, in pregnanc
 - **Distribution and habitat**: native to the Mediterranean coast and Iran (Iran is the largest producer); it reached inland China via Tibet, hence the common name *Zanghonghua*, "Tibetan red flower" — **Tibet does not produce it**; in China it is grown at Chongming in Shanghai, Jiande in Zhejiang and elsewhere (the corms are mostly brought indoors to flower and be harvested)
 - **Key identification features**:
   - Plant: perennial herb from a corm, leaves thin and linear; pale purple flowers in autumn; the style in the centre of the flower splits at the tip into **3 deep red stigmas**, which are the medicine. Each flower has only 3, and it takes about 150,000 flowers to get 1 kg, which is why it is so expensive
-  - Dried herb: **thread-like, branching into three**, about 3 cm long, **dark red**; the upper part is wider and slightly flattened, **the tip has an irregular toothed edge and a short slit on the inner side** (opening out like a trumpet), and the lower end sometimes keeps a short piece of yellow style; light, loose and soft, without an oily sheen; brittle and easily broken when dry
+  - Dried herb: **thread-like, branching into three**, about 2-3.5 cm long, **dark red**; the upper part is wider and slightly flattened, **the tip has an irregular toothed edge and a short slit on the inner side** (opening out like a trumpet), and the lower end sometimes keeps a short piece of yellow style; light, loose and soft, without an oily sheen; brittle and easily broken when dry
   - Smell: distinctive smell, slightly pungent; taste slightly bitter
   - **Water test** (the most useful on-the-spot method): put a little in clean water; you will see **orange-yellow colour spreading downwards in a straight line**, and the water gradually turns **yellow**, with no sediment; after soaking up water the stigma swells into a **long trumpet shape with a short slit on one side**, and does not break easily when poked with a needle
 - **Fakes** (the most common on the market):
@@ -207,7 +206,7 @@ Most of this group are **not to be used, or to be used with caution, in pregnanc
 - **Harvesting and processing**: during flowering in autumn, pick the flowers early every morning, remove the stigmas and dry them over low heat or in the shade
 - **Storage**: **keep out of light** (light breaks down both the colour and the active constituents), seal, keep cool and dry
 - **Actions**: moves blood and resolves stasis, cools the blood and removes toxins, relieves constraint and calms the mind
-- **Dose**: 1-3 g, decocted or steeped in boiling water (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 1-3 g, decocted or steeped in boiling water (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **the Pharmacopoeia says "use with caution in pregnancy"**; it clearly makes the uterus contract, and this book advises pregnant women not to use it; people with a tendency to bleed or taking anticoagulants ask a doctor first; taking a large amount at once (several grams or more) can cause poisoning (experience)
 - **One more danger**: the garden plant "autumn crocus" (*Colchicum*, called *qiushuixian* in Chinese) looks like saffron crocus and **the whole plant is extremely poisonous**; do not steep any crocus-like flower from a garden in water and drink it
 
@@ -224,7 +223,7 @@ Most of this group are **not to be used, or to be used with caution, in pregnanc
 - **Harvesting and processing**: can be harvested all year; pick **when the flowers are slightly open**; dry in the shade or at a low temperature
 - **Storage**: protect from damp and insects, keep out of light
 - **Actions**: moves blood and regulates menstruation, soothes the liver and relieves constraint
-- **Dose**: 3-6 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-6 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in pregnancy; do not use large doses, as too much can cause loose stools and diarrhoea (experience); **Chinese roses in parks and florists have mostly been sprayed with pesticide: do not pick them**
 
 ### 2.4 Meiguihua (rugosa rose bud)
@@ -240,7 +239,7 @@ Most of this group are **not to be used, or to be used with caution, in pregnanc
 - **Harvesting and processing**: in late spring and early summer, pick in several rounds **when the flowers are about to open**; **dry promptly at a low temperature** (high heat drives off the fragrance and darkens the colour)
 - **Storage**: seal, keep out of light, protect from damp; the fragrance gradually fades, so generally keep no longer than 1 year
 - **Actions**: moves *qi* and relieves constraint, harmonises the blood, relieves pain
-- **Dose**: 3-6 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-6 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in pregnancy (experience); not to be used much by people with yin deficiency and flaring fire
 
 ### 2.5 Puhuang (cattail pollen)
@@ -256,7 +255,7 @@ Most of this group are **not to be used, or to be used with caution, in pregnanc
 - **Harvesting and processing**: in summer, cut off the **yellow male flower spikes** at the top of the cattails, dry them in the sun, crush them and sieve out the pollen; the coarse powder containing male flowers is traditionally called *Caopuhuang*
 - **Storage**: very easily absorbs moisture, cakes and is attacked by insects; seal and keep in a dry place
 - **Actions**: stops bleeding, resolves stasis, relieves painful urination
-- **Dose**: 5-10 g, **wrapped in cloth for decoction** (the pollen floats on the decoction and is hard to strain out); for external use, a suitable amount applied to the affected area (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g, **wrapped in cloth for decoction** (the pollen floats on the decoction and is hard to strain out); for external use, a suitable amount applied to the affected area (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **use with caution in pregnancy**; do not collect cattail pollen from polluted water (factory outlets, wastewater ponds from livestock or fish farming); for heavy bleeding from an injury, first press on the wound to stop the bleeding and get the person to hospital; do not just sprinkle on cattail pollen
 
 ---
@@ -278,7 +277,7 @@ Most of this group are **not to be used, or to be used with caution, in pregnanc
 - **Harvesting and processing**: harvest **in late winter and early spring before the flowers open**, remove stalks, dry in the shade
 - **Storage**: contains volatile oil; seal, keep cool, protect from damp and insects
 - **Actions**: disperses wind-cold, opens the nasal passages
-- **Dose**: 3-10 g, **wrapped in cloth for decoction**; for external use, a suitable amount (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g, **wrapped in cloth for decoction**; for external use, a suitable amount (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in yin deficiency with flaring fire (experience); long-lasting nasal blockage, thick pus-like discharge or repeated nosebleeds need a check by an ear, nose and throat specialist; do not rely on *Xinyi* alone
 
 ### 3.2 Kuandonghua (coltsfoot flower)
@@ -294,7 +293,7 @@ Most of this group are **not to be used, or to be used with caution, in pregnanc
 - **Harvesting and processing**: **in December or before the ground freezes, while the flowers have not yet come above ground**, dig up the flower buds, remove the stalks and soil, and **dry in the shade**; do not wash them in water or dry them in the sun, or they lose colour and open
 - **Storage**: easily attacked by insects, goes mouldy and loses colour; seal and keep cool
 - **Actions**: moistens the lungs and descends *qi*, stops cough and resolves phlegm
-- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: it contains **pyrrolizidine alkaloids** such as senkirkine; long-term or large-dose use may damage the liver (hepatic veno-occlusive disease); **do not use it long term; not for pregnant women, breastfeeding women, children or people with liver disease** (experience; some countries already restrict coltsfoot taken by mouth); a cough lasting more than 3 weeks, coughing up blood or fever needs a doctor
 
 ### 3.3 Xuanfuhua (inula flower)
@@ -310,7 +309,7 @@ Most of this group are **not to be used, or to be used with caution, in pregnanc
 - **Harvesting and processing**: harvest in summer and autumn **when the flowers are open**, remove impurities, dry in the shade or the sun
 - **Storage**: falls apart easily; protect from damp and insects
 - **Actions**: descends *qi*, dissolves phlegm, moves water, stops vomiting
-- **Dose**: 3-9 g, **wrapped in cloth for decoction** (the pappus and hairs irritate the throat) (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-9 g, **wrapped in cloth for decoction** (the pappus and hairs irritate the throat) (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution for cough from yin-deficiency consumption or dry cough from damaged fluids (experience)
 
 ### 3.4 Hehuanhua (silk tree flower)
@@ -326,7 +325,7 @@ Most of this group are **not to be used, or to be used with caution, in pregnanc
 - **Harvesting and processing**: in summer, harvest on a sunny day **when the flowers are open**, or harvest *Hehuanmi* when the flower buds have formed; dry in the sun promptly
 - **Storage**: protect from damp and insects
 - **Actions**: relieves constraint and calms the mind
-- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in pregnancy (experience); anyone who has had insomnia or low mood for more than two weeks should see a doctor to check for depression; do not rely only on mind-calming herbs; flowers from street trees may carry exhaust fumes and pesticide: do not pick them
 
 ### 3.5 Dingxiang (clove)
@@ -346,7 +345,7 @@ Most of this group are **not to be used, or to be used with caution, in pregnanc
 - **Harvesting and processing**: pick the flower buds **when they turn from green to red**, dry in the sun
 - **Storage**: seal, keep cool and out of light; the fragrance fades the longer it is kept
 - **Actions**: warms the middle and descends rebellious *qi*, tonifies the kidney and assists yang
-- **Dose**: 1-3 g, taken by mouth or ground to powder and applied externally (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 1-3 g, taken by mouth or ground to powder and applied externally (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **not to be used together with *Yujin*** (one of the nineteen antagonisms, see [General Principles – The eighteen incompatibilities and nineteen antagonisms](./00-general-principles.md#73-the-eighteen-incompatibilities-and-nineteen-antagonisms-combinations-to-avoid); for *Yujin* see [Chapter 02](./02-roots-and-rhizomes-2.md#32-yujin-curcuma-root-tuber)); not for febrile illness or internal heat from yin deficiency; **clove oil is very irritant: do not give it to children by mouth**; clove oil applied for toothache is only a short-term emergency measure, see a dentist afterwards
 
 ---
@@ -368,7 +367,7 @@ Leaf herbs shrivel and break when dried. To identify them, **soak them soft and 
 - **Harvesting and processing**: harvest **after the first frost** (hence *shuangsangye*, "frost mulberry leaf"), remove impurities, dry in the sun
 - **Storage**: protect from damp and mould; breaks easily, so store with only light pressure
 - **Actions**: disperses wind-heat, clears the lungs and moistens dryness, clears the liver and brightens the eyes
-- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: not suitable for a wind-cold common cold (feeling cold, clear runny nose) (experience); people with diabetes must not use mulberry leaf in place of their diabetes medicines
 - For the root bark "[*Sangbaipi*](06-barks-stems-and-woods.md#23-sangbaipi-white-mulberry-root-bark)" and the young twigs "[*Sangzhi*](06-barks-stems-and-woods.md#32-sangzhi-mulberry-twig)" see Barks, Stems and Woods
 
@@ -389,7 +388,7 @@ Leaf herbs shrivel and break when dried. To identify them, **soak them soft and 
 - **Harvesting and processing**: harvest in summer **when the branches and leaves are lush**, remove impurities, dry in the shade or at a low temperature (strong sun drives off the scent)
 - **Storage**: contains volatile oil; seal, keep cool, and generally keep no longer than 1 year
 - **Actions**: releases the exterior and dispels cold, moves *qi* and harmonises the stomach
-- **Dose**: 5-10 g, do not boil for long (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 5-10 g, do not boil for long (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: use with caution in exterior deficiency with heavy sweating (experience). The folk use of perilla to "relieve fish and crab poisoning" refers to mild stomach and bowel upset after eating fish or crab; **if, after eating seafood, someone develops a rash, a tight throat or difficulty breathing (allergy), or violent vomiting and diarrhoea, get medical help at once**
 - For the seed *Zisuzi* see [Chapter 03 – *Zisuzi*](./03-fruits-and-seeds.md#73-zisuzi-perilla-fruit)
 
@@ -410,7 +409,7 @@ Leaf herbs shrivel and break when dried. To identify them, **soak them soft and 
 - **Harvesting and processing**: harvest 2-3 times in summer and autumn, remove impurities, dry in the sun
 - **Storage**: protect from damp and mould
 - **Actions**: clears heat and removes toxins, cools the blood and fades rashes
-- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-15 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: bitter and cold; use with caution if the spleen and stomach are cold and weak (experience); it cannot replace vaccines or antiviral drugs
 - For the root *Banlangen* see [Chapter 01 – *Banlangen*](./01-roots-and-rhizomes-1.md#33-banlangen-isatis-root)
 
@@ -427,7 +426,7 @@ Leaf herbs shrivel and break when dried. To identify them, **soak them soft and 
 - **Harvesting and processing**: harvest in summer and autumn; dry in the sun until 70-80% dry, remove the leaf stalks, fold into semicircles or folded fans, and finish drying
 - **Storage**: breaks and moulds easily; keep in a dry, ventilated place
 - **Actions**: clears summer heat and transforms damp, raises clear yang, cools the blood and stops bleeding
-- **Dose**: 3-10 g; charred lotus leaf 3-6 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g; charred lotus leaf 3-6 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **do not drink "lotus leaf slimming tea" long term as a weight-loss drug**: commercial slimming teas are often mixed with senna leaf (see 6.1), and some have been found to contain illegally added Western drugs; not suitable for weak or thin people (experience); do not pick lotus leaves from rivers or ponds polluted with heavy metals (downstream of factories, near urban sewage outlets)
 
 ---
@@ -449,7 +448,7 @@ Loquat leaf, oriental arborvitae leaf and mugwort leaf come from evergreen trees
 - **Harvesting and processing**: can be harvested all year; dry in the sun until 70-80% dry, tie into small bundles and dry fully in the sun; before use, **brush off the hairs on the underside**
 - **Storage**: protect from damp; keep in a ventilated, dry place
 - **Actions**: clears the lungs and stops cough, descends rebellious *qi* and stops vomiting
-- **Dose**: 6-10 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner); if the hairs have not been brushed off completely, wrap it in cloth for decoction, or the hairs irritate the throat and make the cough worse
+- **Dose**: 6-10 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner); if the hairs have not been brushed off completely, wrap it in cloth for decoction, or the hairs irritate the throat and make the cough worse
 - **Cautions**: not suitable for wind-cold cough (thin, white phlegm, feeling cold) (experience); **loquat seeds (stones) contain amygdalin: do not eat them**, see also [*Kuxingren* (bitter apricot kernel)](09-toxic-herbs-and-poisonous-look-alikes.md#412-kuxingren-bitter-apricot-kernel)
 
 ### 5.2 Cebaiye (oriental arborvitae leaf)
@@ -468,7 +467,7 @@ Loquat leaf, oriental arborvitae leaf and mugwort leaf come from evergreen trees
 - **Harvesting and processing**: mostly harvested in summer and autumn, **dried in the shade**
 - **Storage**: contains volatile oil; protect from damp, keep cool
 - **Actions**: cools the blood and stops bleeding, resolves phlegm and stops cough, promotes hair growth and darkens hair
-- **Dose**: 6-12 g; for external use, a suitable amount (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 6-12 g; for external use, a suitable amount (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: long-term, large-dose use can cause stomach discomfort and loss of appetite (experience); coughing up blood, blood in the stool or blood in the urine must all have their cause found first
 
 ![Oriental arborvitae, Chinese juniper and savin juniper compared](../../images/platycladus-vs-juniper.svg)
@@ -488,7 +487,7 @@ Loquat leaf, oriental arborvitae leaf and mugwort leaf come from evergreen trees
 - **Harvesting and processing**: pick **in summer before the flowers open** (around the Dragon Boat Festival), remove impurities, dry in the sun; moxa wool is made from aged mugwort leaves (stored for over 1 year)
 - **Storage**: protect from damp and mould; keep in a ventilated, dry place
 - **Actions**: warms the channels and stops bleeding, dispels cold and relieves pain; externally, dispels damp and relieves itching
-- **Dose**: 3-9 g; for external use, a suitable amount, for moxibustion or fumigation and washing (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-9 g; for external use, a suitable amount, for moxibustion or fumigation and washing (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: **the Pharmacopoeia marks it "slightly toxic"**: large amounts of mugwort volatile oil taken by mouth can cause nausea and vomiting, liver damage, nervous excitement and even convulsions; **do not take large amounts by mouth and do not drink mugwort essential oil**; pregnant women must use mugwort only under a doctor's guidance; with **moxibustion**, guard against burns and blisters (especially in people with diabetes or reduced sensation), **open the windows** indoors, and people with asthma or COPD should keep away from moxa smoke
 - For growing, see [Medicinal Plants – Mugwort](../04-farming-and-animal-husbandry/04-medicinal-plants.md#aicao-chinese-mugwort)
 
@@ -511,7 +510,7 @@ Senna leaf and ginkgo leaf can both be bought easily on the market and are often
 - **Harvesting and processing**: pick the leaves before flowering or when the fruit is ripe, dry in the sun (mostly imported goods)
 - **Storage**: protect from damp and mould, keep out of light
 - **Actions**: drains heat and moves stagnation, relieves constipation, promotes urination
-- **Dose**: 2-6 g, **added near the end**, or steeped in boiling water (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 2-6 g, **added near the end**, or steeped in boiling water (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**:
   - The Pharmacopoeia says "use with caution in pregnancy"; this book follows the usual contraindications: **forbidden in pregnancy, while breastfeeding and during menstruation** (it can cause pelvic congestion and uterine bleeding, and while breastfeeding its constituents can pass into the milk)
   - It is a **stimulant laxative** (it contains sennosides, which stimulate the bowel to move), and **can only be used briefly and occasionally** (generally no longer than 1 week); long-term use leads to **dependence, so that constipation gets worse the more you use it**, and causes **low blood potassium, dehydration** and melanosis coli
@@ -532,7 +531,7 @@ Senna leaf and ginkgo leaf can both be bought easily on the market and are often
 - **Harvesting and processing**: harvest **in autumn while the leaves are still green**, dry promptly
 - **Storage**: protect from damp and mould
 - **Actions**: moves blood and resolves stasis, unblocks the collaterals and relieves pain, astringes the lungs and calms wheezing, transforms turbidity and lowers lipids
-- **Dose**: 9-12 g (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 9-12 g (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**:
   - The Pharmacopoeia says "not to be used by those with excess pathogens"
   - **Fresh leaves contain ginkgolic acids**, which can cause allergic dermatitis and stomach and bowel reactions and are somewhat toxic to cells; proper ginkgo leaf extracts and preparations have the ginkgolic acids specially removed and strictly limited, so **picking leaves yourself to make "ginkgo leaf tea" is not recommended**
