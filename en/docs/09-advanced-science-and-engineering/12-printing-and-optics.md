@@ -67,8 +67,8 @@ Wood: pear and jujube are best (dense, do not split); catalpa, camphor, ginkgo a
      ❌ pine, poplar (coarse grain; fine strokes break off)
 
 1. Saw boards along the grain about 2-3 cm thick, one board for two pages (about 20 × 30 cm)
-2. Soak in water for several weeks to a month or two (washes out gum, less prone to insects and warping)
-3. Dry in the shade for several months to a year; if in a hurry, steam gently for a day and then dry in the shade
+2. Soak in water for about a month (washes out gum and sugar, less prone to insects and warping; workshops differ, and some soak for over half a year)
+3. Dry in the shade for several months to a year; if in a hurry, boil in water for 3-4 hours instead of the long soak, then dry in the shade
 4. Plane both sides and sand until smooth to the hand, brush on vegetable oil and wipe dry
 ```
 
@@ -150,7 +150,8 @@ Casting:
 1. Punch: cut a raised, reversed character on the end of a hardened steel bar (the most laborious part; lasts a long time)
 2. Matrix: strike the punch into a soft copper bar to leave a sunken character
 3. Mould: two iron halves that slide against each other, hold the matrix and adjust to its width
-   → so each character can have its own width but all have the same height (about 23.5 mm)
+   → so each character can have its own width but all have the same height
+     (China set 23.32 mm in 1958; most of continental Europe used about 23.6 mm. If you cast your own, what matters most is that one set is all the same height)
 4. Pour in the alloy, open after a few seconds, knock off the sprue, file the foot flat
 One person can cast several hundred to several thousand a day
 

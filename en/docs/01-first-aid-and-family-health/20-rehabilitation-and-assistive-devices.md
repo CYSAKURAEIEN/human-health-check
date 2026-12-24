@@ -163,6 +163,7 @@ A ramp is best no steeper than 1:12 (to rise 10 cm, at least 120 cm of ramp), at
 ✓ Do not let the stump hang down for long (it swells); but ❌ do not keep a pillow under the knee or stump for long
   (the knee and hip stiffen in a bent position and a prosthesis cannot be fitted later)
 ✓ Lie face down 2-3 times a day for 15-30 minutes each time, to straighten the hip
+  (start with what can be tolerated and build up; anyone who cannot lie face down lies on the back, hugs the knee of the good leg and presses the straight stump down on the bed)
 ✓ When sitting, use a board to keep the knee of the stump straight
 ```
 
