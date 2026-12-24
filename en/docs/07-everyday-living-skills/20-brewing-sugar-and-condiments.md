@@ -69,6 +69,7 @@ Principle: sprouting barley and wheat make the enzyme amylase, which turns the s
 
 ```
 Recipe: glutinous rice (ordinary rice, cracked maize or sweet potato also work) 10 parts : barley or wheat malt 1 part (dry weight)
+        (dried malt is usually 5-10% of the rice; with less malt, saccharifying takes longer)
 
 Step 1 Sprouting (5-7 days):
 1. Soak barley or wheat for 1 day, changing the water 2-3 times
@@ -93,7 +94,7 @@ Step 3 Straining and boiling:
    When it forms a hard ball in cold water → hard candy that can be pulled (about 120-130°C)
 4. Pour onto an oiled tray or one dusted with cooked flour; pull repeatedly while hot to work in air until it becomes white "pulled maltose"
 
-Yield: 10 kg of glutinous rice gives about 6-8 kg of syrup
+Yield: 10 kg of glutinous rice gives about 6-8 kg of syrup (when fully saccharified and pressed dry; less if hand pressing leaves juice behind)
 Storage: sealed and cool; dust hard candy with cooked rice flour so it does not stick
 ```
 
