@@ -60,7 +60,7 @@ Anyone with diarrhoea, vomiting or a festering wound on the hands does not cook;
 
 ![Heat-retention cooking: boil the food on the fire for long enough, then put the tightly lidded pot into a box packed with hay or cotton wadding and let the remaining heat finish it](../../images/heat-retention-cooking.svg)
 
-*Figure: heat-retention cooking. Boil for anything from a few minutes to a quarter of an hour, then take it off the fire and keep it warm; this saves roughly a third to a half of the firewood*
+*Figure: heat-retention cooking. Boil for anything from a few minutes to a quarter of an hour, then take it off the fire and keep it warm; this saves roughly a fifth to a half of the firewood*
 
 ```
 ✓ Lid on: without a lid the heat leaves with the steam and far more wood is burned
@@ -186,7 +186,8 @@ Afterwards: keep a fist-sized piece each time, buried in dry flour in a cool pla
 ```
 If dough raised with old dough smells sour, knead in a little food-grade alkali:
   baking soda: about 5-7 g per 1 kg flour
-  food-grade soda ash (sodium carbonate): about 3-5 g per 1 kg flour (stronger than baking soda)
+  food-grade soda ash (sodium carbonate): about 2-5 g per 1 kg flour (stronger than baking soda)
+The sourer the dough, the more it needs, and recipes differ widely: start low, test, then add more
 Dissolve in a very little water and knead in bit by bit; the more even, the better
 
 Testing: pinch off a small piece and toast it over the fire or steam it first
@@ -252,13 +253,13 @@ Baked bread: stuck to the inside wall of an earth oven, or buried in hot ash
 | Food | How to make it safe |
 |------|-------------|
 | Green beans, hyacinth beans, long beans | Remove ends and strings, boil or braise until the colour changes completely and they are soft, at least 20 minutes, with no raw-bean taste |
-| Dried red kidney beans and other dried beans | Soak over 5 hours, throw away the soaking water, **boil in fresh water for at least 30 minutes**, then simmer until soft |
+| Dried red kidney beans and other dried beans | Soak over 12 hours (at the very least 5 if there is no time), throw away the soaking water, **boil in fresh water for at least 30 minutes**, then simmer until soft |
 | Raw soya milk | After the "false boil" of froth, boil another 5-10 minutes |
 | Fresh daylily buds | Blanch, soak over 2 hours, throw away the water, then cook; eat little at a time; dried ones are safer |
 | Sprouting or green potatoes | Throw away whole |
 | Cassava | Peel, slice, soak at least 3 days changing the water, cook through; do not eat bitter cassava |
 
-For the toxin in green beans some sources say 10 minutes' boiling is enough; one laboratory test still found it after 10 minutes and not after 20, so 20 minutes is given here.
+For the toxin in green beans some sources say 10 minutes' boiling is enough; one laboratory test still found it after 10 minutes and not after 20, so 20 minutes is given here. Dried beans are similar: the World Health Organization says soak at least 12 hours and boil vigorously for at least 10 minutes; a large pot of beans heats slowly, so 30 minutes is given here.
 
 ### How hot meat, eggs and fish must get
 
@@ -425,7 +426,7 @@ For rationing and accounts see [Record-keeping, trade and division of labour](13
 ```
 1. Five things: wash hands, keep raw and cooked apart, cook through, do not leave standing, clean water
 2. Cooked food no more than 2 hours at room temperature, no more than 1 hour in hot weather
-3. Lid on, beans soaked, heat-retention cooking: saves a third to a half of the firewood
+3. Lid on, beans soaked, heat-retention cooking: saves a fifth to a half of the firewood
 4. Dried beans boil at least 30 minutes, green beans at least 20
 5. Let dough double, rest it a second time for 20-30 minutes, steam 20 minutes
 6. Alkali only when old dough is sour; food-grade only, never industrial

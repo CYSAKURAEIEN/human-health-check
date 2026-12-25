@@ -251,7 +251,7 @@ vapour first; caught and cooled in stages, they give different products
 |------|-------------|----------|----------|
 | Petrol | 40-200°C | 40°C below zero | Petrol engines; removing grease |
 | Kerosene | 150-275°C | Over 38°C | Lamps, stoves, hot-bulb engines |
-| Diesel | 200-350°C | Over 55°C | Diesel engines |
+| Diesel | 200-350°C | Over 60°C (low-temperature winter grades over 45°C) | Diesel engines |
 | Lubricating oil | Over 350°C, distilled under reduced pressure | Over 150°C | Machinery |
 | Bitumen | Left in the still | — | Roads, waterproofing |
 
@@ -450,6 +450,8 @@ Bore 150 mm, stroke 180 mm, 400 r/min, p = 0.2 MPa
 swept volume V = 0.785 × 0.15² × 0.18 ≈ 0.0032 m³ (3.2 L)
 working strokes per second N = 400 ÷ 60 ≈ 6.7 (two-stroke: one every turn)
 power P = 200000 × 0.0032 × 6.7 ≈ 4.2 kW
+Compare a real engine: the German Lanz HL hot-bulb tractor of 1921, bore 190 mm, stroke 220 mm,
+  420 r/min, about 9 kW → working backwards, p ≈ 0.2 MPa, the same as taken here
 
 mean piston speed = 2 × 0.18 × 400 ÷ 60 = 2.4 m/s ✓ (keep below about 4 m/s)
 

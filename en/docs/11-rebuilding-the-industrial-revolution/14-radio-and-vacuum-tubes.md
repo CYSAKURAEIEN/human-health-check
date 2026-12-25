@@ -303,9 +303,9 @@ Estimating the gain:
   gain = μ × R ÷ (R + rp)
   μ: amplification factor of the tube; rp: its internal resistance; R: resistor in the plate circuit
 
-Example (early triode): μ = 10, rp = 30 kΩ, R = 60 kΩ
-  gain = 10 × 60 ÷ 90 ≈ 6.7 times
-two stages in a row ≈ 44 times: a sound too faint for a crystal set can drive a loudspeaker
+Example (the TM type of the First World War): μ = 10, rp ≈ 25 kΩ, R = 60 kΩ
+  gain = 10 × 60 ÷ 85 ≈ 7 times
+two stages in a row ≈ 50 times: a sound too faint for a crystal set can drive a loudspeaker
 ```
 
 ### 5.3 Why making your own is so hard
