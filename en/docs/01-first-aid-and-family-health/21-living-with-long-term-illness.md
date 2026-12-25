@@ -44,6 +44,8 @@ For stocking medicines and the medication card see [Chronic Medication Stockpile
    whole grains, with fish and eggs
    - No more than 5 g of salt per person per day (just under one level beer-bottle cap);
      count the salt in soy sauce, pickles, cured meat and instant noodles
+   - ⚠️ Low-sodium salt contains potassium: with poor kidneys or high potassium, or when taking
+     "-pril" or "-sartan" blood pressure drugs or spironolactone, ask a doctor before using it
 4. Move: at least 150 minutes of moderate activity a week
    (walking until you sweat a little and can talk but not sing), spread over 5 days or more
 5. No smoking, no alcohol: giving up smoking is the single most useful thing for
@@ -118,6 +120,7 @@ The doctor sets the target. As a rough guide:
 
 ```
 ✓ Reach the target gradually over a few weeks to 3 months; do not try to do it in a day
+✓ In frail old people or those with many illnesses do not push it too low; the doctor sets a separate target
 ✓ Getting up, including at night: sit on the edge of the bed for 1-2 minutes first, to avoid
   dizziness and falls
 ✓ Dizzy or vision going black on standing → sit down, measure, ask the doctor to adjust the medicine
@@ -210,7 +213,7 @@ Every day:
 In general:
 ✓ Cut toenails straight across, not too short, and do not cut into the corners
 ✓ Soft-soled, wide, closed shoes and light-coloured cotton socks; start new shoes at 1-2 hours a day
-❌ Going barefoot (even at home), hot-water bottles on the feet, warming feet at a fire,
+❌ Walking barefoot, in socks only or in thin-soled slippers (even at home), hot-water bottles on the feet, warming feet at a fire,
    cutting corns yourself, corn plasters
 ❌ Walking on hot sand or hot concrete in summer
 

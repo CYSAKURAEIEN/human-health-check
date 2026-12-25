@@ -335,11 +335,11 @@ Sharps (needles, blades, broken glass):
 
 ```
 Pricked, or splashed with blood:
-1. Wound: wash at once with soap and running water for several minutes; do not squeeze hard or suck it
+1. Wound: wash at once with soap and running water for several minutes; do not squeeze or suck it
    Eyes, mouth: rinse with water or saline for 15 minutes
 2. Note the time, whose blood it was and how deep the prick
 3. Go to hospital as soon as possible (ideally within hours):
-   - HIV: the sooner preventive drugs start the better, at the latest within 72 hours
+   - HIV: the sooner preventive drugs start the better, ideally within 24 hours, at the latest within 72 hours
    - Hepatitis B: without antibodies, immunoglobulin and vaccine as soon as possible, ideally within 24 hours
 4. All health workers should be vaccinated against hepatitis B and tetanus beforehand
 ```
@@ -349,8 +349,9 @@ Three kinds of waste:
 1. Soaked in blood or pus → double bag, burn daily, bury the ash; if burning is impossible, bury deep
 2. Sharps → seal the whole container, bury deep or fill with cement
 3. Ordinary rubbish → as usual
-Burial pit: over 2 m deep, bottom over 1.5 m above the groundwater, over 50 m from any well,
-       cover each load with over 10 cm of soil, fence it off
+Burial pit: 1-2 m wide, 2-3 m deep, bottom at least 2 m above the groundwater and lined with clay,
+       over 50 m from any well; cover each load with over 10 cm of soil, fence it off, bank up earth
+       round the mouth to keep rain out; when 50 cm from the surface, fill with soil and seal
 Blood on the floor: gloves on, cover with paper or cloth, pour on chlorine disinfectant
          (5000-10000 mg/L), wait 30 minutes, wipe up, then mop with water
 ```
