@@ -346,9 +346,9 @@ Reeling (drawing the cocoon out into one long thread):
    too hot and the silk tangles)
    ⚠️ Use chopsticks and a small brush, not your hands
 5. When a cocoon grows thin, add a new end at once to keep the thread even
-6. One cocoon gives about 800-1300 m
+6. One cocoon holds about 600-1500 m of thread, of which about 80% can be reeled
 7. When dry, take the silk off the frame and twist into skeins
-→ about 6-9 kg of fresh cocoons for 1 kg of raw silk
+→ about 5-8 kg of fresh cocoons for 1 kg of raw silk (reeling by hand yields less; count on 8 kg)
 ```
 
 ```
