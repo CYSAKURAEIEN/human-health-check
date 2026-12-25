@@ -20,20 +20,20 @@
 <rect x="302" y="226" width="92" height="58" rx="3" fill="#fff3c4" stroke="none" stroke-width="0" />
 <text x="348" y="216.0" font-size="13.5" fill="#222" text-anchor="middle" font-weight="bold">1 Petrol</text>
 <text x="348" y="248.0" font-size="12.5" fill="#222" text-anchor="middle">40-200°C</text>
-<text x="348" y="268" font-size="12" fill="#c33" text-anchor="middle">flash pt</text>
-<text x="348" y="282" font-size="12" fill="#c33" text-anchor="middle">−40°C</text>
+<text x="348" y="263" font-size="12" fill="#c33" text-anchor="middle">flash pt</text>
+<text x="348" y="277" font-size="12" fill="#c33" text-anchor="middle">−40°C</text>
 <rect x="405" y="196" width="96" height="90" rx="4" fill="#fff" stroke="#333" stroke-width="2" />
 <rect x="407" y="226" width="92" height="58" rx="3" fill="#ffe39a" stroke="none" stroke-width="0" />
 <text x="453" y="216.0" font-size="13.5" fill="#222" text-anchor="middle" font-weight="bold">2 Kerosene</text>
 <text x="453" y="248.0" font-size="12.5" fill="#222" text-anchor="middle">150-275°C</text>
-<text x="453" y="268" font-size="12" fill="#c33" text-anchor="middle">flash pt</text>
-<text x="453" y="282" font-size="12" fill="#c33" text-anchor="middle">over 38°C</text>
+<text x="453" y="263" font-size="12" fill="#c33" text-anchor="middle">flash pt</text>
+<text x="453" y="277" font-size="12" fill="#c33" text-anchor="middle">over 38°C</text>
 <rect x="510" y="196" width="96" height="90" rx="4" fill="#fff" stroke="#333" stroke-width="2" />
 <rect x="512" y="226" width="92" height="58" rx="3" fill="#f3c06a" stroke="none" stroke-width="0" />
 <text x="558" y="216.0" font-size="13.5" fill="#222" text-anchor="middle" font-weight="bold">3 Diesel</text>
 <text x="558" y="248.0" font-size="12.5" fill="#222" text-anchor="middle">200-350°C</text>
-<text x="558" y="268" font-size="12" fill="#c33" text-anchor="middle">flash pt</text>
-<text x="558" y="282" font-size="12" fill="#c33" text-anchor="middle">over 55°C</text>
+<text x="558" y="263" font-size="12" fill="#c33" text-anchor="middle">flash pt</text>
+<text x="558" y="277" font-size="12" fill="#c33" text-anchor="middle">over 60°C</text>
 <rect x="615" y="196" width="110" height="90" rx="4" fill="#efe6dc" stroke="#333" stroke-width="2" />
 <text x="670" y="216" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">Left in still</text>
 <text x="670" y="240.0" font-size="12.5" fill="#222" text-anchor="middle">heavy oil</text>
