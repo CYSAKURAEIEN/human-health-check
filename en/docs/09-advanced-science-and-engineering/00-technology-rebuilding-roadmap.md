@@ -82,7 +82,7 @@ The stages do not follow one another strictly. Knowing about electromagnetic ind
 | 4 Power | Boilers, steam engines | Steel plate, precisely machined cylinders | Boiler safety, machining accuracy | [Thermodynamics and Engines](03-thermodynamics-and-engines.md) |
 | 5 Electricity | Generators, batteries, telegraph | Copper wire, insulating materials, magnets | Copper, insulation | [Electrical Engineering and Electronics](02-electrical-engineering-and-electronics.md) |
 | 6 Chemicals and medicine | Chlor-alkali, fertiliser, purification | Electricity, glassware | Scale, purity | [Pharmaceuticals](../06-pharmaceuticals/README.md) |
-| 7 Electronics | Semiconductors, radio | Materials of extremely high purity, vacuum | Almost everything | [Electrical Engineering and Electronics](02-electrical-engineering-and-electronics.md) |
+| 7 Electronics | Semiconductors, radio | Materials of extremely high purity, vacuum | Almost everything | [Electrical Engineering and Electronics](02-electrical-engineering-and-electronics.md), [Radio and Vacuum Tubes](../11-rebuilding-the-industrial-revolution/14-radio-and-vacuum-tubes.md) |
 
 ---
 

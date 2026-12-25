@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 434" width="750" height="434" role="img" aria-label="鲜奶先煮沸1分钟或63-65°C 保持30分钟,再分三条路: 撇奶油在12-18°C 搅成黄油;加热到85°C 放到43°C 加种保温4-8小时成酸奶;约70°C 加白醋做成鲜奶酪和乳清" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>一锅奶能变成什么</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="375.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">一锅奶能变成什么</text>
+<g transform="translate(0,34)">
+<rect x="20" y="140" width="130" height="100" rx="8" fill="#ffe3e3" stroke="#555" stroke-width="1.5" />
+<text x="85.0" y="164.0" font-size="14.5" fill="#222" text-anchor="middle" font-weight="bold">鲜奶</text>
+<text x="85.0" y="186.0" font-size="12.5" fill="#333" text-anchor="middle">不能直接喝</text>
+<text x="85.0" y="202.5" font-size="12.5" fill="#333" text-anchor="middle">布鲁氏菌、结核</text>
+<path d="M152,190 H192" fill="none" stroke="#c33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<rect x="196" y="130" width="150" height="120" rx="8" fill="#fff3c4" stroke="#555" stroke-width="1.5" />
+<text x="271.0" y="154.0" font-size="14.5" fill="#222" text-anchor="middle" font-weight="bold">先加热</text>
+<text x="271.0" y="176.0" font-size="12.5" fill="#333" text-anchor="middle">煮沸1分钟</text>
+<text x="271.0" y="192.5" font-size="12.5" fill="#333" text-anchor="middle">或63-65°C 30分钟</text>
+<text x="271.0" y="209.0" font-size="12.5" fill="#333" text-anchor="middle">马上放凉</text>
+<path d="M348,160 C390,150 380,50 426,48" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<path d="M348,185 H426" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<path d="M348,215 C390,225 380,320 426,322" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<rect x="430" y="8" width="300" height="84" rx="8" fill="#fdebc8" stroke="#555" stroke-width="1.5" />
+<text x="580.0" y="32.0" font-size="14.5" fill="#222" text-anchor="middle" font-weight="bold">静置撇奶油 → 黄油、酥油</text>
+<text x="580.0" y="54.0" font-size="12.5" fill="#333" text-anchor="middle">12-18°C 搅15-60分钟</text>
+<text x="580.0" y="70.5" font-size="12.5" fill="#333" text-anchor="middle">1 L 奶油约出300-400 g</text>
+<rect x="430" y="128" width="300" height="116" rx="8" fill="#e3f0fb" stroke="#555" stroke-width="1.5" />
+<text x="580.0" y="152.0" font-size="14.5" fill="#222" text-anchor="middle" font-weight="bold">加酸奶种 → 酸奶</text>
+<text x="580.0" y="174.0" font-size="12.5" fill="#333" text-anchor="middle">85°C 加热,放到43°C</text>
+<text x="580.0" y="190.5" font-size="12.5" fill="#333" text-anchor="middle">每1 L 加30-50 mL 种</text>
+<text x="580.0" y="207.0" font-size="12.5" fill="#333" text-anchor="middle">保温4-8小时</text>
+<rect x="430" y="280" width="300" height="100" rx="8" fill="#e6f4e1" stroke="#555" stroke-width="1.5" />
+<text x="580.0" y="304.0" font-size="14.5" fill="#222" text-anchor="middle" font-weight="bold">加酸 → 鲜奶酪 + 乳清</text>
+<text x="580.0" y="326.0" font-size="12.5" fill="#333" text-anchor="middle">约70°C 时加白醋40-50 mL/L</text>
+<text x="580.0" y="342.5" font-size="12.5" fill="#333" text-anchor="middle">1 L 奶约出150 g;乳清能喝、和面</text>
+<text x="20" y="330.0" font-size="13.5" fill="#2e7d32" text-anchor="start" font-weight="bold">水越少、越酸、越咸,</text>
+<text x="20" y="347.5" font-size="13.5" fill="#2e7d32" text-anchor="start" font-weight="bold">放得越久</text>
+<text x="20" y="380.0" font-size="12.5" fill="#c33" text-anchor="start">1岁以下的婴儿不喝牛奶、羊奶</text>
+</g>
+</svg>

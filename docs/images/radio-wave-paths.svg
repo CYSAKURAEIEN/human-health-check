@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 466" width="760" height="466" role="img" aria-label="无线电波的三种走法: 中波沿地面走,白天100-300 km;短波被80-300 km 高的电离层反射,几百到上万 km;超短波走直线,被山挡住,距离约等于4.1乘以两根天线高度平方根之和" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>无线电波怎样走</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="380.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">无线电波怎样走</text>
+<g transform="translate(0,36)">
+<rect x="0" y="0" width="760" height="300" rx="0" fill="#eaf4fb" stroke="none" stroke-width="0" />
+<path d="M0,70 Q380,-10 760,70 L760,40 Q380,-40 0,40 Z" fill="#cdb8e6" stroke="#8a6ab8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="380" y="30" font-size="13" fill="#553a86" text-anchor="middle" font-weight="bold">电离层 80-300 km 高</text>
+<path d="M0,330 Q380,250 760,330 V430 H0 Z" fill="#d8e8c8" stroke="#5a7a3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M430,284 L470,206 L512,288 Z" fill="#a9b88f" stroke="#5a7a3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100,310 L110,230 L120,310 M103,282 H117" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M116,232 Q240,40 400,36 Q560,40 690,300" fill="none" stroke="#0b5cad" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<text x="280" y="120" font-size="14" fill="#0b5cad" text-anchor="start" font-weight="bold">短波</text>
+<text x="280" y="138.0" font-size="12.5" fill="#0b5cad" text-anchor="start">几百到上万 km</text>
+<path d="M122,296 Q250,268 372,270" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agreen)" />
+<text x="160" y="254" font-size="13" fill="#2e7d32" text-anchor="start" font-weight="bold">中波 白天100-300 km</text>
+<path d="M114,226 L450,232" fill="none" stroke="#c33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<text x="300" y="218" font-size="13" fill="#c33" text-anchor="middle" font-weight="bold">超短波走直线</text>
+<path d="M446,222 l14,20 M460,222 l-14,20" fill="none" stroke="#c33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="520" y="220.0" font-size="12.5" fill="#c33" text-anchor="start">被山挡住</text>
+<path d="M680,326 L690,296 L700,326 M683,316 H697" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M550,302 L560,280 L570,302 M553,294 H567" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="60" y="350" font-size="13" fill="#222" text-anchor="start">发射台</text>
+<text x="640" y="350" font-size="13" fill="#222" text-anchor="start">远处收到</text>
+<text x="24" y="382" font-size="13" fill="#222" text-anchor="start">超短波能走多远(km) ≈ 4.1 × (√h₁ + √h₂),h 是天线离地的高度(m)</text>
+<text x="24" y="406" font-size="13" fill="#222" text-anchor="start">两人站在平地: 约11 km;一头架到10 m: 约18 km(没有遮挡时)</text>
+</g>
+</svg>

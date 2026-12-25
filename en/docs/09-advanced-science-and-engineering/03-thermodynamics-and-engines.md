@@ -457,6 +457,7 @@ Ways of storing energy, from easiest to hardest:
 - ⏮️ [Engineering Mechanics and Materials](01-engineering-mechanics-and-materials.md) - pressure vessels, bearings, flywheels
 - ⏮️ [Electrical Engineering and Electronics](02-electrical-engineering-and-electronics.md) - using engines to drive generators
 - ⏭️ [Higher Mathematics](04-higher-mathematics.md) - differential equations, statistical inference
+- 🔗 [Internal Combustion Engines and Petroleum](../11-rebuilding-the-industrial-revolution/13-internal-combustion-engines-and-petroleum.md) - reviving old engines, wood gas, design of a hot-bulb engine
 - 🔗 [Physics – Heat](../08-basic-science/02-physics.md#5-heat)
 - 🔗 [Lighting and Energy](../07-everyday-living-skills/06-lighting-and-energy.md) - using fuel, generators and biogas in practice
 - 🔗 [Long-term Shelter](../07-everyday-living-skills/05-long-term-shelter.md) - insulation, *kang*, chimneys

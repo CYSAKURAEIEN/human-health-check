@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 434" width="740" height="434" role="img" aria-label="千层底布鞋: 旧布每4-5层粘成袼褙,7-8片叠成约30层、厚1-1.5 cm 的底;用打蜡麻绳纳底,针距约5-8 mm;鞋面套在木楦上和底缝合;鞋内长等于脚长加10-15 mm" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>千层底布鞋的构造</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="370.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">千层底布鞋的构造</text>
+<g transform="translate(0,34)">
+<text x="20" y="20" font-size="14" fill="#0b5cad" text-anchor="start" font-weight="bold">① 鞋底: 7-8片袼褙,约30层布</text>
+<path d="M40,56 q-14,-4 0,-8 H300 q24,2 10,8 Z" fill="#f3ead6" stroke="#8a6a2a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40,65 q-14,-4 0,-8 H300 q24,2 10,8 Z" fill="#dfe9f2" stroke="#8a6a2a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40,74 q-14,-4 0,-8 H300 q24,2 10,8 Z" fill="#f3ead6" stroke="#8a6a2a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40,83 q-14,-4 0,-8 H300 q24,2 10,8 Z" fill="#dfe9f2" stroke="#8a6a2a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40,92 q-14,-4 0,-8 H300 q24,2 10,8 Z" fill="#f3ead6" stroke="#8a6a2a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40,101 q-14,-4 0,-8 H300 q24,2 10,8 Z" fill="#dfe9f2" stroke="#8a6a2a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40,110 q-14,-4 0,-8 H300 q24,2 10,8 Z" fill="#f3ead6" stroke="#8a6a2a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40,119 q-14,-4 0,-8 H300 q24,2 10,8 Z" fill="#dfe9f2" stroke="#8a6a2a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M344,48 V120" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<path d="M344,120 V48" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<text x="354" y="80.0" font-size="12.5" fill="#222" text-anchor="start">厚1-1.5 cm</text>
+<text x="20" y="150" font-size="14" fill="#0b5cad" text-anchor="start" font-weight="bold">② 纳底</text>
+<path d="M40,230 C40,178 90,176 150,190 C200,200 250,176 300,186 C350,198 350,262 300,274 C250,284 200,262 150,270 C90,284 40,282 40,230 Z" fill="#f3ead6" stroke="#8a6a2a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52,230 C52,190 94,188 150,202 C200,212 250,188 298,198 C336,208 336,252 298,262 C250,272 200,250 150,258 C94,272 52,270 52,230 Z" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M74,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M89,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M104,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M119,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M134,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M149,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M164,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M179,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M194,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M224,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M239,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M254,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M269,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M284,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M299,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M314,212 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M81,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M96,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M111,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M126,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M141,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M156,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M171,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M186,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M201,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M216,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M231,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M246,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M261,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M276,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M291,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M306,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M321,224 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M74,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M89,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M104,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M119,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M134,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M149,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M164,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M179,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M194,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M224,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M239,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M254,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M269,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M284,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M299,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M314,236 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M81,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M96,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M111,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M126,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M141,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M156,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M171,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M186,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M201,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M216,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M231,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M246,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M261,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M276,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M291,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M306,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M321,248 h6" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="24" y="306.0" font-size="12.5" fill="#222" text-anchor="start">麻绳打蜡,针距约5-8 mm,行与行错开</text>
+<text x="24" y="322.5" font-size="12.5" fill="#222" text-anchor="start">先沿边,再从中间往外;一只约1000多针</text>
+<text x="420" y="150" font-size="14" fill="#0b5cad" text-anchor="start" font-weight="bold">③ 鞋面套在楦上,和底缝合</text>
+<path d="M440,280 C440,230 452,196 470,176 L540,178 C560,210 640,224 690,246 Q712,258 706,280 Z" fill="#2f3b4a" stroke="#111" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M470,176 C480,160 530,158 540,178 C560,206 590,214 600,220 C560,214 510,206 470,176" fill="#d9a86a" stroke="#8a5a2b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M432,280 H712 q8,10 -4,20 H440 q-14,-6 -8,-20 Z" fill="#f3ead6" stroke="#8a6a2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M438,286 H708" fill="none" stroke="#8a6a2a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M438,291 H708" fill="none" stroke="#8a6a2a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M438,296 H708" fill="none" stroke="#8a6a2a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M446,280 H704" fill="none" stroke="#ffd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="560" y="176" font-size="13" fill="#8a5a2b" text-anchor="start" font-weight="bold">鞋楦(木)</text>
+<text x="560" y="266" font-size="12" fill="#fff" text-anchor="middle">鞋面: 两层布夹薄袼褙</text>
+<text x="424" y="324.0" font-size="12.5" fill="#222" text-anchor="start">鞋内长 = 脚长 + 10-15 mm</text>
+<text x="424" y="340.5" font-size="12.5" fill="#222" text-anchor="start">楦在里面放1-2天定形</text>
+<text x="20" y="366" font-size="13" fill="#c33" text-anchor="start">怕水: 底下加一层旧自行车胎;湿了阴干,不烤火;两双轮着穿</text>
+<text x="424" y="40.0" font-size="12.5" fill="#222" text-anchor="start">袼褙: 旧布一层糊一层</text>
+<text x="424" y="56.5" font-size="12.5" fill="#222" text-anchor="start">贴4-5层,晒干成硬布板</text>
+</g>
+</svg>

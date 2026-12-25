@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 470" width="740" height="470" role="img" aria-label="Principle of batch distillation: heated crude oil gives off the lowest-boiling part first; petrol (40-200°C), kerosene (150-275°C) and diesel (200-350°C) condense in turn, leaving heavy oil, lubricants and bitumen; principle only, never do this in a pot" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>How crude oil is split into fractions</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="370.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">How crude oil is split into fractions</text>
+<rect x="30" y="300" width="200" height="130" rx="0" fill="#c98a5a" stroke="#7a4a22" stroke-width="2" />
+<path d="M70,425 q10,-40 30,-10 q8,-42 30,0 q18,-34 34,10 Z" fill="#f7a23b" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M50,300 V200 Q130,120 210,200 V300 Z" fill="#e6e6e6" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52,240 H208 V298 H52 Z" fill="#4a3a2e" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<text x="130" y="274" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">crude oil</text>
+<path d="M130,160 V90 H300" fill="none" stroke="#333" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M130,160 V90 H300" fill="none" stroke="#f4f4f4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M150,90 H280" fill="none" stroke="#c33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<text x="150" y="72" font-size="13" fill="#c33" text-anchor="start">vapour</text>
+<rect x="300" y="60" width="120" height="70" rx="0" fill="#d7ebf7" stroke="#0b5cad" stroke-width="2" />
+<path d="M300,90 h12 l10,-14 l16,28 l16,-28 l16,28 l16,-28 l10,14 h24 V160" fill="none" stroke="#555" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="360" y="50" font-size="13" fill="#0b5cad" text-anchor="middle">cooled by water</text>
+<path d="M420,160 H348 M420,160 H560 M348,160 V192 M453,160 V192 M558,160 V192" fill="none" stroke="#555" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="300" y="196" width="96" height="90" rx="4" fill="#fff" stroke="#333" stroke-width="2" />
+<rect x="302" y="226" width="92" height="58" rx="3" fill="#fff3c4" stroke="none" stroke-width="0" />
+<text x="348" y="216.0" font-size="13.5" fill="#222" text-anchor="middle" font-weight="bold">1 Petrol</text>
+<text x="348" y="248.0" font-size="12.5" fill="#222" text-anchor="middle">40-200°C</text>
+<text x="348" y="268" font-size="12" fill="#c33" text-anchor="middle">flash pt</text>
+<text x="348" y="282" font-size="12" fill="#c33" text-anchor="middle">−40°C</text>
+<rect x="405" y="196" width="96" height="90" rx="4" fill="#fff" stroke="#333" stroke-width="2" />
+<rect x="407" y="226" width="92" height="58" rx="3" fill="#ffe39a" stroke="none" stroke-width="0" />
+<text x="453" y="216.0" font-size="13.5" fill="#222" text-anchor="middle" font-weight="bold">2 Kerosene</text>
+<text x="453" y="248.0" font-size="12.5" fill="#222" text-anchor="middle">150-275°C</text>
+<text x="453" y="268" font-size="12" fill="#c33" text-anchor="middle">flash pt</text>
+<text x="453" y="282" font-size="12" fill="#c33" text-anchor="middle">over 38°C</text>
+<rect x="510" y="196" width="96" height="90" rx="4" fill="#fff" stroke="#333" stroke-width="2" />
+<rect x="512" y="226" width="92" height="58" rx="3" fill="#f3c06a" stroke="none" stroke-width="0" />
+<text x="558" y="216.0" font-size="13.5" fill="#222" text-anchor="middle" font-weight="bold">3 Diesel</text>
+<text x="558" y="248.0" font-size="12.5" fill="#222" text-anchor="middle">200-350°C</text>
+<text x="558" y="268" font-size="12" fill="#c33" text-anchor="middle">flash pt</text>
+<text x="558" y="282" font-size="12" fill="#c33" text-anchor="middle">over 55°C</text>
+<rect x="615" y="196" width="110" height="90" rx="4" fill="#efe6dc" stroke="#333" stroke-width="2" />
+<text x="670" y="216" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">Left in still</text>
+<text x="670" y="240.0" font-size="12.5" fill="#222" text-anchor="middle">heavy oil</text>
+<text x="670" y="256.5" font-size="12.5" fill="#222" text-anchor="middle">lubricants</text>
+<text x="670" y="273.0" font-size="12.5" fill="#222" text-anchor="middle">bitumen</text>
+<path d="M300,308 H600" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<text x="450" y="328" font-size="13" fill="#0b5cad" text-anchor="middle">rising temperature, one after another</text>
+<rect x="270" y="348" width="455" height="82" rx="8" fill="#fff4f4" stroke="#c33" stroke-width="1.5" />
+<text x="284" y="370" font-size="14" fill="#c33" text-anchor="start" font-weight="bold">Principle only: never do this in a pot</text>
+<text x="284" y="392" font-size="12" fill="#222" text-anchor="start">Petrol vapour is heavier than air and runs along the ground to the</text>
+<text x="284" y="408" font-size="12" fill="#222" text-anchor="start">fire. No refining without sealed condensers, distance and bunds</text>
+<text x="30" y="455.0" font-size="12.5" fill="#555" text-anchor="start">heated from below</text>
+</svg>

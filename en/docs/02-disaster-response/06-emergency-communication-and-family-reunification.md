@@ -105,6 +105,8 @@ For distress signals (sound and visual) see [Disaster Response – Distress sign
    (check uncertain news before acting on it; do not forward it without thinking)
 ```
 
+If you have no radio and must build one from parts, see [Radio and Vacuum Tubes - The crystal set](../11-rebuilding-the-industrial-revolution/14-radio-and-vacuum-tubes.md#4-the-crystal-set).
+
 ---
 
 ## Saving phone battery

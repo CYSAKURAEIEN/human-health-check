@@ -2,7 +2,7 @@
 
 ## 📋 Overview
 
-This part covers the most basic skills of long-term living, and the ones most easily overlooked: how to store food, how to eat so that you do not fall ill, how to deal with excreta and rubbish, how to make soap, how to build a house that is safe to winter in, how to get light and energy when the power and supplies are cut off, how to mend torn clothes, how to tan hides and furs, how to use electricity safely, how to repair broken tables, chairs and farm tools, how to find and supply water, how to fire pottery and make paper, and how a community educates the next generation, keeps accounts, shares things out and divides the work; and also the jobs that come round every year: turning the harvested grain into rice, flour and oil, making salt, burning lime, twisting rope and tying knots, mending roads and building carts and boats.
+This part covers the most basic skills of long-term living, and the ones most easily overlooked: how to store food, how to eat so that you do not fall ill, how to deal with excreta and rubbish, how to make soap, how to build a house that is safe to winter in, how to get light and energy when the power and supplies are cut off, how to mend torn clothes, how to tan hides and furs, how to use electricity safely, how to repair broken tables, chairs and farm tools, how to find and supply water, how to fire pottery and make paper, and how a community educates the next generation, keeps accounts, shares things out and divides the work; and also the jobs that come round every year: turning the harvested grain into rice, flour and oil, making salt, burning lime, twisting rope and tying knots, mending roads and building carts and boats; and how to turn grain and milk into meals, and cloth and leather into clothes and shoes.
 
 These skills are useful in ordinary times, and they become critical when the water and power are off, supplies are short, or you must be self-sufficient for a long time. In past disasters and famines, large numbers of deaths came from deficiency diseases and from infections spread by the faecal-oral route, not from the disaster itself.
 
@@ -29,6 +29,8 @@ These skills are useful in ordinary times, and they become critical when the wat
 19. [Mosquito and rodent control](19-mosquito-and-rodent-control.md) - clearing standing water, mosquito nets, repellents, diseases spread by mosquitoes, flies and cockroaches, blocking rat holes, rat-proof granaries, killing rats and dealing with dead ones, diseases spread by rats and fleas, termites
 20. [Brewing, sugar making and condiments](20-brewing-sugar-and-condiments.md) - the four kinds of fermentation microbe, maltose, brown sugar, beet sugar, vinegar, the risks of soy sauce and soya paste, seasoning without condiments, spices, fermentation starter
 21. [Community safety and dispute resolution](21-community-safety-and-disputes.md) - what to fear first, preventing theft, watches and patrols, receiving people from outside, calming conflicts, mediation, principles for dealing with broken rules, protecting people at risk, rumours, getting on with neighbouring villages
+22. [Cooking, dough and dairy](22-cooking-dough-and-dairy.md) - kitchen hygiene, fuel-saving heat-retention cooking, rice, three kinds of dough, raising dough and keeping a starter, steamed buns, noodles, dumplings and flatbreads, foods that are poisonous if undercooked, making milk safe, yoghurt, butter, cheese, cooking for a crowd
+23. [Tailoring and shoemaking](23-tailoring-and-shoemaking.md) - direction and quantity of cloth, taking measurements, ease, copying an old garment, worked examples of trousers and a flat-cut jacket, padded clothes and mittens, sewing machine faults, measuring feet, tyre sandals, layered-sole cloth shoes, leather and winter shoes
 
 ## ⚠️ The most important points
 
@@ -38,6 +40,7 @@ These skills are useful in ordinary times, and they become critical when the wat
 - ❌ **Without a pressure cooker, do not can vegetables or meat yourself**: boiling water does not kill botulinum spores
 - ❌ **Throw away mouldy or bitter grain and nuts, the whole batch**: heating does not destroy aflatoxin
 - ✓ Pickle vegetables for at least 20 days before eating them
+- **Always boil raw milk first**; boil green beans at least 20 minutes and dried beans at least 30; cooked food no more than 2 hours at room temperature
 
 ### Nutrition
 
@@ -63,6 +66,11 @@ These skills are useful in ordinary times, and they become critical when the wat
 - Never use petrol or alcohol in an oil lamp; in a power cut, use battery lamps for light first
 - Never use charcoal or a generator indoors; never back-feed a generator into the house wiring
 - **Never go down into a biogas digester**; if someone has collapsed inside, do not go straight down to rescue them
+
+### Clothes and shoes
+
+- When cloth is short, make shoes first, then padded clothes; inside length of a shoe = foot length + 10-15 mm
+- No steel-belted tyres for sandals; move the knife away from yourself when cutting leather or tyres
 
 ### Hides and furs
 

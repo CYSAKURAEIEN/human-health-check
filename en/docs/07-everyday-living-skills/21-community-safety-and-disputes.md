@@ -362,4 +362,5 @@ For ways of thinking see [The Evolution of Thought and Political Institutions](.
 
 ---
 
+**Next chapter**: [Cooking, dough and dairy](22-cooking-dough-and-dairy.md)
 **Back**: [Chapter index](README.md) | [Main contents](../../README.md)
