@@ -29,7 +29,7 @@ This chapter covers: where the raw material for clothes and quilts comes from (c
 ⚠️ Cottonseed, cottonseed oil and cottonseed cake contain gossypol, which is poisonous; people must not eat them
 ```
 
-For spinning, weaving and sewing see [Textiles, Sewing and Tanning](../07-everyday-living-skills/07-textiles-sewing-and-tanning.md); for wool see [Livestock](06-livestock.md); for making rope see [Rope and Knots](../07-everyday-living-skills/17-rope-and-knots.md).
+For spinning, weaving and sewing see [Textiles, Sewing and Tanning](../07-everyday-living-skills/07-textiles-sewing-and-tanning.md); for cutting clothes and making cloth shoes see [Tailoring and Shoemaking](../07-everyday-living-skills/23-tailoring-and-shoemaking.md); for wool see [Livestock](06-livestock.md); for making rope see [Rope and Knots](../07-everyday-living-skills/17-rope-and-knots.md).
 
 ---
 

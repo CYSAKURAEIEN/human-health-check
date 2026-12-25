@@ -1205,7 +1205,9 @@ Difficulty: ⭐ one or two people can learn it in a few days → ⭐⭐⭐⭐⭐
 
 - ⏮️ [Generators and motors](10-generators-and-motors.md) - Where the generators, motors and transformers used in this chapter come from
 - ⏮️ [Batteries and electromagnetism](09-batteries-and-electromagnetism.md) - Storage batteries, home-made instruments, wire insulation, telegraph equipment
-- ⏭️ [From technology to industry](12-from-technology-to-industry.md) - Standards, training, records and worker protection
+- ⏭️ [Internal combustion engines and petroleum](13-internal-combustion-engines-and-petroleum.md) - Small engines that can drive a generator
+- 🔗 [Radio and vacuum tubes](14-radio-and-vacuum-tubes.md) - From the vacuum of carbon-filament lamps to vacuum tubes
+- 🔗 [From technology to industry](12-from-technology-to-industry.md) - Standards, training, records and worker protection
 - 🔗 [Overview and roadmap](00-overview-and-roadmap.md) - Stage six: aims, manpower and time for electric power
 - 🔗 [Basic chemical industry](08-basic-chemical-industry.md) - Sulphuric acid, caustic soda, bleaching powder: raw materials for electrolysis and alternative routes
 - 🔗 [Applications of steam power](07-applications-of-steam-power.md) - Lineshafts, belts and guarding against being caught in machinery

@@ -1634,7 +1634,7 @@ People who keep livestock are more likely than others to catch diseases from ani
 ✓ Bag aborted foetuses, afterbirths and bedding, bury them deep and cover with quicklime;
   disinfect the pen. Do not feed them to dogs
 ✓ Do not drink raw milk: always boil goat's and cow's milk before drinking, and boil milk for
-  cheese and yoghurt first too
+  cheese and yoghurt first too (method: see "Cooking, Dough and Dairy" in part 7)
 ✓ If a female animal aborts for no clear reason (especially late in pregnancy, or several in a
   flock one after another), report it to a vet for testing
 ✓ Brucellosis in people needs a long course of medicine to cure; it must be diagnosed and

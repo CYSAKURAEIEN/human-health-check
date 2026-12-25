@@ -462,6 +462,7 @@ Needs: glassworking, a vacuum pump, metal wire, sealing techniques
 - ⏮️ [Technology Rebuilding Roadmap](00-technology-rebuilding-roadmap.md) - where electric power fits in the whole picture; electrical equipment that can be salvaged from the ruins
 - ⏮️ [Engineering Mechanics and Materials](01-engineering-mechanics-and-materials.md)
 - ⏭️ [Thermodynamics and Engines](03-thermodynamics-and-engines.md) - power to drive generators
+- 🔗 [Radio and Vacuum Tubes](../11-rebuilding-the-industrial-revolution/14-radio-and-vacuum-tubes.md) - crystal sets, vacuum tubes, organising a communication network
 - 🔗 [Physics – Electricity and magnetism](../08-basic-science/02-physics.md#7-electricity-and-magnetism) - Ohm's law, basics of electromagnetic induction
 - 🔗 [Lighting and Energy](../07-everyday-living-skills/06-lighting-and-energy.md) - using generators, solar power and batteries in practice
 - 🔗 [Household Electrical Safety](../07-everyday-living-skills/08-household-electrical-safety.md)

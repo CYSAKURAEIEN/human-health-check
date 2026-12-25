@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 404" width="740" height="404" role="img" aria-label="保温闷烧四步: 烧开并继续煮(米5分钟,土豆和小块肉10-15分钟),盖严放进四周10 cm 干草或棉被的箱子,焖米约1小时、炖菜2-4小时,吃前再烧开;干豆先煮沸至少30分钟" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>保温闷烧省柴</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="370.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">保温闷烧省柴</text>
+<g transform="translate(0,34)">
+<text x="24" y="24.0" font-size="13.5" fill="#0b5cad" text-anchor="start" font-weight="bold">① 烧开,继续煮</text>
+<text x="208" y="24.0" font-size="13.5" fill="#0b5cad" text-anchor="start" font-weight="bold">② 盖严,放进保温箱</text>
+<text x="392" y="24.0" font-size="13.5" fill="#0b5cad" text-anchor="start" font-weight="bold">③ 焖</text>
+<text x="576" y="24.0" font-size="13.5" fill="#0b5cad" text-anchor="start" font-weight="bold">④ 吃前再烧开</text>
+<rect x="38" y="110" width="110" height="70" rx="8" fill="#9aa5ad" stroke="#333" stroke-width="2.5" />
+<path d="M28,126 h10 M148,126 h10" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M34,110 Q93.0,86 152,110 Z" fill="#7d8890" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="93.0" cy="95" r="5" fill="#333" stroke="#333" stroke-width="2"/>
+<path d="M44,214 q8,-34 26,-8 q8,-34 24,0 q14,-28 44,8 Z" fill="#f7a23b" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="30" y="216" width="126" height="14" rx="0" fill="#c98a5a" stroke="#7a4a22" stroke-width="1.5" />
+<text x="24" y="262.0" font-size="12.5" fill="#222" text-anchor="start">米: 5分钟</text>
+<text x="24" y="278.5" font-size="12.5" fill="#222" text-anchor="start">土豆、小块肉:</text>
+<text x="24" y="295.0" font-size="12.5" fill="#222" text-anchor="start">10-15分钟</text>
+<path d="M168,150 H200" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<rect x="208" y="70" width="164" height="160" rx="0" fill="#e7c98f" stroke="#8a5a2b" stroke-width="3" />
+<rect x="216" y="78" width="148" height="144" rx="0" fill="#fbf0cf" stroke="none" stroke-width="0" />
+<path d="M220,84 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M230,162 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M267,215 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M314,212 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M351,131 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M223,209 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M334,100 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M270,206 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M344,178 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M243,97 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M317,203 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M354,122 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M290,94 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M226,200 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M337,91 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M273,197 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M347,169 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M246,88 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320,194 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M357,113 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M293,85 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M229,191 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M340,216 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M350,160 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M249,213 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M222,104 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M296,210 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="242" y="122" width="96" height="64" rx="8" fill="#9aa5ad" stroke="#333" stroke-width="2.5" />
+<path d="M232,138 h10 M338,138 h10" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M238,122 Q290.0,98 342,122 Z" fill="#7d8890" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="290.0" cy="107" r="5" fill="#333" stroke="#333" stroke-width="2"/>
+<rect x="392" y="70" width="164" height="160" rx="0" fill="#e7c98f" stroke="#8a5a2b" stroke-width="3" />
+<rect x="400" y="78" width="148" height="144" rx="0" fill="#fbf0cf" stroke="none" stroke-width="0" />
+<path d="M404,84 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M414,162 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M451,215 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M498,212 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M535,131 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M407,209 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M518,100 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M454,206 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M528,178 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M427,97 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M501,203 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M538,122 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M474,94 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M410,200 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M521,91 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M457,197 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M531,169 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M430,88 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M504,194 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M541,113 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M477,85 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M413,191 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M524,216 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M534,160 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M433,213 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M406,104 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M480,210 l8,5" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="426" y="122" width="96" height="64" rx="8" fill="#9aa5ad" stroke="#333" stroke-width="2.5" />
+<path d="M416,138 h10 M522,138 h10" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M422,122 Q474.0,98 526,122 Z" fill="#7d8890" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="474.0" cy="107" r="5" fill="#333" stroke="#333" stroke-width="2"/>
+<rect x="388" y="58" width="172" height="14" rx="0" fill="#c98a5a" stroke="#8a5a2b" stroke-width="2" />
+<text x="208" y="262.0" font-size="12.5" fill="#222" text-anchor="start">干草、棉被、旧衣服</text>
+<text x="208" y="278.5" font-size="12.5" fill="#222" text-anchor="start">四周和上下各10 cm</text>
+<text x="392" y="262.0" font-size="12.5" fill="#222" text-anchor="start">米约1小时</text>
+<text x="392" y="278.5" font-size="12.5" fill="#222" text-anchor="start">炖菜2-4小时</text>
+<text x="392" y="295.0" font-size="12.5" fill="#222" text-anchor="start">中间不开盖</text>
+<path d="M560,150 H582" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<rect x="596" y="110" width="110" height="70" rx="8" fill="#9aa5ad" stroke="#333" stroke-width="2.5" />
+<path d="M586,126 h10 M706,126 h10" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M592,110 Q651.0,86 710,110 Z" fill="#7d8890" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="651.0" cy="95" r="5" fill="#333" stroke="#333" stroke-width="2"/>
+<path d="M602,214 q8,-34 26,-8 q8,-34 24,0 q14,-28 44,8 Z" fill="#f7a23b" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="588" y="216" width="126" height="14" rx="0" fill="#c98a5a" stroke="#7a4a22" stroke-width="1.5" />
+<text x="586" y="262.0" font-size="12.5" fill="#222" text-anchor="start">整锅冒大泡</text>
+<text x="24" y="332" font-size="13" fill="#c33" text-anchor="start">⚠️ 干豆先在火上煮沸至少30分钟;锅太小、低于60°C 会长细菌</text>
+<text x="24" y="356" font-size="13" fill="#2e7d32" text-anchor="start">大约能省三分之一到一半的柴</text>
+</g>
+</svg>

@@ -1436,7 +1436,8 @@ Difficulty: ⭐ only needs reading and understanding → ⭐⭐⭐⭐⭐ needs y
 
 ## Related chapters
 
-- ⏮️ [Power systems and applications](11-power-systems-and-applications.md) - The last step of the Second Industrial Revolution
+- ⏮️ [Radio and vacuum tubes](14-radio-and-vacuum-tubes.md) - The last step of the Second Industrial Revolution
+- 🔗 [Power systems and applications](11-power-systems-and-applications.md) - Building and maintaining a small grid
 - ⏮️ [Overview and roadmap](00-overview-and-roadmap.md) - Stages and estimates of population and numbers of workers, with which this chapter agrees
 - 🔗 [Teaching and knowledge preservation](../07-everyday-living-skills/12-education-and-knowledge-preservation.md) - Literacy, arithmetic, apprenticeship, writing manuals, preserving records
 - 🔗 [Record-keeping, trade and division of labour](../07-everyday-living-skills/13-record-keeping-trade-and-division-of-labour.md) - Bookkeeping, stores, work points, skills register, rules and preventing fraud

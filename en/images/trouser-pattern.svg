@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 500" width="740" height="500" role="img" aria-label="Worked pattern for loose trousers: hips 96 cm, each piece 27 cm wide, crotch depth 28 cm, length 100 cm; front fork 5 cm, back fork 10 cm, back waist 3 cm higher; hems 22 cm front and 24 cm back; grain along the leg" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Pattern for loose trousers</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="370.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Pattern for loose trousers</text>
+<g transform="translate(0,30)">
+<path d="M70,60 L167.2,60 L167.2,160.8 L149.2,412.8 H70.0 L52.0,160.8 Q70,158.8 70.0,110.4 Z" fill="#e3f0fb" stroke="#1f3f66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M70,60 V160.8 H167.2" fill="none" stroke="#888" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="115.6" y="250" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">Front</text>
+<path d="M109.6,382.8 V280" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<text x="117.6" y="352.8" font-size="12" fill="#555" text-anchor="start">grain</text>
+<path d="M70,176.8 H52.0" fill="none" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<text x="48.0" y="194.8" font-size="13" fill="#c33" text-anchor="middle" font-weight="bold">5 cm</text>
+<text x="124.6" y="150.8" font-size="12.5" fill="#0b5cad" text-anchor="middle">27 cm wide</text>
+<text x="109.6" y="429.8" font-size="12.5" fill="#222" text-anchor="middle">hem 22 cm</text>
+<path d="M269.0,49.2 L357.2,60 L357.2,160.8 L333.8,412.8 H247.40000000000003 L224.0,160.8 Q260,158.8 262.7,110.4 Z" fill="#e3f0fb" stroke="#1f3f66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M260,60 V160.8 H357.2" fill="none" stroke="#888" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="296.6" y="250" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">Back</text>
+<path d="M290.6,382.8 V280" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<text x="298.6" y="352.8" font-size="12" fill="#555" text-anchor="start">grain</text>
+<path d="M260,176.8 H224.0" fill="none" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<text x="220.0" y="194.8" font-size="13" fill="#c33" text-anchor="middle" font-weight="bold">10 cm</text>
+<text x="314.6" y="150.8" font-size="12.5" fill="#0b5cad" text-anchor="middle">27 cm wide</text>
+<text x="290.6" y="429.8" font-size="12.5" fill="#222" text-anchor="middle">hem 24 cm</text>
+<path d="M183.2,60 V160.8" fill="none" stroke="#0b5cad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<text x="171.2" y="46.0" font-size="12.5" fill="#0b5cad" text-anchor="start">rise 28</text>
+<text x="258" y="34.0" font-size="12.5" fill="#c33" text-anchor="start">back waist 3 cm higher</text>
+<path d="M377.2,60 V412.8" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agreen)" />
+<text x="385.2" y="240" font-size="13" fill="#2e7d32" text-anchor="start" font-weight="bold">length</text>
+<text x="385.2" y="257" font-size="13" fill="#2e7d32" text-anchor="start" font-weight="bold">100 cm</text>
+<rect x="478" y="40" width="250" height="372" rx="8" fill="#fbfdfb" stroke="#a8cfa8" stroke-width="1.5" />
+<text x="490" y="64.0" font-size="14.5" fill="#2e7d32" text-anchor="start" font-weight="bold">Example</text>
+<text x="490" y="90" font-size="13" fill="#222" text-anchor="start">hips 96, rise 26, length 100 cm</text>
+<text x="490" y="107" font-size="13" fill="#222" text-anchor="start"></text>
+<text x="490" y="124" font-size="13" fill="#222" text-anchor="start">width = (hips + 12) ÷ 4 = 27</text>
+<text x="490" y="141" font-size="13" fill="#222" text-anchor="start">crotch depth = rise + 2 = 28</text>
+<text x="490" y="158" font-size="13" fill="#222" text-anchor="start">front fork = hips ÷ 20 ≈ 5</text>
+<text x="490" y="175" font-size="13" fill="#222" text-anchor="start">back fork = hips ÷ 10 ≈ 10</text>
+<text x="490" y="192" font-size="13" fill="#222" text-anchor="start">add 4 cm at waist for a cord</text>
+<text x="490" y="209" font-size="13" fill="#222" text-anchor="start">seams 1.5 cm, hem 4 cm</text>
+<text x="490" y="226" font-size="13" fill="#222" text-anchor="start"></text>
+<text x="490" y="243" font-size="13" fill="#222" text-anchor="start">Cut two fronts, two backs,</text>
+<text x="490" y="260" font-size="13" fill="#222" text-anchor="start">left and right mirrored</text>
+<text x="490" y="277" font-size="13" fill="#222" text-anchor="start"></text>
+<text x="490" y="294" font-size="13" fill="#222" text-anchor="start">Sew: outside seam → inside</text>
+<text x="490" y="311" font-size="13" fill="#222" text-anchor="start">seam → one leg in the other,</text>
+<text x="490" y="328" font-size="13" fill="#222" text-anchor="start">sew crotch → waist → try on</text>
+<text x="490" y="345" font-size="13" fill="#222" text-anchor="start">→ hems</text>
+</g>
+</svg>

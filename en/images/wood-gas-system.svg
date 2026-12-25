@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 486" width="760" height="486" role="img" aria-label="Wood gas system: the downdraught gasifier has drying, pyrolysis, burning and reduction layers from top to bottom; the gas passes a cyclone, cooler, filter and mixing valve to the engine; at starting a fan sends it up a high flue; everything stands outdoors because about 20% of the gas is carbon monoxide" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Wood gas system</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="380.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Wood gas system</text>
+<g transform="translate(0,16)">
+<rect x="40" y="90" width="120" height="290" rx="6" fill="#eee" stroke="#333" stroke-width="2.5" />
+<rect x="32" y="76" width="136" height="16" rx="3" fill="#bbb" stroke="#333" stroke-width="2" />
+<rect x="42" y="94" width="116" height="72" rx="0" fill="#d9b98a" stroke="none" stroke-width="0" />
+<text x="100" y="135.0" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">drying</text>
+<rect x="42" y="166" width="116" height="54" rx="0" fill="#a5713f" stroke="none" stroke-width="0" />
+<text x="100" y="198.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">pyrolysis</text>
+<rect x="42" y="220" width="116" height="48" rx="0" fill="#f28c38" stroke="none" stroke-width="0" />
+<text x="100" y="249.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">burning</text>
+<rect x="42" y="268" width="116" height="56" rx="0" fill="#5a4a42" stroke="none" stroke-width="0" />
+<text x="100" y="301.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">reduction</text>
+<rect x="42" y="324" width="116" height="54" rx="0" fill="#cfcfcf" stroke="none" stroke-width="0" />
+<text x="100" y="356" font-size="13" fill="#222" text-anchor="middle">ash</text>
+<path d="M4,244 H40" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<path d="M196,244 H160" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<text x="200" y="234" font-size="13" fill="#0b5cad" text-anchor="start">air</text>
+<text x="100" y="66.0" font-size="13.5" fill="#222" text-anchor="middle" font-weight="bold">downdraught gasifier</text>
+<path d="M160,350 H232 V170 H262" fill="none" stroke="#555" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M262,150 H322 V210 L298,270 V292 H286 V270 L262,210 Z" fill="#e8eef4" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="292" y="316" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">cyclone</text>
+<text x="292" y="334" font-size="12" fill="#555" text-anchor="middle">empty ash</text>
+<path d="M292,150 V126 H352 V150" fill="none" stroke="#555" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="344" y="150" width="90" height="120" rx="0" fill="#d7ebf7" stroke="#0b5cad" stroke-width="2" />
+<path d="M358,156 V264" fill="none" stroke="#555" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M378,156 V264" fill="none" stroke="#555" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M398,156 V264" fill="none" stroke="#555" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M418,156 V264" fill="none" stroke="#555" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="389" y="294" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">cooler</text>
+<text x="389" y="312" font-size="12" fill="#555" text-anchor="middle">drain water</text>
+<path d="M434,210 H466" fill="none" stroke="#555" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="466" y="150" width="84" height="120" rx="0" fill="#f1e2c0" stroke="#8a6a2a" stroke-width="2" />
+<circle cx="476" cy="164" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="489" cy="172" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="502" cy="164" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="515" cy="172" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="528" cy="164" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="541" cy="172" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="476" cy="198" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="489" cy="206" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="502" cy="198" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="515" cy="206" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="528" cy="198" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="541" cy="206" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="476" cy="232" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="489" cy="240" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="502" cy="232" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="515" cy="240" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="528" cy="232" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<circle cx="541" cy="240" r="2.5" fill="#b08a40" stroke="none" stroke-width="0"/>
+<text x="508" y="294" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">filter</text>
+<text x="508" y="312" font-size="12" fill="#555" text-anchor="middle">dry sawdust</text>
+<path d="M550,210 H606" fill="none" stroke="#555" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="606" cy="210" r="14" fill="#ffe08a" stroke="#333" stroke-width="2"/>
+<text x="606" y="250" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">mixing valve</text>
+<path d="M606,150 V194" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<text x="612" y="152.0" font-size="12.5" fill="#0b5cad" text-anchor="start">air, about 1:1</text>
+<path d="M620,210 H650" fill="none" stroke="#555" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="650" y="170" width="92" height="86" rx="6" fill="#cfd8dc" stroke="#333" stroke-width="2.5" />
+<text x="696" y="218" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">engine</text>
+<path d="M578,210 V60" fill="none" stroke="#c33" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="578" cy="120" r="15" fill="#fff" stroke="#c33" stroke-width="2"/>
+<path d="M568,120 h20 M578,110 v20" fill="none" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M578,56 V24" fill="none" stroke="#c33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<text x="600" y="56.0" font-size="12.5" fill="#c33" text-anchor="start">starting fan</text>
+<text x="600" y="72.5" font-size="12.5" fill="#c33" text-anchor="start">and high flue</text>
+<path d="M10,392 H750" fill="none" stroke="#888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="10" y="402" width="740" height="58" rx="8" fill="#fff4f4" stroke="#c33" stroke-width="1.5" />
+<text x="22" y="424" font-size="13" fill="#c33" text-anchor="start" font-weight="bold">All of it outdoors, away from dwellings. About 20% of the gas is carbon monoxide.</text>
+<text x="22" y="446.0" font-size="12.5" fill="#222" text-anchor="start">Starting, refuelling and stopping are the most dangerous: two people present; gas goes on for hours after stopping</text>
+</g>
+</svg>

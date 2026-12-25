@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 434" width="750" height="434" role="img" aria-label="Raw milk is first boiled for 1 minute or held at 63-65°C for 30 minutes, then three routes: cream churned at 12-18°C into butter; milk heated to 85°C, cooled to 43°C and kept warm with starter for 4-8 hours into yoghurt; vinegar added at about 70°C for fresh cheese and whey" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>What a pot of milk can become</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="375.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">What a pot of milk can become</text>
+<g transform="translate(0,34)">
+<rect x="20" y="140" width="130" height="100" rx="8" fill="#ffe3e3" stroke="#555" stroke-width="1.5" />
+<text x="85.0" y="164.0" font-size="14.5" fill="#222" text-anchor="middle" font-weight="bold">Raw milk</text>
+<text x="85.0" y="186.0" font-size="12.5" fill="#333" text-anchor="middle">never drink it raw</text>
+<text x="85.0" y="202.5" font-size="12.5" fill="#333" text-anchor="middle">brucella, TB</text>
+<path d="M152,190 H192" fill="none" stroke="#c33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<rect x="196" y="130" width="150" height="120" rx="8" fill="#fff3c4" stroke="#555" stroke-width="1.5" />
+<text x="271.0" y="154.0" font-size="14.5" fill="#222" text-anchor="middle" font-weight="bold">Heat first</text>
+<text x="271.0" y="176.0" font-size="12.5" fill="#333" text-anchor="middle">boil 1 minute, or</text>
+<text x="271.0" y="192.5" font-size="12.5" fill="#333" text-anchor="middle">63-65°C for 30 min,</text>
+<text x="271.0" y="209.0" font-size="12.5" fill="#333" text-anchor="middle">then cool quickly</text>
+<path d="M348,160 C390,150 380,50 426,48" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<path d="M348,185 H426" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<path d="M348,215 C390,225 380,320 426,322" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<rect x="430" y="8" width="300" height="84" rx="8" fill="#fdebc8" stroke="#555" stroke-width="1.5" />
+<text x="580.0" y="32.0" font-size="14.5" fill="#222" text-anchor="middle" font-weight="bold">Skim cream → butter, ghee</text>
+<text x="580.0" y="54.0" font-size="12.5" fill="#333" text-anchor="middle">churn 15-60 min at 12-18°C</text>
+<text x="580.0" y="70.5" font-size="12.5" fill="#333" text-anchor="middle">1 L cream gives 300-400 g</text>
+<rect x="430" y="128" width="300" height="116" rx="8" fill="#e3f0fb" stroke="#555" stroke-width="1.5" />
+<text x="580.0" y="152.0" font-size="14.5" fill="#222" text-anchor="middle" font-weight="bold">Add starter → yoghurt</text>
+<text x="580.0" y="174.0" font-size="12.5" fill="#333" text-anchor="middle">heat to 85°C, cool to 43°C</text>
+<text x="580.0" y="190.5" font-size="12.5" fill="#333" text-anchor="middle">30-50 mL starter per litre</text>
+<text x="580.0" y="207.0" font-size="12.5" fill="#333" text-anchor="middle">keep warm 4-8 hours</text>
+<rect x="430" y="280" width="300" height="100" rx="8" fill="#e6f4e1" stroke="#555" stroke-width="1.5" />
+<text x="580.0" y="304.0" font-size="14.5" fill="#222" text-anchor="middle" font-weight="bold">Add acid → fresh cheese + whey</text>
+<text x="580.0" y="326.0" font-size="12.5" fill="#333" text-anchor="middle">40-50 mL vinegar per litre at about 70°C</text>
+<text x="580.0" y="342.5" font-size="12.5" fill="#333" text-anchor="middle">1 L gives about 150 g; use the whey too</text>
+<text x="20" y="330.0" font-size="13.5" fill="#2e7d32" text-anchor="start" font-weight="bold">Less water, more acid,</text>
+<text x="20" y="347.5" font-size="13.5" fill="#2e7d32" text-anchor="start" font-weight="bold">more salt: keeps longer</text>
+<text x="20" y="380.0" font-size="12.5" fill="#c33" text-anchor="start">No cow or goat milk under 1 year</text>
+</g>
+</svg>

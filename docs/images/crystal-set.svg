@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 478" width="740" height="478" role="img" aria-label="矿石收音机: 10-30 m 长的天线接到线圈(直径8 cm,50圈,约250 μH)和40-365 pF 可变电容并联的回路,再经方铅矿和细铜丝检波器到高阻抗耳机,下端接地线;天线进屋处有避雷闸刀;不用电池" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>矿石收音机的接法</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="370.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">矿石收音机的接法</text>
+<g transform="translate(0,28)">
+<path d="M60,46 H400" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40,46 V120 M420,46 V120" fill="none" stroke="#8a5a2b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="54" cy="46" r="6" fill="#fff" stroke="#333" stroke-width="2"/>
+<circle cx="406" cy="46" r="6" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="230" y="34.0" font-size="13.5" fill="#222" text-anchor="middle" font-weight="bold">天线 10-30 m 长,离地5-10 m</text>
+<path d="M120,46 V170 H190" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="120" cy="120" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M120,120 L78,140" fill="none" stroke="#c33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M72,146 V396" fill="none" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="20" y="170.0" font-size="12.5" fill="#c33" text-anchor="start">避雷</text>
+<text x="20" y="186.5" font-size="12.5" fill="#c33" text-anchor="start">闸刀</text>
+<path d="M190,170 H640 M190,370 H640" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M190,370 H120 V400" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="166" y="190" width="60" height="160" rx="4" fill="#efe0c4" stroke="#8a6a2a" stroke-width="2" />
+<path d="M160,202 q36,10 72,0" fill="none" stroke="#b5651d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M160,214 q36,10 72,0" fill="none" stroke="#b5651d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M160,226 q36,10 72,0" fill="none" stroke="#b5651d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M160,238 q36,10 72,0" fill="none" stroke="#b5651d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M160,250 q36,10 72,0" fill="none" stroke="#b5651d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M160,262 q36,10 72,0" fill="none" stroke="#b5651d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M160,274 q36,10 72,0" fill="none" stroke="#b5651d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M160,286 q36,10 72,0" fill="none" stroke="#b5651d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M160,298 q36,10 72,0" fill="none" stroke="#b5651d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M160,310 q36,10 72,0" fill="none" stroke="#b5651d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M160,322 q36,10 72,0" fill="none" stroke="#b5651d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M160,334 q36,10 72,0" fill="none" stroke="#b5651d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M190,170 V198 M190,342 V370" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="240" y="262" font-size="14" fill="#222" text-anchor="start" font-weight="bold">线圈</text>
+<text x="240" y="282.0" font-size="12.5" fill="#222" text-anchor="start">直径8 cm,50圈</text>
+<text x="240" y="298.5" font-size="12.5" fill="#222" text-anchor="start">约250 μH</text>
+<path d="M390,170 V256 M366,256 H414 M366,270 H414 M390,270 V370" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M362,292 L418,234" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<text x="424" y="262" font-size="14" fill="#222" text-anchor="start" font-weight="bold">可变电容</text>
+<text x="424" y="282.0" font-size="12.5" fill="#222" text-anchor="start">40-365 pF</text>
+<rect x="476" y="146" width="74" height="48" rx="0" fill="#fff" stroke="#fff" stroke-width="0" />
+<path d="M476,170 H488" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M488,158 l22,-8 l16,10 l-4,22 l-24,6 l-12,-12 Z" fill="#8a8f99" stroke="#444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M550,170 h-6 q-8,-14 -10,2 q-4,-10 -10,-2" fill="none" stroke="#b5651d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="514" y="132.0" font-size="13.5" fill="#222" text-anchor="middle" font-weight="bold">检波器: 方铅矿 + 细铜丝</text>
+<path d="M640,170 V222 M640,318 V370" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M612,270 Q612,218 640,218 Q668,218 668,270" fill="none" stroke="#333" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="600" y="262" width="22" height="42" rx="6" fill="#555" stroke="#222" stroke-width="2" />
+<rect x="658" y="262" width="22" height="42" rx="6" fill="#555" stroke="#222" stroke-width="2" />
+<path d="M640,318 Q612,318 612,304 M640,318 Q668,318 668,304" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="640" y="340" font-size="12" fill="#222" text-anchor="start"></text>
+<text x="686" y="250" font-size="14" fill="#222" text-anchor="start" font-weight="bold">耳机</text>
+<text x="598" y="392.0" font-size="12.5" fill="#222" text-anchor="start">高阻抗,约2000 Ω 以上</text>
+<path d="M60,400 H180 M76,410 H164 M96,420 H144" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="196" y="412" font-size="13" fill="#222" text-anchor="start">地线: 1 m 以上铁管打进湿土</text>
+<text x="24" y="440" font-size="13" fill="#c33" text-anchor="start">不用电池,只能收;打雷前把天线合到地线上</text>
+</g>
+</svg>

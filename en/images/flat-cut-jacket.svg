@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 450" width="750" height="450" role="img" aria-label="Worked flat-cut jacket: chest 92 cm, cloth folded left to right then front to back; quarter body width 28 cm, underarm depth 26 cm, cuff 16 cm, length 70 cm, centre to cuff 78 cm; neck 7.5 cm wide, 8 cm deep in front, 2 cm at the back; a 10 by 10 cm gusset under the arm and 15 cm side slits" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>A flat-cut jacket</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="375.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">A flat-cut jacket</text>
+<g transform="translate(0,30)">
+<rect x="40.0" y="50.0" width="352.0" height="316.8" rx="0" fill="#f7f1e3" stroke="#c9b88a" stroke-width="1.5" />
+<path d="M73.0,50.0 H383.20000000000005 V120.4 L198.4,155.60000000000002 Q163.20000000000002,164.4 163.20000000000002,199.60000000000002 V358.0 H40.0 V85.2 Q73.0,85.2 73.0,50.0 Z" fill="#cfe2f5" stroke="#1f3f66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40.0,58.8 Q66.4,58.8 73.0,50.0" fill="none" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M40.0,50.0 H392.0" fill="none" stroke="#c33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40.0,50.0 V366.8" fill="none" stroke="#c33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="216.0" y="40" font-size="13" fill="#c33" text-anchor="middle" font-weight="bold">fold (shoulder line)   centre to cuff 78 cm</text>
+<path d="M163.20000000000002,164.4 l22,0 l0,22 l-22,0 Z" fill="#ffe39a" stroke="#b58a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="rotate(45 163.20000000000002 164.4)"/>
+<text x="194.0" y="208.4" font-size="12.5" fill="#8a6a10" text-anchor="start" font-weight="bold">underarm gusset</text>
+<text x="194.0" y="224.9" font-size="12.5" fill="#8a6a10" text-anchor="start" font-weight="bold">10 × 10 cm</text>
+<path d="M57.6,322.8 H163.20000000000002" fill="none" stroke="#0b5cad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<text x="101.60000000000001" y="314.0" font-size="13" fill="#0b5cad" text-anchor="middle" font-weight="bold">28 cm</text>
+<path d="M312.8,54.4 V130.95999999999998" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agreen)" />
+<text x="286.40000000000003" y="85.2" font-size="12.5" fill="#2e7d32" text-anchor="end">cuff</text>
+<text x="286.40000000000003" y="101.7" font-size="12.5" fill="#2e7d32" text-anchor="end">16 cm</text>
+<path d="M176.4,54.4 V153.4" fill="none" stroke="#0b5cad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<text x="170.24" y="107.2" font-size="12.5" fill="#0b5cad" text-anchor="end">underarm</text>
+<text x="170.24" y="123.7" font-size="12.5" fill="#0b5cad" text-anchor="end">depth 26</text>
+<text x="46.6" y="111.60000000000001" font-size="12" fill="#222" text-anchor="start">neck 7.5</text>
+<text x="46.6" y="127.60000000000001" font-size="12" fill="#222" text-anchor="start">front 8</text>
+<text x="46.6" y="143.60000000000002" font-size="12" fill="#222" text-anchor="start">back 2 cm</text>
+<text x="53.2" y="243.60000000000002" font-size="12.5" fill="#222" text-anchor="start">length 70 cm</text>
+<path d="M163.20000000000002,292.0 V358.0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M163.20000000000002,292.0 V358.0" fill="none" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<text x="169.8" y="331.6" font-size="12.5" fill="#c33" text-anchor="start">side slit 15 cm</text>
+<rect x="420" y="60" width="312" height="300" rx="8" fill="#fbfdfb" stroke="#a8cfa8" stroke-width="1.5" />
+<text x="434" y="84.0" font-size="14.5" fill="#2e7d32" text-anchor="start" font-weight="bold">Unfolded</text>
+<path d="M589,112 L712,112 L712,140 L639,154 L625,164 L625,234 L527,234 L527,164 L513,154 L440,140 L440,112 L563,112 Q576,140 589,112 Z" fill="#cfe2f5" stroke="#1f3f66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M576,126 V234" fill="none" stroke="#1f3f66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="581" cy="142" r="2.5" fill="#c33" stroke="none" stroke-width="0"/>
+<circle cx="581" cy="166" r="2.5" fill="#c33" stroke="none" stroke-width="0"/>
+<circle cx="581" cy="190" r="2.5" fill="#c33" stroke="none" stroke-width="0"/>
+<circle cx="581" cy="214" r="2.5" fill="#c33" stroke="none" stroke-width="0"/>
+<text x="434" y="262" font-size="13" fill="#222" text-anchor="start">body = (chest 92 + 20) ÷ 4 = 28 cm</text>
+<text x="434" y="279" font-size="13" fill="#222" text-anchor="start">fold left to right, then front to back</text>
+<text x="434" y="296" font-size="13" fill="#222" text-anchor="start">cut open down the centre front</text>
+<text x="434" y="313" font-size="13" fill="#222" text-anchor="start">add 1-1.5 cm for seams</text>
+<text x="434" y="330" font-size="13" fill="#222" text-anchor="start">piece the sleeve if cloth is narrow</text>
+<text x="40" y="396" font-size="13" fill="#555" text-anchor="start">Only a quarter is drawn; back neck shallow (dashed), front neck deep (solid)</text>
+</g>
+</svg>
