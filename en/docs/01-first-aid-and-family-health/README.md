@@ -21,7 +21,7 @@ This part covers first aid, dealing with common illnesses and injuries, and long
 10. [Stockpiling medicines for chronic illness](08-chronic-medication-stockpile.md) - the risks of stopping medicines suddenly, long-term prescriptions, storing insulin, medication information cards
 11. [Living with long-term illness](21-living-with-long-term-illness.md) - measuring blood pressure at home, targets and monitoring for high blood pressure and diabetes, checking the feet daily, asthma and inhaler technique, COPD, daily weighing in heart failure, kidney disease and gout, when medicine runs out, a record sheet
 12. [Dental problems](09-dental-problems.md) - toothache, danger signs of a dental abscess, knocked-out teeth, bleeding after an extraction
-13. [Mental health](10-mental-health.md) - normal reactions after a crisis, psychological first aid, suicide risk, grief, children's mental health
+13. [Mental health](10-mental-health.md) - normal reactions after a crisis, psychological first aid, suicide risk, grief, children's mental health, giving up smoking and drinking (the danger of stopping alcohol suddenly)
 14. [Infectious disease at home](15-infectious-disease-at-home.md) - home isolation, making up "84" bleach (sodium hypochlorite) solution, diarrhoeal and respiratory infections, vaccines
 15. [Skin conditions and parasites](16-skin-conditions-and-parasites.md) - scabies, head lice, bedbugs, ringworm, impetigo, prickly heat and eczema
 16. [Abdominal, urinary, eye, ear and throat problems](18-abdominal-urinary-eye-ear-and-throat-problems.md) - danger signs of abdominal pain, abdominal pain by location, appendicitis, urinary infections, stones, urinary retention, red eye, middle ear infection, sore throat, sinusitis

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 470" width="740" height="470" role="img" aria-label="Horizontal axis shows days since the last drink: shaking and sweating from 6-24 hours, seizures 6-48 hours, hallucinations 12-48 hours, delirium tremens days 2-4" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>After stopping alcohol suddenly: what happens when</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="370.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">After stopping alcohol suddenly: what happens when</text>
+<path d="M190,70V350" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="190.0" y="62" font-size="13" fill="#555" text-anchor="middle">0</text>
+<path d="M255,70V350" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="255.0" y="62" font-size="13" fill="#555" text-anchor="middle">1</text>
+<path d="M320,70V350" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="320.0" y="62" font-size="13" fill="#555" text-anchor="middle">2</text>
+<path d="M385,70V350" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="385.0" y="62" font-size="13" fill="#555" text-anchor="middle">3</text>
+<path d="M450,70V350" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="450.0" y="62" font-size="13" fill="#555" text-anchor="middle">4</text>
+<path d="M515,70V350" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="515.0" y="62" font-size="13" fill="#555" text-anchor="middle">5</text>
+<path d="M580,70V350" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="580.0" y="62" font-size="13" fill="#555" text-anchor="middle">6</text>
+<path d="M645,70V350" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="645.0" y="62" font-size="13" fill="#555" text-anchor="middle">7</text>
+<path d="M710,70V350" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="710.0" y="62" font-size="13" fill="#555" text-anchor="middle">8</text>
+<text x="178" y="62" font-size="13" fill="#555" text-anchor="end">Days since last drink</text>
+<text x="178" y="101" font-size="13" fill="#222" text-anchor="end">Shaking, sweating,</text>
+<text x="178" y="118" font-size="13" fill="#222" text-anchor="end">pounding heart</text>
+<rect x="206" y="84" width="49" height="36" rx="4" fill="#ffe0b2" stroke="#e69100" stroke-width="1.5" />
+<path d="M255,84L596,118L596,120H255Z" fill="#fff3e0" stroke="#e69100" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="461" y="94" font-size="13" fill="#e69100" text-anchor="start" font-weight="bold">starts at 6-24 h</text>
+<text x="178" y="167" font-size="13" fill="#222" text-anchor="end" font-weight="bold">Seizures</text>
+<rect x="206" y="150" width="114" height="36" rx="4" fill="#f8bbb5" stroke="#c33" stroke-width="1.5" />
+<text x="330" y="173" font-size="13" fill="#c33" text-anchor="start" font-weight="bold">6-48 h</text>
+<text x="178" y="233" font-size="13" fill="#222" text-anchor="end">Seeing or hearing</text>
+<text x="178" y="250" font-size="13" fill="#222" text-anchor="end">things not there</text>
+<rect x="222" y="216" width="98" height="36" rx="4" fill="#e1d5f0" stroke="#7b4fa8" stroke-width="1.5" />
+<text x="330" y="239" font-size="13" fill="#7b4fa8" text-anchor="start" font-weight="bold">12-48 h</text>
+<text x="178" y="299" font-size="13" fill="#222" text-anchor="end" font-weight="bold">Delirium tremens:</text>
+<text x="178" y="316" font-size="13" fill="#222" text-anchor="end" font-weight="bold">confusion, fever</text>
+<rect x="450" y="282" width="260" height="36" rx="4" fill="#fbdcd8" stroke="#a11" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="320" y="282" width="130" height="36" rx="4" fill="#f28b82" stroke="#a11" stroke-width="1.5" />
+<text x="460" y="305" font-size="13" fill="#a11" text-anchor="start" font-weight="bold">days 2-4, latest about day 8</text>
+<path d="M190,350H710" fill="none" stroke="#555" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="450" y="370.0" font-size="12.5" fill="#555" text-anchor="middle">Shaking and sweating are mostly over after about a week; poor sleep and craving last longer</text>
+<rect x="15" y="385" width="710" height="72" rx="6" fill="#fdecea" stroke="#c33" stroke-width="1.5" />
+<text x="30" y="410" font-size="14" fill="#c33" text-anchor="start" font-weight="bold">Seizure, confusion, seeing things that are not there, high fever → call 120 at once</text>
+<text x="30" y="437" font-size="12" fill="#222" text-anchor="start">Long-term heavy drinkers must not stop suddenly on their own: see a doctor first; someone stays day and night for 5 days</text>
+</svg>

@@ -346,6 +346,8 @@ or green, any one of these
   growing sleepiness or confusion, chest pain
 ```
 
+For how to stop smoking, and why heavy drinkers must not stop alcohol suddenly, see [Mental Health – Giving up smoking and drinking](10-mental-health.md#giving-up-smoking-and-drinking).
+
 ---
 
 ## Coronary heart disease and heart failure

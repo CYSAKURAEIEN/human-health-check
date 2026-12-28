@@ -31,7 +31,7 @@ First aid, dealing with common illnesses and injuries, and long-term health care
 - **Stockpiling medicines for chronic illness**: the risks of stopping medicines suddenly, long-term prescriptions, storing insulin, medication information cards
 - **Living with long-term illness**: measuring blood pressure at home, diabetes targets and foot care, inhaler technique in asthma, COPD, heart failure, kidney disease and gout, what to do when medicine runs out
 - **Dental problems**: toothache, danger signs of a dental abscess, knocked-out teeth, bleeding after an extraction
-- **Mental health**: normal reactions after a crisis, psychological first aid, suicide risk, grief, children's mental health
+- **Mental health**: normal reactions after a crisis, psychological first aid, suicide risk, grief, children's mental health, giving up smoking and drinking
 - **Infectious disease at home**: home isolation, making up "84" bleach solution, diarrhoeal and respiratory infections, vaccines
 - **Skin conditions and parasites**: scabies, head lice, bedbugs, ringworm, impetigo
 - **Abdominal, urinary, eye, ear and throat problems**: danger signs and locations of abdominal pain, appendicitis, urinary infections and stones, being unable to pass urine, red eye, earache, sore throat, sinusitis
@@ -54,7 +54,7 @@ Prevention, response and self-rescue for all kinds of natural and man-made disas
 - **Weather disasters**: warning signals, typhoons, floods and urban flooding, blizzards, tornadoes, hail, heat waves, drought, sandstorms, lightning
 - **Ocean disasters**: tsunamis, storm surges, rip currents, falling overboard, red tides and toxic seafood, safety at the seaside
 - **Fire**: fighting a fire in its early stage and fire extinguishers, escaping building fires, forest fires, electrical fires, gas leaks
-- **Man-made disasters**: war and unrest, chemical spills, nuclear and radiation accidents, terrorist attacks, crowd crushes, power and water cuts
+- **Man-made disasters**: war and unrest (shelter rooms, long sieges, walking into a mined area, going home after a ceasefire), chemical spills, nuclear and radiation accidents, terrorist attacks, crowd crushes, power and water cuts
 - **Emergency communication and finding family**: family communication plans, text messages first, saving phone battery, walkie-talkies, finding each other after separation
 - **Handling the dead after disasters**: myths about bodies and epidemics, protection, identification and records, temporary storage and burial
 - **Large-scale, long-lasting disasters**: pandemics, solar storms and electromagnetic pulses, volcanic winter, repeated harvest failure and famine, long supply cuts, staying or leaving
@@ -81,7 +81,7 @@ From outdoor safety on a weekend hike to extreme environments and long-term surv
 - **Mountain survival**: dealing with altitude sickness, rock shelters, mountain navigation, falls and rockfall
 
 **Long-term survival**
-- **Survival after civilisation collapse**: long-term survival strategy, stockpiling resources, building community
+- **Survival after civilisation collapse**: long-term survival strategy, stockpiling resources, salvaging supplies from ruins, building community
 
 ### [IV. Growing Plants and Raising Animals](docs/04-farming-and-animal-husbandry/README.md)
 
@@ -146,7 +146,7 @@ The most basic skills for long-term living, and the easiest to overlook.
 - **Woodworking and tool maintenance**: drying timber, basic joints, replacing tool handles, sharpening, tool care
 - **Water supply engineering**: protecting water sources, digging wells safely, collecting rainwater, slow sand filtration, disinfectant doses, bringing and lifting water
 - **Pottery, glass and papermaking**: choosing and preparing clay, shaping and drying, pit firing and updraught kilns, glazes and waterproofing, bricks and tiles, recycling and remelting glass and annealing, papermaking, carbon-black ink
-- **Teaching and knowledge preservation**: what to teach first, literacy and arithmetic, apprenticeship and teaching crafts, running a small school, writing operating manuals, copying, proofreading and preserving records
+- **Teaching and knowledge preservation**: what to teach first, literacy and arithmetic, apprenticeship and teaching crafts, running a small school, writing operating manuals, copying, proofreading and preserving records, music, games and sport
 - **Record-keeping, trade and division of labour**: day books and stocktaking, IOUs, stock and days of supply left, rationing, standard measures and barter, work points, skills registers and division of labour, preventing errors and fraud, community archives
 - **Grain and oil processing**: harvesting, threshing, winnowing, drying to a safe moisture content, storing grain against mould and insects, hulling and milling rice, grinding flour with a millstone, treating maize with limewater, pressing oil and storing it, workshop safety
 - **Salt making**: how much salt you need, "salts" that must not be eaten, brine concentration, solar salt pans, leaching and boiling brine, salt from salt lakes, springs, wells and salty earth, purification and bittern, iodine, storage
@@ -305,6 +305,9 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 | **Birth is imminent and there is no time to get to hospital** | [Emergency childbirth](docs/01-first-aid-and-family-health/11-emergency-childbirth-and-newborn-care.md#delivering-the-baby-when-there-is-no-time-to-reach-hospital) |
 | **Newborn is not breathing** | [The newborn's golden minute](docs/01-first-aid-and-family-health/11-emergency-childbirth-and-newborn-care.md#the-golden-minute-for-the-newborn) |
 | **Someone wants to kill themselves** | [Suicide risk](docs/01-first-aid-and-family-health/10-mental-health.md#suicide-risk-recognition-and-response) (mental health helpline 12356) |
+| **Shaking, seizures or confusion after a long-term drinker suddenly stops** | [The first days after stopping alcohol](docs/01-first-aid-and-family-health/10-mental-health.md#the-first-days-after-stopping-alcohol) (for seizures or confusion call 120 at once) |
+| **Shelling, air raid** | [During a conflict](docs/02-disaster-response/05-man-made-disasters.md#during-a-conflict), [Setting up a shelter room](docs/02-disaster-response/05-man-made-disasters.md#setting-up-a-shelter-room) |
+| **Walked into a mined area, or found unexploded ordnance** | [Unexploded ordnance](docs/02-disaster-response/05-man-made-disasters.md#unexploded-ordnance) (stop at once and do not move) |
 
 ### Quick lookup for common situations
 
@@ -384,7 +387,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 
 <!-- 示意图目录开始: 由 tools/build_figure_index.py 生成,不要手工编辑 -->
 
-319 diagrams in all (324 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
+325 diagrams in all (330 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
 
 ### I. First Aid and Family Health Handbook
 
@@ -398,7 +401,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Home and Traffic Accidents](docs/01-first-aid-and-family-health/07-home-and-traffic-accidents.md)**: [Road accident scene: first prevent a second collision](docs/01-first-aid-and-family-health/07-home-and-traffic-accidents.md#step-1-prevent-a-second-collision)
 - **[Chronic Medication Stockpile](docs/01-first-aid-and-family-health/08-chronic-medication-stockpile.md)**: [Chronic illness medicines: stockpiling, rotation and medication card](docs/01-first-aid-and-family-health/08-chronic-medication-stockpile.md#store-in-several-places)
 - **[Dental Problems](docs/01-first-aid-and-family-health/09-dental-problems.md)**: [Permanent tooth knocked out: hold the crown, put it back or keep it in milk](docs/01-first-aid-and-family-health/09-dental-problems.md#permanent-tooth-knocked-out-whole-tooth-lost)
-- **[Mental Health](docs/01-first-aid-and-family-health/10-mental-health.md)**: [Psychological first aid: look, listen, link](docs/01-first-aid-and-family-health/10-mental-health.md#-do-not)
+- **[Mental Health](docs/01-first-aid-and-family-health/10-mental-health.md)**: [Psychological first aid: look, listen, link](docs/01-first-aid-and-family-health/10-mental-health.md#-do-not) · [After stopping alcohol suddenly: what happens when](docs/01-first-aid-and-family-health/10-mental-health.md#the-first-days-after-stopping-alcohol)
 - **[Emergency Childbirth and Newborn Care](docs/01-first-aid-and-family-health/11-emergency-childbirth-and-newborn-care.md)**: [The newborn's golden minute](docs/01-first-aid-and-family-health/11-emergency-childbirth-and-newborn-care.md#if-the-baby-does-not-cry-or-breathe) · [Handling the umbilical cord: no rush to cut; if you must, tie it in two places](docs/01-first-aid-and-family-health/11-emergency-childbirth-and-newborn-care.md#when-it-must-be-cut)
 - **[Poisoning](docs/01-first-aid-and-family-health/12-poisoning.md)**: [General first aid for poisoning](docs/01-first-aid-and-family-health/12-poisoning.md#-dont)
 - **[Elder Care](docs/01-first-aid-and-family-health/13-elder-care.md)**: [Preventing falls in older people: setting up the home](docs/01-first-aid-and-family-health/13-elder-care.md#setting-up-the-home) · [After an older person falls: check first, then help them up slowly](docs/01-first-aid-and-family-health/13-elder-care.md#no-obvious-injury-help-them-up-slowly) · [Preventing pressure sores in people confined to bed](docs/01-first-aid-and-family-health/13-elder-care.md#preventing-pressure-sores-bedsores)
@@ -418,7 +421,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Weather Disasters Guide](docs/02-disaster-response/02-weather-disasters.md)**: [Flood evacuation: leave early, go to high ground, stay out of moving water](docs/02-disaster-response/02-weather-disasters.md#during-a-flood) · [Feet-together crouch in lightning when there is nowhere to shelter](docs/02-disaster-response/02-weather-disasters.md#lightning-safety-outdoors)
 - **[Ocean Disasters](docs/02-disaster-response/03-ocean-disasters.md)**: [Falling into cold water: survive the first minute of cold shock, then keep warm](docs/02-disaster-response/03-ocean-disasters.md#keeping-warm-while-waiting-for-rescue)
 - **[Fire](docs/02-disaster-response/04-fire.md)**: [Escaping a fire: feel the door, then keep low; if you cannot get out, shut the door and stay put](docs/02-disaster-response/04-fire.md#escape-principles) · [Using a fire extinguisher: lift, pull, hold, squeeze](docs/02-disaster-response/04-fire.md#using-a-fire-extinguisher)
-- **[Man-made Disasters: A Response Guide](docs/02-disaster-response/05-man-made-disasters.md)**: [Chemical leak: leave upwind or crosswind; if there is no time, shut doors and windows and shelter](docs/02-disaster-response/05-man-made-disasters.md#what-to-do-at-once)
+- **[Man-made Disasters: A Response Guide](docs/02-disaster-response/05-man-made-disasters.md)**: [Shelter room: two walls between you and the outside](docs/02-disaster-response/05-man-made-disasters.md#setting-up-a-shelter-room) · [Chemical leak: leave upwind or crosswind; if there is no time, shut doors and windows and shelter](docs/02-disaster-response/05-man-made-disasters.md#what-to-do-at-once)
 - **[Emergency Communication and Family Reunification](docs/02-disaster-response/06-emergency-communication-and-family-reunification.md)**: [Family emergency communication plan](docs/02-disaster-response/06-emergency-communication-and-family-reunification.md#before-a-disaster-family-communication-plan)
 - **[Handling the Dead after Disasters](docs/02-disaster-response/07-handling-the-dead-after-disasters.md)**: [Handling the dead after a disaster: key points](docs/02-disaster-response/07-handling-the-dead-after-disasters.md#-key-points-for-handling-the-dead-after-disasters)
 - **[Large-scale, Long-lasting Disasters](docs/02-disaster-response/08-large-scale-long-term-disasters.md)**: [A large, long disaster: the pace of the response](docs/02-disaster-response/08-large-scale-long-term-disasters.md#the-general-pace-of-the-response) · [A metal box for spare electronics](docs/02-disaster-response/08-large-scale-long-term-disasters.md#electromagnetic-pulse-from-a-nuclear-explosion)
@@ -431,7 +434,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Desert Survival Guide](docs/03-wilderness-survival/03-desert-survival.md)**: [Reducing water loss in the desert](docs/03-wilderness-survival/03-desert-survival.md#water-you-must-not-drink) · [Desert shade shelters](docs/03-wilderness-survival/03-desert-survival.md#sun-protection-day)
 - **[Snow and Polar Survival Guide](docs/03-wilderness-survival/04-snow-and-polar-survival.md)**: [Snow cave and quinzhee in section](docs/03-wilderness-survival/04-snow-and-polar-survival.md#snow-cave)
 - **[Mountain Survival Guide](docs/03-wilderness-survival/05-mountain-survival.md)**: [Feet-together crouch in lightning when there is nowhere to shelter](docs/03-wilderness-survival/05-mountain-survival.md#lightning)
-- **[Long-term Collapse Survival Guide](docs/03-wilderness-survival/06-long-term-collapse-survival.md)**: [Household stores: amounts per person and rotation](docs/03-wilderness-survival/06-long-term-collapse-survival.md#basic-stores-3-6-months)
+- **[Long-term Collapse Survival Guide](docs/03-wilderness-survival/06-long-term-collapse-survival.md)**: [Six things to check from outside before going in](docs/03-wilderness-survival/06-long-term-collapse-survival.md#go-in-or-not-look-from-outside-first) · [Can the tin be kept?](docs/03-wilderness-survival/06-long-term-collapse-survival.md#is-the-food-still-safe-to-eat) · [Household stores: amounts per person and rotation](docs/03-wilderness-survival/06-long-term-collapse-survival.md#basic-stores-3-6-months)
 - **[Trip Preparation and Calling for Help](docs/03-wilderness-survival/07-trip-preparation-and-calling-for-help.md)**: [Clothing and essential kit for a day hike](docs/03-wilderness-survival/07-trip-preparation-and-calling-for-help.md#equipment)
 - **[River Crossing, Flash Floods and Hypothermia](docs/03-wilderness-survival/08-river-crossing-flash-floods-and-hypothermia.md)**: [Wading across a river: judge, choose a spot, cross, if swept away](docs/03-wilderness-survival/08-river-crossing-flash-floods-and-hypothermia.md#how-to-cross)
 - **[Poisonous Mushrooms and Wild Plants](docs/03-wilderness-survival/09-poisonous-mushrooms-and-wild-plants.md)**: [Poisonous mushrooms: no simple test](docs/03-wilderness-survival/09-poisonous-mushrooms-and-wild-plants.md#especially-dangerous-groups)
@@ -489,7 +492,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Woodworking and Tool Maintenance](docs/07-everyday-living-skills/09-woodworking-and-tool-maintenance.md)**: [Air drying timber](docs/07-everyday-living-skills/09-woodworking-and-tool-maintenance.md#drying) · [Sawing wood](docs/07-everyday-living-skills/09-woodworking-and-tool-maintenance.md#sawing) · [Right-angle mortise and tenon](docs/07-everyday-living-skills/09-woodworking-and-tool-maintenance.md#a-simple-mortise-and-tenon-the-right-angle-joint) · [Replacing a tool handle](docs/07-everyday-living-skills/09-woodworking-and-tool-maintenance.md#replacing-a-tool-handle-axe-hammer-hoe) · [Sharpening](docs/07-everyday-living-skills/09-woodworking-and-tool-maintenance.md#sharpening)
 - **[Water Sources and Water Supply](docs/07-everyday-living-skills/10-water-supply.md)**: [Hand-dug well in section, and safety](docs/07-everyday-living-skills/10-water-supply.md#disinfecting-well-water) · [Roof rainwater collection](docs/07-everyday-living-skills/10-water-supply.md#collecting-rainwater) · [Cross-section of a slow sand filter](docs/07-everyday-living-skills/10-water-supply.md#slow-sand-filter)
 - **[Pottery, Glass and Papermaking](docs/07-everyday-living-skills/11-pottery-glass-and-papermaking.md)**: [Simple updraft kiln](docs/07-everyday-living-skills/11-pottery-glass-and-papermaking.md#simple-updraft-kiln) · [The steps of papermaking](docs/07-everyday-living-skills/11-pottery-glass-and-papermaking.md#steps)
-- **[Education and Knowledge Preservation](docs/07-everyday-living-skills/12-education-and-knowledge-preservation.md)**: [Copying and preserving records](docs/07-everyday-living-skills/12-education-and-knowledge-preservation.md#copying-and-preserving-records)
+- **[Education and Knowledge Preservation](docs/07-everyday-living-skills/12-education-and-knowledge-preservation.md)**: [Home-made pan pipes](docs/07-everyday-living-skills/12-education-and-knowledge-preservation.md#singing-and-making-instruments) · [Two games that cost nothing](docs/07-everyday-living-skills/12-education-and-knowledge-preservation.md#home-made-games) · [Copying and preserving records](docs/07-everyday-living-skills/12-education-and-knowledge-preservation.md#copying-and-preserving-records)
 - **[Record-keeping, Trade and Division of Labour](docs/07-everyday-living-skills/13-record-keeping-trade-and-division-of-labour.md)**: [How long will the food last?](docs/07-everyday-living-skills/13-record-keeping-trade-and-division-of-labour.md#working-out-how-long-it-will-last)
 - **[Grain and Oil Processing](docs/07-everyday-living-skills/14-grain-and-oil-processing.md)**: [Winnowing: winnowing fan, winnowing in the wind and winnowing basket](docs/07-everyday-living-skills/14-grain-and-oil-processing.md#winnowing-fan-fanning-mill)
 - **[Salt Making](docs/07-everyday-living-skills/15-salt-making.md)**: [Solar salt pans](docs/07-everyday-living-skills/15-salt-making.md#solar-salt-salt-pans)

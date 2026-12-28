@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 440" width="740" height="440" role="img" aria-label="Six tubes closed at one end in order of length, 159, 142, 126, 105, 94 and 78 mm, for notes 1, 2, 3, 5, 6 and high 1; on the right how to blow and tune" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Home-made pan pipes</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="370.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Home-made pan pipes</text>
+<rect x="70" y="100" width="34" height="238.5" rx="0" fill="#dcedc8" stroke="#558b2f" stroke-width="2" />
+<rect x="74" y="326.5" width="26" height="12" rx="0" fill="#8d6e63" stroke="#5d4037" stroke-width="1" />
+<ellipse cx="87" cy="100" rx="17" ry="5" fill="#f7fbf0" stroke="#558b2f" stroke-width="2" />
+<text x="87" y="74" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">1</text>
+<text x="87" y="358.5" font-size="14" fill="#222" text-anchor="middle">159</text>
+<rect x="122" y="100" width="34" height="213.0" rx="0" fill="#dcedc8" stroke="#558b2f" stroke-width="2" />
+<rect x="126" y="301.0" width="26" height="12" rx="0" fill="#8d6e63" stroke="#5d4037" stroke-width="1" />
+<ellipse cx="139" cy="100" rx="17" ry="5" fill="#f7fbf0" stroke="#558b2f" stroke-width="2" />
+<text x="139" y="74" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">2</text>
+<text x="139" y="333.0" font-size="14" fill="#222" text-anchor="middle">142</text>
+<rect x="174" y="100" width="34" height="189.0" rx="0" fill="#dcedc8" stroke="#558b2f" stroke-width="2" />
+<rect x="178" y="277.0" width="26" height="12" rx="0" fill="#8d6e63" stroke="#5d4037" stroke-width="1" />
+<ellipse cx="191" cy="100" rx="17" ry="5" fill="#f7fbf0" stroke="#558b2f" stroke-width="2" />
+<text x="191" y="74" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">3</text>
+<text x="191" y="309.0" font-size="14" fill="#222" text-anchor="middle">126</text>
+<rect x="226" y="100" width="34" height="157.5" rx="0" fill="#dcedc8" stroke="#558b2f" stroke-width="2" />
+<rect x="230" y="245.5" width="26" height="12" rx="0" fill="#8d6e63" stroke="#5d4037" stroke-width="1" />
+<ellipse cx="243" cy="100" rx="17" ry="5" fill="#f7fbf0" stroke="#558b2f" stroke-width="2" />
+<text x="243" y="74" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">5</text>
+<text x="243" y="277.5" font-size="14" fill="#222" text-anchor="middle">105</text>
+<rect x="278" y="100" width="34" height="141.0" rx="0" fill="#dcedc8" stroke="#558b2f" stroke-width="2" />
+<rect x="282" y="229.0" width="26" height="12" rx="0" fill="#8d6e63" stroke="#5d4037" stroke-width="1" />
+<ellipse cx="295" cy="100" rx="17" ry="5" fill="#f7fbf0" stroke="#558b2f" stroke-width="2" />
+<text x="295" y="74" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">6</text>
+<text x="295" y="261.0" font-size="14" fill="#222" text-anchor="middle">94</text>
+<rect x="330" y="100" width="34" height="117.0" rx="0" fill="#dcedc8" stroke="#558b2f" stroke-width="2" />
+<rect x="334" y="205.0" width="26" height="12" rx="0" fill="#8d6e63" stroke="#5d4037" stroke-width="1" />
+<ellipse cx="347" cy="100" rx="17" ry="5" fill="#f7fbf0" stroke="#558b2f" stroke-width="2" />
+<text x="347" y="74" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">1</text>
+<text x="347" y="237.0" font-size="14" fill="#222" text-anchor="middle">78</text>
+<circle cx="347" cy="55" r="2.3" fill="#0b5cad" stroke="#0b5cad" stroke-width="1"/>
+<rect x="56" y="150" width="328" height="12" rx="0" fill="#a1887f" stroke="#5d4037" stroke-width="1" />
+<rect x="56" y="176" width="328" height="12" rx="0" fill="#a1887f" stroke="#5d4037" stroke-width="1" />
+<text x="62" y="376" font-size="13" fill="#555" text-anchor="start">Length (mm), mouth to plug; inside diameter 10 mm</text>
+<path d="M44,104V334" fill="none" stroke="#555" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" marker-start="url(#agray)"/>
+<text x="36" y="225.0" font-size="12.5" fill="#555" text-anchor="end">159</text>
+<text x="430" y="82" font-size="15" fill="#222" text-anchor="start" font-weight="bold">How to blow</text>
+<rect x="540" y="140" width="34" height="110" rx="0" fill="#dcedc8" stroke="#558b2f" stroke-width="2" />
+<rect x="544" y="238" width="26" height="12" rx="0" fill="#8d6e63" stroke="#5d4037" stroke-width="1" />
+<ellipse cx="557" cy="140" rx="17" ry="5" fill="#f7fbf0" stroke="#558b2f" stroke-width="2" />
+<path d="M460,100q22,4 26,18l12,5l-9,5l7,5l-8,5q-2,18 -28,14" fill="#ffe0b2" stroke="#8d5a2b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M502,131L605,134" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<text x="600" y="165" font-size="13" fill="#222" text-anchor="start">Blow flat across</text>
+<text x="600" y="182" font-size="13" fill="#222" text-anchor="start">the mouth, as</text>
+<text x="600" y="199" font-size="13" fill="#222" text-anchor="start">over a bottle</text>
+<text x="430" y="290" font-size="15" fill="#222" text-anchor="start" font-weight="bold">Tuning</text>
+<text x="430" y="314" font-size="13" fill="#222" text-anchor="start">Too low: file the mouth shorter</text>
+<text x="430" y="331" font-size="13" fill="#222" text-anchor="start">Too high: drip wax into the bottom</text>
+<text x="430" y="364" font-size="13" fill="#2e7d32" text-anchor="start" font-weight="bold">The shorter the tube, the higher the sound</text>
+<text x="62" y="412" font-size="13" fill="#222" text-anchor="start">No ruler: cut in the ratio 81, 72, 64, 54, 48, 40.5; everyone uses their own pipes</text>
+</svg>

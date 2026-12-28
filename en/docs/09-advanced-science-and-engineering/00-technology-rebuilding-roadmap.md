@@ -197,7 +197,7 @@ See [Education and Knowledge Preservation](../07-everyday-living-skills/12-educa
 
 For a long time after civilisation collapses, **the modern materials preserved in the ruins are better than anything you can make yourself**.
 
-For identifying, sorting, safely dismantling and melting down metals, see [Scrap Metal Recycling and Aluminium Casting](../05-metallurgy/05-scrap-metal-recycling-and-aluminium-casting.md).
+For judging whether ruins are safe to enter, how many people should go and what to take first, see [Long-term Collapse Survival – Salvaging supplies from ruins](../03-wilderness-survival/06-long-term-collapse-survival.md#salvaging-supplies-from-ruins); for identifying, sorting, safely dismantling and melting down metals, see [Scrap Metal Recycling and Aluminium Casting](../05-metallurgy/05-scrap-metal-recycling-and-aluminium-casting.md).
 
 | Resource | Source | Use |
 |------|------|------|

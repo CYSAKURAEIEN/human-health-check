@@ -26,7 +26,7 @@ This part has four groups: **basic skills** everyone should master; the **outdoo
 
 ### Long-term survival
 
-12. [Long-term Collapse Survival](06-long-term-collapse-survival.md) - priorities and action lists for each stage, self-sufficiency, managing supplies, rebuilding community, nuclear disasters and epidemics, stockpile lists, psychological preparation
+12. [Long-term Collapse Survival](06-long-term-collapse-survival.md) - priorities and action lists for each stage, self-sufficiency, managing supplies, salvaging from ruins (whether to enter, what to take, whether food and medicine are usable), rebuilding community, nuclear disasters and epidemics, stockpile lists, psychological preparation
 
 ## 🔑 Survival priorities
 

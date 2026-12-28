@@ -111,6 +111,8 @@ Civil air defence shelters:
 ✓ Take water, food, everyday medicines, a torch and warm clothes
 ```
 
+### Gunfights and checkpoints
+
 **Caught in a gunfight**:
 ```
 At once:
@@ -143,6 +145,122 @@ At once:
 ✓ Do not take photos and do not argue; if you are refused passage, turn back, change route or wait
 ```
 
+### Setting up a shelter room
+
+If there is no civil air defence shelter nearby, or no time to reach one, you need a room at home that has been set up in advance.
+
+```
+Choosing the place (best to worst):
+1. The basement of a solid building, with two exits; no leaks and no smell of gas
+2. On the lower-middle floors of a block, an inner corridor, bathroom or storeroom with no outside window
+3. The corner farthest from outside walls and windows, next to a load-bearing wall
+
+Why "two walls": the outer wall takes the first blow of the blast and fragments;
+the inner wall stops the fragments and broken glass that come through
+
+Do not choose:
+❌ Stairwells with large glass windows, balconies, the top floor, rooms on an outside wall
+❌ A basement with only one exit, or one that floods
+❌ Anywhere under tall cupboards, hanging lamps, water heaters or large mirrors
+```
+
+```
+Setting it up:
+✓ Put beds and cushions against the inner wall, not the outer wall; move tall cupboards away or fix them
+✓ Take down bathroom mirrors and glass screens; if you cannot, cover them with thick cloth
+✓ Keep the doorway clear and pile nothing there; do not lock the door from inside
+✓ Have ready: water, food, a radio, a torch, a first-aid kit and tourniquet, a whistle, medicines,
+  a bucket with a lid (as a toilet), a fire extinguisher or a bucket of sand, a crowbar and shovel (in case the exit is blocked)
+✓ Keep shoes and outer clothes by the bed: you cannot walk out barefoot over broken glass
+✓ As soon as the siren sounds, turn off the main gas valve and all flames
+✓ Sleeping: when things are tense the whole family sleeps in this room, to avoid running at night
+
+Windows:
+- Taping the glass does very little, and safety film only reduces the splinters; neither replaces staying away from windows
+- Glass already broken: clear it away wearing gloves, and cover the opening with plastic sheet and boards
+
+⚠️ Do not burn charcoal or coal or run a generator inside: in a closed basement or inner room, carbon monoxide will kill the whole family
+```
+
+![Where to put a shelter room: with an explosion outside, a room with a window behind only one outer wall is dangerous; an inner corridor and windowless room behind two walls are safer](../../images/two-walls-room.svg)
+
+*Figure: The "two walls" rule: a room with a window on the outside wall is behind only one wall, so glass and fragments come straight in; an inner corridor or a room with no outside window is behind two walls and is safer. Put shoes, water, a torch, a first-aid kit and a whistle there in advance*
+
+For what to do if you are buried in a collapsed building, see [Geological Disasters – If you are trapped](01-geological-disasters.md#if-you-are-trapped).
+
+### Living through a long siege
+
+When a city is surrounded and water and power are cut for weeks or months, many people are hurt not at home but **on the way to fetch water, queue or find firewood**; others die of cold, dirty water and lack of medicine. The aim is: go out less, drink clean water, keep warm, do not fall ill.
+
+```
+Go out less:
+✓ Several households work together and do several errands in one trip; take turns to go
+✓ If shelling follows a pattern, avoid those hours; do not go out right after it stops
+✓ Do not crowd in the open when queuing: spread out behind solid walls and go forward when it is your turn
+✓ Walk close to solid walls, and know where you could take cover on each stretch of the way
+✓ Before leaving, say where you are going and when you will be back; carry ID, a tourniquet and a card with your name and blood group
+
+Water (the first to go, and the most important):
+✓ While there is still water, fill everything that can hold it
+✓ About 4 L per person per day for drinking and cooking; with handwashing, washing up and washing yourself, at least about 15 L
+✓ Collect rainwater and snowmelt; let water you fetch settle, filter it, then boil it for 1 minute
+✓ Use water more than once: vegetable-washing water for the floor, handwashing water for the toilet
+❌ Do not drink water from heating pipes (it contains corrosion inhibitors and rust)
+
+Food:
+✓ First work out how many days it will last, set a ration, and eat two meals a day at fixed times
+✓ Eat what spoils first; bring food to the boil and finish it in an insulated box, which saves about 20% to half of the firewood
+✓ When only grain is left, sprout your own beans for vitamin C
+
+Warmth:
+✓ The whole family moves into the smallest inner room; block the gaps but leave a vent; put up a tent or hang curtains inside the room
+✓ Wear several layers and a hat, and sleep close together
+❌ Do not burn a charcoal brazier in the room
+
+Cleanliness:
+✓ When the sewer is broken or there is no water to flush, stop using the flush toilet: use the two-bucket toilet and keep urine and faeces apart
+✓ Wash your hands before eating and after the toilet, even with only a small cup of water
+✓ Bag the rubbish and keep it together well away from where people live, not in the corridor
+```
+
+```
+Sick people:
+✓ Work out how many days the medicine for long-term illness will last, and see a doctor early to adjust it; do not suddenly stop it yourself
+✓ Wash and dress small wounds the same day: in a siege, even a small infected wound can kill
+✓ Know the nearest medical post and how to get there; pregnant women should settle in advance where to give birth
+✓ Learn to use a tourniquet and direct pressure; the whole family should know how
+
+News:
+✓ Listen to the radio and check messages at two fixed times a day; keep phones off the rest of the time
+✓ When you hear "the corridor opens tomorrow" or "food is being given out somewhere", ask who said so, and move only once it is confirmed
+
+People:
+✓ Each building chooses one person in charge, who lists who lives alone, who has trouble moving, and who has which skills and tools
+✓ Managing water, firewood, medicine and children together takes far less than each household on its own
+✓ Keep a fixed daily routine: work, lessons, games, stories. Children steady themselves by watching the adults
+```
+
+For water, see [Water Sources and Water Supply](../07-everyday-living-skills/10-water-supply.md#how-much-water-you-need); for cooking with less firewood, see [Cooking, Dough and Dairy](../07-everyday-living-skills/22-cooking-dough-and-dairy.md#cooking-with-less-firewood); for bean sprouts, see [Nutrition – Vitamin C](../07-everyday-living-skills/02-nutrition-and-deficiency-diseases.md#vitamin-c-bean-sprouts-are-the-most-reliable-winter-source); for toilets, see [Sanitation – Emergency toilets](../07-everyday-living-skills/03-sanitation.md#emergency-toilets); for running out of medicine, see [Chronic Medication Stockpile](../01-first-aid-and-family-health/08-chronic-medication-stockpile.md); for children's games, see [Education and Knowledge Preservation – Music, games and sport](../07-everyday-living-skills/12-education-and-knowledge-preservation.md#music-games-and-sport).
+
+⚠️ People who have been hungry for a long time must not eat freely when food first arrives; see [Nutrition – Eating again after long starvation](../07-everyday-living-skills/02-nutrition-and-deficiency-diseases.md#eating-again-after-long-starvation).
+
+### What protection civilians have
+
+```
+International humanitarian law (the Geneva Conventions and Additional Protocols) says:
+- Civilians must not be attacked; starving civilians must not be used as a method of warfare
+- The wounded, the sick, medical staff, hospitals and ambulances are protected
+- While a civilian takes a direct part in hostilities, they lose their protection from attack
+
+So ordinary people should:
+✓ Carry no weapons, wear no uniforms or clothes that look like them, and pick up no military items
+✓ Not report positions or carry ammunition for any side; keep no weapons or ammunition at home
+✓ Help the wounded, whichever side they are on
+✓ Leave the red cross and red crescent emblems to medical and rescue workers; do not paint them yourself
+
+⚠️ Being protected by the rules does not mean bullets will miss you: still take cover, and still leave when you should
+```
+
 ### Unexploded ordnance
 
 ```
@@ -155,6 +273,24 @@ many of the victims are children (who pick them up out of curiosity).
 ✓ Walk only on hard-surfaced roads that people use; do not enter abandoned fields, woods or houses
 ✓ Do not go past warning signs, red markers or tripwires
 ✓ Tell children again and again: do not touch anything you do not recognise
+```
+
+**If you have walked into a mined area or one with unexploded ordnance**:
+```
+If you see a mine, a tripwire or a warning sign, or something suddenly explodes nearby:
+1. Stop: stand still at once and do not move your feet
+2. Shout: tell the people with you "Stop, don't move"
+3. Look: use only your eyes to check around your feet for tripwires, bumps or disturbed soil; touch nothing
+4. Wait: phone or call for help (110); if professionals can come, keep waiting for them
+5. Only if nobody can possibly come: if you can clearly see your own footprints, go back in them step by step the way you came;
+   if you cannot see them clearly, stay where you are
+
+In a vehicle: do not reverse or turn the steering wheel; stay in the vehicle and call for help
+
+If someone has been injured by an explosion:
+❌ Do not rush over; the rescuer often becomes the second casualty
+✓ Shout to the casualty to keep still, and tell them how to press hard on the wound or put on a tourniquet themselves
+✓ Go to them only when mine clearance staff have opened a path, or along a surface known to be safe
 ```
 
 ### Evacuation
@@ -200,6 +336,42 @@ When there is no safe route, holding out in a solid shelter is often safer than 
 ```
 
 For finding each other after a separation, see [Emergency Communication and Finding Family](06-emergency-communication-and-family-reunification.md#finding-family-members-after-you-are-separated).
+
+### At a reception site or in a new place
+
+```
+First, on arrival:
+✓ Register the names and phone numbers of the whole family, including anyone missing; tell your out-of-town contact where you are
+✓ Learn where the exits, toilets, water points and medical post are; get to know the neighbours on each side
+✓ Keep original documents on you; when others handle paperwork, give them only copies or photos
+✓ Tell the doctor about: long-term illness, medicines being taken, allergies, pregnancy, and which vaccines the children have had
+
+Against fraud and trafficking:
+✓ Children are always watched by an adult they know; sew a cloth strip with their name and a phone number inside their clothes
+❌ Do not hand passports or identity cards for safekeeping to anyone who offers work or housing
+❌ Do not get into a stranger's vehicle alone, even if they say they are a volunteer; check their ID first and send the number plate and destination to your family
+✓ If someone asks for "favours" in exchange for housing, food or a seat: this is a crime; tell the person in charge of the site or call the police
+```
+
+For protecting women and children, and what to do after an assault, see [Community Safety and Dispute Resolution – Protecting people at risk](../07-everyday-living-skills/21-community-safety-and-disputes.md#protecting-people-at-risk); for preventing infection in crowded housing, see [Infectious Disease at Home](../01-first-aid-and-family-health/15-infectious-disease-at-home.md).
+
+### Going home after a ceasefire
+
+A ceasefire does not mean safety. **Unexploded ordnance, damaged buildings and broken water, power and gas lines** still hurt people after the fighting stops.
+
+```
+✓ Go back only when the authorities say the area is open; first ask which roads, fields and woods have been cleared
+✓ Send one or two adults to look by daylight first; children stay somewhere safe
+✓ Walk round the house before going in; see the entry check under "Salvaging supplies from ruins"
+❌ Touch nothing you do not recognise in yards, fields or wells; do not dig, plough or burn off land that has not been cleared
+❌ Do not collect scrap metal or shell cases to sell
+✓ Have water, power and gas checked by professionals before turning them on; disinfect and test well water before drinking it
+✓ Take photos before clearing up, as evidence for later aid and compensation claims
+✓ Wear thick gloves and thick-soled shoes; have puncture wounds assessed for tetanus
+✓ Sleeplessness, fear of loud noises and reliving what happened are common in the first weeks; if they last more than 1 month, see a doctor
+```
+
+For the entry check, see [Long-term Collapse Survival – Go in or not: look from outside first](../03-wilderness-survival/06-long-term-collapse-survival.md#go-in-or-not-look-from-outside-first); for recovery, see [Mental Health](../01-first-aid-and-family-health/10-mental-health.md); for tetanus, see [Wounds and Injuries](../01-first-aid-and-family-health/02-wounds-and-injuries.md#tetanus-prevention).
 
 ---
 
@@ -897,8 +1069,11 @@ When power and water stay off for weeks or several regions are hit at once, see 
 **War**:
 - Keep a low profile
 - Keep away from conflict zones
+- Set up a shelter room in advance: two walls between you and the outside, away from windows
+- In a siege, go out less; secure water, warmth and hygiene first
 - Evacuate in time
-- Do not touch unexploded ordnance
+- Do not touch unexploded ordnance; if you walk into a mined area, stop at once and wait for help
+- After a ceasefire, still wait until the area is cleared before going home
 
 **Chemicals**:
 - Work out the wind direction
