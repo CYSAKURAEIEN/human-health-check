@@ -899,6 +899,8 @@ Also note that **not every steep slope is dangerous, and not every gentle slope 
 ✓ Go home only after the local government and professionals have confirmed it is safe
 ```
 
+For how a landslide-dammed lake forms and bursts, with examples from history, see [Landslides and landslide-dammed lakes](09-major-natural-disasters-in-chinese-history.md#landslides-and-landslide-dammed-lakes).
+
 ---
 
 ## Ground collapse

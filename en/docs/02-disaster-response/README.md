@@ -14,6 +14,8 @@ This part covers prevention, response and self-rescue for all kinds of natural a
 6. [Emergency communication and finding family](06-emergency-communication-and-family-reunification.md) - Family communication plan, texts first, saving phone battery, walkie-talkies, searching after being separated
 7. [Handling the dead after disasters](07-handling-the-dead-after-disasters.md) - Misconceptions about bodies and disease, protection, identification and records, temporary storage, temporary burial as a last resort
 8. [Large-scale, long-lasting disasters](08-large-scale-long-term-disasters.md) - The pace from days 0-3 to after 3 months, pandemics, solar storms and electromagnetic pulses, volcanic winter, early signs of famine and working out the grain, long supply cuts, staying or leaving
+9. [Major natural disasters in Chinese history](09-major-natural-disasters-in-chinese-history.md) - From 780 BC to 2000: cause, course, outcome and lessons of earthquakes, landslide-dammed lakes, Yellow River and Yangtze floods, typhoons, drought, locusts, famine and plague, with a timeline
+10. [Major natural disasters in world history](10-major-natural-disasters-in-world-history.md) - Volcanoes, earthquakes, tsunamis, storm surges, dam failures, famine, heatwaves; why the same hazard has different outcomes; timeline
 
 ## ⚠️ Basic principles of disaster response
 

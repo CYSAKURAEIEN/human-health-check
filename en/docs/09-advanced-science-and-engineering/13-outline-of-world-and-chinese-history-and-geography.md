@@ -444,7 +444,7 @@ What made the difference:
 → So what a rebuilding community protects first is: people, seed, books, and trust in one another
 ```
 
-How to preserve knowledge is in [Education and Knowledge Preservation](../07-everyday-living-skills/12-education-and-knowledge-preservation.md); what to do in a food shortage is in [Failed harvests and famine](../02-disaster-response/08-large-scale-long-term-disasters.md#repeated-harvest-failure-and-famine).
+How to preserve knowledge is in [Education and Knowledge Preservation](../07-everyday-living-skills/12-education-and-knowledge-preservation.md); what to do in a food shortage is in [Failed harvests and famine](../02-disaster-response/08-large-scale-long-term-disasters.md#repeated-harvest-failure-and-famine). For the causes, course and lessons of past great disasters, see [Major Natural Disasters in Chinese History](../02-disaster-response/09-major-natural-disasters-in-chinese-history.md) and [Major Natural Disasters in World History](../02-disaster-response/10-major-natural-disasters-in-world-history.md).
 
 ### 6.4 Good ways our forebears guarded against disaster
 

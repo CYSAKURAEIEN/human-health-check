@@ -58,6 +58,8 @@ Prevention, response and self-rescue for all kinds of natural and man-made disas
 - **Emergency communication and finding family**: family communication plans, text messages first, saving phone battery, walkie-talkies, finding each other after separation
 - **Handling the dead after disasters**: myths about bodies and epidemics, protection, identification and records, temporary storage and burial
 - **Large-scale, long-lasting disasters**: pandemics, solar storms and electromagnetic pulses, volcanic winter, repeated harvest failure and famine, long supply cuts, staying or leaving
+- **Major natural disasters in Chinese history**: great earthquakes, floods, typhoons, drought, locusts, famine and plague from the earliest records to 2000: cause, course, outcome, lessons and a timeline
+- **Major natural disasters in world history**: volcanoes, earthquakes, tsunamis, storm surges, dam failures, famine and heatwaves; why the same hazard has different outcomes
 
 ### [III. Wilderness Survival Guide](docs/03-wilderness-survival/README.md)
 
@@ -346,6 +348,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 | Flood | [Weather disasters](docs/02-disaster-response/02-weather-disasters.md#floods) |
 | Tsunami | [Ocean disasters](docs/02-disaster-response/03-ocean-disasters.md#tsunamis) |
 | A disaster over a wide area, no outside help for a long time | [The general pace of the response](docs/02-disaster-response/08-large-scale-long-term-disasters.md#the-general-pace-of-the-response) |
+| Learning from great disasters of the past | [Disasters in China](docs/02-disaster-response/09-major-natural-disasters-in-chinese-history.md#what-history-teaches), [Disasters worldwide](docs/02-disaster-response/10-major-natural-disasters-in-world-history.md#the-same-hazard-two-outcomes) |
 | Lost in the wild | [Forest survival](docs/03-wilderness-survival/02-forest-survival.md#finding-your-direction) |
 | No water or food | [Basic survival skills](docs/03-wilderness-survival/00-basic-survival-skills.md) |
 | Calling for help in the wild but cannot describe where you are | [Calling for help](docs/03-wilderness-survival/07-trip-preparation-and-calling-for-help.md#calling-for-help-say-clearly-where-you-are) |
@@ -387,7 +390,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 
 <!-- 示意图目录开始: 由 tools/build_figure_index.py 生成,不要手工编辑 -->
 
-325 diagrams in all (330 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
+328 diagrams in all (333 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
 
 ### I. First Aid and Family Health Handbook
 
@@ -425,6 +428,8 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Emergency Communication and Family Reunification](docs/02-disaster-response/06-emergency-communication-and-family-reunification.md)**: [Family emergency communication plan](docs/02-disaster-response/06-emergency-communication-and-family-reunification.md#before-a-disaster-family-communication-plan)
 - **[Handling the Dead after Disasters](docs/02-disaster-response/07-handling-the-dead-after-disasters.md)**: [Handling the dead after a disaster: key points](docs/02-disaster-response/07-handling-the-dead-after-disasters.md#-key-points-for-handling-the-dead-after-disasters)
 - **[Large-scale, Long-lasting Disasters](docs/02-disaster-response/08-large-scale-long-term-disasters.md)**: [A large, long disaster: the pace of the response](docs/02-disaster-response/08-large-scale-long-term-disasters.md#the-general-pace-of-the-response) · [A metal box for spare electronics](docs/02-disaster-response/08-large-scale-long-term-disasters.md#electromagnetic-pulse-from-a-nuclear-explosion)
+- **[Major Natural Disasters in Chinese History](docs/02-disaster-response/09-major-natural-disasters-in-chinese-history.md)**: [Major natural disasters in Chinese history (estimated deaths)](docs/02-disaster-response/09-major-natural-disasters-in-chinese-history.md#the-overall-picture-which-disasters-kill-most) · [How a landslide dam forms and bursts](docs/02-disaster-response/09-major-natural-disasters-in-chinese-history.md#landslides-and-landslide-dammed-lakes)
+- **[Major Natural Disasters in World History](docs/02-disaster-response/10-major-natural-disasters-in-world-history.md)**: [Major natural disasters in world history (estimated deaths)](docs/02-disaster-response/10-major-natural-disasters-in-world-history.md#the-overall-picture)
 
 ### III. Wilderness Survival Guide
 

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 766" width="740" height="766" role="img" aria-label="From 1303 to 1999, in time order, with type of disaster and estimated deaths" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Major natural disasters in Chinese history (estimated deaths)</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="370.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Major natural disasters in Chinese history (estimated deaths)</text>
+<circle cx="31" cy="58" r="7" fill="#8d5524" stroke="#8d5524" stroke-width="1"/>
+<text x="44" y="63" font-size="13" fill="#222" text-anchor="start">Earthquake</text>
+<circle cx="143.0" cy="58" r="7" fill="#0b5cad" stroke="#0b5cad" stroke-width="1"/>
+<text x="156.0" y="63" font-size="13" fill="#222" text-anchor="start">Flood</text>
+<circle cx="219.0" cy="58" r="7" fill="#00897b" stroke="#00897b" stroke-width="1"/>
+<text x="232.0" y="63" font-size="13" fill="#222" text-anchor="start">Storm surge</text>
+<circle cx="338.2" cy="58" r="7" fill="#e08a00" stroke="#e08a00" stroke-width="1"/>
+<text x="351.2" y="63" font-size="13" fill="#222" text-anchor="start">Drought, famine</text>
+<circle cx="486.2" cy="58" r="7" fill="#7b1fa2" stroke="#7b1fa2" stroke-width="1"/>
+<text x="499.2" y="63" font-size="13" fill="#222" text-anchor="start">Epidemic</text>
+<circle cx="583.8" cy="58" r="7" fill="#5d6d1e" stroke="#5d6d1e" stroke-width="1"/>
+<text x="596.8" y="63" font-size="13" fill="#222" text-anchor="start">Landslide</text>
+<path d="M150,84V748" fill="none" stroke="#bbb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="160" y="84" width="560" height="27" rx="0" fill="#f6f6f6" stroke="none" stroke-width="0" />
+<text x="136" y="103" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1303</text>
+<circle cx="150" cy="98" r="7" fill="#8d5524" stroke="#fff" stroke-width="2"/>
+<text x="172" y="103.0" font-size="13.5" fill="#222" text-anchor="start">Hongdong earthquake, Shanxi</text>
+<text x="708" y="103" font-size="13" fill="#8d5524" text-anchor="end" font-weight="bold">200,000-470,000</text>
+<text x="136" y="130" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1556</text>
+<circle cx="150" cy="125" r="7" fill="#8d5524" stroke="#fff" stroke-width="2"/>
+<text x="172" y="130.0" font-size="13.5" fill="#222" text-anchor="start">Huaxian earthquake, Shaanxi</text>
+<text x="708" y="130" font-size="13" fill="#8d5524" text-anchor="end" font-weight="bold">about 450,000-830,000</text>
+<rect x="160" y="138" width="560" height="27" rx="0" fill="#f6f6f6" stroke="none" stroke-width="0" />
+<text x="136" y="157" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1637-1643</text>
+<circle cx="150" cy="152" r="7" fill="#e08a00" stroke="#fff" stroke-width="2"/>
+<text x="172" y="157.0" font-size="13.5" fill="#222" text-anchor="start">Chongzhen drought, locusts and plague</text>
+<text x="708" y="157" font-size="13" fill="#e08a00" text-anchor="end" font-weight="bold">17-20 million</text>
+<text x="136" y="184" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1668</text>
+<circle cx="150" cy="179" r="7" fill="#8d5524" stroke="#fff" stroke-width="2"/>
+<text x="172" y="184.0" font-size="13.5" fill="#222" text-anchor="start">Tancheng earthquake, Shandong</text>
+<text x="708" y="184" font-size="13" fill="#8d5524" text-anchor="end" font-weight="bold">about 50,000</text>
+<rect x="160" y="192" width="560" height="27" rx="0" fill="#f6f6f6" stroke="none" stroke-width="0" />
+<text x="136" y="211" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1696</text>
+<circle cx="150" cy="206" r="7" fill="#00897b" stroke="#fff" stroke-width="2"/>
+<text x="172" y="211.0" font-size="13.5" fill="#222" text-anchor="start">Shanghai storm surge</text>
+<text x="708" y="211" font-size="13" fill="#00897b" text-anchor="end" font-weight="bold">about 100,000</text>
+<text x="136" y="238" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1786</text>
+<circle cx="150" cy="233" r="7" fill="#5d6d1e" stroke="#fff" stroke-width="2"/>
+<text x="172" y="238.0" font-size="13.5" fill="#222" text-anchor="start">Dadu River landslide dam bursts</text>
+<text x="708" y="238" font-size="13" fill="#5d6d1e" text-anchor="end" font-weight="bold">about 100,000</text>
+<rect x="160" y="246" width="560" height="27" rx="0" fill="#f6f6f6" stroke="none" stroke-width="0" />
+<text x="136" y="265" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1862</text>
+<circle cx="150" cy="260" r="7" fill="#00897b" stroke="#fff" stroke-width="2"/>
+<text x="172" y="265.0" font-size="13.5" fill="#222" text-anchor="start">Guangzhou typhoon</text>
+<text x="708" y="265" font-size="13" fill="#00897b" text-anchor="end" font-weight="bold">about 80,000</text>
+<text x="136" y="292" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1876-1879</text>
+<circle cx="150" cy="287" r="7" fill="#e08a00" stroke="#fff" stroke-width="2"/>
+<text x="172" y="292.0" font-size="13.5" fill="#222" text-anchor="start">Great North China Famine</text>
+<text x="708" y="292" font-size="13" fill="#e08a00" text-anchor="end" font-weight="bold">9.5-13 million</text>
+<rect x="160" y="300" width="560" height="27" rx="0" fill="#f6f6f6" stroke="none" stroke-width="0" />
+<text x="136" y="319" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1887</text>
+<circle cx="150" cy="314" r="7" fill="#0b5cad" stroke="#fff" stroke-width="2"/>
+<text x="172" y="319.0" font-size="13.5" fill="#222" text-anchor="start">Yellow River bursts at Zhengzhou</text>
+<text x="708" y="319" font-size="13" fill="#0b5cad" text-anchor="end" font-weight="bold">0.9-2 million</text>
+<text x="136" y="346" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1910-1911</text>
+<circle cx="150" cy="341" r="7" fill="#7b1fa2" stroke="#fff" stroke-width="2"/>
+<text x="172" y="346.0" font-size="13.5" fill="#222" text-anchor="start">Pneumonic plague in the Northeast</text>
+<text x="708" y="346" font-size="13" fill="#7b1fa2" text-anchor="end" font-weight="bold">about 60,000</text>
+<rect x="160" y="354" width="560" height="27" rx="0" fill="#f6f6f6" stroke="none" stroke-width="0" />
+<text x="136" y="373" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1915</text>
+<circle cx="150" cy="368" r="7" fill="#0b5cad" stroke="#fff" stroke-width="2"/>
+<text x="172" y="373.0" font-size="13.5" fill="#222" text-anchor="start">Pearl River flood</text>
+<text x="708" y="373" font-size="13" fill="#0b5cad" text-anchor="end" font-weight="bold">over 100,000</text>
+<text x="136" y="400" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1920</text>
+<circle cx="150" cy="395" r="7" fill="#8d5524" stroke="#fff" stroke-width="2"/>
+<text x="172" y="400.0" font-size="13.5" fill="#222" text-anchor="start">Haiyuan earthquake, Ningxia</text>
+<text x="708" y="400" font-size="13" fill="#8d5524" text-anchor="end" font-weight="bold">230,000-270,000</text>
+<rect x="160" y="408" width="560" height="27" rx="0" fill="#f6f6f6" stroke="none" stroke-width="0" />
+<text x="136" y="427" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1922</text>
+<circle cx="150" cy="422" r="7" fill="#00897b" stroke="#fff" stroke-width="2"/>
+<text x="172" y="427.0" font-size="13.5" fill="#222" text-anchor="start">Chaoshan typhoon</text>
+<text x="708" y="427" font-size="13" fill="#00897b" text-anchor="end" font-weight="bold">50,000 to over 100,000</text>
+<text x="136" y="454" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1928-1930</text>
+<circle cx="150" cy="449" r="7" fill="#e08a00" stroke="#fff" stroke-width="2"/>
+<text x="172" y="454.0" font-size="13.5" fill="#222" text-anchor="start">Northwest and North China drought</text>
+<text x="708" y="454" font-size="13" fill="#e08a00" text-anchor="end" font-weight="bold">1-10 million</text>
+<rect x="160" y="462" width="560" height="27" rx="0" fill="#f6f6f6" stroke="none" stroke-width="0" />
+<text x="136" y="481" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1931</text>
+<circle cx="150" cy="476" r="7" fill="#0b5cad" stroke="#fff" stroke-width="2"/>
+<text x="172" y="481.0" font-size="13.5" fill="#222" text-anchor="start">Yangtze and Huai floods</text>
+<text x="708" y="481" font-size="13" fill="#0b5cad" text-anchor="end" font-weight="bold">0.42-4 million</text>
+<text x="136" y="508" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1933</text>
+<circle cx="150" cy="503" r="7" fill="#5d6d1e" stroke="#fff" stroke-width="2"/>
+<text x="172" y="508.0" font-size="13.5" fill="#222" text-anchor="start">Diexi earthquake and dam burst</text>
+<text x="708" y="508" font-size="13" fill="#5d6d1e" text-anchor="end" font-weight="bold">about 10,000 to over 20,000</text>
+<rect x="160" y="516" width="560" height="27" rx="0" fill="#f6f6f6" stroke="none" stroke-width="0" />
+<text x="136" y="535" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1935</text>
+<circle cx="150" cy="530" r="7" fill="#0b5cad" stroke="#fff" stroke-width="2"/>
+<text x="172" y="535.0" font-size="13.5" fill="#222" text-anchor="start">Yangtze and Han River floods</text>
+<text x="708" y="535" font-size="13" fill="#0b5cad" text-anchor="end" font-weight="bold">about 142,000</text>
+<text x="136" y="562" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1942-1943</text>
+<circle cx="150" cy="557" r="7" fill="#e08a00" stroke="#fff" stroke-width="2"/>
+<text x="172" y="562.0" font-size="13.5" fill="#222" text-anchor="start">Henan drought and locusts</text>
+<text x="708" y="562" font-size="13" fill="#e08a00" text-anchor="end" font-weight="bold">0.7 to over 3 million</text>
+<rect x="160" y="570" width="560" height="27" rx="0" fill="#f6f6f6" stroke="none" stroke-width="0" />
+<text x="136" y="589" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1954</text>
+<circle cx="150" cy="584" r="7" fill="#0b5cad" stroke="#fff" stroke-width="2"/>
+<text x="172" y="589.0" font-size="13.5" fill="#222" text-anchor="start">Yangtze flood</text>
+<text x="708" y="589" font-size="13" fill="#0b5cad" text-anchor="end" font-weight="bold">about 33,000</text>
+<text x="136" y="616" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1970</text>
+<circle cx="150" cy="611" r="7" fill="#8d5524" stroke="#fff" stroke-width="2"/>
+<text x="172" y="616.0" font-size="13.5" fill="#222" text-anchor="start">Tonghai earthquake, Yunnan</text>
+<text x="708" y="616" font-size="13" fill="#8d5524" text-anchor="end" font-weight="bold">15,621</text>
+<rect x="160" y="624" width="560" height="27" rx="0" fill="#f6f6f6" stroke="none" stroke-width="0" />
+<text x="136" y="643" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1975</text>
+<circle cx="150" cy="638" r="7" fill="#0b5cad" stroke="#fff" stroke-width="2"/>
+<text x="172" y="643.0" font-size="13.5" fill="#222" text-anchor="start">Henan dam failures, August 1975</text>
+<text x="708" y="643" font-size="13" fill="#0b5cad" text-anchor="end" font-weight="bold">26,000 to over 85,000</text>
+<text x="136" y="670" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1976</text>
+<circle cx="150" cy="665" r="7" fill="#8d5524" stroke="#fff" stroke-width="2"/>
+<text x="172" y="670.0" font-size="13.5" fill="#222" text-anchor="start">Tangshan earthquake, Hebei</text>
+<text x="708" y="670" font-size="13" fill="#8d5524" text-anchor="end" font-weight="bold">242,769</text>
+<rect x="160" y="678" width="560" height="27" rx="0" fill="#f6f6f6" stroke="none" stroke-width="0" />
+<text x="136" y="697" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1998</text>
+<circle cx="150" cy="692" r="7" fill="#0b5cad" stroke="#fff" stroke-width="2"/>
+<text x="172" y="697.0" font-size="13.5" fill="#222" text-anchor="start">Yangtze and Songhua floods</text>
+<text x="708" y="697" font-size="13" fill="#0b5cad" text-anchor="end" font-weight="bold">3,004 (late August count)</text>
+<text x="136" y="724" font-size="13" fill="#222" text-anchor="end" font-weight="bold">1999</text>
+<circle cx="150" cy="719" r="7" fill="#8d5524" stroke="#fff" stroke-width="2"/>
+<text x="172" y="724.0" font-size="13.5" fill="#222" text-anchor="start">Chi-Chi earthquake, Taiwan</text>
+<text x="708" y="724" font-size="13" fill="#8d5524" text-anchor="end" font-weight="bold">2,415</text>
+</svg>
