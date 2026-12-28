@@ -445,7 +445,7 @@ For preserving knowledge see [Computing and information – Preserving knowledge
 ```
 About 1350-1600, beginning in Italy:
 - Italian cities (Florence, Venice) grew rich on trade and crafts, and a wealthy merchant class appeared
-- the Black Death of 1347-1351 killed about a third of Europe's population, shaking the old order and confidence;
+- the Black Death of 1346-1353 killed about 30% to 60% of Europe's population, shaking the old order and confidence;
   labour shortages raised the standing of the surviving peasants and craftsmen
 - in 1453 Constantinople fell, and many Greek scholars fled to Italy with ancient books
 - about 1450 Gutenberg invented movable metal type, and the price of books fell sharply;

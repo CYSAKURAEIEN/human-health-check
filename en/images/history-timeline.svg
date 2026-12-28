@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 614" width="740" height="614" role="img" aria-label="China on the left, the rest of the world on the right, from about 3300 BC to the 20th century" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>China and the world: a parallel timeline</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="370.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">China and the world: a parallel timeline</text>
+<path d="M370,72V584" fill="none" stroke="#999" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="180" y="62" font-size="15" fill="#c33" text-anchor="middle" font-weight="bold">China</text>
+<text x="560" y="62" font-size="15" fill="#0b5cad" text-anchor="middle" font-weight="bold">Rest of the world</text>
+<rect x="322" y="79" width="96" height="24" rx="12" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="370" y="96.0" font-size="12.5" fill="#222" text-anchor="middle" font-weight="bold">c. 3300 BC</text>
+<text x="308" y="96" font-size="13" fill="#8a1f1f" text-anchor="end">Liangzhu dams and walls</text>
+<text x="432" y="96" font-size="13" fill="#0b3d75" text-anchor="start">Writing in Mesopotamia</text>
+<rect x="322" y="121" width="96" height="24" rx="12" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="370" y="138.0" font-size="12.5" fill="#222" text-anchor="middle" font-weight="bold">c. 1300 BC</text>
+<text x="308" y="138" font-size="13" fill="#8a1f1f" text-anchor="end">Shang oracle-bone script</text>
+<text x="432" y="130" font-size="13" fill="#0b3d75" text-anchor="start">From 1200 BC cities of the</text>
+<text x="432" y="147" font-size="13" fill="#0b3d75" text-anchor="start">eastern Mediterranean collapse</text>
+<rect x="322" y="163" width="96" height="24" rx="12" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="370" y="180.0" font-size="12.5" fill="#222" text-anchor="middle" font-weight="bold">221 BC</text>
+<text x="308" y="180" font-size="13" fill="#8a1f1f" text-anchor="end">Qin unifies China</text>
+<text x="432" y="180" font-size="13" fill="#0b3d75" text-anchor="start">Roman Republic expands</text>
+<rect x="322" y="205" width="96" height="24" rx="12" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="370" y="222.0" font-size="12.5" fill="#222" text-anchor="middle" font-weight="bold">c. AD 100</text>
+<text x="308" y="222" font-size="13" fill="#8a1f1f" text-anchor="end">Eastern Han improves paper</text>
+<text x="432" y="222" font-size="13" fill="#0b3d75" text-anchor="start">Roman Empire at its height</text>
+<rect x="322" y="247" width="96" height="24" rx="12" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="370" y="264.0" font-size="12.5" fill="#222" text-anchor="middle" font-weight="bold">5th century</text>
+<text x="308" y="256" font-size="13" fill="#8a1f1f" text-anchor="end">Northern and Southern</text>
+<text x="308" y="273" font-size="13" fill="#8a1f1f" text-anchor="end">Dynasties; people move south</text>
+<text x="432" y="264" font-size="13" fill="#0b3d75" text-anchor="start">Western Rome falls</text>
+<rect x="322" y="289" width="96" height="24" rx="12" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="370" y="306.0" font-size="12.5" fill="#222" text-anchor="middle" font-weight="bold">7th-8th c.</text>
+<text x="308" y="298" font-size="13" fill="#8a1f1f" text-anchor="end">Tang; Grand Canal links</text>
+<text x="308" y="315" font-size="13" fill="#8a1f1f" text-anchor="end">north and south</text>
+<text x="432" y="306" font-size="13" fill="#0b3d75" text-anchor="start">Rise of the Islamic world</text>
+<rect x="322" y="331" width="96" height="24" rx="12" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="370" y="348.0" font-size="12.5" fill="#222" text-anchor="middle" font-weight="bold">11th century</text>
+<text x="308" y="340" font-size="13" fill="#8a1f1f" text-anchor="end">Song paper money,</text>
+<text x="308" y="357" font-size="13" fill="#8a1f1f" text-anchor="end">movable type</text>
+<text x="432" y="348" font-size="13" fill="#0b3d75" text-anchor="start">European towns and trade revive</text>
+<rect x="322" y="373" width="96" height="24" rx="12" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="370" y="390.0" font-size="12.5" fill="#222" text-anchor="middle" font-weight="bold">14th century</text>
+<text x="308" y="382" font-size="13" fill="#8a1f1f" text-anchor="end">Wars end the Yuan;</text>
+<text x="308" y="399" font-size="13" fill="#8a1f1f" text-anchor="end">the Ming founded</text>
+<text x="432" y="390" font-size="13" fill="#0b3d75" text-anchor="start">Black Death</text>
+<rect x="322" y="415" width="96" height="24" rx="12" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="370" y="432.0" font-size="12.5" fill="#222" text-anchor="middle" font-weight="bold">16th century</text>
+<text x="308" y="424" font-size="13" fill="#8a1f1f" text-anchor="end">Maize and sweet potato</text>
+<text x="308" y="441" font-size="13" fill="#8a1f1f" text-anchor="end">arrive</text>
+<text x="432" y="424" font-size="13" fill="#0b3d75" text-anchor="start">Europeans in the Americas;</text>
+<text x="432" y="441" font-size="13" fill="#0b3d75" text-anchor="start">crops exchanged worldwide</text>
+<rect x="322" y="457" width="96" height="24" rx="12" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="370" y="474.0" font-size="12.5" fill="#222" text-anchor="middle" font-weight="bold">18th century</text>
+<text x="308" y="474" font-size="13" fill="#8a1f1f" text-anchor="end">Qing population soars</text>
+<text x="432" y="466" font-size="13" fill="#0b3d75" text-anchor="start">Industrial Revolution</text>
+<text x="432" y="483" font-size="13" fill="#0b3d75" text-anchor="start">begins in Britain</text>
+<rect x="322" y="499" width="96" height="24" rx="12" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="370" y="516.0" font-size="12.5" fill="#222" text-anchor="middle" font-weight="bold">19th century</text>
+<text x="308" y="508" font-size="13" fill="#8a1f1f" text-anchor="end">Opium Wars; famine</text>
+<text x="308" y="525" font-size="13" fill="#8a1f1f" text-anchor="end">of 1876-1879</text>
+<text x="432" y="508" font-size="13" fill="#0b3d75" text-anchor="start">Railways, telegraph,</text>
+<text x="432" y="525" font-size="13" fill="#0b3d75" text-anchor="start">colonial expansion</text>
+<rect x="322" y="541" width="96" height="24" rx="12" fill="#fff" stroke="#666" stroke-width="1.2" />
+<text x="370" y="558.0" font-size="12.5" fill="#222" text-anchor="middle" font-weight="bold">20th century</text>
+<text x="308" y="550" font-size="13" fill="#8a1f1f" text-anchor="end">1911 Revolution, war with</text>
+<text x="308" y="567" font-size="13" fill="#8a1f1f" text-anchor="end">Japan, reform and opening</text>
+<text x="432" y="550" font-size="13" fill="#0b3d75" text-anchor="start">Two world wars,</text>
+<text x="432" y="567" font-size="13" fill="#0b3d75" text-anchor="start">antibiotics, computers</text>
+</svg>

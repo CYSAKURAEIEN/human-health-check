@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 400" width="740" height="400" role="img" aria-label="各过各的合计3900 kg粮食和22匹布;分工交换后合计4400 kg粮食和22匹布,每村多250 kg" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>两个村子分工交换前后的对比</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="370.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">两个村子分工交换前后的对比</text>
+<rect x="20" y="50" width="335" height="285" rx="8" fill="#fafafa" stroke="#999" stroke-width="1.2" />
+<text x="187" y="76" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">各过各的</text>
+<text x="34" y="110" font-size="14" fill="#222" text-anchor="start" font-weight="bold">甲村</text>
+<rect x="34" y="120" width="163" height="24" rx="3" fill="#e3b34c" stroke="#8a6414" stroke-width="1.2" />
+<text x="205" y="137" font-size="13" fill="#222" text-anchor="start">2400 kg 粮食</text>
+<rect x="34" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="47" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="60" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="73" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="86" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="99" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="112" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="125" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="138" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="151" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="164" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="177" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<text x="198" y="167" font-size="13" fill="#222" text-anchor="start">12 匹布</text>
+<text x="34" y="202" font-size="14" fill="#222" text-anchor="start" font-weight="bold">乙村</text>
+<rect x="34" y="212" width="102" height="24" rx="3" fill="#e3b34c" stroke="#8a6414" stroke-width="1.2" />
+<text x="144" y="229" font-size="13" fill="#222" text-anchor="start">1500 kg 粮食</text>
+<rect x="34" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="47" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="60" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="73" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="86" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="99" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="112" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="125" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="138" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="151" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<text x="172" y="259" font-size="13" fill="#222" text-anchor="start">10 匹布</text>
+<text x="187" y="315" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">合计: 3900 kg 粮食 + 22 匹布</text>
+<rect x="385" y="50" width="335" height="285" rx="8" fill="#fafafa" stroke="#999" stroke-width="1.2" />
+<text x="552" y="76" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">分工再交换</text>
+<text x="399" y="110" font-size="14" fill="#222" text-anchor="start" font-weight="bold">甲村</text>
+<rect x="399" y="120" width="180" height="24" rx="3" fill="#e3b34c" stroke="#8a6414" stroke-width="1.2" />
+<text x="587" y="137" font-size="13" fill="#222" text-anchor="start">2650 kg 粮食</text>
+<rect x="399" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="412" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="425" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="438" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="451" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="464" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="477" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="490" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="503" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="516" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="529" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="542" y="152" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<text x="563" y="167" font-size="13" fill="#222" text-anchor="start">12 匹布</text>
+<text x="399" y="202" font-size="14" fill="#222" text-anchor="start" font-weight="bold">乙村</text>
+<rect x="399" y="212" width="119" height="24" rx="3" fill="#e3b34c" stroke="#8a6414" stroke-width="1.2" />
+<text x="526" y="229" font-size="13" fill="#222" text-anchor="start">1750 kg 粮食</text>
+<rect x="399" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="412" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="425" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="438" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="451" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="464" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="477" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="490" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="503" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<rect x="516" y="244" width="10" height="20" rx="0" fill="#7fb0dd" stroke="#0b5cad" stroke-width="1" />
+<text x="537" y="259" font-size="13" fill="#222" text-anchor="start">10 匹布</text>
+<text x="552" y="315" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">合计: 4400 kg 粮食 + 22 匹布</text>
+<text x="370" y="362" font-size="13" fill="#222" text-anchor="middle">乙村专织布,用10匹布向甲村换1750 kg粮食(1匹换175 kg)</text>
+<text x="370" y="385" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">布一样多,每村各多250 kg粮食</text>
+</svg>

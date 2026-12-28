@@ -476,6 +476,7 @@ Lenses:
 ## Related chapters
 
 - ⏮️ [Organisation and Management](11-organisation-and-management.md) - organising a small printing shop, rotas and quality checks
+- ⏭️ [An Outline of World and Chinese History and Geography](13-outline-of-world-and-chinese-history-and-geography.md) - the big frame of geography, the threads of history, choosing a site by past disasters
 - 🔗 [Pottery, Glass and Papermaking](../07-everyday-living-skills/11-pottery-glass-and-papermaking.md) - where paper, ink and glass come from
 - 🔗 [Education and Knowledge Preservation](../07-everyday-living-skills/12-education-and-knowledge-preservation.md) - which books to print first, how to write teaching material
 - 🔗 [Physics - Waves, sound and light](../08-basic-science/02-physics.md#6-waves-sound-and-light) - refraction, the lens formula

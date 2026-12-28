@@ -182,6 +182,8 @@ A community does not necessarily need "money" internally; accounts can take its 
 - Keep records open and check them once a month
 ```
 
+How prices form, when to ration and what rules grain notes must follow are in [Foundations of Economics](../09-advanced-science-and-engineering/14-foundations-of-economics.md#54-what-a-community-does-when-normal-money-stops-working).
+
 ---
 
 ## Division of labour and cooperation

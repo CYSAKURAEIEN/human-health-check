@@ -274,7 +274,7 @@ For contour lines see [Trip Preparation and Calling for Help – Reading maps an
   pass through here
 ```
 
-For the warning signs of landslides and debris flows see [Geological Disasters](../02-disaster-response/01-geological-disasters.md).
+For the warning signs of landslides and debris flows see [Geological Disasters](../02-disaster-response/01-geological-disasters.md); for how to live and find water in river valleys, alluvial fans, loess and limestone country see [Landforms and Hydrology](../09-advanced-science-and-engineering/15-landforms-and-hydrology.md#7-how-to-live-and-find-water-in-different-country).
 
 ---
 

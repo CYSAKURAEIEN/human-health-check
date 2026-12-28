@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 560" width="740" height="560" role="img" aria-label="上图是石灰岩山区的落水洞、地下河和泉,下图是冲积扇剖面的扇顶、扇中和扇缘泉水带" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>水藏在哪里: 喀斯特和冲积扇</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="370.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">水藏在哪里: 喀斯特和冲积扇</text>
+<text x="20" y="60" font-size="14" fill="#222" text-anchor="start" font-weight="bold">石灰岩(喀斯特)山区: 地面缺水,水在地下的洞里</text>
+<path d="M20,150Q50,85 85,140Q105,165 130,150Q165,80 205,145Q225,170 240,160L262,175L275,160Q310,85 350,150Q372,180 400,170Q440,95 480,165Q500,190 530,196L720,205V290H20Z" fill="#d6d6d0" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M256,168L252,205L240,236L272,238L276,205L270,166Z" fill="#fff" stroke="#666" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M95,232Q160,222 245,236L275,236Q380,230 470,226L545,204L532,197Q470,212 380,216Q300,226 275,224L245,224Q160,210 95,222Z" fill="#7fb0dd" stroke="#2a7fbf" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M300,229L380,224" fill="none" stroke="#0b5cad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<path d="M540,201Q600,212 720,210" fill="none" stroke="#2a7fbf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="538" cy="200" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<text x="262" y="98.0" font-size="12.5" fill="#c33" text-anchor="middle" font-weight="bold">落水洞: 雨水、垃圾</text>
+<text x="262" y="114.5" font-size="12.5" fill="#c33" text-anchor="middle" font-weight="bold">直接掉进地下河</text>
+<path d="M262,119L263,160" fill="none" stroke="#888" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="590" y="120.0" font-size="12.5" fill="#0b5cad" text-anchor="middle" font-weight="bold">出水的泉眼: 水量大,</text>
+<text x="590" y="136.5" font-size="12.5" fill="#0b5cad" text-anchor="middle" font-weight="bold">雨后变浑,必须消毒</text>
+<path d="M590,141L541,192" fill="none" stroke="#888" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="150" y="262.0" font-size="12.5" fill="#0b5cad" text-anchor="middle" font-weight="bold">地下河</text>
+<text x="640" y="240.0" font-size="12.5" fill="#2e7d32" text-anchor="middle" font-weight="bold">谷地: 种田、</text>
+<text x="640" y="256.5" font-size="12.5" fill="#2e7d32" text-anchor="middle" font-weight="bold">住在淹不到的地方</text>
+<path d="M20,305H720" fill="none" stroke="#ccc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="20" y="330" font-size="14" fill="#222" text-anchor="start" font-weight="bold">山口的冲积扇: 上部的水渗下去,到扇的下缘又冒出来</text>
+<path d="M20,372L90,392L150,400L330,440L520,470L720,478V520H20Z" fill="#bdb6a5" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20,360L95,395L150,402Q330,440 520,468L720,476" fill="none" stroke="#7a5a30" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M95,396L150,403Q330,441 520,469L560,472L560,500L330,500L150,470Z" fill="#e8d9ae" stroke="#a58a52" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="167" cy="427" r="6.1" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="205" cy="436" r="5.6" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="305" cy="440" r="4.1" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="130" cy="427" r="6.7" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="173" cy="420" r="6.1" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="497" cy="490" r="1.2" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="408" cy="472" r="2.6" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="311" cy="444" r="4.0" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="309" cy="464" r="4.0" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="261" cy="451" r="4.7" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="326" cy="444" r="3.8" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="368" cy="468" r="3.2" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="184" cy="417" r="5.9" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="424" cy="475" r="2.3" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="348" cy="473" r="3.5" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="346" cy="474" r="3.5" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="214" cy="443" r="5.5" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="231" cy="450" r="5.2" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="431" cy="464" r="2.2" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="145" cy="414" r="6.5" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="480" cy="485" r="1.5" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="305" cy="447" r="4.1" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="255" cy="440" r="4.8" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="199" cy="434" r="5.7" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="287" cy="461" r="4.4" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="331" cy="471" r="3.7" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="419" cy="491" r="2.4" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="326" cy="447" r="3.8" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="421" cy="491" r="2.4" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="445" cy="483" r="2.0" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="346" cy="452" r="3.5" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="405" cy="475" r="2.6" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="180" cy="417" r="6.0" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="417" cy="491" r="2.4" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="138" cy="427" r="6.6" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="219" cy="427" r="5.4" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="182" cy="436" r="5.9" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="428" cy="462" r="2.3" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="300" cy="439" r="4.2" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="348" cy="456" r="3.5" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="254" cy="457" r="4.9" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="187" cy="419" r="5.9" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="293" cy="437" r="4.3" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="158" cy="422" r="6.3" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="298" cy="441" r="4.2" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="132" cy="428" r="6.7" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="188" cy="442" r="5.8" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="441" cy="476" r="2.1" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="237" cy="440" r="5.1" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="313" cy="457" r="4.0" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="276" cy="451" r="4.5" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="465" cy="485" r="1.7" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="226" cy="443" r="5.3" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="167" cy="421" r="6.1" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="487" cy="489" r="1.4" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="272" cy="432" r="4.6" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="221" cy="438" r="5.4" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="131" cy="421" r="6.7" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="308" cy="440" r="4.1" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="305" cy="452" r="4.1" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="329" cy="453" r="3.7" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="342" cy="467" r="3.5" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="131" cy="408" r="6.7" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="328" cy="471" r="3.8" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="171" cy="425" r="6.1" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="290" cy="445" r="4.3" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="203" cy="428" r="5.6" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="205" cy="436" r="5.6" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<circle cx="184" cy="426" r="5.9" fill="#cdb67c" stroke="#a58a52" stroke-width="0.7"/>
+<path d="M560,472L720,476V500H560Z" fill="#b9a07a" stroke="#8a6f45" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M130,462L330,476L545,472" fill="none" stroke="#0b5cad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<path d="M170,412v26" fill="none" stroke="#0b5cad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<path d="M230,425v26" fill="none" stroke="#0b5cad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<path d="M290,437v26" fill="none" stroke="#0b5cad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<circle cx="556" cy="471" r="6" fill="#0b5cad" stroke="#fff" stroke-width="1.5"/>
+<path d="M560,470Q640,466 720,474" fill="none" stroke="#2a7fbf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="200" y="358.0" font-size="12.5" fill="#c33" text-anchor="middle" font-weight="bold">扇顶: 山洪、泥石流的出口,不住人</text>
+<path d="M200,363L150,398" fill="none" stroke="#888" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="390" y="392.0" font-size="12.5" fill="#b36b00" text-anchor="middle" font-weight="bold">扇的中部: 石子多,地下水深,</text>
+<text x="390" y="408.5" font-size="12.5" fill="#b36b00" text-anchor="middle" font-weight="bold">适合果树、放牧</text>
+<path d="M390,413L380,440" fill="none" stroke="#888" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="610" y="410.0" font-size="12.5" fill="#2e7d32" text-anchor="middle" font-weight="bold">扇缘: 泉水和浅井,</text>
+<text x="610" y="426.5" font-size="12.5" fill="#2e7d32" text-anchor="middle" font-weight="bold">老村、绿洲多在这里</text>
+<path d="M610,431L560,464" fill="none" stroke="#888" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="645" y="493" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">细泥,不透水</text>
+<text x="20" y="545.0" font-size="12.5" fill="#555" text-anchor="start">示意图,没有按比例。蓝色虚线是地下水面</text>
+</svg>
