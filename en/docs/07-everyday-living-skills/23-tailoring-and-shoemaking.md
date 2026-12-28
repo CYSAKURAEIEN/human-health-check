@@ -68,7 +68,7 @@ Cloth with a right side, a pattern or a nap: lay all the pieces in the same dire
 | For one adult garment | Cloth about 1.45 m wide | Cloth about 0.9 m wide |
 |-----------|-------------|-------------|
 | Long-sleeved jacket or shirt | About 1.7 m | About 2.4 m |
-| Trousers | About 1.2 m | About 2.2 m |
+| Trousers | About 1.3 m | About 2.2 m |
 | Padded jacket (outer layer; lining is extra) | About 2 m | About 3 m |
 
 ---
@@ -159,6 +159,7 @@ basic width of each piece = (hips + 12) ÷ 4 = 27 cm
 crotch depth = rise + 2 = 28 cm
 front fork = hips ÷ 20 ≈ 5 cm
 back fork = hips ÷ 10 ≈ 10 cm
+(methods differ: the front fork ranges from 1/16 to 1/20 of the hips; try it in old cloth first)
 back waist 3 cm higher than the front
 hem width: front 22 cm, back 24 cm
 ```
@@ -385,7 +386,7 @@ The simplest soft leather shoe (moccasin): one piece of soft leather wrapped up 
 4. Thread a leather lace round the opening and tie
 5. Sew another layer of thick leather underneath; replace it when worn through
 
-Hard-soled leather shoes: uppers 1.5-2 mm, soles 4-5 mm, vegetable-tanned cowhide
+Hard-soled leather shoes: uppers 1.2-2 mm, soles 5-6 mm, vegetable-tanned cowhide
   wet the upper, pull it over the last and tack it → sew a strip of leather (welt) round the edge
   → sew the welt to the sole
   pierce holes with an awl first, and use two needles from opposite sides (stronger than a single
