@@ -192,6 +192,8 @@ For those who want to go deeper: how to rebuild technology layer by layer.
 - **The evolution of thought and political institutions**: Greek philosophy and Athenian democracy, the pre-Qin thinkers, the Roman Republic and Roman law, Magna Carta, the Renaissance, the Reformation and the Scientific Revolution, the Enlightenment and social contract theory, modern currents of thought and the lessons of totalitarianism, comparing forms of government, lessons for rebuilding communities
 - **Organisation and management**: breaking down goals, Gantt charts and the critical path, estimating durations, weighted decision tables and expected value, traps of judgement, span of control and forms of organisation, matching authority and responsibility and delegation, theories of motivation, crisis command, meetings and reporting, plan-do-check-act and control charts, finding root causes, risk registers and emergency plans, after-action reviews, mediating conflicts and negotiation, a short history of management thought
 - **Printing and optics**: woodblocks, movable type, stencil duplicating; power and focal length of lenses, grinding lenses, spectacles, telescopes, microscopes
+- **An outline of world and Chinese history and geography**: climate belts, the landforms, rivers and dividing lines of China, crops and disasters by region, the origins of farming, a short table of dynasties, collapse and recovery in history, choosing a site by past disasters
+- **Foundations of economics**: opportunity cost, division of labour and comparative advantage, prices and rationing, common resources, money and grain notes, inflation, interest and banks, taxes, property and incentives
 
 ### [X. Identifying and Collecting Chinese Medicinal Herbs](docs/10-chinese-medicinal-herbs/README.md)
 
@@ -369,6 +371,8 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 | How to tie knots | [Common knots](docs/07-everyday-living-skills/17-rope-and-knots.md#common-knots) |
 | How much gradient to give an irrigation channel | [Levelling](docs/08-basic-science/08-surveying-and-mapping.md#4-levelling) |
 | How long the food will last | [Stock management](docs/07-everyday-living-skills/13-record-keeping-trade-and-division-of-labour.md#managing-stores) |
+| Where to settle | [Using history and geography to choose a site](docs/09-advanced-science-and-engineering/13-outline-of-world-and-chinese-history-and-geography.md#7-using-history-and-geography-to-choose-a-site) |
+| Money no longer works; how to exchange and share out | [When normal money stops working](docs/09-advanced-science-and-engineering/14-foundations-of-economics.md#54-what-a-community-does-when-normal-money-stops-working), [When to ration](docs/09-advanced-science-and-engineering/14-foundations-of-economics.md#34-when-to-let-prices-speak-and-when-to-ration) |
 | Using the toilet when the water is off | [Sanitation – emergency toilets](docs/07-everyday-living-skills/03-sanitation.md#emergency-toilets) |
 | Breaker tripping, socket getting hot | [Household electrical safety](docs/07-everyday-living-skills/08-household-electrical-safety.md#rcds-and-circuit-breakers) |
 | Can flooded appliances be used after a disaster? | [Restoring power after a disaster](docs/07-everyday-living-skills/08-household-electrical-safety.md#restoring-power-after-a-disaster) |
@@ -378,7 +382,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 
 <!-- 示意图目录开始: 由 tools/build_figure_index.py 生成,不要手工编辑 -->
 
-308 diagrams in all (313 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
+313 diagrams in all (318 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
 
 ### I. First Aid and Family Health Handbook
 
@@ -525,6 +529,8 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[The evolution of thought and political institutions](docs/09-advanced-science-and-engineering/10-evolution-of-thought-and-political-institutions.md)**: [Timeline of thought and institutions](docs/09-advanced-science-and-engineering/10-evolution-of-thought-and-political-institutions.md#13-timeline-overview)
 - **[Organisation and Management](docs/09-advanced-science-and-engineering/11-organisation-and-management.md)**: [The critical path: building a granary](docs/09-advanced-science-and-engineering/11-organisation-and-management.md#23-the-critical-path-which-jobs-delay-the-whole-project-by-a-day-for-every-day-they-slip) · [A control chart: green brick weight](docs/09-advanced-science-and-engineering/11-organisation-and-management.md#73-control-charts-telling-normal-variation-from-a-real-problem)
 - **[Printing and Optics](docs/09-advanced-science-and-engineering/12-printing-and-optics.md)**: [Woodblock printing in six steps](docs/09-advanced-science-and-engineering/12-printing-and-optics.md#2-woodblock-printing) · [Grinding a convex lens](docs/09-advanced-science-and-engineering/12-printing-and-optics.md#6-grinding-a-lens) · [Telescope and microscope: how the light goes](docs/09-advanced-science-and-engineering/12-printing-and-optics.md#9-telescopes)
+- **[An Outline of World and Chinese History and Geography](docs/09-advanced-science-and-engineering/13-outline-of-world-and-chinese-history-and-geography.md)**: [China&#x27;s main rivers and three geographical lines](docs/09-advanced-science-and-engineering/13-outline-of-world-and-chinese-history-and-geography.md#33-a-few-important-dividing-lines) · [Where farming began](docs/09-advanced-science-and-engineering/13-outline-of-world-and-chinese-history-and-geography.md#41-farming-appeared-separately-in-several-places) · [China and the world: a parallel timeline](docs/09-advanced-science-and-engineering/13-outline-of-world-and-chinese-history-and-geography.md#45-industrialisation-and-the-modern-world)
+- **[Foundations of Economics](docs/09-advanced-science-and-engineering/14-foundations-of-economics.md)**: [Two villages before and after specialising and trading](docs/09-advanced-science-and-engineering/14-foundations-of-economics.md#22-comparative-advantage-worse-at-everything-and-still-able-to-trade) · [Supply and demand set the price](docs/09-advanced-science-and-engineering/14-foundations-of-economics.md#31-how-prices-form)
 
 ### X. Identifying and Collecting Chinese Medicinal Herbs
 
