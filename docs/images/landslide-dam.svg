@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 560" width="740" height="560" role="img" aria-label="山坡滑下堵住河道,下游断流;上游积成湖;漫坝溃决后下游突发洪水" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>堰塞湖的形成和溃决</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="370.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">堰塞湖的形成和溃决</text>
+<text x="24" y="68" font-size="15" fill="#222" text-anchor="start" font-weight="bold">① 山坡滑下来,堵住河道</text>
+<path d="M20,142L300,152V162L20,150Z" fill="#9ccbea" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20,150L720,180V200H20Z" fill="#c8b08a" stroke="#8a6d3b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M285,161L322,92L352,88L420,167Z" fill="#a1887f" stroke="#5d4037" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20,138L290,147L287,161L20,150Z" fill="#9ccbea" stroke="#0b5cad" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M345,54V82" fill="none" stroke="#c33" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<text x="362" y="70" font-size="13" fill="#c33" text-anchor="start">土石滑下</text>
+<text x="560" y="132.0" font-size="13.5" fill="#c33" text-anchor="middle" font-weight="bold">下游的水突然变小、断流</text>
+<path d="M660,178L720,180" fill="none" stroke="#0b5cad" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="140" y="122" font-size="13" fill="#0b5cad" text-anchor="middle">上游开始积水</text>
+<text x="24" y="236" font-size="15" fill="#222" text-anchor="start" font-weight="bold">② 几天到几十天: 上游变成大湖</text>
+<path d="M20,318L720,348V368H20Z" fill="#c8b08a" stroke="#8a6d3b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20,266H321L286,329L20,318Z" fill="#9ccbea" stroke="#0b5cad" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M285,329L322,260L352,256L420,335Z" fill="#a1887f" stroke="#5d4037" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="160" y="298.0" font-size="13.5" fill="#0b3d75" text-anchor="middle" font-weight="bold">水位一天天上涨</text>
+<text x="560" y="262" font-size="13" fill="#2e7d32" text-anchor="middle">这时要做的事:</text>
+<text x="560" y="279" font-size="13" fill="#2e7d32" text-anchor="middle">派人看水位;请专业人员挖泄水槽</text>
+<text x="560" y="296" font-size="13" fill="#2e7d32" text-anchor="middle">慢慢放水;下游低处的人先搬走</text>
+<text x="24" y="404" font-size="15" fill="#222" text-anchor="start" font-weight="bold">③ 漫过坝顶,很快冲垮</text>
+<path d="M20,486L720,516V536H20Z" fill="#c8b08a" stroke="#8a6d3b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20,448Q220,448 316,460L318,474L286,497L20,486Z" fill="#9ccbea" stroke="#0b5cad" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M285,497L318,474L374,478L420,503Z" fill="#a1887f" stroke="#5d4037" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M314,460Q345,464 372,472Q430,484 470,470Q520,448 560,452Q600,460 612,511L420,503L374,478L318,474Z" fill="#9ccbea" stroke="#0b5cad" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M440,488H575" fill="none" stroke="#0b5cad" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<text x="560" y="434.0" font-size="13.5" fill="#c33" text-anchor="middle" font-weight="bold">水头突然冲到下游</text>
+<text x="672" y="484" font-size="13" fill="#c33" text-anchor="middle">往两侧</text>
+<text x="672" y="501" font-size="13" fill="#c33" text-anchor="middle">高处跑</text>
+</svg>
