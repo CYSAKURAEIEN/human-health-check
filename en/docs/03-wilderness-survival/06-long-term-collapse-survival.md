@@ -451,6 +451,176 @@ Common mistakes:
 
 For details of record-keeping, inventory, rationing and trade, see [Record-keeping, Trade and Division of Labour](../07-everyday-living-skills/13-record-keeping-trade-and-division-of-labour.md) (especially [Inventory management](../07-everyday-living-skills/13-record-keeping-trade-and-division-of-labour.md#managing-stores), [Rationing](../07-everyday-living-skills/13-record-keeping-trade-and-division-of-labour.md#rationing) and [Trade](../07-everyday-living-skills/13-record-keeping-trade-and-division-of-labour.md#trade)).
 
+## Salvaging supplies from ruins
+
+When rescue and supplies are cut off for a long time, the modern goods surviving in the ruins are better than anything you can make yourself. But ruins are also one of the easiest places to get hurt. This section covers whether you should go, how to judge whether you can enter, what to take, and which food and medicine can still be used.
+
+### First ask whether you should go
+
+```
+As long as the government, rescue teams and police are still working:
+❌ Do not search through ruins or take other people's things: theft in a disaster area is a crime, and the amount that triggers prosecution can be halved
+✓ Only go back to your own home for essentials, and only after the building has been assessed
+✓ If someone may be buried, tell the rescue team; do not dig yourself
+
+What follows is only for when there has been no rescue or supply for a long time and nobody really is coming. Even then, keep to the rules:
+1. People first, things second: before going in, call out, knock three times, and listen quietly for one minute
+2. If a house is lived in or a store has an owner, find the owner first and borrow, trade or write an IOU
+3. What is in hospitals, pharmacies, grain stores, libraries and waterworks belongs to everyone: the community goes together to count, seal and register it; nobody helps themselves
+4. Do not disturb a body; note the place and report it when you get back
+5. Take only what is useful, and do not smash or burn; cover what is left for those who come after
+```
+
+For handling the dead, see [Handling the Dead after Disasters](../02-disaster-response/07-handling-the-dead-after-disasters.md); after a war, guard against unexploded ordnance first, see [Man-made Disasters – Unexploded ordnance](../02-disaster-response/05-man-made-disasters.md#unexploded-ordnance).
+
+### Go in or not: look from outside first
+
+Do not hurry in. By daylight, keeping back about 1.5 times the height of the building if you can, **walk all the way round it**. If any one of the following applies, do not go in:
+
+```
+☐ The building leans, has sunk, or rests against the one next to it
+☐ A storey has collapsed, or floors, the roof or balconies hang down
+☐ Load-bearing walls, columns or beams are broken, or have X-shaped or full-length diagonal cracks
+☐ There has been a big fire: burnt concrete and steel beams may look whole but have lost their strength
+☐ You smell gas, petrol or something sharp, or hear cracking or running water
+☐ Power lines hang down, or there is water in the basement or on the ground floor
+☐ You see bullet holes, craters or metal objects you do not recognise
+☐ There has just been an aftershock, or there is strong wind or heavy rain
+
+None of them → you may go in for a short time
+Not sure → treat it as no. Nothing inside is worth a life
+```
+
+![Walk round before going in: leaning, collapsed storeys, X-shaped cracks, fire damage, smell of gas, hanging wires and standing water; any one means do not enter](../../images/building-entry-check.svg)
+
+*Figure: Walk all the way round outside first: ① the whole building leans ② a storey or roof has collapsed ③ X-shaped cracks or broken columns ④ there has been a big fire ⑤ smell of gas or strange noises ⑥ hanging wires or standing water. If any one applies, do not go in; keep back about 1.5 times the building's height*
+
+For a more detailed table, see [Geological Disasters – When can you go back inside?](../02-disaster-response/01-geological-disasters.md#when-can-you-go-back-inside).
+
+### How many people, and what to take with you
+
+```
+People: at least 3. Two go in, one stays outside
+- Agree a time (for example 30 minutes) and signals: one whistle = all well, three = help
+- Not out in time: the person outside first shouts and whistles, then fetches help, and does not rush in alone
+- Children, pregnant women and people with open wounds do not go
+
+Wear:
+✓ Safety helmet, thick-soled shoes with hard toecaps, thick gloves, long sleeves and trousers, goggles
+✓ Dust mask (N95 or KN95): the dust may contain asbestos, mould and rat droppings
+✓ Bring your tetanus vaccination up to date before you go
+
+Carry:
+✓ Head torch and spare torch (no naked flames), whistle, crowbar, rope, chalk, first-aid kit and tourniquet, water,
+  rucksack and bags, notebook and pen
+```
+
+### Once inside
+
+```
+1. Stand to the side of the door and open it slowly; stop in the doorway to listen, smell and look
+2. Walk along the walls, not across the middle of the floor; on stairs tread on the wall side, one person at a time
+3. Do not pull things from the bottom of a heap; do not push or pry at timbers, door frames or furniture that carry weight
+4. Do not turn on the mains or press switches; if you smell gas, leave at once
+5. Do not go down into basements, cellars, wells, tanks or grain bins: they may lack oxygen, or hold carbon monoxide or water
+6. If there is noise or falling dust overhead, go straight out the way you came and leave the things behind
+7. When time is up, leave. Afterwards chalk the date and "checked" beside the door, so nobody takes the risk again
+```
+
+| What you may meet | Danger | What to do |
+|------|------|------|
+| Asbestos-cement sheets, grey-white lagging on old pipes | Dust breathed into the lungs causes cancer years later | Do not smash, saw, sweep or burn; if it must be moved, wet it gently first, not with a high-pressure jet |
+| LPG cylinders, oxygen cylinders, spray cans | Leaks, explosion | Close the valve, carry upright to a ventilated place, far from fire |
+| Petrol, diesel | Fire; sucking on a hose can send it into the lungs | Use a hand pump, never your mouth |
+| Unknown bottles and powders, cleaning products | Poisoning; toxic gas when mixed | Do not open, smell or mix; leave in place and mark it |
+| Microwave ovens, inverters, electric-vehicle batteries | Still charged after the power is off; damaged lithium batteries catch fire | Do not take apart; leave swollen or damaged ones |
+| Fridges and freezers long without power | Rot, stench, insects | Do not open; tape shut |
+| Rats and droppings, dogs, wasps | Haemorrhagic fever, bites, stings | Do not dry-sweep, wet first; keep away from the animals |
+| Broken glass, nails, needles | Cuts, punctures | Do not put your hands where you cannot see |
+
+For safety when dismantling metal and appliances, see [Scrap Metal Recycling and Aluminium Casting – Dismantling and preparation](../05-metallurgy/05-scrap-metal-recycling-and-aluminium-casting.md#4-dismantling-and-preparation); for puncture wounds, see [Wounds and Injuries](../01-first-aid-and-family-health/02-wounds-and-injuries.md).
+
+### What to take first
+
+One person carries 20-30 kg per trip, no more than 1/3 of body weight. Note where the rest is and fetch it next time with a cart. Take things in the order of "cannot live long without it, cannot make it ourselves":
+
+| Order | What to take | Where it is often found |
+|------|------|------|
+| 1 | Water and purification: bottled water, water filters, bleach, purification tablets, buckets with lids | Supermarkets, offices, outdoor shops |
+| 2 | Medicine and medical supplies: everyday medicines, bandages, gloves, disinfectant, thermometers, blood pressure monitors; glasses | Home medicine boxes, pharmacies, clinics |
+| 3 | Warmth and bedding: quilts, sleeping bags, shoes, raincoats, plastic sheeting | Homes, hotels |
+| 4 | Food: tins, grain, oil, salt, sugar, milk powder | Kitchens, warehouses, canteens |
+| 5 | Hand tools: saws, hammers, pliers, spanners, files, axes, knives; nails and screws, needles and thread, rope | Hardware shops, garages, building sites |
+| 6 | Light, communication and power: torches, batteries, radios, solar panels, lighters | Homes, outdoor shops, street lamps |
+| 7 | Books and seeds: medical, farming and engineering manuals, school and university textbooks; seed that can be saved | Libraries, schools, seed shops |
+| 8 | Materials: copper wire, steel, bearings, magnets, glass | Building sites, vehicles, appliances |
+
+```
+Often forgotten: sanitary pads, soap, toothbrushes, reading glasses, pots, tin openers, scissors,
+bicycles and inner tubes, door locks, scales, notebooks and pencils, children's toys and picture books
+
+Not worth taking: cash, jewellery, large appliances, small gadgets that only run on charging
+```
+
+For what each modern material can be used for, see [Technology Rebuilding Roadmap – Resources in the ruins](../09-advanced-science-and-engineering/00-technology-rebuilding-roadmap.md#4-resources-in-the-ruins-use-first-make-later).
+
+### Is the food still safe to eat?
+
+Most dates on packaging say how long the food is at its best; past the date it is not necessarily unsafe. But **food whose packaging is damaged, or that has been in dirty water or a fire, must not be eaten even if it is in date**.
+
+| Food | Can be kept | Throw away |
+|------|------|------|
+| Metal tins | Not swollen, not leaking, only surface rust or shallow dents; most are still safe past the date, though taste and nutrition suffer | Swollen, leaking, rusted through; dents on a seam or rim, or very deep dents; spurting gas or liquid when opened, or an odd smell |
+| Glass jars, food with plastic screw caps | Never under water, lid not raised | Been in dirty water, lid loose |
+| Rice, flour, beans | Dry, no musty smell; a few insects can be sieved out and the food dried in the sun | If mouldy, the whole bag: aflatoxin cannot be washed or boiled away |
+| Salt, sugar, spirits, vinegar | Hardly spoil if kept dry | Contaminated by oil, chemicals or dirty water |
+| Cooking oil | No odd smell | Rancid smell |
+| Infant formula | In date and unopened | Past the date: do not give to babies |
+| Bottled water | Unopened, bottle undamaged | Bottle has another smell, or was stored beside petrol or pesticide |
+| Chilled and frozen food | - | After a power cut a fridge lasts about 4 hours and a full freezer about 2 days; past that, throw away |
+
+```
+Acidic tins (tomatoes, fruit) taste best within about 1 to 1.5 years;
+non-acidic tins (meat, fish, beans, maize) about 2-5 years
+
+⚠️ Do not judge by tasting: botulinum toxin cannot be seen or tasted, and a small mouthful can kill
+⚠️ If the building has burned: leave the tins too; heat spoils the contents, and smoke and extinguishing agents get into packaging
+✓ Undamaged metal tins that have been in dirty water: remove the label, scrub, soak in disinfectant, dry, write the contents on the tin, and eat soon
+✓ Low-acid tins you are unsure of: throw them away. If there really is nothing else and nothing is wrong on opening, boil for at least 10 minutes before eating;
+  if swollen, leaking or spurting, do not eat even after boiling
+```
+
+![Can the tin be kept: surface rust and shallow dents are fine; throw away if swollen, leaking, rusted through, dented on a seam, deeply dented or burnt](../../images/can-check.svg)
+
+*Figure: Can the tin be kept: those on the left can: undamaged, surface rust, shallow dent in the body; throw away those on the right: swollen, leaking, rusted through, dented on a seam. Do not judge by tasting*
+
+For signs of spoilage, see [Food Processing and Preservation – Signs a can has gone bad](../07-everyday-living-skills/01-food-processing-and-preservation.md#signs-a-can-has-gone-bad); for botulism, see [Food Processing and Preservation – Botulism](../07-everyday-living-skills/01-food-processing-and-preservation.md#botulism).
+
+### What to do with medicines
+
+```
+✓ Take the box and leaflet too; leave loose tablets and medicines without labels
+✓ Hand them to the community's medically trained people to register and keep; households do not hoard their own
+✓ Consider sealed, undamaged tablets and capsules not long past the date only when nothing else is available
+❌ Do not use anything discoloured, damp or that has been under water; do not use expired liquids, injections or eye drops;
+   insulin and vaccines out of the fridge, and expired nitroglycerin, cannot be relied on
+❌ Do not try medicines you do not recognise; do not take antibiotics on your own initiative
+```
+
+See [Pharmacy Basics – Can expired medicines be used?](../06-pharmaceuticals/00-pharmacy-basics.md#55-can-expired-medicines-be-used).
+
+### After you get back
+
+```
+1. Take off shoes and outer clothes outside the door; shake off dust with your back to the wind and a mask on; wash hands and face before eating
+2. The same day, check your body for wounds and ticks; if a nail has gone in, wash it at once and have it assessed for tetanus
+3. Keep the things outside first: sun or scald bedding against bedbugs; store batteries, fuel and chemicals separately, outside the house
+4. Enter them in the stores book: what, how much, from where, who brought them; share by the rules, not by who found them
+5. Mark on a map the houses checked, the dangerous houses, and what to fetch next time
+```
+
+For bedbugs and lice, see [Skin Conditions and Parasites](../01-first-aid-and-family-health/16-skin-conditions-and-parasites.md).
+
 ## Long term (6 months+)
 
 ### Rebuilding the community
@@ -842,6 +1012,7 @@ Middle term:
 ✓ Learning skills
 ✓ Community cooperation
 ✓ Resource management
+✓ Going into ruins for supplies: walk round outside first; if not sure, do not go in
 
 Long term:
 ✓ Sustainable farming

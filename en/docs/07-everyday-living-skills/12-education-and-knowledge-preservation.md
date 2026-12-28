@@ -7,6 +7,7 @@
 - [Teaching arithmetic](#teaching-arithmetic)
 - [How to teach a craft](#how-to-teach-a-craft)
 - [Running a small school](#running-a-small-school)
+- [Music, games and sport](#music-games-and-sport)
 - [Writing your own textbooks and manuals](#writing-your-own-textbooks-and-manuals)
 - [Copying and preserving records](#copying-and-preserving-records)
 - [When there is no paper](#when-there-is-no-paper)
@@ -178,6 +179,142 @@ Teaching aids:
 
 ---
 
+## Music, games and sport
+
+Once people are fed and warm they also need something to look forward to. Singing, board games and football are not a waste of time: they make life feel normal to children, let adults breathe out, and turn a crowd of strangers into a community. They are needed most of all in war, siege and shelters.
+
+```
+Three principles:
+1. Regular: some time every day, and once a week a time when everyone plays together; start on the dot
+2. Everyone can join in: there is a place for old people, children and wheelchair users, not only matches for the young
+3. No gambling for money, food or rations, and no pressing people to drink
+```
+
+### Singing and making instruments
+
+Singing needs nothing at all and brings people together most easily. Start with songs everyone knows; teach a new song line by line, with everyone repeating. Turn the multiplication table, the solar terms and first-aid steps into songs and learn them while playing (see [When there is no paper](#when-there-is-no-paper)). Write down the words and tunes people know, beginning with the old songs known by the oldest people.
+
+| Instrument | How to make it | Notes |
+|------|------|------|
+| Drum | A wooden or metal bucket or thick bamboo tube, with rawhide, thick plastic sheet or several layers of tape stretched tight over the mouth | The tighter and smaller the skin, the higher the sound |
+| Shakers, clappers | Tins with beans or sand; two pieces of hardwood | Small children love these for keeping time |
+| Water glasses | A row of glasses with water at different heights, tapped gently with a chopstick | The more water, the lower the sound |
+| One-string zither | A thin steel wire or nylon line raised at both ends of a board and tightened | Pressed exactly in the middle, it sounds one octave higher |
+| Pan pipes | Bamboo or plastic tubes, closed at one end, lined up by length and tied | See below |
+
+**Lengths for pan pipes**:
+
+```
+A tube closed at one end: effective length = speed of sound ÷ (4 × frequency), taking the speed of sound as 340 m/s
+The air just outside the mouth moves too, so the real tube is slightly shorter: subtract about 0.3 × inside diameter
+
+Tubes of 10 mm inside diameter, from the mouth to the plug:
+  Note       Frequency (Hz)   Length (mm)
+  1 (do)        523              159
+  2 (re)        587              142
+  3 (mi)        659              126
+  5 (sol)       784              105
+  6 (la)        880               94
+  high 1       1047               78
+
+It can be done without a ruler or frequencies, by the ancient Chinese "add or take away a third" method:
+call the longest tube 81 parts; the others are 72, 64, 54 and 48 parts, and the last, an octave higher, 40.5 parts
+(81 → less 1/3 is 54 → plus 1/3 is 72 → less 1/3 is 48 → plus 1/3 is 64)
+
+Making them: leave each tube 5 mm too long at first and smooth the mouth; blow flat across it, as over a bottle;
+too low: file it shorter; too high: drip a little wax into the bottom
+⚠️ Do not use tubes that have held pesticide or engine oil; everyone uses their own, do not pass them round (infection)
+```
+
+![Home-made pan pipes: six tubes closed at one end, 159 to 78 mm long, sounding 1, 2, 3, 5, 6 and high 1](../../images/pan-pipe.svg)
+
+*Figure: Home-made pan pipes (inside diameter 10 mm): six tubes closed at one end, from 159 mm to 78 mm, sounding 1 2 3 5 6 and high 1; the shorter the tube, the higher the sound*
+
+For how sound works, see [Physics – Waves, sound and light](../08-basic-science/02-physics.md#6-waves-sound-and-light).
+
+### Home-made games
+
+```
+Needing nothing: riddles, word chains, story chains, statues, hawk and chicks, drop the handkerchief
+Needing a little: skipping, shuttlecock kicking (a coin or washer with chicken feathers), hopscotch, jacks with pebbles, cat's cradle, marbles
+Board and card games:
+- Five in a row: draw a 15×15 grid, use black and white pebbles; the first to get five in a line wins
+- Nine men's morris (below), Chinese chess, Go: bottle caps or bits of wood with characters written on them are the pieces
+- Playing cards: cut 54 cards from stiff paper; very good for teaching arithmetic
+- Dice: sand a block of wood to a cube 1.5 cm on a side; opposite faces add up to 7
+```
+
+**Nine men's morris**: three squares inside one another, with the midpoints of the sides joined by lines, 24 points in all. Two players with 9 pieces each.
+
+```
+1. Take turns to place a piece on an empty point
+2. Three of your own pieces in a line make a "mill": take one of the opponent's pieces (first those not in a mill)
+3. When all pieces are placed, take turns to move one piece along a line to the next empty point; each new mill takes another piece
+4. A player with only 3 pieces left may jump to any empty point
+5. You win when the opponent has only 2 pieces left or cannot move
+```
+
+![Two games that cost nothing: the nine men's morris board with three squares and 24 points, and hopscotch with squares 1 to 8](../../images/homemade-games.svg)
+
+*Figure: Left, the nine men's morris board (three squares, 24 points; Black has already made a mill along the top); right, hopscotch (8 squares: one foot in single squares, two feet in double squares)*
+
+Rules differ from place to place; agree them before starting and write them in a book, to avoid quarrels.
+
+### Sport: get moving without getting hurt
+
+```
+How much each person should move in a week (World Health Organization advice):
+- Ages 5-17: on average 60 minutes a day; running, jumping and playing all count
+- Adults: 150-300 minutes a week of moderate activity (walking until lightly sweating),
+  or 75-150 minutes of vigorous activity; plus strength work on 2 or more days a week
+- Over 65: as for adults, plus balance work on 3 or more days a week (such as standing on one leg, tai chi)
+- People doing heavy work already move enough: what they need is stretching, rest and play
+
+⚠️ No strenuous matches when there is not enough to eat: when rations are cut, change to walks, exercises, singing and board games
+```
+
+```
+Ground and equipment:
+✓ Find flat ground and pick up stones, glass and wire; keep away from roads, wells and cliffs; in conflict areas use only ground that has been cleared
+✓ Ball: old cloth and plastic bags wrapped into a ball, held in a net of string
+✓ Two pieces of clothing make a goal; a bucket or basket without a bottom makes a hoop
+✓ A tug-of-war rope must be thick (about 3-4 cm across): a thin rope lashes people when it snaps; never wrap the rope round hands or waist
+
+Simple events: relay races, skipping contests, tug-of-war, football, target throwing, Baduanjin, group exercises to music
+Mixed teams: adults with children, skilled with beginners, and new team-mates each time
+```
+
+**Rules to avoid injury**:
+
+```
+✓ Warm up for 5-10 minutes first: slow jogging, turning the joints, stretching
+✓ A few mouthfuls of water every 15-20 minutes; in hot weather play in the morning and evening; if dizzy or sick, go into the shade at once
+✓ Stop at the first thunder
+✓ Settle in advance who is referee, what counts as a foul and when it ends. Win or lose, shake hands
+
+🚨 A blow to the head: off the field at once and no more play that day, even if they say they are fine. Rest for a day or two first, then return step by step once the headache is gone
+   Blackout, worsening headache, repeated vomiting, seizure, neck pain, double vision, numb arms or legs, slurred speech, growing drowsiness → 120
+⚠️ People with heart disease, chest tightness or pain, or who have fainted during exercise should ask a doctor first
+```
+
+For heatstroke, see [Acute Symptoms](../01-first-aid-and-family-health/05-acute-symptoms.md#heatstroke); for sprains, see [Bone and Joint Injuries – Sprains](../01-first-aid-and-family-health/03-bone-and-joint-injuries.md#sprains); for sport for disabled people, see [Rehabilitation and Assistive Devices](../01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md).
+
+### A week's plan
+
+| When | What | Who leads |
+|------|------|------|
+| Every morning, 15 minutes | Exercises together | In turn |
+| Every afternoon | Children play freely for at least 1 hour, with an adult watching | Older people, older children |
+| Two evenings a week | Singing, stories, board games | Whoever knows how |
+| Once a week | Ball games, relays, tug-of-war | Young people |
+| Monthly or on festivals | Performances, contests, shared meals; birthdays count too | Everyone |
+
+Keep the festivals: couplets at Spring Festival, stories at Mid-Autumn, a sports day after the harvest. Keep one day to remember those who have died, and read their names aloud together.
+
+For looking after children's minds, see [Mental Health – Psychological care for children](../01-first-aid-and-family-health/10-mental-health.md#psychological-care-for-children).
+
+---
+
 ## Writing your own textbooks and manuals
 
 Much knowledge exists only in one person's experience. Writing it down is the most valuable thing you can leave to those who come after.
@@ -260,6 +397,7 @@ For making paper and ink see [Pottery, Glass and Papermaking – Papermaking](11
 5. Several people must know each key skill; every master takes on at least two apprentices
 6. Writing manuals: numbered steps, clear quantities and criteria, explain why, draw pictures, have a beginner try it
 7. Copy records several times and store them separately; numbers and doses must be checked by someone else
+8. Leave time to play every day and play all together once a week; no gambling, everyone can join in; after a blow to the head, no more play that day
 ```
 
 ---

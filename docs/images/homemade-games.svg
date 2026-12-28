@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 500" width="740" height="500" role="img" aria-label="左边是三子棋棋盘,三个套着的方框和24个点;右边是画有1到8格的跳房子" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>两种不花钱的游戏</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="370.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">两种不花钱的游戏</text>
+<text x="205" y="64.0" font-size="14.5" fill="#222" text-anchor="middle" font-weight="bold">三子棋: 24个点,每人9颗子</text>
+<path d="M55,104h300v300h-300z" fill="none" stroke="#5d4037" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M105,154h200v200h-200z" fill="none" stroke="#5d4037" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M155,204h100v100h-100z" fill="none" stroke="#5d4037" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M205,304L205,404" fill="none" stroke="#5d4037" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M205,204L205,104" fill="none" stroke="#5d4037" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M255,254L355,254" fill="none" stroke="#5d4037" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M155,254L55,254" fill="none" stroke="#5d4037" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="55" cy="104" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="55" cy="254" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="55" cy="404" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="205" cy="104" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="205" cy="404" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="355" cy="104" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="355" cy="254" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="355" cy="404" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="105" cy="154" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="105" cy="254" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="105" cy="354" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="205" cy="154" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="205" cy="354" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="305" cy="154" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="305" cy="254" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="305" cy="354" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="155" cy="204" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="155" cy="254" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="155" cy="304" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="205" cy="204" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="205" cy="304" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="255" cy="204" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="255" cy="254" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="255" cy="304" r="5" fill="#5d4037" stroke="#5d4037" stroke-width="1"/>
+<circle cx="55" cy="104" r="14" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="205" cy="104" r="14" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="355" cy="104" r="14" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="305" cy="254" r="14" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="155" cy="304" r="14" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="205" cy="154" r="14" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="105" cy="254" r="14" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="255" cy="304" r="14" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="205" cy="404" r="14" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="305" cy="354" r="14" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M33,104a22,20 0 0 1 22,-20h300a22,20 0 0 1 0,40h-300a22,20 0 0 1 -22,-20z" fill="none" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="205" y="438.0" font-size="13.5" fill="#c33" text-anchor="middle" font-weight="bold">黑子三颗连成&quot;三&quot;,拿掉白方一颗</text>
+<text x="205" y="462" font-size="13" fill="#222" text-anchor="middle">剩3颗的可以跳;只剩2颗就输</text>
+<text x="560" y="64.0" font-size="14.5" fill="#222" text-anchor="middle" font-weight="bold">跳房子</text>
+<rect x="539.0" y="376" width="42" height="42" rx="0" fill="#fffde7" stroke="#555" stroke-width="2" />
+<text x="560.0" y="403" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">1</text>
+<rect x="539.0" y="334" width="42" height="42" rx="0" fill="#fffde7" stroke="#555" stroke-width="2" />
+<text x="560.0" y="361" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">2</text>
+<rect x="518" y="292" width="42" height="42" rx="0" fill="#fffde7" stroke="#555" stroke-width="2" />
+<text x="539.0" y="319" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">3</text>
+<rect x="560" y="292" width="42" height="42" rx="0" fill="#fffde7" stroke="#555" stroke-width="2" />
+<text x="581.0" y="319" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">4</text>
+<rect x="539.0" y="250" width="42" height="42" rx="0" fill="#fffde7" stroke="#555" stroke-width="2" />
+<text x="560.0" y="277" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">5</text>
+<rect x="518" y="208" width="42" height="42" rx="0" fill="#fffde7" stroke="#555" stroke-width="2" />
+<text x="539.0" y="235" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">6</text>
+<rect x="560" y="208" width="42" height="42" rx="0" fill="#fffde7" stroke="#555" stroke-width="2" />
+<text x="581.0" y="235" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">7</text>
+<rect x="539.0" y="166" width="42" height="42" rx="0" fill="#fffde7" stroke="#555" stroke-width="2" />
+<text x="560.0" y="193" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">8</text>
+<path d="M518,166A42,42 0 0 1 602,166Z" fill="#e3f2fd" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="560" y="154" font-size="14" fill="#222" text-anchor="middle">家</text>
+<text x="618" y="320" font-size="13" fill="#222" text-anchor="start">单格: 单脚</text>
+<text x="618" y="337" font-size="13" fill="#222" text-anchor="start">双格: 两脚</text>
+<text x="560" y="438" font-size="13" fill="#222" text-anchor="middle">把石子依次扔进1到8格,</text>
+<text x="560" y="462" font-size="13" fill="#222" text-anchor="middle">跳过有石子的那一格,回来时捡起</text>
+</svg>

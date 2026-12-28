@@ -7,6 +7,7 @@
 - [Grief](#grief)
 - [Psychological care for children](#psychological-care-for-children)
 - [Looking after yourself under long-term stress](#looking-after-yourself-under-long-term-stress)
+- [Giving up smoking and drinking](#giving-up-smoking-and-drinking)
 - [When professional help is needed](#when-professional-help-is-needed)
 
 ---
@@ -246,6 +247,165 @@ During long rebuilding after a disaster, shortages, or caring for someone who is
 
 ---
 
+## Giving up smoking and drinking
+
+In disasters and long hardship many people smoke and drink more and more; others are forced to stop suddenly because supplies run out. Stopping smoking is unpleasant but not dangerous. **Someone who has drunk heavily for a long time and stops suddenly may die.** So first work out which it is, then act.
+
+### What can be stopped at once
+
+| What has been used for a long time | Can it be stopped suddenly? | Why |
+|------|------|------|
+| Cigarettes, e-cigarettes | Yes, the sooner the better | Unpleasant for a few weeks, no danger to life |
+| Alcohol, daily and in large amounts | ⚠️ **No** | May cause seizures and confusion, and in severe cases death; stop under a doctor's guidance |
+| Sleeping pills and anti-anxiety medicines (names often end in "-azepam" or "-zolam") | ⚠️ **No** | May cause seizures, as with alcohol; a doctor arranges a slow reduction over weeks to months |
+| Strong painkillers (morphine type), illegal drugs | Go to a hospital or treatment centre | Stopping is very unpleasant; going back to the old dose after a break easily stops the breathing and kills |
+
+For stopping sleeping pills, see [Chronic Medication Stockpile – The most dangerous medicines to stop suddenly](08-chronic-medication-stockpile.md#the-most-dangerous-medicines-to-stop-suddenly).
+
+### Alcohol: first see whether it is safe to stop at home
+
+Drinking less already helps; not drinking is best. Adults who drink should have no more than 15 g of alcohol a day; children, pregnant women, breastfeeding mothers, drivers, people with liver disease, and people taking cephalosporins or sleeping pills should not drink at all.
+
+```
+Working out the alcohol: millilitres of drink × strength (%vol) × 0.8
+Example: 50 mL of 52%vol spirits → 50 × 0.52 × 0.8 ≈ 21 g, already over
+         500 mL of 4%vol beer → 500 × 0.04 × 0.8 = 16 g, just over
+```
+
+```
+Signs of dependence (take several of these seriously):
+☐ Needs a drink in the morning to feel all right and stop the hands shaking
+☐ Sweating, shaky hands, pounding heart or irritability after a few hours without drink
+☐ Wants to cut down and has tried several times without success; cannot stop once started
+☐ Drinking has cost work, hurt the family or caused accidents, and still goes on
+
+With any one of these, do not stop at home; go to a hospital to stop:
+☐ Has had seizures, seen things that were not there or been confused when stopping before
+☐ Shaking and sweating begin less than 6 hours after the last drink
+☐ Liver disease, heart disease, epilepsy or a past head injury, or cannot eat, or very thin
+☐ Pregnant; elderly; has thought of suicide; also uses sleeping pills or illegal drugs
+☐ Lives alone, with nobody to watch day and night
+☐ Has tried to stop at home and failed
+```
+
+Even with none of these, see a doctor once before stopping. The doctor can give medicine to prevent seizures, and **vitamin B1 (thiamine)**: people who drink for years lack it, and the lack damages the brain, causing unsteady walking, trouble moving the eyes, and confusion.
+
+```
+If there really is no doctor, and none of the dangers above apply (a last resort):
+1. Do not stop all at once. First keep a record for one week: what you drink each day, and how much
+2. Then drink exactly the recorded amount for one week, no more, spread over the day
+3. After that, each week drink 5%-10% less than the week before
+4. If cutting down brings shaking, sweating or a pounding heart → you are going too fast; go back to last week's amount, steady yourself, then continue
+5. Eat properly at the same time, with plenty of beans, whole grains and lean meat for vitamin B1, and drink plenty of water
+6. Someone must stay with you and be in charge of the alcohol
+
+⚠️ Running out of alcohol is just as dangerous: if you know you cannot do without it, see a doctor early, not on the day it runs out
+☠️ Never drink medical alcohol, industrial alcohol, fuel or loose spirits of unknown origin instead: the methanol in them blinds and kills
+```
+
+### The first days after stopping alcohol
+
+![Timeline after stopping alcohol: shaking and sweating from 6-24 hours, possible seizures at 6-48 hours, possible delirium tremens on days 2-4, mostly better after about a week](../../images/alcohol-withdrawal-timeline.svg)
+
+*Figure: Roughly when each symptom appears after someone who has drunk heavily for a long time stops suddenly. All times are approximate, and vary from person to person; for seizures or confusion call 120 at once*
+
+```
+6-24 hours: shaking hands, sweating, nausea, pounding heart, sleeplessness, irritability
+6-48 hours: seizures may come on suddenly
+12-48 hours: some people see or hear things that are not there
+Days 2-4 (at the latest about day 8): the most dangerous, "delirium tremens": shaking, high fever, heavy sweating,
+  not knowing the time or place, shouting and struggling. It lasts several days. In the past about 15%-40% died without treatment; with treatment about 1%-5%
+About 1 week: most of the body's reaction is over; poor sleep, craving and low mood can last weeks to months
+
+For the person keeping watch:
+✓ Someone is there day and night for the first 5 days; keep the room quiet, with a small light on at night
+✓ Give plenty of water in small sips, and light meals
+✓ Put away knives, car keys and all alcohol
+✓ Every few hours ask: What date is it? Where are we? Hold out your hands: are they shaking?
+
+🚨 Call 120 at once for:
+- Seizures (treat as an epileptic seizure: on the side, move hard objects away, put nothing in the mouth)
+- Confusion, rambling speech, seeing things that are not there
+- Fever, very fast heartbeat, vomiting that prevents drinking, vomiting blood or black stools
+- Trouble moving the eyes, or sudden unsteadiness when walking
+```
+
+For first aid for seizures, see [Epileptic seizures](06-heart-stroke-and-sudden-illness.md#epileptic-seizures); for drunkenness and counterfeit liquor, see [Poisoning](12-poisoning.md).
+
+### Staying off alcohol
+
+```
+- Most people slip several times. One drink is not failure: stop the same day and think about what set it off
+- Keep no alcohol at home or at work; stay away from drinking parties for the first months. If pressed to drink, say "My doctor won't let me"
+- Work out when you want to drink: tired, hungry, lonely, angry, meeting old friends. Plan something else to do for each
+- There are medicines that help prevent a return to drinking; ask a psychiatrist or an alcohol clinic
+- Find companions: a mutual-help group, or others who are stopping; meet every week
+- Still very low two or three weeks after stopping, or thinking of suicide → 12356 or go to a hospital
+```
+
+### Smoking: set a day and stop in one go
+
+```
+Prepare (pick a day within 1-2 weeks):
+1. Write down why you are stopping and put it where you can see it
+2. Tell family and friends, and ask them not to smoke in front of you or offer you cigarettes
+3. The evening before, throw away all cigarettes, lighters and ashtrays, and wash clothes and bedding
+4. From that day, not a single cigarette
+
+Is it better to stop in one go or cut down slowly?
+A study compared them: after 4 weeks, 49% of those who stopped in one go on the day were not smoking, against 39% of those who first cut down over two weeks
+After six months the figures were 22% and 15.5%
+→ Stop in one go if you can; if you really cannot, cutting down is better than carrying on, but fix the last day
+
+Medicines: nicotine patches and gum raise the chance of stopping for good by about half;
+there are prescription medicines too. Ask a doctor or pharmacist first, especially with heart disease, pregnancy or mental illness
+Help: quit-smoking helpline 400-808-5531; health helpline 12320; many hospitals have a quit-smoking clinic
+```
+
+```
+What happens after stopping:
+- Craving begins after a few hours; irritability, restlessness, poor concentration, poor sleep, hunger
+- The first week is the hardest (days 2-5 are often the peak), then it eases; most people feel much better after 3-4 weeks
+- Coughing and phlegm may get worse for a while first
+- Weight often goes up a little: keep vegetables ready and walk more; the benefit far outweighs the gain
+
+The benefits come quickly:
+- The same day: heart rate and blood pressure start to fall within 20 minutes, and carbon monoxide in the blood is back to normal after about 12 hours
+- About 1 year: the risk of coronary heart disease falls to roughly half that of people who go on smoking (some sources say 3-6 years)
+- About 10 years: the risk of lung cancer falls to roughly half that of people who go on smoking
+```
+
+**When a craving comes**, it usually lasts only 5-10 minutes; get through it and it passes:
+
+```
+1. Delay: tell yourself "wait another 10 minutes"
+2. Drink: slowly drink a glass of water
+3. Do: get up and walk, wash the dishes, chew something, hold a pen
+4. Breathe: breathe in slowly for about 4 seconds, out slowly for about 6 seconds, 10 times
+
+❌ Do not have "just one puff": that is how most people start again
+❌ E-cigarettes, low-tar cigarettes and water pipes are not safe substitutes
+❌ Do not drink alcohol to fight the craving
+```
+
+Some medicines (such as theophylline, clozapine, olanzapine and warfarin) act more strongly after stopping smoking, and people on insulin more easily get low blood sugar. Anyone using these should tell their doctor before stopping; the dose may need to come down.
+
+### How the family can help
+
+```
+✓ Choose a time when they are sober and calm; say what you have seen and what worries you: "You have fallen three times this month, and I am frightened."
+✓ Ask whether they want to change and what is hardest; if they will take one small step, help with that step
+✓ Go to the doctor with them; praise every day they manage
+✓ Do not smoke or drink at home yourself
+❌ Do not scold, bring up old faults, or secretly pour all the alcohol away (sudden withdrawal is dangerous for a long-term heavy drinker)
+❌ Do not pay their drinking debts, lie for them or clear up after them
+⚠️ If they are violent when drunk: get away first, protect the children, and call the police on 110
+```
+
+For how stopping smoking helps long-term illness, see [Living with Long-term Illness](21-living-with-long-term-illness.md); for domestic violence, see [Community Safety and Dispute Resolution](../07-everyday-living-skills/21-community-safety-and-disputes.md#protecting-people-at-risk).
+
+---
+
 ## When professional help is needed
 
 ```
@@ -277,6 +437,8 @@ In any of the following situations, seek professional help as soon as possible (
 6. Children: keep them with family, restore routines, explain honestly, limit disaster footage
 7. Carers need to look after themselves too
 8. Still seriously disrupting life after more than 1 month: seek professional help
+9. People who have long drunk heavily or taken sleeping pills must not stop suddenly: seizures and confusion may follow, so see a doctor first; seizures or confusion → 120
+10. Smoking can be stopped at once: set a day and stop in one go; the first week is the hardest; quit-smoking helpline 400-808-5531
 ```
 
 ---

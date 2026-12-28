@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 470" width="740" height="470" role="img" aria-label="房屋平面图,爆炸在左侧外面;靠外墙有窗的房间危险,中间的内走廊和没有窗的卫生间隔着两堵墙,比较安全" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>避弹房间: 和外面隔两堵墙</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="370.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">避弹房间: 和外面隔两堵墙</text>
+<rect x="150" y="70" width="560" height="300" rx="0" fill="#fafafa" stroke="none" stroke-width="0" />
+<rect x="158" y="78" width="184" height="284" rx="0" fill="#fde4e1" stroke="none" stroke-width="0" />
+<rect x="358" y="78" width="84" height="284" rx="0" fill="#e3f3e4" stroke="none" stroke-width="0" />
+<rect x="458" y="78" width="244" height="140" rx="0" fill="#fde4e1" stroke="none" stroke-width="0" />
+<rect x="458" y="234" width="244" height="128" rx="0" fill="#fde4e1" stroke="none" stroke-width="0" />
+<rect x="458" y="234" width="110" height="128" rx="0" fill="#e3f3e4" stroke="none" stroke-width="0" />
+<rect x="150" y="70" width="560" height="8" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<rect x="150" y="362" width="560" height="8" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<rect x="150" y="70" width="8" height="60" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<rect x="150" y="190" width="8" height="60" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<rect x="150" y="310" width="8" height="60" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<rect x="702" y="70" width="8" height="60" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<rect x="702" y="170" width="8" height="90" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<rect x="702" y="320" width="8" height="50" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<rect x="342" y="70" width="16" height="110" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<rect x="342" y="225" width="16" height="145" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<rect x="442" y="70" width="16" height="60" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<rect x="442" y="175" width="16" height="90" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<rect x="442" y="310" width="16" height="60" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<rect x="458" y="218" width="244" height="16" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<rect x="568" y="234" width="8" height="128" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<rect x="158" y="218" width="184" height="8" rx="0" fill="#555" stroke="#555" stroke-width="0" />
+<path d="M154,130V190" fill="none" stroke="#4aa3df" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M154,250V310" fill="none" stroke="#4aa3df" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M706,130V170" fill="none" stroke="#4aa3df" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M706,260V320" fill="none" stroke="#4aa3df" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="250" y="122" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">有窗的房间</text>
+<text x="250" y="143" font-size="13" fill="#c33" text-anchor="middle">只隔一堵墙</text>
+<text x="250" y="300" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">有窗的房间</text>
+<text x="250" y="321" font-size="13" fill="#c33" text-anchor="middle">危险</text>
+<text x="400" y="105" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">内</text>
+<text x="400" y="123" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">走</text>
+<text x="400" y="141" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">廊</text>
+<text x="400" y="285" font-size="13" fill="#2e7d32" text-anchor="middle">隔两堵墙</text>
+<text x="513" y="262" font-size="13" fill="#2e7d32" text-anchor="middle" font-weight="bold">没有窗的</text>
+<text x="513" y="279" font-size="13" fill="#2e7d32" text-anchor="middle" font-weight="bold">卫生间</text>
+<text x="513" y="318" font-size="13" fill="#2e7d32" text-anchor="middle">比较安全</text>
+<text x="580" y="140" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">有窗的房间</text>
+<text x="638" y="300" font-size="13" fill="#c33" text-anchor="middle" font-weight="bold">有窗的</text>
+<text x="638" y="317" font-size="13" fill="#c33" text-anchor="middle" font-weight="bold">房间</text>
+<path d="M96,195L78,202L86,219L69,211L62,229L55,211L38,219L46,202L28,195L46,188L38,171L55,179L62,161L69,179L86,171L78,188Z" fill="#ffd54f" stroke="#e65100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="62" y="250" font-size="14" fill="#e65100" text-anchor="middle" font-weight="bold">爆炸</text>
+<path d="M100,178L146,162" fill="none" stroke="#c33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<path d="M158,158L330,182" fill="none" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" stroke-dasharray="6 4"/>
+<text x="178" y="196.0" font-size="12.5" fill="#c33" text-anchor="start">碎玻璃、弹片</text>
+<text x="62" y="300" font-size="13" fill="#333" text-anchor="middle">① 外墙</text>
+<path d="M92,296L148,280" fill="none" stroke="#777" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="62" y="345" font-size="13" fill="#333" text-anchor="middle">② 里墙</text>
+<path d="M92,341L340,345" fill="none" stroke="#777" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20,398h22" fill="none" stroke="#4aa3df" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="50" y="403" font-size="13" fill="#222" text-anchor="start">窗户</text>
+<rect x="120" y="391" width="22" height="14" rx="0" fill="#fde4e1" stroke="#c99" stroke-width="1" />
+<text x="150" y="403" font-size="13" fill="#222" text-anchor="start">不要待</text>
+<rect x="230" y="391" width="22" height="14" rx="0" fill="#e3f3e4" stroke="#9c9" stroke-width="1" />
+<text x="260" y="403" font-size="13" fill="#222" text-anchor="start">可以躲</text>
+<text x="20" y="432.0" font-size="13.5" fill="#222" text-anchor="start">提前放进去: 鞋、水、食物、手电、收音机、急救包和止血带、哨子、带盖的桶</text>
+<text x="20" y="455.0" font-size="13.5" fill="#c33" text-anchor="start" font-weight="bold">只在来不及时用: 两堵墙挡不住直接命中。能去人防工程、有两个出口的地下室就先去</text>
+</svg>
