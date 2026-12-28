@@ -165,6 +165,8 @@ Only after the breach at Tongwaxiang in Henan in 1855 did it leave its southern 
   holding the soil upstream, storing water in the middle reaches and leaving room to flood downstream must be done together
 ```
 
+Mountains, plateaus and basins, how much water each river carries and when it rises, and how to analyse a small catchment are in [Landforms and Hydrology](15-landforms-and-hydrology.md).
+
 ### 3.3 A few important dividing lines
 
 | Line | Rough position | The two sides |
@@ -576,6 +578,7 @@ Long term:
 
 - ⏮️ [Printing and Optics](12-printing-and-optics.md) - how to copy maps and books
 - ⏭️ [Foundations of Economics](14-foundations-of-economics.md) - division of labour, prices, money, inflation, public spending
+- 🔗 [Landforms and Hydrology](15-landforms-and-hydrology.md) - the framework of relief, rivers and analysing a small catchment
 - 🔗 [The Evolution of Thought and Political Institutions](10-evolution-of-thought-and-political-institutions.md) - ideas and institutions in the same stretch of history
 - 🔗 [Surveying and Mapping](../08-basic-science/08-surveying-and-mapping.md) - drawing your own maps
 - 🔗 [Weather Observation and Forecasting](../08-basic-science/07-weather-observation-and-forecasting.md) - the monsoon and the weather

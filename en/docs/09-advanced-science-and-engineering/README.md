@@ -23,6 +23,7 @@ The content is roughly at the level of an introductory university science and en
 13. [Printing and Optics](12-printing-and-optics.md) - preparing, cutting and printing woodblocks, wooden, clay and lead movable type, setting and presswork, stencil duplicating and other ways of copying, lens formulas and power, steps and tests in grinding convex lenses, magnifying glasses and pinholes, reading glasses and glasses for short sight, Keplerian and Galilean telescopes, single-lens and compound microscopes
 14. [An Outline of World and Chinese History and Geography](13-outline-of-world-and-chinese-history-and-geography.md) - reading dates and the sixty-year cycle, judging sources, continents and climate belts, the three steps and main rivers of China, the Qinling-Huaihe Line and the 400 mm rainfall line, crops and disasters by region, the origins of farming, trade and great epidemics, a short table of dynasties, collapse and recovery in history, finding disasters in place names, inscriptions and gazetteers, a scoring table for sites
 15. [Foundations of Economics](14-foundations-of-economics.md) - opportunity cost and margins, division of labour and a worked example of comparative advantage, supply, demand and prices, when to ration, externalities and eight principles for managing common resources, the origin of money, rules for grain notes, inflation, interest and bank runs, a worked village tax, the Great Depression, property and incentives, methods for each stage from cut-off supplies to recovery, common mistakes
+16. [Landforms and Hydrology](15-landforms-and-hydrology.md) - how landforms arise and what they are good for, how high the land is, the main ranges, plateaus and plains of the world, where fresh water is, comparing the great rivers, a profile of the three steps, the trend of China's ranges, the four plateaus and four basins, natural corridors, flood seasons of the Yangtze, Yellow and other rivers, lakes, glaciers and groundwater, reservoirs and polders with no one in charge, marking out a catchment, estimating yearly water and flood peaks, living and finding water in valleys, fans, loess, karst, polders, oases, coasts and frozen ground
 
 ## ⚠️ Notes
 
@@ -46,6 +47,7 @@ The content is roughly at the level of an introductory university science and en
    decide things together, how to stop power being abused),
    Organisation and Management (planning, decisions, division of labour, quality and risk),
    World and Chinese History and Geography (choosing a site, learning from past collapse and recovery),
+   Landforms and Hydrology (reading hills and water, estimating supply and floods),
    Foundations of Economics (prices, money, rationing, taxes)
 7. Spreading knowledge and seeing clearly: Printing and Optics (woodblocks and
    movable type, grinding lenses, spectacles, microscopes)
