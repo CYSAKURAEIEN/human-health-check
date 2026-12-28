@@ -147,7 +147,7 @@ At once:
 
 ### Setting up a shelter room
 
-If there is no civil air defence shelter nearby, or no time to reach one, you need a room at home that has been set up in advance.
+**When the siren sounds, go first to a civil air defence shelter, underground station or basement.** Only if there is none nearby, or no time to reach it, take cover in a room at home that has been set up in advance.
 
 ```
 Choosing the place (best to worst):
@@ -157,6 +157,8 @@ Choosing the place (best to worst):
 
 Why "two walls": the outer wall takes the first blow of the blast and fragments;
 the inner wall stops the fragments and broken glass that come through
+⚠️ This is only for when there is no time to reach a shelter: it reduces injury from broken glass and blast,
+   but does not stop a direct hit, and fragments have been known to go through several walls
 
 Do not choose:
 ❌ Stairwells with large glass windows, balconies, the top floor, rooms on an outside wall
@@ -184,7 +186,7 @@ Windows:
 
 ![Where to put a shelter room: with an explosion outside, a room with a window behind only one outer wall is dangerous; an inner corridor and windowless room behind two walls are safer](../../images/two-walls-room.svg)
 
-*Figure: The "two walls" rule: a room with a window on the outside wall is behind only one wall, so glass and fragments come straight in; an inner corridor or a room with no outside window is behind two walls and is safer. Put shoes, water, a torch, a first-aid kit and a whistle there in advance*
+*Figure: The "two walls" rule: a room with a window on the outside wall is behind only one wall, so glass and fragments come straight in; an inner corridor or a room with no outside window is behind two walls and is safer, but does not stop a direct hit; if you can reach a shelter, go there first. Put shoes, water, a torch, a first-aid kit and a whistle there in advance*
 
 For what to do if you are buried in a collapsed building, see [Geological Disasters – If you are trapped](01-geological-disasters.md#if-you-are-trapped).
 
@@ -281,11 +283,12 @@ If you see a mine, a tripwire or a warning sign, or something suddenly explodes 
 1. Stop: stand still at once and do not move your feet
 2. Shout: tell the people with you "Stop, don't move"
 3. Look: use only your eyes to check around your feet for tripwires, bumps or disturbed soil; touch nothing
-4. Wait: phone or call for help (110); if professionals can come, keep waiting for them
-5. Only if nobody can possibly come: if you can clearly see your own footprints, go back in them step by step the way you came;
-   if you cannot see them clearly, stay where you are
+4. Wait: phone or call for help (110), and stay where you are until professionals come, however long it takes
+5. Do not walk back in your own footprints: the United Nations mine safety handbook calls this extremely dangerous,
+   because except in mud or snow footprints can hardly be seen. It is a last resort only when it is certain that nobody will come
+   and every single footprint is perfectly clear
 
-In a vehicle: do not reverse or turn the steering wheel; stay in the vehicle and call for help
+In a vehicle: stop, do not reverse or turn the steering wheel; stay in the vehicle and sound the horn for help; do not get out unless it is on fire
 
 If someone has been injured by an explosion:
 ❌ Do not rush over; the rescuer often becomes the second casualty
@@ -1069,7 +1072,7 @@ When power and water stay off for weeks or several regions are hit at once, see 
 **War**:
 - Keep a low profile
 - Keep away from conflict zones
-- Set up a shelter room in advance: two walls between you and the outside, away from windows
+- When the siren sounds go to a shelter first; only if there is no time use the shelter room: two walls between you and the outside, away from windows
 - In a siege, go out less; secure water, warmth and hygiene first
 - Evacuate in time
 - Do not touch unexploded ordnance; if you walk into a mined area, stop at once and wait for help

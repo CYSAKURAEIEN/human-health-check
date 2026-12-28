@@ -278,7 +278,7 @@ Ground and equipment:
 ✓ Find flat ground and pick up stones, glass and wire; keep away from roads, wells and cliffs; in conflict areas use only ground that has been cleared
 ✓ Ball: old cloth and plastic bags wrapped into a ball, held in a net of string
 ✓ Two pieces of clothing make a goal; a bucket or basket without a bottom makes a hoop
-✓ A tug-of-war rope must be thick (about 3 cm across): a thin rope lashes people when it snaps; never wrap the rope round hands or waist
+✓ A tug-of-war rope must be thick (about 3-4 cm across): a thin rope lashes people when it snaps; never wrap the rope round hands or waist
 
 Simple events: relay races, skipping contests, tug-of-war, football, target throwing, Baduanjin, group exercises to music
 Mixed teams: adults with children, skilled with beginners, and new team-mates each time
@@ -293,7 +293,7 @@ Mixed teams: adults with children, skilled with beginners, and new team-mates ea
 ✓ Settle in advance who is referee, what counts as a foul and when it ends. Win or lose, shake hands
 
 🚨 A blow to the head: off the field at once and no more play that day, even if they say they are fine. Rest for a day or two first, then return step by step once the headache is gone
-   Blackout, worsening headache, repeated vomiting, seizure, neck pain, numb arms or legs, slurred speech, growing drowsiness → 120
+   Blackout, worsening headache, repeated vomiting, seizure, neck pain, double vision, numb arms or legs, slurred speech, growing drowsiness → 120
 ⚠️ People with heart disease, chest tightness or pain, or who have fainted during exercise should ask a doctor first
 ```
 

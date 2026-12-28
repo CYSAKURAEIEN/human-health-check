@@ -264,7 +264,7 @@ For stopping sleeping pills, see [Chronic Medication Stockpile – The most dang
 
 ### Alcohol: first see whether it is safe to stop at home
 
-Drinking less already helps; not drinking is best. Adults who drink should have no more than 15 g of alcohol a day; children, pregnant women, drivers, people with liver disease, and people taking cephalosporins or sleeping pills should not drink at all.
+Drinking less already helps; not drinking is best. Adults who drink should have no more than 15 g of alcohol a day; children, pregnant women, breastfeeding mothers, drivers, people with liver disease, and people taking cephalosporins or sleeping pills should not drink at all.
 
 ```
 Working out the alcohol: millilitres of drink × strength (%vol) × 0.8
@@ -314,7 +314,7 @@ If there really is no doctor, and none of the dangers above apply (a last resort
 6-48 hours: seizures may come on suddenly
 12-48 hours: some people see or hear things that are not there
 Days 2-4 (at the latest about day 8): the most dangerous, "delirium tremens": shaking, high fever, heavy sweating,
-  not knowing the time or place, shouting and struggling. Death rate is high if untreated, about 1%-5% with treatment
+  not knowing the time or place, shouting and struggling. It lasts several days. In the past about 15%-40% died without treatment; with treatment about 1%-5%
 About 1 week: most of the body's reaction is over; poor sleep, craving and low mood can last weeks to months
 
 For the person keeping watch:
@@ -354,6 +354,7 @@ Prepare (pick a day within 1-2 weeks):
 
 Is it better to stop in one go or cut down slowly?
 A study compared them: after 4 weeks, 49% of those who stopped in one go on the day were not smoking, against 39% of those who first cut down over two weeks
+After six months the figures were 22% and 15.5%
 → Stop in one go if you can; if you really cannot, cutting down is better than carrying on, but fix the last day
 
 Medicines: nicotine patches and gum raise the chance of stopping for good by about half;
@@ -364,13 +365,13 @@ Help: quit-smoking helpline 400-808-5531; health helpline 12320; many hospitals 
 ```
 What happens after stopping:
 - Craving begins after a few hours; irritability, restlessness, poor concentration, poor sleep, hunger
-- The first week is the hardest (days 3-5 are often the peak), then it eases; most people feel much better after 3-4 weeks
+- The first week is the hardest (days 2-5 are often the peak), then it eases; most people feel much better after 3-4 weeks
 - Coughing and phlegm may get worse for a while first
 - Weight often goes up a little: keep vegetables ready and walk more; the benefit far outweighs the gain
 
 The benefits come quickly:
-- The same day: heart rate and blood pressure start to fall, and carbon monoxide in the blood is back to normal after about 1 day
-- 1-2 years: the risk of a heart attack is clearly lower
+- The same day: heart rate and blood pressure start to fall within 20 minutes, and carbon monoxide in the blood is back to normal after about 12 hours
+- About 1 year: the risk of coronary heart disease falls to roughly half that of people who go on smoking (some sources say 3-6 years)
 - About 10 years: the risk of lung cancer falls to roughly half that of people who go on smoking
 ```
 
@@ -387,7 +388,7 @@ The benefits come quickly:
 ❌ Do not drink alcohol to fight the craving
 ```
 
-The blood level of some medicines (such as theophylline and clozapine) rises after stopping smoking; people on medicines should tell their doctor before they stop.
+Some medicines (such as theophylline, clozapine, olanzapine and warfarin) act more strongly after stopping smoking, and people on insulin more easily get low blood sugar. Anyone using these should tell their doctor before stopping; the dose may need to come down.
 
 ### How the family can help
 

@@ -60,5 +60,5 @@
 <rect x="230" y="391" width="22" height="14" rx="0" fill="#e3f3e4" stroke="#9c9" stroke-width="1" />
 <text x="260" y="403" font-size="13" fill="#222" text-anchor="start">Shelter here</text>
 <text x="20" y="432" font-size="13" fill="#222" text-anchor="start">Put there in advance: shoes, water, food, torch, radio, first-aid kit with tourniquet, whistle, lidded bucket</text>
-<text x="20" y="455" font-size="13" fill="#555" text-anchor="start">If there is a basement or civil air defence shelter, go there first: it needs two exits. Burn no charcoal inside</text>
+<text x="20" y="455" font-size="13" fill="#c33" text-anchor="start" font-weight="bold">Only when there is no time: two walls do not stop a direct hit. Go first to a shelter or a basement with two exits</text>
 </svg>

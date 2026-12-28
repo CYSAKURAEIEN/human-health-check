@@ -529,7 +529,7 @@ Carry:
 
 | What you may meet | Danger | What to do |
 |------|------|------|
-| Asbestos-cement sheets, grey-white lagging on old pipes | Dust breathed into the lungs causes cancer years later | Do not smash, saw or sweep; if it must be moved, wet it first |
+| Asbestos-cement sheets, grey-white lagging on old pipes | Dust breathed into the lungs causes cancer years later | Do not smash, saw, sweep or burn; if it must be moved, wet it gently first, not with a high-pressure jet |
 | LPG cylinders, oxygen cylinders, spray cans | Leaks, explosion | Close the valve, carry upright to a ventilated place, far from fire |
 | Petrol, diesel | Fire; sucking on a hose can send it into the lungs | Use a hand pump, never your mouth |
 | Unknown bottles and powders, cleaning products | Poisoning; toxic gas when mixed | Do not open, smell or mix; leave in place and mark it |
