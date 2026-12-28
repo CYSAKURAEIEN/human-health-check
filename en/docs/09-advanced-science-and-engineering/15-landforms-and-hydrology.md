@@ -97,7 +97,7 @@ Calculated from open global elevation data (land only, leaving out ice-covered A
 ```
 Average height about 660 m; with the ice sheet of Antarctica included, about 770-800 m
 Highest point: Mount Qomolangma (Everest), 8848.86 m
-Lowest land: the shore of the Dead Sea, about 430 m below sea level (and still falling)
+Lowest land: the shore of the Dead Sea, about 440 m below sea level (and still falling by about 1 m a year)
 
 → Six tenths of the land is below 500 m, and most of the world's people and farmland are there too
 → China is the reverse: mountains, plateaus and hills make up about two thirds
@@ -155,7 +155,7 @@ Take the fresh water as 100 parts:
 | Congo | About 4700 km | About 3.7 million km² | About 41,000 m³/s | Crosses the equator; steady all year |
 | Ganges-Brahmaputra (Yarlung Zangbo) | About 2900 km | About 1.7 million km² | About 35,000-40,000 m³/s | Monsoon rivers; the delta floods often |
 | Yangtze | About 6300 km | About 1.8 million km² | About 31,000 m³/s | Monsoon river, summer floods |
-| Mississippi (with the Missouri) | About 6300 km | About 3 million km² | About 16,000-18,000 m³/s | The waterway of North America's granary |
+| Mississippi (with the Missouri) | About 6300 km | About 3 million km² | About 16,000-21,000 m³/s | The waterway of North America's granary |
 | Nile | About 6700 km | About 3 million km² | About 3000 m³/s | Crosses the desert; little water but dependable, and it fed Egypt |
 | Yellow River | About 5464 km | About 750,000 km² | About 1900 m³/s | Little water, much silt |
 
@@ -232,7 +232,7 @@ Between the second and third: Greater Khingan - Taihang - Wushan - Xuefeng
 
 | Basin | Area | Altitude | Key points |
 |------|------|------|------|
-| Tarim Basin | About 530,000-560,000 km² | About 780-1300 m | The Taklamakan Desert in the middle, with a ring of oases round the edge fed by snowmelt |
+| Tarim Basin | About 400,000-560,000 km² (depending on where the edge is drawn) | About 780-1300 m | The Taklamakan Desert in the middle, with a ring of oases round the edge fed by snowmelt |
 | Junggar Basin | Over 300,000 km² | About 500-1000 m | Gaps in the west let in some moisture; wetter than the Tarim, with snow cover in winter |
 | Qaidam Basin | About 250,000 km² | About 2600-3000 m | The highest of the four; many salt lakes, yielding salt, potash and boron |
 | Sichuan Basin | About 260,000 km² | About 300-600 m | Moist, mild winters, fertile purple-red soil; the Chengdu Plain is irrigated by gravity from Dujiangyan |
@@ -284,7 +284,7 @@ Without cars and fuel, people will still have to use these routes:
 
 ```
 - Total water resources: about 2.8 trillion m³ a year on average; 2024 was wetter, about 3.1 trillion m³
-- About 2200 m³ per person per year, only about a quarter of the world average
+- Per person: about 2000 m³ a year on long-term average, only a little over a third of the world average
 - About 590 billion m³ is used each year, about 62% of it by farming (2024)
 
 Uneven in space: the south has about eight tenths of the water; the north has only about two tenths, but over six tenths of the farmland
@@ -323,7 +323,7 @@ Sections: above Yichang is the upper river, Yichang to Hukou the middle, below H
 
 Upper: high mountains and deep valleys, most of the fall and the most water power; many landslides and debris flows along the tributaries
 Middle: suddenly flat after the Three Gorges, and the river winds back and forth
-  - "On the ten-thousand-li Yangtze, the danger is at the Jingjiang": in flood season the Jingjiang reach stands 6-13 m above the land on its north bank, held in only by its dyke
+  - "On the ten-thousand-li Yangtze, the danger is at the Jingjiang": in flood season the Jingjiang reach often stands more than 10 m above the land on its north bank, held in only by its dyke
   - Dongting and Poyang Lakes fill when the river rises and empty when it falls: natural reservoirs
     Poyang Lake covers over 3000 km² in summer and can shrink to a few hundred km² in winter, exposing wide grassy flats
 Lower: wide and deep; the tide reaches several hundred km upstream; in the dry season sea water can push into the mouth
@@ -340,7 +340,7 @@ Sections: above Hekouzhen (Inner Mongolia) is the upper river, down to Taohuayu 
 Upper: about half the basin; clear water, and most of the river's water comes from here; Ningxia and Hetao irrigate by gravity
 Middle: crosses the Loess Plateau, where almost all the silt comes from
   - Historically about 1.6 billion t of silt a year; far less in recent decades thanks to planting, silt-trapping dams and reservoirs
-Lower: nearly 800 km long with a fall of only about 95 m; a "river above the ground"
+Lower: nearly 800 km long with a fall of only about 94 m; a "river above the ground"
   - The bed averages 4-6 m above the land on both sides, in places more than 10 m
   - So rain falling beside the lower river cannot flow into it: its dykes are the divide between the Huai and the Hai
 
@@ -375,7 +375,7 @@ Lakes:
 - Lakes of the Tibetan Plateau and the Northwest (Qinghai Lake, Nam Co and others): mostly salty, not drinkable; some yield salt
 - To judge: a lake with an outlet is usually fresh; a lake with inflow but no outlet is usually salty
 
-Glaciers: tens of thousands, about 46,000-52,000 km² in all (surveys differ), all in the west, and shrinking for many years
+Glaciers: about 69,000, about 46,000 km² in all (around 2020), all in the west; about a quarter less than in the survey of 1960-1980, and still shrinking
 → The "solid reservoirs" of the Northwest oases: more water for some years, and later less
 
 Groundwater:
@@ -395,7 +395,7 @@ Many of the rivers and lakes you see now are the result of engineering. After lo
 
 | Works | Normally | With no one in charge | What to do |
 |------|------|------------|---------|
-| Reservoirs (about 98,000 in China) | Hold floods, supply water | If the spillway is blocked and water runs over the top of an earth dam, the dam washes away quickly | Do not live in the valley below a dam; if you can, clear the spillway and keep the level low for good |
+| Reservoirs (about 95,000 in China) | Hold floods, supply water | If the spillway is blocked and water runs over the top of an earth dam, the dam washes away quickly | Do not live in the valley below a dam; if you can, clear the spillway and keep the level low for good |
 | Pumping stations in polders and low-lying cities | Pump rainwater out | Flooded after one or two heavy rains without power | Do not spend the rainy season in the low part of a polder; live upstairs or move higher |
 | Dykes on great rivers | Patrolled and patched in the flood season | Small leaks no one stops become breaches | Live far from the dyke and high up; leave before the flood season |
 | Water transfer works | Bring water to thirsty cities | Water stops within days to weeks | Large northern cities cannot count on tap water or man-made rivers |
@@ -490,8 +490,9 @@ Will it fit in the gully?
 ```
 - Mountain gully: water at 3-5 m/s; in a gully 10 km long the flood arrives in 30-60 minutes
   → if there is thunder and rain upstream, leave the gully floor even if it is dry where you are
-- Great rivers of the plain: the flood peak moves about 100-200 km a day
-  → there are days to prepare: agree signals with villages upstream, and pass the word when the water reaches a certain mark
+- Great rivers of the plain: the flood peak moves about 100-300 km a day (about 3 days from Yichang to Wuhan on the Yangtze);
+  slower where it spreads over the floodplain or passes a big lake. Reckon with the fast figure and prepare early
+  → there are often a few days to prepare: agree signals with villages upstream, and pass the word when the water reaches a certain mark
 
 Making your own gauge:
 1. Paint marks on a bridge pier or rock face (one every 10 cm), with the lowest as 0

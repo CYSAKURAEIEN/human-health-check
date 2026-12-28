@@ -221,7 +221,7 @@ Elasticity: how much the amount bought changes when the price changes
 A well-known set of estimates from 17th-century England (the King-Davenant law):
   harvest down by 10% → grain price up by about 30%
   harvest down by 20% → grain price up by about 80%
-  harvest down by 50% → grain price up to about 5 times normal
+  harvest down by 50% → grain price up to about 5.5 times normal
 
 → With the harvest only a little short, the poor may be unable to buy. In a famine there is often still some grain;
   it is that some people cannot afford it (an important finding of the economist Amartya Sen)
@@ -600,8 +600,8 @@ One person's spending is another person's income:
 when everyone is afraid to spend at once → everyone's income falls → they are even more afraid to spend
 
 The Great Depression that began in 1929 (United States):
-- From 1929 to 1933 real output fell by about 29%, and unemployment peaked at about 25%
-- About 7000 banks failed, roughly one third of them, and the deposits were lost
+- From 1929 to 1933 real output fell by about 26%-30%, and unemployment peaked at about 25%
+- About 7000-9000 banks failed, roughly one third of them, and the deposits were lost
 - Countries raised tariffs and stopped buying from one another, and trade shrank
 - Grain rotted in the fields while people in the cities went hungry: there were goods and people willing to work, but the chain between them had broken
 
@@ -612,7 +612,7 @@ Lessons learned:
 - Both agree: do not stand by while banks fail in droves and everyone cuts back at once
 
 The experiment of the small Austrian town of Wörgl in 1932: the town issued notes losing 1% of their value every month to pay wages for road building,
-people spent them as soon as they got them, and unemployment in the town fell; the central bank later stopped it
+people spent them as soon as they got them, and unemployment in the town fell; in 1933 the courts stopped it, because only the central bank could issue notes
 → It shows that keeping money moving can help in an emergency; whether it would work for long or for a whole country is not settled
 ```
 

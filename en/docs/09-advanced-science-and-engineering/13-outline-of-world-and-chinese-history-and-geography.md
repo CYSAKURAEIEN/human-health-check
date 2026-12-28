@@ -173,7 +173,7 @@ Mountains, plateaus and basins, how much water each river carries and when it ri
 |--------|---------|---------|
 | Qinling-Huaihe Line | From the Qinling Mountains to the Huai River | Roughly where annual rainfall is 800 mm and the average January temperature is 0°C; south of it paddy fields and rice, north of it dry fields with wheat and maize |
 | 400 mm rainfall line | From the west side of the Greater Khingan range slanting southwest to the southeastern Tibetan Plateau | To the southeast crops can grow on rain; to the northwest most land needs irrigation, or is only fit for grazing |
-| Hu Line (Hu Huanyong Line) | From Heihe in Heilongjiang to Tengchong in Yunnan | The southeast has about 43% of the land and about 94% of the people; almost unchanged for a hundred years |
+| Hu Line (Hu Huanyong Line) | From Heihe in Heilongjiang to Tengchong in Yunnan | The southeast has about 43% of the land and about 93.5% of the people (2020); almost unchanged for a hundred years |
 
 ![China's main rivers and three geographical lines](../../images/china-geography-lines.svg)
 
@@ -276,7 +276,7 @@ The Black Death (1346-1353):
 - Common estimates of deaths in Europe are 30% to 60% of the population, with great differences between places
 - Consequences: labour became scarce, wages rose, and serfdom in western Europe broke down faster;
         some people also blamed Jews and other minorities, which led to massacres
-- Port cities invented quarantine because of it: ships and people waited outside for 40 days first
+- Port cities later invented quarantine because of it: ships and people waited outside first for 30 days (1377), later extended to 40 days
 
 After Europeans reached the Americas (from 1492):
 - The people of the Americas had never met smallpox, measles or influenza and had no immunity;
