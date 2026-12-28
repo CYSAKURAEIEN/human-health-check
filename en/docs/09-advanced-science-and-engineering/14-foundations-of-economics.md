@@ -21,7 +21,7 @@ This chapter is not:
 Please note:
 - Apart from historical data whose source is given, the numbers in the examples are made up, only to show the method
 - As long as the laws of the state still work, use legal tender, pay taxes and lend and borrow within the law.
-  China forbids printing or selling token notes to circulate in place of the renminbi, and forbids illegal fundraising;
+  China forbids printing or selling token notes to circulate in place of the renminbi (Regulations on the Administration of Renminbi, Article 28), and forbids illegal fundraising;
   the community accounts and grain notes in this chapter are only for when normal money has stopped working
 - When no one can afford to pay, first keep everyone alive, and only then talk about efficiency
 ```
@@ -374,15 +374,16 @@ each kept the rules at the start, printed more as soon as money was tight, and i
 ### 5.3 Cigarettes in a prisoner-of-war camp
 
 ```
-In the Second World War the British economist R. A. Radford was held in a German prisoner-of-war camp;
+In the Second World War the British economist R. A. Radford was held in prisoner-of-war camps, first in Italy and then in Germany;
 in an article after the war (1945) he described the economy of the camp:
 
-- Everyone regularly received Red Cross parcels: tins, milk powder, chocolate, cigarettes
+- Everyone regularly received Red Cross parcels: tinned milk, jam, biscuits, chocolate, cigarettes
 - Non-smokers swapped cigarettes for food, and soon everything was priced in cigarettes
 - Cigarettes became money: everyone wanted them, and they were easy to count and carry and kept for a while
 - When parcels arrived there were more cigarettes, and prices rose;
   when cigarettes were smoked and no parcels came there were fewer, and prices fell
-- Poor cigarettes were spent, and good ones kept for smoking
+- Poor cigarettes were spent, and good ones kept for smoking;
+  some people took machine-made cigarettes apart and rolled them thinner, and later every cigarette had to be checked before it was accepted
 
 → No one designed it; money appeared by itself
 → More money, higher prices; less money, lower prices
