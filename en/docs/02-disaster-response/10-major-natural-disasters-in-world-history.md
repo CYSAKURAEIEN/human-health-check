@@ -68,7 +68,7 @@ For disasters in China, see [Major Natural Disasters in Chinese History](09-majo
 ### 1783-1784: Laki, Iceland
 
 - **Course**: a long crack opened in the ground and gave out lava and poisonous gas for 8 months. Ash containing fluorine fell on the grass and poisoned large numbers of livestock; a haze of sulphur dioxide drifted across Europe.
-- **Outcome**: about 9,000 people died in the famine that followed, about a fifth of Iceland's population.
+- **Outcome**: in the next three years Iceland's population fell by about 9,000, close to a fifth, mainly because of famine and infectious disease.
 - **Lessons**: grass and water that ash has fallen on must not be given to livestock; use stored hay and well water.
 
 ### 1815: Tambora, Indonesia
@@ -133,7 +133,7 @@ For what to do in an eruption, see [Volcanic eruptions](01-geological-disasters.
 
 - **Cause**: a magnitude 7.9 earthquake; densely packed wooden houses; it was 11:58 am with every family cooking over a fire, and a strong wind was blowing that day.
 - **Course**: over a hundred fires started at the same time in Tokyo and Yokohama, and the water mains were broken. Many people fled with bedding and furniture on their backs, blocking roads and bridges, and then the baggage caught fire. About 40,000 people crowded onto an open space in Honjo, the site of the former army clothing depot; a fire whirl swept over it, and about 38,000 died there.
-- **Outcome**: about 105,000 dead and missing, close to ninety per cent of them from fire. Afterwards rumours were spread that Koreans were setting fires and poisoning wells, and Koreans and Chinese were killed. There is no agreed number of victims; general estimates run from over a thousand to several thousand.
+- **Outcome**: about 105,000 dead and missing, close to ninety per cent of them from fire. Afterwards rumours were spread that Koreans were setting fires and poisoning wells, and Koreans and Chinese were killed. There is no agreed number of victims; general estimates run from over a thousand to over six thousand.
 - **Lessons**:
   1. Put out fires and turn off the gas as soon as the shaking stops
   2. Do not carry large baggage when fleeing
@@ -156,14 +156,14 @@ For what to do in an eruption, see [Volcanic eruptions](01-geological-disasters.
 
 ### 1985: Mexico City
 
-- **Cause**: a magnitude 8.0 earthquake centred 350 km away on the coast. But the old city stands on the soft mud of a dried-up lake bed; the mud amplified the shaking, and its slow rhythm matched the sway of buildings 6 to 15 storeys high.
+- **Cause**: a magnitude 8.0-8.1 earthquake centred 350 km away on the coast. But the old city stands on the soft mud of a dried-up lake bed; the mud amplified the shaking, and its slow rhythm matched the sway of buildings 6 to 15 storeys high.
 - **Outcome**: at least about 9,500 deaths; some give higher figures.
 - **Lessons**: the ground under a building matters as much as the distance from the epicentre. Take special care when building on lake beds, river flats and filled land. Mexico later built an earthquake early warning system.
 
 ### 1988: Spitak, Armenia
 
 - **Course**: on the morning of 7 December, magnitude 6.8, with schools and factories full. Newly built precast-panel blocks collapsed in rows; hospitals collapsed too, and many doctors and nurses died. It was bitterly cold.
-- **Outcome**: about 25,000 deaths.
+- **Outcome**: about 25,000 deaths; some accounts say over 50,000.
 - **Lessons**: the earthquake was not especially large, but buildings put up cheaply and fast were poorly joined together. A hospital must be stronger than other buildings.
 
 ### 1995: Kobe, Japan
@@ -211,11 +211,11 @@ For what to do when a tsunami comes, see [Tsunamis](03-ocean-disasters.md#tsunam
 - **Cause**: the city stood on a sand island whose highest point was only 2.7 m. A sea wall had been proposed long before, but the local weather official wrote an article saying it was unnecessary.
 - **Course**: on 8 September the hurricane came ashore, and the water rose about 4.8 m and covered the whole island.
 - **Outcome**: about 8,000 deaths (estimates 6,000-12,000), the deadliest natural disaster in the United States.
-- **Lessons**: a sea wall was then built, and sand was pumped from the sea to raise the whole city. When another strong hurricane came 15 years later, far fewer people died in the city.
+- **Lessons**: a sea wall was then built, and sand was pumped from the sea to raise the whole city. When another strong hurricane came 15 years later, only a dozen or so people died in the city behind the sea wall; ninety per cent of the houses outside the wall were destroyed.
 
 ### 1953: the North Sea flood
 
-- **Course**: on the night of 31 January a storm met a spring tide. The Dutch dykes had lacked money for repairs after the war, and broke in over a hundred places. A warning had been issued early in the evening, but the radio did not broadcast at night, and it was a Saturday, so nobody heard it.
+- **Course**: on the night of 31 January a storm met a spring tide. The Dutch dykes had lacked money for repairs after the war, and broke in hundreds of places. The radio had given a warning in the evening, but it went off the air after midnight, and it was a Saturday, so many people never heard it.
 - **Outcome**: 1,836 deaths in the Netherlands and 307 in England; with Belgium and those at sea, about 2,500 in all.
 - **Lessons**: the Netherlands took over forty years to build the Delta Works, and set by law how rare a tide each stretch of dyke must be able to hold back. A warning needs a way to wake people who are asleep.
 
@@ -245,7 +245,7 @@ For what to do when a tsunami comes, see [Tsunamis](03-ocean-disasters.md#tsunam
 
 ### 1963: Vajont, Italy
 
-- **Course**: after a new high dam began to fill, the hillside beside it started to slide slowly; the more water was stored, the faster it moved. On the night of 9 October about 260 million m³ of mountain fell into the reservoir in under 1 minute, and about 50 million m³ of water went over the top of the dam and fell on the town of Longarone below. The dam itself did not break.
+- **Course**: after a new high dam began to fill, the hillside beside it started to slide slowly; the more water was stored, the faster it moved. On the night of 9 October about 260-270 million m³ of mountain fell into the reservoir in under 1 minute, and about 50 million m³ of water went over the top of the dam and fell on the town of Longarone below. The dam itself did not break.
 - **Outcome**: about 1,900-2,000 deaths.
 - **Lessons**: before building a dam, first check that the hillsides are stable. When a slope is sliding faster and faster, that is the last warning. Geologists and a journalist had pointed it out at the time but were ignored, and the journalist was even taken to court.
 
@@ -322,7 +322,7 @@ The Irish famine from 1845 was caused by a potato disease; its lesson is not to 
 | Cyclones in Bangladesh | 1970: about 300,000-500,000 | Later strong cyclones: a few thousand or fewer | Volunteers going door to door; shelters within walking distance |
 | Landslide | Saleshan 1983: 237 | Xintan 1985: no casualties in the town | Someone kept measuring, and someone dared to give the order |
 | Earthquake | Armenia 1988, magnitude 6.8: about 25,000 | San Francisco Bay, USA, 1989, magnitude 6.9: 63 | Houses built to the rules, with inspection |
-| Hurricane on a city | Galveston 1900: about 8,000 | The same place in 1915: tens on the island | Sea wall and raised ground |
+| Hurricane on a city | Galveston 1900: about 8,000 | The same place in 1915: about 50 on the island, about 11 of them in the city | Sea wall and raised ground |
 | North Sea surge | Netherlands 1953: 1,836 | Similar surges since the 1970s: very few drowned | Higher dykes and a dedicated warning service |
 
 ```
@@ -358,8 +358,8 @@ All death tolls are estimates.
 | 1769-1770 | Bengal famine | 2-10 million | |
 | 1771 | Yaeyama tsunami, Japan | about 12,000 | Up to about 30 m high |
 | 1780 | Great Hurricane, Caribbean | about 22,000 | |
-| 1783 | Calabria earthquakes, Italy | about 50,000 (including later disease) | 5-6 strong shocks in two months |
-| 1783-1784 | Laki, Iceland | about 9,000 | Died in the famine |
+| 1783 | Calabria earthquakes, Italy | 32,000-50,000 (including later disease) | 5 strong shocks in two months |
+| 1783-1784 | Laki, Iceland | about 9,000 | Died of famine and infectious disease |
 | 1792 | Unzen collapse and tsunami, Japan | about 15,000 | The mountain fell into the sea; the waves struck the opposite shore |
 | 1815 | Tambora | 70,000 to over 90,000 locally | "No summer" the next year |
 | 1859 | Carrington solar storm | — | Telegraphs failed |

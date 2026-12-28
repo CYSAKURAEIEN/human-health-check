@@ -166,7 +166,7 @@ For how to rescue people, see [After the earthquake](01-geological-disasters.md#
 ### 1933: Diexi, Sichuan
 
 - **Cause**: a magnitude 7.5 earthquake on 25 August. The mountains on both banks of the Min River collapsed, most of the old town of Diexi slid into the river, and several lakes were dammed up.
-- **Course**: after the earthquake nobody went to clear the dam or release the water, and no alarm was arranged for the people downstream. After 45 days, on the evening of 9 October, the lake burst its dam, and the flood ran down past Guanxian (now Dujiangyan).
+- **Course**: after the earthquake the water was not released in time, and no alarm was arranged for the whole river downstream. In places close by, some people took precautions and moved away early; those further off did not know the water was coming. After 45 days, on the evening of 9 October, the lake burst its dam, and the flood ran down past Guanxian (now Dujiangyan).
 - **Outcome**: about 6,900 people died in the earthquake; the flood drowned at least 2,500 more. Some counts give a total of over 20,000.
 - **Lessons**: between blocking and bursting there are days to weeks. Use the time for three things: post people to watch the water level, have people who know how cut a spillway to release the water slowly, and move people out of the low ground downstream first.
 
@@ -174,7 +174,7 @@ For how to rescue people, see [After the earthquake](01-geological-disasters.md#
 
 | | Saleshan, Dongxiang, Gansu (1983) | Xintan, Zigui, Hubei (1985) |
 |---|---|---|
-| Landslide | 7 March: about 50-60 million m³ of loess slid to the foot of the slope in about 1 minute | 3:45 am on 12 June: about 20-30 million m³ of earth and rock slid down and destroyed the old town |
+| Landslide | 7 March: about 35-60 million m³ of loess (measurements differ) slid to the foot of the slope in about 1 minute | 3:45 am on 12 June: about 20-30 million m³ of earth and rock slid down and destroyed the old town |
 | Before it moved | Cracks at the top a year earlier, rumbling in the days before; only some people were moved, and many busy with spring ploughing stayed | It had been measured continuously for about 7 years; an urgent warning was issued the day before |
 | People in the town or village | 237 deaths | All 1,371 people had left in time: **no casualties** |
 | Other losses | — | The wave capsized boats on the river, killing 10 people |
@@ -202,7 +202,7 @@ For why the Yellow River is so hard to control, see [Outline of World and Chines
 ### 1642: Kaifeng
 
 - **Course**: at the end of the Ming dynasty, Li Zicheng's army was besieging Kaifeng, and there are records of both sides cutting dykes to release water. In the middle of the ninth lunar month, during the autumn flood season, the river poured into the city.
-- **Outcome**: of about 370,000 people in the city, only 20,000-30,000 survived (different books give different figures).
+- **Outcome**: of about 370,000 people in the city, most drowned, starved or died of disease. Between 20,000 and over 70,000 survived; different books give different figures.
 - **Lessons**: this was mainly man-made. A river higher than the land on both sides becomes a danger hanging overhead as soon as there is war.
 
 ### 1855: the change of course at Tongwaxiang
@@ -245,7 +245,7 @@ For why the Yellow River is so hard to control, see [Outline of World and Chines
 ### 1931: the Yangtze and Huai floods
 
 - **Cause**: the two years before had been very dry; that winter and spring brought much snow and rain, and in July a series of cyclones brought heavy rain to the middle and lower Yangtze and Huai. Lakes had long been enclosed for farmland, and dykes had been neglected for years.
-- **Course**: dykes broke in hundreds of places. Water entered Hankou at the end of July and was highest on 19 August; the city stood in water for over a month. At the end of August the Grand Canal dyke broke at night near Gaoyou, and many people drowned in one night.
+- **Course**: dykes broke in hundreds of places. Water entered Hankou at the end of July and was highest on 19 August; the three towns of Wuhan were flooded for about 100 days. On the night of 25 August the Grand Canal dyke broke near Gaoyou, and some 10,000 people or more drowned in one night.
 - **Outcome**: about 180,000 km² were flooded and about 25 million people affected. About 150,000 drowned in the first 100 days; including those who later starved or died of cholera, dysentery and typhoid, estimates run from 420,000 to 4 million.
 - **Lessons**: 1) most people did not drown but died in the months that followed, so relief must go on until the next harvest; 2) refugees lived on the dykes, where drinking water and toilets were mixed together, and epidemics began; 3) enclosing lakes for farmland is like taking away the river's storage basin.
 
@@ -296,7 +296,7 @@ For the safety of small dams, see [Waterwheels, Windmills and Early Mechanisatio
 
 | Date | Place | Deaths (estimated) | Notes |
 |------|------|-----------|------|
-| 29 June 1696 | Yangtze mouth, Shanghai | about 100,000 | A spring tide and a typhoon arrived together at night and destroyed the sea wall |
+| 29 June 1696 | Yangtze mouth, Shanghai | about 100,000 (some say tens of thousands) | A spring tide and a typhoon arrived together at night and destroyed the sea wall; the county at first reported only 20 drowned |
 | 27 July 1862 | Guangzhou, Pearl River mouth | about 80,000 | Counting only bodies recovered; people living on boats were hit hardest |
 | 2 August 1922 | Shantou, Chaozhou and Chenghai, Guangdong | 50,000 to over 100,000 | The "2 August typhoon disaster"; at night the sea rose by about 3.7 m |
 | 1 August 1956 | Xiangshan, Zhejiang | about 5,000 (3,402 in Xiangshan) | Landed at Xiangshan at night; the sea wall broke |
@@ -350,7 +350,7 @@ For whether and when to leave, see [When you must evacuate](02-weather-disasters
 ### 1942-1943: Henan
 
 - **Cause**: drought, then locusts. Henan was divided by the front line and the Yellow River flooded area, and the armies went on taking grain.
-- **Course**: at first the province would not admit how serious it was; a newspaper that reported it truthfully was closed for three days. Large numbers of people fled west along the railway.
+- **Course**: at first the province would not admit how serious it was; the Chongqing newspaper Ta Kung Pao printed a report on the famine and an editorial criticising the authorities, and was at once closed for three days (accounts differ on the direct reason). Large numbers of people fled west along the railway.
 - **Outcome**: estimates of deaths range from 700,000 to over 3 million.
 - **Lessons**: the months lost to concealment are the months in which lives could have been saved.
 
@@ -394,8 +394,8 @@ Today, if you find dead marmots, or someone has a high fever and coughs blood, r
 
 ### 1977: the white disaster in Inner Mongolia
 
-- **Course**: at the end of October heavy snow fell on Xilingol and other areas; it melted, froze into a hard crust and covered the pastures all winter.
-- **Outcome**: the animals could not dig down to the grass and starved or froze in whole herds; many herding families lost most of their animals.
+- **Course**: on 26-30 October heavy snow fell day after day on Xilingol and other areas; it melted, froze into a hard crust and covered the pastures for about half a year.
+- **Outcome**: the animals could not dig down to the grass and starved or froze in whole herds. About 2.15 million to over 3 million animals died (counts differ), and many herding families lost most of their animals.
 - **Lessons**: in pastoral areas the reserves are hay and sheds. If there is not enough hay before winter, sell or slaughter part of the herd early.
 
 ---
@@ -417,7 +417,7 @@ All death tolls are estimates. Causes and lessons already described are not repe
 | 1556 | Huaxian earthquake, Shaanxi | about 450,000-830,000 | |
 | 1605 | Qiongzhou earthquake, Hainan | about 3,300 | Magnitude 7.5; 72 coastal villages sank into the sea |
 | 1637-1643 | Drought, locusts and epidemics in North China | 17-20 million | Including war |
-| 1642 | Kaifeng flooded | about 300,000 or more | Dykes cut deliberately |
+| 1642 | Kaifeng flooded | about 300,000 | Dykes cut deliberately |
 | 1654 | Tianshui earthquake, Gansu | about 30,000 | |
 | 1668 | Tancheng earthquake, Shandong | about 50,000 | |
 | 1679 | Sanhe-Pinggu earthquake | about 45,000 | |
@@ -428,12 +428,12 @@ All death tolls are estimates. Causes and lessons already described are not repe
 | 1815-1817 | Years of famine in Yunnan | unknown | The Tambora eruption made the summers cold |
 | 1833 | Songming earthquake, Yunnan | about 6,700 | Magnitude 8 |
 | 1843 | Great flood on the middle Yellow River | unknown | Peak at Shanxian estimated at about 36,000 m³/s |
-| 1850 | Xichang earthquake, Sichuan | about 20,000 | |
+| 1850 | Xichang earthquake, Sichuan | about 20,000 | Figure from an official report of the time; may be too high |
 | 1855 | Yellow River changes course at Tongwaxiang | unknown | Now flows to the Bohai Sea |
 | 1862 | Guangzhou typhoon | about 80,000 | |
 | 1870 | Great flood on the upper Yangtze | unknown | About 105,000 m³/s at Yichang |
 | 1876-1879 | Great North China Famine | 9.5-13 million | |
-| 1879 | Wudu earthquake, Gansu | over 20,000 | Magnitude 8 |
+| 1879 | Wudu earthquake, Gansu | about 22,000 | Magnitude 8 |
 | 1887-1889 | Yellow River breach at Zhengzhou | 900,000-2 million | |
 | 1910-1911 | Plague in the Northeast | about 60,000 | |
 | 1915 | Pearl River flood | over 100,000 | |
@@ -458,12 +458,12 @@ All death tolls are estimates. Causes and lessons already described are not repe
 | 1975 | Haicheng earthquake, Liaoning | 2,041 | Evacuated beforehand |
 | 1975 | Dam failures in Henan, August 1975 | 26,000 to over 85,000 | |
 | 1976 | Tangshan earthquake, Hebei | 242,769 | |
-| 1977 | White disaster in Inner Mongolia | — | Huge losses of livestock |
+| 1977 | White disaster in Inner Mongolia | — | 2.15 million to over 3 million animals died |
 | 1983 | Saleshan landslide | 237 | |
 | 1985 | Xintan landslide | no casualties in the town | 10 deaths on boats |
 | 1987 | Greater Khingan fire | about 200 | |
-| 1988 | Lancang-Gengma earthquakes, Yunnan | about 748 | Two above magnitude 7 within 13 minutes |
-| 1991 | Yangtze and Huai floods | about 5,000 nationwide | China's first large-scale appeal for international aid |
+| 1988 | Lancang-Gengma earthquakes, Yunnan | about 750-940 | Two above magnitude 7 within 13 minutes |
+| 1991 | Yangtze and Huai floods | about 3,000-5,000 nationwide | On 11 July the Chinese government publicly appealed for international aid |
 | 1993 | Black storm in the Northwest | 85 | |
 | 1994 | Wenzhou typhoon | about 1,100-1,200 | |
 | 1996 | Lijiang earthquake, Yunnan | 309 | In old timber-framed houses the walls fell but the frames stood |
