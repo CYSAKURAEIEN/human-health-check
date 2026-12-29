@@ -132,9 +132,10 @@ Rice glue: pound cooked glutinous rice, grind it fine and press it through cloth
 
 ```
 Pine-resin glue (used hot, to fix knife handles and stop leaks):
-1. Melt about 5 parts of rosin and about 1 part of beeswax over a slow fire
-2. Stir in fine charcoal powder or wood ash until it holds together in a lump and does not run
+1. Melt about 4-5 parts of rosin and about 1 part of beeswax over a slow fire
+2. Stir in about 1 part of fine charcoal powder, wood ash or fine brick dust, until it holds together in a lump and does not run
 3. Fill it in while hot; metal pushed in warm holds better; it is hard when cold
+4. If it is brittle when cold, add a little beeswax; if it goes soft in hot weather, add a little charcoal powder
 
 🔥 Rosin burns fiercely: work outdoors, on a small fire, with the lid beside you; if it catches fire, put the lid on and do not throw water
 ⚠️ A drop on the skin sticks and keeps burning → rinse with cool water at once and do not tear it off
@@ -173,10 +174,10 @@ Raw and boiled oil:
 ```
 Oiling wood:
 1. The wood must be dry; sand it and wipe off the dust
-2. Rub on one thin coat; after 15-20 minutes wipe off all that has not soaked in
+2. Rub on one thin coat; after 15-30 minutes wipe off all that has not soaked in
    → too thick and it skins over and stays sticky underneath for ever
 3. Wait until it is completely dry (no longer sticky; several days for raw oil), then the next coat; 3-5 coats in all
-4. Keep food away until it is fully dry; renew one coat a year on farm tools, doors, windows and the outside of buckets
+4. No longer sticky does not mean fully dry: it takes about 30 days to harden completely; keep food away until then; renew one coat a year on farm tools, doors, windows and the outside of buckets
 
 ☠️ Tung oil is poisonous and must not be eaten: store it apart with a clear label; it gives some people a skin allergy, so wear gloves
 ```
@@ -216,7 +217,7 @@ Uses: bowls and chopsticks, buckets inside and out, chests, coffins; filler, wit
 
 ```
 ☠️ Lacquer rash: urushiol in raw lacquer causes allergy in many people, and some fall ill just by being near it
-- It usually starts 1-2 days after contact: redness, swelling, severe itching and blisters
+- It usually starts 1-3 days after contact: redness, swelling, severe itching and blisters; after a first contact it may take a week or more
 - If you touch it: wash at once with soap and plenty of clean water, under the nails too; wash clothes and tools separately
 - Do not scratch: broken skin gets infected
 - Swelling of the face, eyes or genitals, a large area, pus or fever → see a doctor
@@ -234,7 +235,7 @@ For first aid for allergy see [Acute symptoms](../01-first-aid-and-family-health
 | Coating | Mix | Where to use it |
 |------|------|------|
 | Limewash | Slaked lime putty thinned with water until as thin as milk; 2-3 coats | Walls inside and out, animal sheds; cheap, holds back mould |
-| Milk paint | Curd from about 4 L of skimmed milk + about 70 g of hydrated lime + about 600 mL of water + about 1.5 L of whiting, with pigment | Indoor woodwork and walls; use it up the same day |
+| Milk paint | Curd from about 4 L of skimmed milk + about 70-110 g of hydrated lime + about 600 mL of water + about 1.5 L of whiting, with pigment | Indoor woodwork and walls; use it up the same day |
 | Oil paint | Boiled tung oil or linseed oil + finely ground pigment, thinned with turpentine | Doors, windows, farm tools, iron |
 | Tar | Wood tar, brushed on hot | Posts set in the ground, boat bottoms, roofs |
 
@@ -337,7 +338,7 @@ this soaks into the cloth, and out in the air it turns blue again and stays in t
 Making indigo paste (fresh leaves of Chinese indigo, woad or Assam indigo):
 1. Hold the fresh leaves under water for 2-5 days (fast when hot, slow when cold); when the water is yellow-green and the leaves are rotting, take them out
    Soak too long and you get less indigo
-2. Add lime: about 0.5-1.5% of the weight of the water; mix it to a milk and strain it first
+2. Add lime: about 0.5-1.5% of the weight of the water (by leaf, about a tenth of the fresh weight; practice varies widely); mix it to a milk and strain it first
 3. Beat: stir and lift the water again and again with a rake or ladle to bring in air,
    until the foam turns from green to blue and fine blue grains appear in the water
 4. Leave it overnight, pour off the water, drain the blue mud at the bottom and put it in jars
@@ -347,7 +348,7 @@ Making indigo paste (fresh leaves of Chinese indigo, woad or Assam indigo):
 Feeding the vat:
 1. Use wood-ash lye or lime water as the alkaline liquid and add the indigo paste
 2. Add rice wine, malt sugar or bran to feed the bacteria; keep it at about 25-35°C and stir gently once a day
-3. In hot weather it is ready in about a week: the liquid is yellow-green, with a coppery film and blue foam on top,
+3. In hot weather it is ready in about 1-2 weeks: the liquid is yellow-green, with a coppery film and blue foam on top,
    and a piece of white cloth dipped in it turns from yellow-green to blue when taken out
 
 Dyeing:
@@ -434,16 +435,18 @@ Cut it up:
 | Plastic | Melts at about | Temperature for pressing |
 |------|------|------|
 | LDPE | 105-115°C | about 160-170°C |
-| HDPE | about 130°C | about 180-190°C |
-| PP | 160-165°C | about 215-225°C |
+| HDPE | about 130°C | about 180-220°C |
+| PP | 160-165°C | about 200-230°C |
 
 ```
 Pressing a sheet:
 1. Tear off labels, wash and dry (water makes bubbles and spits), and cut into pieces the size of a fingernail
 2. Wipe an iron mould with oil or line it with baking paper, and fill it with the pieces
-3. Heat to the temperature above, for about 30 minutes or more per centimetre of thickness; turn, press and top up half way
+3. Start at the low end of the temperature above; use the lowest temperature and shortest time that melt it right through
+   Thin pieces in an oven: about 15 minutes, turn half round, about 15 minutes more;
+   large sheets: about 40 minutes for 6 mm, 50 minutes for 1 cm, 60 minutes for 2 cm
 4. Close the mould and press with a jack or weights until it is cold
-   → without pressure it warps; it shrinks 2-3% as it cools
+   → without pressure it warps; it shrinks 1.5-4% as it cools, so make the mould a little larger
 5. It can be sawn, drilled and planed; collect the shavings and keep them out of the soil
 
 Good for: chopping boards, pulleys, packing blocks, stool seats, tool handles, bushes
@@ -495,7 +498,7 @@ For patching inner tubes see [Vehicles, boats and roads](18-vehicles-boats-and-r
 Rubber tree: grows only in the tropics; in China in Hainan and southern Yunnan
   Cut a shallow groove and collect the white latex; set it with a little acetic acid, press into sheets, and dry or smoke them
 Rubber dandelion (Taraxacum kok-saghyz): grows in temperate climates; the rubber is in the root
-  About 5% of the dry root in wild plants, more in bred ones; the Soviet Union in the 1940s got about 180-200 kg per hectare a year
+  About 3-12% of the dry root, more in good bred varieties; the Soviet Union in the 1940s got about 180-200 kg per hectare a year
 Eucommia: the white threads in the leaves, bark and fruit husks are eucommia gum, hard and insulating, not elastic like rubber
 
 Vulcanising: raw rubber is sticky in summer and hard in winter. Mixed with sulphur and heated, its molecules are joined by "bridges", and it becomes elastic and lasting

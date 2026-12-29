@@ -7,7 +7,7 @@
 - ☀️ **Do not look at the Sun**: to find noon, look only at the shadow or the spot of light. Never point your eyes or a telescope at the Sun: a few seconds can damage the eyes for ever
 - 🌀 **Mainsprings injure people**: a wound mainspring stores a great deal of force and must be let down before anything is taken apart. If it flies open it can cut off a finger or blind you
 - 🪨 **Weights fall**: if the cord breaks, several kilograms land on feet or on a child. Put a box of sand underneath and fence it off
-- ☢️ **Old luminous dials**: glowing clock dials and military instruments from before about 1970 may be painted with radium. Do not open, scrape or sand them, and do not keep them by the bed
+- ☢️ **Old luminous dials**: glowing clock dials and military instruments from the 1970s or earlier may be painted with radium. Do not open, scrape or sand them, and do not keep them by the bed
 - ☠️ **Mercury pendulums**: the pendulum of an old precision clock may hold mercury. Do not pour it out; see [Chemistry: heavy metals](../08-basic-science/03-chemistry.md#93-heavy-metals)
 - 🔋 **Button batteries**: swallowed by a child, one can burn through the gullet within 2 hours → go to hospital at once. Tape over used ones and lock them away; see [Foreign bodies](../01-first-aid-and-family-health/04-foreign-bodies-and-choking.md)
 - 🔥 **Incense and candle clocks**: these are open flames; stand them in a dish and stay with them
@@ -48,9 +48,9 @@ Counting a pulse: one person counts 30 swings (30 seconds) while another counts 
 | Water clock | A few minutes to some tens of minutes | Needs a constant level; freezes |
 | Sundial | About 1-3 minutes after correction | Starts afresh every day, so errors do not add up; no use under cloud |
 | Old mechanical clocks (no pendulum) | About 15 minutes | Tower clocks of the 13th-17th centuries |
-| Home-made pendulum clock | About 5-60 seconds | Depends on workmanship and temperature |
+| Home-made pendulum clock | About 5 seconds to 2 minutes | Depends on workmanship and temperature; wooden gears are worse |
 | Precision pendulum clock | About 1 second | Needs temperature compensation |
-| Mechanical watch | About 5-30 seconds | Wind every day |
+| Mechanical watch | About 5-45 seconds | Wind every day |
 | Quartz clock or watch | About 0.5 seconds (about 15 seconds a month) | Needs a battery |
 
 ```
@@ -70,7 +70,7 @@ About 1400 BC    Egypt already has water clocks and shadow clocks
 About 1088-1092  In Northern Song China, Su Song and others build an astronomical clock tower: driven by water, with a step-by-step mechanism like an escapement
 Late 13th century    Weight-driven mechanical clocks appear in Europe, wrong by about 15 minutes a day
 15th-16th century      Mainsprings replace weights, and clocks can be carried about
-1656         Huygens makes a pendulum clock; the error falls to about 15 seconds a day
+1656         Huygens makes a pendulum clock; the error falls to about 10-15 seconds a day
 About 1670     The anchor escapement: a smaller swing, so a long pendulum fits in a narrow case
 1675         Huygens puts a hairspring on the balance wheel; pocket watches can now show minutes
 1715-1721    Graham improves the deadbeat escapement and makes a mercury-compensated pendulum: about 1 second a day
@@ -146,10 +146,10 @@ There are two corrections:
 |------|------|------|------|
 | 1 January | 12:03 | 1 July | 12:04 |
 | 21 January | 12:11 | 26 July | 12:07 |
-| 11 February | 12:14 | 11 August | 12:06 |
-| 1 March | 12:13 | 1 September | 12:00 |
-| 21 March | 12:08 | 21 September | 11:53 |
-| 15 April | 12:00 | 11 October | 11:46 |
+| 11 February | 12:14 | 11 August | 12:05 |
+| 1 March | 12:12 | 1 September | 12:00 |
+| 21 March | 12:07 | 21 September | 11:53 |
+| 15 April | 12:00 | 11 October | 11:47 |
 | 14 May | 11:56 | 3 November | 11:44 |
 | 14 June | 12:00 | 1 December | 11:49 |
 | | | 25 December | 12:00 |
@@ -322,6 +322,7 @@ Drum about 40 mm across, about 42 mm with the cord → about 13 cm of cord for e
 If the weight can fall 1.5 m → it runs for about 5 days; with the cord through a moving pulley → about 11 days, but the weight must be doubled
 
 How heavy: start from about 2 kg and add until the pendulum keeps going without stopping, then add a third to a half more as a reserve
+  (the going weight of an old eight-day longcase clock is about 5 kg)
 ❌ "Heavier is more accurate" is wrong: too much weight only wears out the pallets and pivot holes. If it will not run, look for friction first
 ```
 
@@ -379,7 +380,7 @@ How a marine chronometer is used: it sits in a balanced frame in a box and alway
 Collecting and caring for mechanical watches and mantel clocks:
 ✓ Hand-wound watches, pocket watches, mantel clocks, musical clocks: they run without batteries, so collect them first
 ✓ Wind at the same time every day and stop when you feel resistance
-✓ Clean and oil about every 5 years (the old oil dries up), even those that are not running
+✓ Clean and oil about every 5-10 years (the old oil dries up), even those that are not running
 ❌ Keep them away from water, magnets and loudspeakers (once magnetised they run far too fast)
 ☠️ Taking a mantel clock apart: first hold the click and let the mainspring down with the key, little by little, before loosening any screw
 ```
@@ -417,6 +418,7 @@ For home-made cells see [Batteries and electromagnetism: cells you can make](09-
 ```
 While stations are still on the air:
 - China's short-wave time station BPM: 2.5, 5, 10 and 15 MHz (Pucheng, Shaanxi)
+  5 and 10 MHz all day; 15 MHz in the daytime (about 09:00-17:00); 2.5 MHz from afternoon to morning (about 15:30-09:00)
 - BPC, used by radio-controlled clocks: 68.5 kHz (Shangqiu, Henan)
 - Satellite navigation receivers and mobile phone networks also carry accurate time
 They may not go on after a disaster: if you can receive one, set a watch at once and write it down

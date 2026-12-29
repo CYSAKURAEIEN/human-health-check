@@ -35,7 +35,7 @@
 <text x="305" y="252" font-size="13" fill="#444" text-anchor="middle">0.5-1.5%</text>
 <text x="495" y="235" font-size="13" fill="#444" text-anchor="middle">静置一夜,</text>
 <text x="495" y="252" font-size="13" fill="#444" text-anchor="middle">倒掉上面的水</text>
-<text x="685" y="235" font-size="13" fill="#444" text-anchor="middle">约25-35°C,约一周</text>
+<text x="685" y="235" font-size="13" fill="#444" text-anchor="middle">约25-35°C,约1-2周</text>
 <text x="685" y="252" font-size="13" fill="#444" text-anchor="middle">黄绿色、有蓝沫就好了</text>
 <path d="M20,285 L780,285" fill="none" stroke="#bbb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
 <text x="400" y="312" font-size="17" fill="#222" text-anchor="middle" font-weight="bold">染</text>
