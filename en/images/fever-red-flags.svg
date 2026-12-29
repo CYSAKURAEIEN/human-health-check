@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 540" width="820" height="540" role="img" aria-label="How urgent a fever is, by accompanying signs" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Fever: look at what comes with it</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="410.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Fever: look at what comes with it</text>
+<rect x="330" y="50" width="160" height="44" rx="10" fill="#fde9d2" stroke="#c98a3a" stroke-width="2" />
+<text x="410" y="78" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">Fever, and also…</text>
+<rect x="20" y="120" width="240" height="360" rx="8" fill="#fdeaea" stroke="#c33" stroke-width="2" />
+<rect x="20" y="120" width="240" height="36" rx="8" fill="#c33" stroke="#c33" stroke-width="2" />
+<text x="140" y="144" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">EMERGENCY NOW</text>
+<path d="M410,94 L140,117" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<circle cx="36" cy="179" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="48" y="184" font-size="13" fill="#222" text-anchor="start">Spots that do not fade</text>
+<circle cx="36" cy="221" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="48" y="226" font-size="13" fill="#222" text-anchor="start">Bad headache, stiff neck</text>
+<circle cx="36" cy="263" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="48" y="268" font-size="13" fill="#222" text-anchor="start">Cannot be woken, fits</text>
+<circle cx="36" cy="305" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="48" y="310" font-size="13" fill="#222" text-anchor="start">Rat contact + little urine</text>
+<circle cx="36" cy="347" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="48" y="352" font-size="13" fill="#222" text-anchor="start">Dog/cat bite + fear of water</text>
+<circle cx="36" cy="389" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="48" y="394" font-size="13" fill="#222" text-anchor="start">Grey film in the throat</text>
+<circle cx="36" cy="431" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="48" y="436" font-size="13" fill="#222" text-anchor="start">Baby under 3 months</text>
+<rect x="290" y="120" width="240" height="360" rx="8" fill="#fff4dc" stroke="#b8860b" stroke-width="2" />
+<rect x="290" y="120" width="240" height="36" rx="8" fill="#b8860b" stroke="#b8860b" stroke-width="2" />
+<text x="410" y="144" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">SAME DAY</text>
+<path d="M410,94 L410,117" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<circle cx="306" cy="179" r="4" fill="#b8860b" stroke="#b8860b" stroke-width="1"/>
+<text x="318" y="184" font-size="13" fill="#222" text-anchor="start">Malaria area → blood test</text>
+<circle cx="306" cy="221" r="4" fill="#b8860b" stroke="#b8860b" stroke-width="1"/>
+<text x="318" y="226" font-size="13" fill="#222" text-anchor="start">Tick bite or black scab</text>
+<circle cx="306" cy="263" r="4" fill="#b8860b" stroke="#b8860b" stroke-width="1"/>
+<text x="318" y="268" font-size="13" fill="#222" text-anchor="start">Yellow eyes, dark urine</text>
+<circle cx="306" cy="305" r="4" fill="#b8860b" stroke="#b8860b" stroke-width="1"/>
+<text x="318" y="310" font-size="13" fill="#222" text-anchor="start">Pus and blood in stool</text>
+<rect x="560" y="120" width="240" height="360" rx="8" fill="#e8f1fb" stroke="#0b5cad" stroke-width="2" />
+<rect x="560" y="120" width="240" height="36" rx="8" fill="#0b5cad" stroke="#0b5cad" stroke-width="2" />
+<text x="680" y="144" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">WITHIN DAYS</text>
+<path d="M410,94 L680,117" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<circle cx="576" cy="179" r="4" fill="#0b5cad" stroke="#0b5cad" stroke-width="1"/>
+<text x="588" y="184" font-size="13" fill="#222" text-anchor="start">Cough over 2 weeks → TB</text>
+<circle cx="576" cy="221" r="4" fill="#0b5cad" stroke="#0b5cad" stroke-width="1"/>
+<text x="588" y="226" font-size="13" fill="#222" text-anchor="start">Night sweats, weight loss</text>
+<circle cx="576" cy="263" r="4" fill="#0b5cad" stroke="#0b5cad" stroke-width="1"/>
+<text x="588" y="268" font-size="13" fill="#222" text-anchor="start">Fever for over a week</text>
+<circle cx="576" cy="305" r="4" fill="#0b5cad" stroke="#0b5cad" stroke-width="1"/>
+<text x="588" y="310" font-size="13" fill="#222" text-anchor="start">On-off fever, sore joints</text>
+<text x="588" y="327" font-size="13" fill="#222" text-anchor="start">+ sheep/cattle → brucellosis</text>
+<text x="410" y="510.0" font-size="12.5" fill="#444" text-anchor="middle">Rash + red eyes + cough may be measles: phone first, wear a mask, stay away from other children</text>
+</svg>

@@ -16,6 +16,7 @@ This part covers prevention, response and self-rescue for all kinds of natural a
 8. [Large-scale, long-lasting disasters](08-large-scale-long-term-disasters.md) - The pace from days 0-3 to after 3 months, pandemics, solar storms and electromagnetic pulses, volcanic winter, early signs of famine and working out the grain, long supply cuts, staying or leaving
 9. [Major natural disasters in Chinese history](09-major-natural-disasters-in-chinese-history.md) - From 780 BC to 2000: cause, course, outcome and lessons of earthquakes, landslide-dammed lakes, Yellow River and Yangtze floods, typhoons, drought, locusts, famine and plague, with a timeline
 10. [Major natural disasters in world history](10-major-natural-disasters-in-world-history.md) - Volcanoes, earthquakes, tsunamis, storm surges, dam failures, famine, heatwaves; why the same hazard has different outcomes; timeline
+11. [Surviving in cities and high-rise homes](11-surviving-in-cities-and-high-rise-homes.md) - Water, drains, lifts, gas and heating after the power fails, carrying water upstairs, bag toilets, moving people without a lift, cooking and carbon monoxide, one warm room, summer without air conditioning, organising the whole building, when to leave
 
 ## ⚠️ Basic principles of disaster response
 

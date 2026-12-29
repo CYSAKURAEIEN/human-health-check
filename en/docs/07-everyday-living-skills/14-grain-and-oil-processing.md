@@ -577,6 +577,8 @@ For making tofu see [Food Processing and Preservation – Tofu](01-food-processi
 
 ## Pressing oil
 
+For growing peanuts, rapeseed, sesame and sunflowers, and how much land a family needs, see [Minor Grains and Oil Crops](../04-farming-and-animal-husbandry/13-minor-grains-and-oil-crops.md#how-much-oil-how-much-land).
+
 Fat is the most concentrated energy food (about 9 kcal per g, more than twice that of grain); it also fuels lamps, makes soap and protects tools.
 
 ### Raw materials

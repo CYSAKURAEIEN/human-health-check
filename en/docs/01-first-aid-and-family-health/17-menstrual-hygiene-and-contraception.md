@@ -136,6 +136,8 @@ When doctors and medicines are scarce for a long time, one unplanned pregnancy o
 
 ### Condoms
 
+For recognising and testing for sexually transmitted infections, and HIV blocking medicine, see [Common Infectious Diseases](24-common-infectious-diseases.md#sexually-transmitted-infections).
+
 ```
 ✓ Use one for the whole of every act of intercourse
 ✓ Check the expiry date; do not use one if the packet is damaged

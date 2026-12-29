@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" role="img" aria-label="Seven paddocks grazed in turn" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Rotational grazing: 5 days on, 30 days off</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="400.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Rotational grazing: 5 days on, 30 days off</text>
+<path d="M227,203 L172,88 A180,180 0 0 1 328,88 L273,203 A52,52 0 0 0 227,203 Z" fill="#fff0c2" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="250.0" y="124.0" font-size="17" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<text x="250.0" y="142.0" font-size="12" fill="#222" text-anchor="middle">Grazing now</text>
+<path d="M273,203 L328,88 A180,180 0 0 1 425,210 L301,238 A52,52 0 0 0 273,203 Z" fill="#5fa84f" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="345.38344086109964" y="169.9342441732345" font-size="17" fill="#222" text-anchor="middle" font-weight="bold">2</text>
+<text x="345.38344086109964" y="187.9342441732345" font-size="12" fill="#222" text-anchor="middle">Rested 25 d</text>
+<path d="M301,238 L425,210 A180,180 0 0 1 391,362 L291,282 A52,52 0 0 0 301,238 Z" fill="#7dbb66" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="368.9412052861825" y="273.14755394267036" font-size="17" fill="#222" text-anchor="middle" font-weight="bold">3</text>
+<text x="368.9412052861825" y="291.14755394267036" font-size="12" fill="#222" text-anchor="middle">Rested 20 d</text>
+<path d="M291,282 L391,362 A180,180 0 0 1 250,430 L250,302 A52,52 0 0 0 291,282 Z" fill="#9acb80" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="302.9338161723421" y="355.91820188409514" font-size="17" fill="#222" text-anchor="middle" font-weight="bold">4</text>
+<text x="302.9338161723421" y="373.91820188409514" font-size="12" fill="#222" text-anchor="middle">Rested 15 d</text>
+<path d="M250,302 L250,430 A180,180 0 0 1 109,362 L209,282 A52,52 0 0 0 250,302 Z" fill="#b6d99c" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="197.0661838276579" y="355.91820188409514" font-size="17" fill="#222" text-anchor="middle" font-weight="bold">5</text>
+<text x="197.0661838276579" y="373.91820188409514" font-size="12" fill="#222" text-anchor="middle">Rested 10 d</text>
+<path d="M209,282 L109,362 A180,180 0 0 1 75,210 L199,238 A52,52 0 0 0 209,282 Z" fill="#d2e6bb" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="131.05879471381752" y="273.14755394267036" font-size="17" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<text x="131.05879471381752" y="291.14755394267036" font-size="12" fill="#222" text-anchor="middle">Rested 5 d</text>
+<path d="M199,238 L75,210 A180,180 0 0 1 172,88 L227,203 A52,52 0 0 0 199,238 Z" fill="#e8ecc9" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="154.61655913890036" y="169.93424417323453" font-size="17" fill="#222" text-anchor="middle" font-weight="bold">7</text>
+<text x="154.61655913890036" y="187.93424417323453" font-size="12" fill="#222" text-anchor="middle">Just grazed</text>
+<circle cx="250" cy="250" r="48" fill="#cfe3f7" stroke="#0b5cad" stroke-width="2"/>
+<text x="250" y="248" font-size="14" fill="#0b5cad" text-anchor="middle" font-weight="bold">Water</text>
+<text x="250" y="266" font-size="14" fill="#0b5cad" text-anchor="middle" font-weight="bold">Salt</text>
+<path d="M201,56 A200,200 0 0 1 363,85" fill="none" stroke="#c33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<text x="356" y="60" font-size="14" fill="#c33" text-anchor="start" font-weight="bold">Move every 5 days</text>
+<text x="480" y="120" font-size="16" fill="#222" text-anchor="start" font-weight="bold">Paddocks = rest days ÷</text>
+<text x="480" y="140" font-size="16" fill="#222" text-anchor="start" font-weight="bold">grazing days + 1</text>
+<text x="480" y="160" font-size="16" fill="#222" text-anchor="start" font-weight="bold">30 ÷ 5 + 1 = 7</text>
+<path d="M480,330 L780,330" fill="none" stroke="#7a5a3a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M509,330 Q506,264.0 497,220" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M516,330 Q514,264.0 508,220" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M523,330 Q522,264.0 519,220" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M530,330 Q530,264.0 530,220" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M537,330 Q538,264.0 541,220" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M544,330 Q546,264.0 552,220" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M551,330 Q554,264.0 563,220" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M669,330 Q666,307.2 657,292" fill="none" stroke="#8fae4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M676,330 Q674,307.2 668,292" fill="none" stroke="#8fae4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M683,330 Q682,307.2 679,292" fill="none" stroke="#8fae4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M690,330 Q690,307.2 690,292" fill="none" stroke="#8fae4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M697,330 Q698,307.2 701,292" fill="none" stroke="#8fae4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M704,330 Q706,307.2 712,292" fill="none" stroke="#8fae4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M711,330 Q714,307.2 723,292" fill="none" stroke="#8fae4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M575,280 L640,310" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<text x="530" y="200" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">In: 15-25 cm</text>
+<text x="690" y="280" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">Out: 5-8 cm</text>
+<text x="630" y="356.0" font-size="12.5" fill="#444" text-anchor="middle">Short swards (white clover, ryegrass):</text>
+<text x="630" y="372.5" font-size="12.5" fill="#444" text-anchor="middle">in at 8-15 cm, out at 4-5 cm</text>
+<text x="630" y="410" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Take half, leave half</text>
+</svg>

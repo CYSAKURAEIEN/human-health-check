@@ -691,6 +691,8 @@ More:
 
 ### Sheep feed and rations
 
+For how many sheep the grass can feed, rotational grazing, hay and silage, see [Grazing, Pasture, Dogs and Cats](14-grazing-pasture-dogs-and-cats.md#first-work-out-whether-there-is-enough-grass).
+
 **Roughly how much one animal eats per day** (example: an adult of about 50 kg):
 
 | Feed | Per day, roughly | Notes |

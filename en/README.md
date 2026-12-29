@@ -33,6 +33,7 @@ First aid, dealing with common illnesses and injuries, and long-term health care
 - **Dental problems**: toothache, danger signs of a dental abscess, knocked-out teeth, bleeding after an extraction
 - **Mental health**: normal reactions after a crisis, psychological first aid, suicide risk, grief, children's mental health, giving up smoking and drinking
 - **Infectious disease at home**: home isolation, making up "84" bleach solution, diarrhoeal and respiratory infections, vaccines
+- **Common infectious diseases**: danger signs to check first with a fever, tuberculosis, meningitis, malaria and dengue, cholera and typhoid, hepatitis, childhood rashes, haemorrhagic fever, sexually transmitted infections, abnormal discharge, how long to isolate (recognition, isolation, when to see a doctor and prevention only; no self-medication)
 - **Skin conditions and parasites**: scabies, head lice, bedbugs, ringworm, impetigo
 - **Abdominal, urinary, eye, ear and throat problems**: danger signs and locations of abdominal pain, appendicitis, urinary infections and stones, being unable to pass urine, red eye, earache, sore throat, sinusitis
 - **Cancer warning signs and end-of-life care**: signs to get checked, screening and prevention, principles of pain relief, breathlessness and dry mouth, the last days, the carers
@@ -60,6 +61,7 @@ Prevention, response and self-rescue for all kinds of natural and man-made disas
 - **Large-scale, long-lasting disasters**: pandemics, solar storms and electromagnetic pulses, volcanic winter, repeated harvest failure and famine, long supply cuts, staying or leaving
 - **Major natural disasters in Chinese history**: great earthquakes, floods, typhoons, drought, locusts, famine and plague from the earliest records to 2000: cause, course, outcome, lessons and a timeline
 - **Major natural disasters in world history**: volcanoes, earthquakes, tsunamis, storm surges, dam failures, famine and heatwaves; why the same hazard has different outcomes
+- **Surviving in cities and high-rise homes**: a timetable after the power and water fail, carrying water upstairs, bag toilets, moving people without a lift, one warm room, summer without air conditioning, organising the whole building, when to leave
 
 ### [III. Wilderness Survival Guide](docs/03-wilderness-survival/README.md)
 
@@ -101,6 +103,8 @@ How to grow and raise common edible and useful plants and animals.
 - **Irrigation, drainage and field water works**: crop water needs, when to irrigate, channels and lifting water, furrow and border irrigation, saving water, three-ditch drainage, salty land, ponds and cisterns, rules for sharing water
 - **Beekeeping and mushroom growing**: hives, catching swarms, management through the year, taking honey, stings and honey safety; growing oyster mushrooms, shiitake and wood ear, and their safety
 - **Fibre crops and silkworms**: cotton, ramie, flax, mulberry and silkworms, reeling silk and silk wadding
+- **Minor grains and oil crops**: peanuts, rapeseed, sesame, sunflower, millets, buckwheat, taro, yam, cassava (must be detoxified), what to replant after a disaster
+- **Grazing, pasture, dogs and cats**: matching animals to the grass, rotational grazing, sowing pasture, hay and silage, bloat and poisonous plants, raising and training dogs, cats, vaccination and worming
 
 ### [V. Metallurgy](docs/05-metallurgy/README.md)
 
@@ -342,6 +346,9 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 | An older person or child is missing | [Preventing children getting lost](docs/01-first-aid-and-family-health/14-child-safety.md#preventing-children-getting-lost) (call 110 at once; do not wait 24 hours) |
 | Separated from family, cannot get in touch | [Emergency communication and finding family](docs/02-disaster-response/06-emergency-communication-and-family-reunification.md#finding-family-members-after-you-are-separated) |
 | Someone at home has an infectious disease | [Infectious disease at home](docs/01-first-aid-and-family-health/15-infectious-disease-at-home.md#when-someone-at-home-has-an-infectious-disease) |
+| Fever, and you are not sure how serious it is | [Fever: the table to look at first](docs/01-first-aid-and-family-health/24-common-infectious-diseases.md#fever-look-at-this-table-first) (spots that do not fade, stiff neck, cannot be woken: emergency at once) |
+| How many days to stay home with an infectious disease | [How long to isolate](docs/01-first-aid-and-family-health/24-common-infectious-diseases.md#how-long-to-isolate) |
+| Worried about a sexually transmitted infection, abnormal discharge | [Sexually transmitted infections](docs/01-first-aid-and-family-health/24-common-infectious-diseases.md#sexually-transmitted-infections) (HIV blocking medicine within 72 hours), [Abnormal discharge](docs/01-first-aid-and-family-health/24-common-infectious-diseases.md#abnormal-discharge-and-vaginal-infections) |
 | How to make up disinfectant | [Making up "84" bleach solution](docs/01-first-aid-and-family-health/15-infectious-disease-at-home.md#making-household-disinfectant) |
 | Earthquake | [Geological disasters](docs/02-disaster-response/01-geological-disasters.md#earthquakes) |
 | Fire | [Responding to fire](docs/02-disaster-response/04-fire.md#building-fires) |
@@ -364,6 +371,10 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 | How to save seed, and whether it will germinate | [Seed saving and breeding](docs/04-farming-and-animal-husbandry/08-seed-saving-and-breeding.md#germination-testing) |
 | How much water crops need, water standing in the fields | [Irrigation](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#how-much-water-crops-really-need), [drainage](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#drainage-three-grades-of-ditch) |
 | Where the material for clothes and quilts comes from | [Fibre crops and silkworms](docs/04-farming-and-animal-husbandry/12-fibre-crops-and-silkworms.md#which-one-to-grow) |
+| Where cooking oil comes from and how much to grow | [How much oil crop to grow](docs/04-farming-and-animal-husbandry/13-minor-grains-and-oil-crops.md#how-much-oil-how-much-land) |
+| Crops drowned or hit by hail: what to replant | [What to replant after a disaster](docs/04-farming-and-animal-husbandry/13-minor-grains-and-oil-crops.md#what-to-replant-after-a-disaster) |
+| How many sheep the grass can feed | [Is there enough grass](docs/04-farming-and-animal-husbandry/14-grazing-pasture-dogs-and-cats.md#first-work-out-whether-there-is-enough-grass) |
+| Keeping a dog to guard the house | [First decide what for](docs/04-farming-and-animal-husbandry/14-grazing-pasture-dogs-and-cats.md#dogs-first-decide-what-for), [vaccination and worming](docs/04-farming-and-animal-husbandry/14-grazing-pasture-dogs-and-cats.md#vaccination-and-worming-for-dogs-and-cats) |
 | Many mosquitoes, rats in the house | [Mosquitoes](docs/07-everyday-living-skills/19-mosquito-and-rodent-control.md#step-one-stop-them-breeding), [rats](docs/07-everyday-living-skills/19-mosquito-and-rodent-control.md#rats-and-mice-block-first-then-kill) |
 | Someone making trouble, strangers arriving | [Calming conflict](docs/07-everyday-living-skills/21-community-safety-and-disputes.md#face-to-face-conflict-bringing-the-heat-down), [receiving people from outside](docs/07-everyday-living-skills/21-community-safety-and-disputes.md#receiving-people-from-outside) (if there is danger, leave first and call 110) |
 | Not sure whether to believe a claim | [When you hear a claim](docs/08-basic-science/10-logic.md#141-when-you-hear-a-claim), [Common fallacies](docs/08-basic-science/10-logic.md#4-common-fallacies) |
@@ -382,6 +393,8 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 | Will it flood here; is there enough water | [Analysing a small catchment](docs/09-advanced-science-and-engineering/15-landforms-and-hydrology.md#6-analysing-a-small-catchment-yourself), [living and finding water in different country](docs/09-advanced-science-and-engineering/15-landforms-and-hydrology.md#7-how-to-live-and-find-water-in-different-country) |
 | Money no longer works; how to exchange and share out | [When normal money stops working](docs/09-advanced-science-and-engineering/14-foundations-of-economics.md#54-what-a-community-does-when-normal-money-stops-working), [When to ration](docs/09-advanced-science-and-engineering/14-foundations-of-economics.md#34-when-to-let-prices-speak-and-when-to-ration) |
 | Using the toilet when the water is off | [Sanitation – emergency toilets](docs/07-everyday-living-skills/03-sanitation.md#emergency-toilets) |
+| Living in a tower with no water or power | [Timetable after power and water fail](docs/02-disaster-response/11-surviving-in-cities-and-high-rise-homes.md#timetable-after-power-and-water-fail), [do not flush yet](docs/02-disaster-response/11-surviving-in-cities-and-high-rise-homes.md#toilets-do-not-flush-yet) |
+| No heating, no air conditioning | [One warm room](docs/02-disaster-response/11-surviving-in-cities-and-high-rise-homes.md#winter-without-heating), [Summer without air conditioning](docs/02-disaster-response/11-surviving-in-cities-and-high-rise-homes.md#summer-without-air-conditioning) |
 | Breaker tripping, socket getting hot | [Household electrical safety](docs/07-everyday-living-skills/08-household-electrical-safety.md#rcds-and-circuit-breakers) |
 | Can flooded appliances be used after a disaster? | [Restoring power after a disaster](docs/07-everyday-living-skills/08-household-electrical-safety.md#restoring-power-after-a-disaster) |
 | Finding the body of a disaster victim | [Handling the dead after disasters](docs/02-disaster-response/07-handling-the-dead-after-disasters.md#first-of-all-what-this-chapter-is-for) |
@@ -390,7 +403,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 
 <!-- 示意图目录开始: 由 tools/build_figure_index.py 生成,不要手工编辑 -->
 
-328 diagrams in all (333 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
+336 diagrams in all (341 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
 
 ### I. First Aid and Family Health Handbook
 
@@ -417,6 +430,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Rehabilitation and Assistive Devices](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md)**: [Underarm crutches: size and weight-bearing](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md#making-underarm-crutches) · [Bandaging a stump: a slanting figure of eight](docs/01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md#elastic-bandaging-shaping-the-stump-into-a-cone)
 - **[Living with Long-term Illness](docs/01-first-aid-and-family-health/21-living-with-long-term-illness.md)**: [Measuring blood pressure: cuff at heart level](docs/01-first-aid-and-family-health/21-living-with-long-term-illness.md#how-to-measure-at-home)
 - **[Community Clinic and Nursing](docs/01-first-aid-and-family-health/23-community-clinic-and-nursing.md)**: [Layout of a simple clinic](docs/01-first-aid-and-family-health/23-community-clinic-and-nursing.md#laying-out-the-place) · [Handwashing: when and how](docs/01-first-aid-and-family-health/23-community-clinic-and-nursing.md#washing-hands-the-cheapest-and-most-useful-measure) · [Instruments: clean first, then sterilise](docs/01-first-aid-and-family-health/23-community-clinic-and-nursing.md#steps)
+- **[Common Infectious Diseases](docs/01-first-aid-and-family-health/24-common-infectious-diseases.md)**: [Fever: look at what comes with it](docs/01-first-aid-and-family-health/24-common-infectious-diseases.md#fever-look-at-this-table-first) · [On which days can it spread?](docs/01-first-aid-and-family-health/24-common-infectious-diseases.md#how-long-to-isolate)
 
 ### II. Disaster Response Handbook
 
@@ -430,6 +444,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Large-scale, Long-lasting Disasters](docs/02-disaster-response/08-large-scale-long-term-disasters.md)**: [A large, long disaster: the pace of the response](docs/02-disaster-response/08-large-scale-long-term-disasters.md#the-general-pace-of-the-response) · [A metal box for spare electronics](docs/02-disaster-response/08-large-scale-long-term-disasters.md#electromagnetic-pulse-from-a-nuclear-explosion)
 - **[Major Natural Disasters in Chinese History](docs/02-disaster-response/09-major-natural-disasters-in-chinese-history.md)**: [Major natural disasters in Chinese history (estimated deaths)](docs/02-disaster-response/09-major-natural-disasters-in-chinese-history.md#the-overall-picture-which-disasters-kill-most) · [How a landslide dam forms and bursts](docs/02-disaster-response/09-major-natural-disasters-in-chinese-history.md#landslides-and-landslide-dammed-lakes)
 - **[Major Natural Disasters in World History](docs/02-disaster-response/10-major-natural-disasters-in-world-history.md)**: [Major natural disasters in world history (estimated deaths)](docs/02-disaster-response/10-major-natural-disasters-in-world-history.md#the-overall-picture)
+- **[Surviving in Cities and High-Rise Homes](docs/02-disaster-response/11-surviving-in-cities-and-high-rise-homes.md)**: [After a power cut: upper floors go dry, lower floors flood](docs/02-disaster-response/11-surviving-in-cities-and-high-rise-homes.md#what-keeps-a-tall-building-running) · [One warm room when the heating is off](docs/02-disaster-response/11-surviving-in-cities-and-high-rise-homes.md#winter-without-heating)
 
 ### III. Wilderness Survival Guide
 
@@ -460,6 +475,8 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Irrigation, Drainage and Field Water Works](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md)**: [Field channels: water in high, water out low (plan view)](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#channels-from-the-source-to-the-field) · [Three grades of ditch, each deeper than the last](docs/04-farming-and-animal-husbandry/10-irrigation-and-drainage.md#drainage-three-grades-of-ditch)
 - **[Beekeeping and Mushroom Growing](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md)**: [A movable-frame hive](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md#the-hive) · [Oyster mushrooms: from straw to crop (about 40-60 days)](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md#adding-spawn-incubating-fruiting) · [Inoculating logs: drill, fill, seal](docs/04-farming-and-animal-husbandry/11-beekeeping-and-mushrooms.md#growing-shiitake-and-wood-ear-on-logs)
 - **[Fibre Crops and Silkworms](docs/04-farming-and-animal-husbandry/12-fibre-crops-and-silkworms.md)**: [A year of cotton](docs/04-farming-and-animal-husbandry/12-fibre-crops-and-silkworms.md#picking-and-removing-the-seed) · [The life of a silkworm](docs/04-farming-and-animal-husbandry/12-fibre-crops-and-silkworms.md#raising-silkworms)
+- **[Minor Grains and Oil Crops](docs/04-farming-and-animal-husbandry/13-minor-grains-and-oil-crops.md)**: [Land needed for a year of oil for a family of 4](docs/04-farming-and-animal-husbandry/13-minor-grains-and-oil-crops.md#how-much-oil-how-much-land) · [Peanut: flowers above ground, pods below](docs/04-farming-and-animal-husbandry/13-minor-grains-and-oil-crops.md#what-is-special-about-peanut)
+- **[Grazing, Pasture, Dogs and Cats](docs/04-farming-and-animal-husbandry/14-grazing-pasture-dogs-and-cats.md)**: [Rotational grazing: 5 days on, 30 days off](docs/04-farming-and-animal-husbandry/14-grazing-pasture-dogs-and-cats.md#rotational-grazing-let-the-grass-rest) · [Pit silage: chop short, pack tight, seal well](docs/04-farming-and-animal-husbandry/14-grazing-pasture-dogs-and-cats.md#making-silage)
 
 ### V. Metallurgy
 

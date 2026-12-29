@@ -1020,6 +1020,8 @@ For CPR, see [Basic First Aid – CPR](../01-first-aid-and-family-health/00-basi
 
 ## Widespread power and water cuts
 
+For blocks of flats and towers (carrying water, drains, lifts, keeping warm, organising the building) see [Surviving in Cities and High-Rise Homes](11-surviving-in-cities-and-high-rise-homes.md).
+
 Grid failures, extreme weather and war can all cause large-scale, long-lasting power and water cuts. Only the key points are listed here; for details see the related chapters.
 
 **Power cuts**:

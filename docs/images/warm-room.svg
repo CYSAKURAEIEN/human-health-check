@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" role="img" aria-label="全家集中在一间小房间里保暖" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>没有暖气时的一间暖屋</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="400.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">没有暖气时的一间暖屋</text>
+<rect x="130" y="70" width="520" height="320" rx="0" fill="#fffaf0" stroke="#333" stroke-width="4" />
+<text x="150" y="95" font-size="14" fill="#222" text-anchor="start" font-weight="bold">挑最小、朝南、窗少的一间</text>
+<rect x="642" y="150" width="16" height="120" rx="0" fill="#cfe3f7" stroke="#0b5cad" stroke-width="2" />
+<rect x="612" y="140" width="26" height="140" rx="3" fill="#d8b4d8" stroke="#7a4a8a" stroke-width="1.5" />
+<text x="672" y="130" font-size="13" fill="#7a4a8a" text-anchor="start" font-weight="bold">窗: 贴塑料布,</text>
+<text x="672" y="147" font-size="13" fill="#7a4a8a" text-anchor="start" font-weight="bold">挂毯子;白天</text>
+<text x="672" y="164" font-size="13" fill="#7a4a8a" text-anchor="start" font-weight="bold">拉开晒太阳</text>
+<rect x="122" y="250" width="16" height="110" rx="0" fill="#c9a26b" stroke="#5a3a1a" stroke-width="2" />
+<rect x="140" y="352" width="40" height="14" rx="6" fill="#e8d9a0" stroke="#a88a2a" stroke-width="1.5" />
+<text x="112" y="290" font-size="13" fill="#5a3a1a" text-anchor="end" font-weight="bold">门缝塞毛巾</text>
+<path d="M250,370 L330,180 L520,180 L600,370 Z" fill="#dcebd8" stroke="#2e7d32" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M425,180 L425,228 M425,270 L425,350" fill="none" stroke="#2e7d32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="425" y="165" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">小帐篷,或桌椅加被单</text>
+<rect x="280" y="352" width="290" height="12" rx="3" fill="#b8cbe6" stroke="#555" stroke-width="1.2" />
+<rect x="270" y="366" width="310" height="14" rx="3" fill="#d9c4a0" stroke="#7a5a2a" stroke-width="1.2" />
+<circle cx="330" cy="318" r="13" fill="#e8b48a" stroke="#333" stroke-width="1.5"/>
+<path d="M310,352 Q312,332 330,332 Q348,332 350,352 Z" fill="#8fb0d8" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="400" cy="318" r="13" fill="#e8b48a" stroke="#333" stroke-width="1.5"/>
+<path d="M380,352 Q382,332 400,332 Q418,332 420,352 Z" fill="#8fb0d8" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="460" cy="318" r="13" fill="#e8b48a" stroke="#333" stroke-width="1.5"/>
+<path d="M440,352 Q442,332 460,332 Q478,332 480,352 Z" fill="#8fb0d8" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="515" cy="318" r="13" fill="#e8b48a" stroke="#333" stroke-width="1.5"/>
+<path d="M495,352 Q497,332 515,332 Q533,332 535,352 Z" fill="#8fb0d8" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="425" y="245" font-size="13" fill="#444" text-anchor="middle">人挤在一起,</text>
+<text x="425" y="262" font-size="13" fill="#444" text-anchor="middle">体温就是热源</text>
+<text x="425" y="410" font-size="14" fill="#7a5a2a" text-anchor="middle" font-weight="bold">床垫下面垫纸箱、地毯,不贴瓷砖</text>
+<rect x="585" y="72" width="42" height="14" rx="0" fill="#fff" stroke="#c33" stroke-width="2" />
+<path d="M606,84 L606,48" fill="none" stroke="#c33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<text x="590" y="60" font-size="13" fill="#c33" text-anchor="end" font-weight="bold">有明火就必须留通风口</text>
+<circle cx="200" cy="130" r="11" fill="#fff" stroke="#c33" stroke-width="2"/>
+<text x="218" y="135" font-size="13" fill="#c33" text-anchor="start" font-weight="bold">一氧化碳报警器</text>
+<text x="400" y="448" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">☠️ 不在屋里烧炭、开发电机,不用燃气灶和烤箱取暖;睡前火全灭</text>
+</svg>
