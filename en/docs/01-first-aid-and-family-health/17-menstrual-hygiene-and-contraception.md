@@ -211,17 +211,19 @@ Some people hardly notice it, others suffer for years. It is not "making a fuss"
 ✓ Bones: walk, carry loads and exercise every day; milk, soya foods, dark green leaves; sunlight; prevent falls
 ✓ Sleep: follow the section on insomnia
 ✓ Dryness: a water-based lubricant; do not wash inside with soap
-✓ Leaking urine: tighten the muscles as if holding back urine, hold for 5 seconds, relax for 5, 10 times, 3 times a day, for 3 months
+✓ Leaking urine: tighten the muscles as if holding back urine, hold for 2-5 seconds and relax,
+  working up to 10 seconds; 10 times, 3 times a day, for at least 3 months
 ✓ Have blood pressure, blood sugar and blood fats checked once a year
-⚠️ Go on using contraception until 12 full months after the last period
+⚠️ Go on using contraception until 12 full months after the last period; if periods stop before 50,
+  2 years is safer (an egg may still be released now and then)
 ```
 
 ```
 Hormone therapy (prescribed by a doctor):
 - The most effective treatment for hot flushes, and it also reduces fractures; the benefits generally outweigh the risks if started before 60 and within 10 years of menopause
 - Anyone who still has a womb needs oestrogen together with a progestogen: oestrogen alone increases cancer of the womb lining
-❌ Not for people with known or suspected breast cancer, unexplained vaginal bleeding, a recent blood clot,
-   severe liver or kidney disease, or a possible pregnancy
+❌ Not for people with known or suspected breast cancer, unexplained vaginal bleeding, a blood clot,
+   a recent heart attack or stroke, severe liver or kidney disease, or a possible pregnancy; anyone who has had a clot before must tell the doctor first
 ❌ Do not buy "oestrogen-boosting" supplements or folk remedies yourself; do not borrow other people's medicine
 ```
 
@@ -273,7 +275,7 @@ Other:
 5. Condoms are the only method that also prevents sexually transmitted infections; no oil-based lubricants
 6. The safe period and withdrawal are not reliable
 7. Take the emergency contraceptive pill within 72 hours, the sooner the better; it cannot replace regular contraception
-8. Menopause means 12 months without a period, and contraception stops only then; bleeding after menopause: see a doctor within 1-2 weeks
+8. Menopause means 12 months without a period, and contraception stops only then (after 2 years if periods stop before 50); bleeding after menopause: see a doctor within 1-2 weeks
 ```
 
 ---

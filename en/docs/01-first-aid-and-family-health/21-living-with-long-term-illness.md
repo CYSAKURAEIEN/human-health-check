@@ -439,7 +439,7 @@ Making up a lack of iron:
 2. Iron tablets: the doctor decides type and dose; once a day is enough, several times a day is no better;
    if they upset the stomach, take them every other day or after food
 3. Black stools are normal; only shiny, sticky, very foul black stools mean bleeding
-4. Go on for about 3 months after haemoglobin is normal, to refill the store
+4. Go on for 2-3 months after haemoglobin is normal, to refill the store
 5. No better after a month → go back and look for the cause, do not just take more
 ☠️ Lock iron tablets away: a handful can kill a child
 ```
@@ -489,7 +489,8 @@ Medicine for an overactive thyroid (thiamazole, propylthiouracil):
 ```
 
 ```
-Newborns: heel blood is taken between 48 hours and 7 days after birth to test for an underactive thyroid. Treated at once,
+Newborns: heel blood is taken from 48 hours (in some places 72 hours) to 7 days after birth, once the baby is feeding well, to test for an underactive thyroid;
+  if missed, do it as soon as possible, as a rule no later than 20 days after birth. Treated at once,
   the child grows up normally; after some months' delay the damage to the brain cannot be made good
 Areas short of iodine: when a whole village has thick necks, iodine is lacking → use iodised salt
 ❌ More iodine is not better: in an overactive thyroid and some kinds of thyroiditis it makes things worse

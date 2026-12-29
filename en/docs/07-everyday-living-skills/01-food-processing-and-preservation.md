@@ -254,9 +254,9 @@ To judge whether ice will bear you, see [Snow and polar survival - ice and falli
 
 ```
 Slow melting depends on four things:
-1. Big: the bigger the stack, the slower it melts. A stack 2 m on each side is almost gone by the end of summer;
-   3 m on each side (about 20 t) leaves about half or somewhat less; 4 m leaves more
-2. Thick: 30 cm or more of dry sawdust below, around and on top; without sawdust use straw or husks, thicker still
+1. Big: the bigger the stack, the slower it melts. A stack 1 m on each side is gone before summer ends, and 2 m leaves only a small part;
+   3 m on each side (about 20 t) leaves about half with 30 cm of sawdust, or six to seven tenths with 45 cm; the bigger, the more is left
+2. Thick: 30-45 cm of dry sawdust below, around and on top; without sawdust use straw or husks, thicker still
 3. Dry: meltwater must run away, wet sawdust does not insulate →
    gravel and battens underneath, and a drainpipe bent into a U that holds a little water to keep out warm air
 4. Tight: half underground, in shade, a small double door facing north, a double roof with moving air between
@@ -280,9 +280,9 @@ How much to store: to use 1 t in summer, store 2-3 t in winter (the ancient Rite
 ```
 Wooden icebox: two layers of board with 10 cm of dry sawdust or foam board between, lined with sheet metal
 - Ice on top, because cold air sinks; food below; a small drain hole at the bottom with a bent pipe
-- A box about half a metre each way inside melts about 5-6 kg of ice a day in summer
-- Keep a thermometer in it: only below 5°C is safe; meat, milk and leftovers above 5°C for 2 hours should be eaten or boiled through,
-  after more than 4 hours thrown away
+- A box about half a metre each way inside melts about 6-10 kg of ice a day in summer (more if it is opened often)
+- Keep a thermometer in it: only below 5°C is safe; for meat, milk and leftovers add up all the time spent above 5°C:
+  under 2 hours they can go back, at 2-4 hours eat them at once, over 4 hours throw them away (boiling does not make them safe)
 - Open it seldom; let hot food cool before it goes in
 
 Colder still: 3 parts crushed ice mixed with 1 part salt (by weight) falls to about -18°C

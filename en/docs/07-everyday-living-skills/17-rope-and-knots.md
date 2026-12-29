@@ -657,7 +657,7 @@ Keep strips damp while weaving: dry ones snap, so sprinkle or soak them for a wh
    Rods cut every year are straight with few side shoots
 2. Fresh rods can be woven at once, but they shrink on drying and the basket goes loose → dry and store them, soak again before use
 3. Dried rods with bark: soak about 1 day for every 30 cm of length (about 5 days for 1.5 m), longer in the cold
-   White rods without bark: a few hours
+   Rods without bark: about 20-30 minutes for every 30 cm of length (about 2 hours for 1.8 m)
 4. After soaking wrap them in a wet cloth overnight before weaving; when one winds round a finger without breaking, they are ready
 5. Dry the rods you did not use; do not leave them in water, they turn slimy
 ```
@@ -680,7 +680,7 @@ For planting willow cuttings and cutting in rotation see [Firewood and woodland 
 ### Making a round basket
 
 ```
-1. Base: 8 thick rods; split a slot in 4 of them and pass the other 4 through to make a cross
+1. Base: 6-8 thick rods; split a slot in half of them and pass the other half through to make a cross
 2. Bind the cross with 2 rounds of pairing; then bend the rods apart one by one like the spokes of a wheel
 3. Weave the base in plain weave or pairing to the size you want (about 25 cm), slightly domed so that it stands firm
 4. Push 1-2 side stakes in beside each base rod end, crease them with a fingernail, bend them up and tie the tops together

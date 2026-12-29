@@ -285,8 +285,8 @@ If that is not enough, add "squeezing the time in bed":
 - First keep a record for a week: when you went to bed, when you got up, how long you really slept
 - If you sleep only 6 hours on average, stay in bed only 6 hours
   (for example bed at midnight, up at 6). ❌ Never less than 5 hours
-- Over a week, asleep for about nine tenths of the time in bed → go to bed 15 minutes earlier
-  less than eight tenths → go to bed 15 minutes later
+- Over a week, asleep for more than 85% of the time in bed → go to bed 15 minutes earlier
+  less than 80% → go to bed 15 minutes later; in between, change nothing
 You will be sleepier for the first week or two: no driving, no working at height, no saws
 ❌ People with epilepsy, bipolar disorder or sleepwalking, and pregnant women, must not do this on their own
 ```
