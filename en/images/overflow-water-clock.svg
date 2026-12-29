@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 540" width="780" height="540" role="img" aria-label="Structure of a water clock with an overflow tank" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Constant-level water clock</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="390.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Constant-level water clock</text>
+<rect x="90" y="75" width="150" height="90" rx="0" fill="#fff" stroke="#333" stroke-width="2.5" />
+<rect x="92" y="95" width="146" height="68" rx="0" fill="#cfe6f7" stroke="none" stroke-width="0" />
+<text x="165" y="135" font-size="15" fill="#0b5cad" text-anchor="middle" font-weight="bold">Supply tank</text>
+<path d="M240,152 L285,152 L285,190" fill="none" stroke="#333" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M285,192 L285,222" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<rect x="250" y="200" width="170" height="110" rx="0" fill="#fff" stroke="#333" stroke-width="2.5" />
+<rect x="252" y="228" width="166" height="80" rx="0" fill="#cfe6f7" stroke="none" stroke-width="0" />
+<text x="345" y="275" font-size="15" fill="#0b5cad" text-anchor="middle" font-weight="bold">Middle tank</text>
+<path d="M420,228 L455,228 L455,260" fill="none" stroke="#333" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M455,262 L455,330" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<text x="470" y="232" font-size="15" fill="#c33" text-anchor="start" font-weight="bold">Overflow: the level</text>
+<text x="470" y="251" font-size="15" fill="#c33" text-anchor="start" font-weight="bold">stays constant</text>
+<rect x="428" y="336" width="54" height="30" rx="0" fill="#cfe6f7" stroke="#333" stroke-width="2" />
+<text x="236" y="262" font-size="13" fill="#c33" text-anchor="end" font-weight="bold">Level 20 cm</text>
+<text x="236" y="279" font-size="13" fill="#c33" text-anchor="end" font-weight="bold">above the hole</text>
+<path d="M242,240 L242,228" fill="none" stroke="#c33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<path d="M242,290 L242,309" fill="none" stroke="#c33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<circle cx="320" cy="311" r="4" fill="#0b5cad" stroke="#0b5cad" stroke-width="1"/>
+<text x="340" y="332" font-size="13" fill="#222" text-anchor="start" font-weight="bold">1 mm hole</text>
+<circle cx="320" cy="325" r="3" fill="#0b5cad" stroke="#0b5cad" stroke-width="1"/>
+<circle cx="320" cy="345" r="3" fill="#0b5cad" stroke="#0b5cad" stroke-width="1"/>
+<circle cx="320" cy="365" r="3" fill="#0b5cad" stroke="#0b5cad" stroke-width="1"/>
+<circle cx="320" cy="385" r="3" fill="#0b5cad" stroke="#0b5cad" stroke-width="1"/>
+<rect x="265" y="395" width="110" height="125" rx="0" fill="#fff" stroke="#333" stroke-width="2.5" />
+<rect x="267" y="455" width="106" height="63" rx="0" fill="#cfe6f7" stroke="none" stroke-width="0" />
+<rect x="330" y="447" width="34" height="16" rx="3" fill="#d9b98a" stroke="#7a5a3a" stroke-width="2" />
+<path d="M347,447 L347,345" fill="none" stroke="#7a5a3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M347,352 L357,352" fill="none" stroke="#7a5a3a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M347,366 L357,366" fill="none" stroke="#7a5a3a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M347,380 L357,380" fill="none" stroke="#7a5a3a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M347,394 L357,394" fill="none" stroke="#7a5a3a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M347,408 L357,408" fill="none" stroke="#7a5a3a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M347,422 L357,422" fill="none" stroke="#7a5a3a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M347,436 L357,436" fill="none" stroke="#7a5a3a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M392,460 L392,410" fill="none" stroke="#2e7d32" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agreen)" />
+<text x="405" y="440" font-size="14" fill="#2e7d32" text-anchor="start" font-weight="bold">Float and scale</text>
+<text x="405" y="458" font-size="14" fill="#2e7d32" text-anchor="start" font-weight="bold">rise evenly</text>
+<text x="250" y="470" font-size="14" fill="#222" text-anchor="end" font-weight="bold">Straight cylinder,</text>
+<text x="250" y="488" font-size="14" fill="#222" text-anchor="end" font-weight="bold">same width throughout</text>
+<text x="660" y="120" font-size="15" fill="#0b5cad" text-anchor="middle" font-weight="bold">About 3.3 L an hour</text>
+<text x="660" y="145" font-size="13" fill="#444" text-anchor="middle">Without the overflow:</text>
+<text x="660" y="162" font-size="13" fill="#444" text-anchor="middle">at a quarter of the depth</text>
+<text x="660" y="179" font-size="13" fill="#444" text-anchor="middle">the flow is only half</text>
+<text x="255" y="92" font-size="13" fill="#444" text-anchor="start">Give slightly more than flows out</text>
+</svg>

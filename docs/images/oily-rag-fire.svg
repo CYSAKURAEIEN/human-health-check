@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" role="img" aria-label="油布的三种放法" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>桐油、亚麻籽油的油布会自己着火</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="400.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">桐油、亚麻籽油的油布会自己着火</text>
+<rect x="20" y="55" width="240" height="350" rx="8" fill="#fafafa" stroke="#c33" stroke-width="2" />
+<text x="140" y="84" font-size="17" fill="#c33" text-anchor="middle" font-weight="bold">❌ 揉成一团</text>
+<rect x="280" y="55" width="240" height="350" rx="8" fill="#fafafa" stroke="#2e7d32" stroke-width="2" />
+<text x="400" y="84" font-size="17" fill="#2e7d32" text-anchor="middle" font-weight="bold">✓ 单层摊开</text>
+<rect x="540" y="55" width="240" height="350" rx="8" fill="#fafafa" stroke="#2e7d32" stroke-width="2" />
+<text x="660" y="84" font-size="17" fill="#2e7d32" text-anchor="middle" font-weight="bold">✓ 泡在水里</text>
+<path d="M70,290 Q60,240 100,235 Q110,200 150,215 Q195,205 200,245 Q225,265 205,292 Z" fill="#c9a26b" stroke="#7a5a3a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M95,265 Q130,240 170,262 M110,285 Q150,262 190,280" fill="none" stroke="#7a5a3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="140" cy="262" r="20" fill="#f39a3a" stroke="#c33" stroke-width="2"/>
+<path d="M110,205 Q100,185 110,168 Q120,150 110,130" fill="none" stroke="#888" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M140,205 Q130,185 140,168 Q150,150 140,130" fill="none" stroke="#888" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M172,205 Q162,185 172,168 Q182,150 172,130" fill="none" stroke="#888" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="140" y="325" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">热量积在里面</text>
+<text x="140" y="343" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">几小时后自己</text>
+<text x="140" y="361" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">冒烟、起火</text>
+<path d="M300,150 L500,150" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M305,150 L305,290 M495,150 L495,290" fill="none" stroke="#7a5a3a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320,150 L390,150 L386,225 Q355,215 324,228 Z" fill="#e8d3a8" stroke="#7a5a3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M410,150 L480,150 L476,225 Q445,215 414,228 Z" fill="#e8d3a8" stroke="#7a5a3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M285,290 L515,290" fill="none" stroke="#7a5a3a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M355,140 L355,112" fill="none" stroke="#0b5cad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<path d="M445,140 L445,112" fill="none" stroke="#0b5cad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<text x="400" y="325" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">室外,不重叠,</text>
+<text x="400" y="343" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">离开房子,</text>
+<text x="400" y="361" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">晾到发硬</text>
+<rect x="590" y="170" width="140" height="120" rx="6" fill="#e4e4e4" stroke="#333" stroke-width="3" />
+<rect x="594" y="200" width="132" height="86" rx="0" fill="#cfe6f7" stroke="none" stroke-width="0" />
+<rect x="580" y="155" width="160" height="16" rx="4" fill="#bbb" stroke="#333" stroke-width="2.5" />
+<path d="M650,155 Q660,140 672,155" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M620,270 Q625,245 655,250 Q690,240 700,270 Z" fill="#c9a26b" stroke="#7a5a3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="660" y="325" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">带盖铁桶装水</text>
+<text x="660" y="343" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">没有空气,</text>
+<text x="660" y="361" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">就不会发热</text>
+</svg>

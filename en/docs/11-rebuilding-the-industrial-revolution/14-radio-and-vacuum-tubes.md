@@ -519,7 +519,8 @@ Labour: at least 3 trained operators in shifts for one station;
 ## Related chapters
 
 - ⏮️ [Internal combustion engines and petroleum](13-internal-combustion-engines-and-petroleum.md) - Engines and fuel
-- ⏭️ [From technology to industry](12-from-technology-to-industry.md) - Division of labour, standards, drawings and apprentices
+- ⏭️ [Clocks and timekeeping](15-clocks-and-timekeeping.md) - What keeps the agreed listening times right
+- 🔗 [From technology to industry](12-from-technology-to-industry.md) - Division of labour, standards, drawings and apprentices
 - 🔗 [Batteries and electromagnetism](09-batteries-and-electromagnetism.md) - Batteries, coils, galvanometers, wire telegraph
 - 🔗 [Power systems and applications](11-power-systems-and-applications.md) - Carbon-filament lamps, glass seals, pumping, telephones
 - 🔗 [Electrical engineering and electronics](../09-advanced-science-and-engineering/02-electrical-engineering-and-electronics.md) - Oscillating circuits, modulation, diodes, transistors

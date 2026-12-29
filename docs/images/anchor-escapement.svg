@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-label="锚式擒纵机构" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>锚式擒纵: 一格一格地放行</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="400.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">锚式擒纵: 一格一格地放行</text>
+<path d="M321.4,226.3 L337.9,200.2 L337.7,226.2 L347.3,227.2 L368.8,205.1 L363.3,230.6 L372.4,233.5 L398.1,216.3 L387.4,240.1 L395.7,244.8 L424.4,233.4 L409.0,254.4 L416.1,260.8 L446.6,255.6 L427.1,272.9 L432.8,280.7 L463.7,281.9 L441.0,294.8 L445.0,303.5 L474.9,311.2 L450.1,319.1 L452.1,328.5 L479.8,342.1 L453.9,344.7 L453.9,354.3 L478.2,373.5 L452.3,370.6 L450.3,380.0 L470.0,403.8 L445.3,395.6 L441.5,404.4 L455.8,431.7 L433.3,418.6 L427.7,426.3 L436.1,456.1 L416.8,438.6 L409.7,445.0 L411.7,475.8 L396.5,454.7 L388.2,459.5 L383.8,490.0 L373.3,466.2 L364.2,469.2 L353.5,498.2 L348.2,472.7 L338.6,473.7 L322.1,499.8 L322.3,473.8 L312.7,472.8 L291.2,494.9 L296.7,469.4 L287.6,466.5 L261.9,483.7 L272.6,459.9 L264.3,455.2 L235.6,466.6 L251.0,445.6 L243.9,439.2 L213.4,444.4 L232.9,427.1 L227.2,419.3 L196.3,418.1 L219.0,405.2 L215.0,396.5 L185.1,388.8 L209.9,380.9 L207.9,371.5 L180.2,357.9 L206.1,355.3 L206.1,345.7 L181.8,326.5 L207.7,329.4 L209.7,320.0 L190.0,296.2 L214.7,304.4 L218.5,295.6 L204.2,268.3 L226.7,281.4 L232.3,273.7 L223.9,243.9 L243.2,261.4 L250.3,255.0 L248.3,224.2 L263.5,245.3 L271.8,240.5 L276.2,210.0 L286.7,233.8 L295.8,230.8 L306.5,201.8 L311.8,227.3 Z" fill="#f0d890" stroke="#8a6a1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="330" cy="350" r="95" fill="#fff" stroke="#8a6a1a" stroke-width="1.8"/>
+<circle cx="330" cy="350" r="12" fill="#8a6a1a" stroke="#333" stroke-width="1.5"/>
+<path d="M330.0,362.0 L330.0,445.0" fill="none" stroke="#8a6a1a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M319.6,344.0 L247.7,302.5" fill="none" stroke="#8a6a1a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M340.4,344.0 L412.3,302.5" fill="none" stroke="#8a6a1a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330,138.5 m-14,6 L210,220 L214,252 L232,238 L326,172.5 L334,172.5 L428,224 L438,230 L452,214 L344,144.5 Z" fill="#c9ced6" stroke="#333" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="330" cy="138.5" r="10" fill="#333" stroke="#333" stroke-width="1"/>
+<path d="M330,138.5 L356,76.5" fill="none" stroke="#7a5a3a" stroke-width="0.01" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M270,518 A178,178 0 0,1 162,410" fill="none" stroke="#c33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<text x="60" y="520" font-size="14" fill="#c33" text-anchor="start" font-weight="bold">重锤推着轮子转</text>
+<path d="M330,350 L330,138.5" fill="none" stroke="#0b5cad" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="334" y="284" width="62" height="20" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="338" y="299" font-size="14" fill="#0b5cad" text-anchor="start" font-weight="bold">约1.41 R</text>
+<path d="M330,350 L224,244 M330,350 L436,244" fill="none" stroke="#2e7d32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="264" y="380" width="132" height="22" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="330" y="396" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">90°,约7.5个齿</text>
+<text x="190" y="110" font-size="16" fill="#333" text-anchor="middle" font-weight="bold">锚</text>
+<path d="M212,112 L290,150" fill="none" stroke="#555" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<text x="110" y="205" font-size="14" fill="#333" text-anchor="middle" font-weight="bold">左爪: 落住一个齿</text>
+<path d="M165,215 L210,238" fill="none" stroke="#555" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<text x="500" y="190" font-size="14" fill="#333" text-anchor="start" font-weight="bold">右爪: 刚放走一个齿</text>
+<path d="M495,205 L456,222" fill="none" stroke="#555" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<text x="330" y="72" font-size="14" fill="#333" text-anchor="middle" font-weight="bold">锚轴,和摆一起晃</text>
+<path d="M330,82 L330,124" fill="none" stroke="#555" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<rect x="545" y="275" width="235" height="235" rx="8" fill="#f7f9fc" stroke="#0b5cad" stroke-width="1.5" />
+<text x="662" y="300" font-size="14" fill="#0b5cad" text-anchor="middle" font-weight="bold">摆来回一次(2秒)</text>
+<text x="560" y="328" font-size="14" fill="#222" text-anchor="start">1 右摆: 右爪抬起,</text>
+<text x="560" y="346" font-size="14" fill="#222" text-anchor="start">   齿落在左爪(&quot;嘀&quot;)</text>
+<text x="560" y="364" font-size="14" fill="#222" text-anchor="start">2 齿推一下爪面,</text>
+<text x="560" y="382" font-size="14" fill="#222" text-anchor="start">   摆得到一点力</text>
+<text x="560" y="400" font-size="14" fill="#222" text-anchor="start">3 左摆: 左爪抬起,</text>
+<text x="560" y="418" font-size="14" fill="#222" text-anchor="start">   齿落在右爪(&quot;嗒&quot;)</text>
+<text x="662" y="456" font-size="15" fill="#c33" text-anchor="middle" font-weight="bold">走一个齿 × 30齿</text>
+<text x="662" y="475" font-size="15" fill="#c33" text-anchor="middle" font-weight="bold">= 1分钟一圈</text>
+</svg>

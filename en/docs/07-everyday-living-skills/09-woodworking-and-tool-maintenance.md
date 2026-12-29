@@ -197,7 +197,7 @@ For joining table and chair legs to rails:
 
 *Figure: top, exploded view, assembled joint and end view of the tenon; bottom, the five steps*
 
-For the knots used in lashing, see [Basic survival skills – Cordage](../03-wilderness-survival/00-basic-survival-skills.md#cordage).
+For the knots used in lashing, see [Basic survival skills – Cordage](../03-wilderness-survival/00-basic-survival-skills.md#cordage). For choosing and making glue when there is no white glue, see [Glue, paint and dyes – Choose the right glue first](24-glue-paint-dyes-and-recycling-plastics-and-rubber.md#choose-the-right-glue-first); for tung oil and rags that catch fire, see [☠️ Oily rags catch fire by themselves](24-glue-paint-dyes-and-recycling-plastics-and-rubber.md#-oily-rags-catch-fire-by-themselves).
 
 ---
 

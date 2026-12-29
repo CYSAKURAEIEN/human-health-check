@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 455" width="800" height="455" role="img" aria-label="时差曲线" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>一年里太阳正午是钟表的几点</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="400.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">一年里太阳正午是钟表的几点</text>
+<path d="M80,354.0 L760,354.0" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="359.0" font-size="13" fill="#444" text-anchor="end">11:45</text>
+<path d="M80,311.0 L760,311.0" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="316.0" font-size="13" fill="#444" text-anchor="end">11:50</text>
+<path d="M80,268.0 L760,268.0" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="273.0" font-size="13" fill="#444" text-anchor="end">11:55</text>
+<path d="M80,225.0 L760,225.0" fill="none" stroke="#222" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="230.0" font-size="13" fill="#444" text-anchor="end">12:00</text>
+<path d="M80,182.0 L760,182.0" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="187.0" font-size="13" fill="#444" text-anchor="end">12:05</text>
+<path d="M80,139.0 L760,139.0" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="144.0" font-size="13" fill="#444" text-anchor="end">12:10</text>
+<path d="M80,96.0 L760,96.0" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="101.0" font-size="13" fill="#444" text-anchor="end">12:15</text>
+<path d="M80.0,80 L80.0,395" fill="none" stroke="#eee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="108.87671232876713" y="414" font-size="13" fill="#444" text-anchor="middle">1月</text>
+<path d="M137.8,80 L137.8,395" fill="none" stroke="#eee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="163.83561643835617" y="414" font-size="13" fill="#444" text-anchor="middle">2月</text>
+<path d="M189.9,80 L189.9,395" fill="none" stroke="#eee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="218.79452054794518" y="414" font-size="13" fill="#444" text-anchor="middle">3月</text>
+<path d="M247.7,80 L247.7,395" fill="none" stroke="#eee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="275.6164383561644" y="414" font-size="13" fill="#444" text-anchor="middle">4月</text>
+<path d="M303.6,80 L303.6,395" fill="none" stroke="#eee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="332.43835616438355" y="414" font-size="13" fill="#444" text-anchor="middle">5月</text>
+<path d="M361.3,80 L361.3,395" fill="none" stroke="#eee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="389.26027397260276" y="414" font-size="13" fill="#444" text-anchor="middle">6月</text>
+<path d="M417.2,80 L417.2,395" fill="none" stroke="#eee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="446.0821917808219" y="414" font-size="13" fill="#444" text-anchor="middle">7月</text>
+<path d="M475.0,80 L475.0,395" fill="none" stroke="#eee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="503.83561643835617" y="414" font-size="13" fill="#444" text-anchor="middle">8月</text>
+<path d="M532.7,80 L532.7,395" fill="none" stroke="#eee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="560.6575342465754" y="414" font-size="13" fill="#444" text-anchor="middle">9月</text>
+<path d="M588.6,80 L588.6,395" fill="none" stroke="#eee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="617.4794520547946" y="414" font-size="13" fill="#444" text-anchor="middle">10月</text>
+<path d="M646.4,80 L646.4,395" fill="none" stroke="#eee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="674.3013698630137" y="414" font-size="13" fill="#444" text-anchor="middle">11月</text>
+<path d="M702.2,80 L702.2,395" fill="none" stroke="#eee" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="731.1232876712329" y="414" font-size="13" fill="#444" text-anchor="middle">12月</text>
+<path d="M81.9,197.2 L87.5,185.1 L93.0,173.6 L98.6,162.7 L104.2,152.6 L109.8,143.2 L115.4,134.7 L121.0,127.1 L126.6,120.6 L132.2,115.0 L137.8,110.5 L143.3,107.0 L148.9,104.6 L154.5,103.3 L160.1,102.9 L165.7,103.5 L171.3,105.1 L176.9,107.5 L182.5,110.8 L188.1,114.9 L193.6,119.6 L199.2,125.0 L204.8,131.0 L210.4,137.5 L216.0,144.4 L221.6,151.6 L227.2,159.1 L232.8,166.7 L238.4,174.5 L243.9,182.3 L249.5,190.0 L255.1,197.6 L260.7,205.0 L266.3,212.1 L271.9,218.9 L277.5,225.3 L283.1,231.2 L288.7,236.6 L294.2,241.4 L299.8,245.6 L305.4,249.1 L311.0,252.0 L316.6,254.1 L322.2,255.6 L327.8,256.2 L333.4,256.2 L339.0,255.4 L344.5,253.9 L350.1,251.7 L355.7,248.9 L361.3,245.5 L366.9,241.6 L372.5,237.1 L378.1,232.3 L383.7,227.2 L389.3,221.8 L394.8,216.2 L400.4,210.6 L406.0,205.0 L411.6,199.5 L417.2,194.2 L422.8,189.3 L428.4,184.7 L434.0,180.5 L439.6,176.9 L445.2,173.9 L450.7,171.5 L456.3,169.8 L461.9,168.8 L467.5,168.6 L473.1,169.1 L478.7,170.5 L484.3,172.6 L489.9,175.5 L495.5,179.1 L501.0,183.5 L506.6,188.6 L512.2,194.4 L517.8,200.7 L523.4,207.7 L529.0,215.2 L534.6,223.1 L540.2,231.4 L545.8,240.0 L551.3,248.9 L556.9,258.0 L562.5,267.2 L568.1,276.4 L573.7,285.6 L579.3,294.6 L584.9,303.5 L590.5,312.1 L596.1,320.3 L601.6,328.0 L607.2,335.3 L612.8,342.0 L618.4,348.0 L624.0,353.2 L629.6,357.7 L635.2,361.3 L640.8,364.0 L646.4,365.7 L651.9,366.4 L657.5,366.1 L663.1,364.7 L668.7,362.2 L674.3,358.6 L679.9,353.9 L685.5,348.2 L691.1,341.4 L696.7,333.6 L702.2,324.8 L707.8,315.2 L713.4,304.8 L719.0,293.7 L724.6,282.0 L730.2,269.9 L735.8,257.4 L741.4,244.6 L747.0,231.8 L752.5,219.0 L758.1,206.4" fill="none" stroke="#c33" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="158.24657534246575" cy="102.88000000000001" r="5" fill="#fff" stroke="#0b5cad" stroke-width="2.5"/>
+<text x="158.24657534246575" y="90.88000000000001" font-size="14" fill="#0b5cad" text-anchor="middle" font-weight="bold">2月11日 约12:14</text>
+<circle cx="651.945205479452" cy="366.03999999999996" r="5" fill="#fff" stroke="#0b5cad" stroke-width="2.5"/>
+<text x="651.945205479452" y="390.03999999999996" font-size="14" fill="#0b5cad" text-anchor="middle" font-weight="bold">11月3日 约11:44</text>
+<circle cx="275.6164383561644" cy="225.0" r="5" fill="#fff" stroke="#0b5cad" stroke-width="2.5"/>
+<text x="301.6164383561644" y="215.0" font-size="14" fill="#0b5cad" text-anchor="middle" font-weight="bold">4月15日</text>
+<circle cx="387.39726027397256" cy="225.0" r="5" fill="#fff" stroke="#0b5cad" stroke-width="2.5"/>
+<text x="365.39726027397256" y="215.0" font-size="14" fill="#0b5cad" text-anchor="middle" font-weight="bold">6月14日</text>
+<circle cx="534.5753424657535" cy="225.0" r="5" fill="#fff" stroke="#0b5cad" stroke-width="2.5"/>
+<text x="564.5753424657535" y="215.0" font-size="14" fill="#0b5cad" text-anchor="middle" font-weight="bold">9月1日</text>
+<circle cx="748.8219178082192" cy="225.0" r="5" fill="#fff" stroke="#0b5cad" stroke-width="2.5"/>
+<text x="714.8219178082192" y="215.0" font-size="14" fill="#0b5cad" text-anchor="middle" font-weight="bold">12月25日</text>
+<text x="560" y="100" font-size="13" fill="#444" text-anchor="middle">线在上面: 太阳正午偏晚</text>
+<text x="240" y="350" font-size="13" fill="#444" text-anchor="middle">线在下面: 太阳正午偏早</text>
+<text x="420" y="440" font-size="13" fill="#222" text-anchor="middle">东经120°处;往西每差1°再晚4分钟,往东每差1°早4分钟</text>
+<text x="420" y="58" font-size="13" fill="#555" text-anchor="middle">太阳到正南方时,北京时间是几点</text>
+</svg>

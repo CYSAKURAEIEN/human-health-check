@@ -1333,6 +1333,7 @@ For apprenticeship, technical records and workshop organisation, see [From Techn
 - 🔗 [Engineering Mechanics and Materials - Machine elements](../09-advanced-science-and-engineering/01-engineering-mechanics-and-materials.md#11-machine-elements) - bearings, gears, threads
 - 🔗 [Technology Rebuilding Roadmap - Precision machining](../09-advanced-science-and-engineering/00-technology-rebuilding-roadmap.md#32-precision-machining-the-mother-machine-of-machines) - why precision machining is the bottleneck
 - 🔗 [Rebuilding Measurement Standards](../08-basic-science/09-rebuilding-measurement-standards.md) - where the metre and the kilogram come from
+- 🔗 [Clocks and Timekeeping](15-clocks-and-timekeeping.md) - the first precision machine, made with files and a dividing plate
 
 ---
 
