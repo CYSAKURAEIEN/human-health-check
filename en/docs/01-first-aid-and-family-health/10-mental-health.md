@@ -7,6 +7,7 @@
 - [Grief](#grief)
 - [Psychological care for children](#psychological-care-for-children)
 - [Looking after yourself under long-term stress](#looking-after-yourself-under-long-term-stress)
+- [Cannot sleep: insomnia](#cannot-sleep-insomnia)
 - [Giving up smoking and drinking](#giving-up-smoking-and-drinking)
 - [When professional help is needed](#when-professional-help-is-needed)
 
@@ -247,6 +248,67 @@ During long rebuilding after a disaster, shortages, or caring for someone who is
 
 ---
 
+## Cannot sleep: insomnia
+
+A few bad nights are common and pass with the strain that caused them. Only **at least 3 bad nights a week for more than 3 months** is called chronic insomnia. What works best for it is not sleeping pills but changing the habits that keep you awake in bed. Most adults need 7-8 hours a day; some people naturally sleep less, and if they are lively by day there is nothing to worry about.
+
+### First look for the cause
+
+```
+- Pain, itching, cough, heartburn, breathlessness, passing urine many times at night → treat that first
+- Medicines: cold remedies with ephedrine-type drugs, steroids, diuretics taken in the evening → ask the doctor about changing the time
+- Tea, coffee, cola: even within 6 hours before bed they shorten sleep; sensitive people stop after midday
+- Alcohol: you fall asleep fast but wake in the second half of the night; the more you drink, the worse you sleep
+- An overactive thyroid, hot flushes of the menopause, depression and anxiety may all first show as sleeplessness
+
+⚠️ Loud snoring, choking or stopping breathing while asleep, falling asleep sitting up by day
+   → may be sleep apnoea and needs a hospital check; such people must not take sleeping pills on their own
+⚠️ Hardly any sleep for days, yet full of energy, talking a lot, spending wildly → see a psychiatrist soon
+```
+
+### Learning to sleep again
+
+```
+Do these every day for 4-8 weeks:
+1. Get up at the same time every day, weekends too, however the night went
+2. Go to bed only when sleepy. The bed is for sleep: no phone, no eating, no worrying in bed
+3. Still awake after about 20 minutes (by feel, do not watch the clock) → get up, go elsewhere,
+   do something quiet in dim light; go back when sleepy. Several times a night is fine
+4. Do not make up sleep by day; if you must, nap before 3 pm and for no more than 30 minutes
+5. Get sunlight and work by day; stop heavy work and upsetting matters 1-2 hours before bed
+6. Write worries on paper with the step you will take tomorrow, then close the book
+7. Keep the room dark, quiet and cool; without electricity, an eye mask and earplugs help a lot
+```
+
+```
+If that is not enough, add "squeezing the time in bed":
+- First keep a record for a week: when you went to bed, when you got up, how long you really slept
+- If you sleep only 6 hours on average, stay in bed only 6 hours
+  (for example bed at midnight, up at 6). ❌ Never less than 5 hours
+- Over a week, asleep for more than 85% of the time in bed → go to bed 15 minutes earlier
+  less than 80% → go to bed 15 minutes later; in between, change nothing
+You will be sleepier for the first week or two: no driving, no working at height, no saws
+❌ People with epilepsy, bipolar disorder or sleepwalking, and pregnant women, must not do this on their own
+```
+
+![What to do when awake at night: after about 20 minutes awake get up, do something quiet elsewhere in dim light, go back when sleepy; get up at the same time every day however you slept](../../images/sleep-loop.svg)
+
+*Figure: do not lie there forcing sleep; go back only when sleepy, and keep the getting-up time the same every day*
+
+### Sleeping pills
+
+```
+- Only for a short time and under a doctor. Taken often they work less and less, and stopping makes sleep worse
+- Older people fall and become confused on them; do not drive
+☠️ Never with alcohol or opioid painkillers: breathing can stop
+☠️ After several weeks of use do not stop suddenly: it can cause seizures. Agree a slow reduction with the doctor
+❌ Do not use other people's sleeping pills, and do not take allergy tablets every day as sleeping pills
+```
+
+For medicine stocks and the dangers of stopping suddenly see [Chronic medication stockpile](08-chronic-medication-stockpile.md#the-most-dangerous-medicines-to-stop-suddenly). If you cannot sleep and life feels pointless, see [Suicide risk](#suicide-risk-recognition-and-response) above and call 12356.
+
+---
+
 ## Giving up smoking and drinking
 
 In disasters and long hardship many people smoke and drink more and more; others are forced to stop suddenly because supplies run out. Stopping smoking is unpleasant but not dangerous. **Someone who has drunk heavily for a long time and stops suddenly may die.** So first work out which it is, then act.
@@ -439,6 +501,7 @@ In any of the following situations, seek professional help as soon as possible (
 8. Still seriously disrupting life after more than 1 month: seek professional help
 9. People who have long drunk heavily or taken sleeping pills must not stop suddenly: seizures and confusion may follow, so see a doctor first; seizures or confusion → 120
 10. Smoking can be stopped at once: set a day and stop in one go; the first week is the hardest; quit-smoking helpline 400-808-5531
+11. Cannot sleep: get up at the same time every day, go to bed only when sleepy, get up if awake for about 20 minutes; never less than 5 hours in bed; loud snoring with choking needs a check
 ```
 
 ---

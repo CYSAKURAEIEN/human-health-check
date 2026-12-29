@@ -7,6 +7,7 @@ The biggest killer in a fire is usually not the flames but the smoke: most fire 
 - [Forest fires](#forest-fires)
 - [Electrical fires](#electrical-fires)
 - [Gas fires](#gas-fires)
+- [Volunteer community fire team](#volunteer-community-fire-team)
 
 ---
 
@@ -1071,6 +1072,102 @@ Fire at the valve or hose of an LPG cylinder:
 
 ---
 
+## Volunteer community fire team
+
+In a town where the engine comes within minutes, a volunteer team covers the first few minutes; in mountain villages, on islands, or on days when no engine can come, it is all there is. **Its skill is not putting out big fires but finding fire early, calling people fast, knocking down small fires and keeping the fire from the next house.**
+
+```
+⚠️ Rules fixed beforehand:
+- If 119 can be reached, call first; a volunteer team does not replace the fire service
+- Without breathing apparatus nobody enters a room with thick smoke; help people only from outside, by shouting, knocking and breaking windows
+- Roof burning through, leaning walls, gas cylinders in the fire: everyone back beyond 1.5 times the height of the building
+- When the leader says out, everyone goes, without argument
+- Minors, pregnant women and people with heart or lung disease stay off the fire line; they can carry messages, count heads and bring water
+```
+
+### People and roles
+
+China's standard for a neighbourhood micro fire station is 1 leader plus at least 5 members, aiming to arrive within 3 minutes of the call. A village can start from the same numbers, with one team for every 20-30 households.
+
+| Role | People | What they do |
+|------|------|------|
+| Leader | 1 | Watches the wind and the way out, decides to fight or withdraw, does not fight the fire in person |
+| Firefighters | 2-3 | Extinguisher, hose or buckets, always in pairs |
+| Power and gas | 1 | Throws the main switch, shuts the gas valve |
+| Evacuation and roll-call | 2 | Knock at every door, count people against the list at the meeting point |
+| Water supply | Everyone else | Pump, pass buckets, connect hoses |
+| Guide and messenger | 1 | Calls 119, meets the engine at the road |
+| First aid | 1-2 | Cool burns, watch over people who breathed smoke |
+
+### Equipment and water
+
+```
+Kept together for each team, with a list on the wall and keys held by two people:
+- [ ] At least 4 ABC dry powder or water-based extinguishers
+- [ ] At least 20 buckets (never borrowed for other work), long-handled dippers, a ladder
+- [ ] Hand pump or petrol pump, hoses, nozzle; run it once a month
+- [ ] Axe, crowbar, long pole with a hook (to pull off burning thatch and boards)
+- [ ] 2-3 boxes of sand, shovels; a thick cotton quilt or fire blanket
+- [ ] Whistle, gong, loudhailer, head torches, gloves, long-sleeved cotton jackets, helmets
+- [ ] List of households: how many people, who cannot walk, where the gas cylinders are
+
+Water: beside each group of houses keep a tank that is never used for anything else
+  Work it out: 100 L a minute for 30 minutes = 3000 L = 3 m³
+  Protect it from frost (straw mats, a hole kept open in the ice); ⚠️ cover and fence it so that children cannot fall in
+Road: the engine must be able to get in; no firewood, straw or parked vehicles at the entrance
+```
+
+### When the alarm comes
+
+```
+1. Shout, beat the gong, call 119: where, what is burning, whether anyone is trapped
+2. The leader first walks round and looks: anyone inside? Which way is it spreading? Gas cylinders, wires, oil?
+3. Cut power and gas, and at the same time wake the houses on both sides and downwind
+4. Fighting it:
+   - A small fire just started (a pan, a bed): extinguisher, water, quilt; if not out in 1-2 minutes, get out and shut the door
+   - A whole room alight: do not go in; put water through doors and windows from outside
+   - This building cannot be saved: put everything into saving the next one. Wet its walls and roof,
+     clear away the firewood and sheds in between; post someone to watch the roof for flying embers
+5. Afterwards: rake open and soak the ashes, leave a watch until the next day; let nobody in until the building has been checked
+6. Count everyone that night and write down what happened: cause, time of arrival, what was missing
+```
+
+Oil pans, live electricity and gas fires each need different handling, see the sections above; for the uses of sand and dry powder see [Using a fire extinguisher](#using-a-fire-extinguisher).
+
+### Passing water
+
+Without a pump, pass water in two lines:
+
+```
+- One line passes full buckets forward, the other passes empty ones back; weaker people can stand in the return line
+- People do not walk, they only turn; each stands about 1.5-2 m from the next: for 30 m, about 15-20 people a line
+- Fill buckets only seven tenths (about 7 L); full ones spill and tire people quickly
+- When it runs well, about 10-20 buckets a minute, or about 70-140 L
+- Only 1-2 strong people in thick clothing throw water at the end; change them after about 10 minutes
+```
+
+A small foot or hand pump with three people (one at the nozzle, one pumping, one refilling) gives only about 3-8 L a minute, but it reaches far and hits the right spot, and on a fire just started it needs far less water than throwing buckets.
+
+![Two bucket lines: one passes buckets seven tenths full, the other passes empty ones back; people stand still about 1.5-2 m apart; the leader watches the wind and the way out, and others guard the neighbour's house downwind](../../images/bucket-line.svg)
+
+*Figure: the buckets move, the people do not; if this house cannot be saved, save the next one*
+
+### Training
+
+```
+Once a month, about 1 hour each time:
+- Everyone has used an extinguisher at least once (use ones about to expire)
+- Find the way out of a house blindfolded along the wall (no real smoke)
+- Time it from the gong to the first bucket in place, and get faster each time
+Every three months a drill for the whole village: hold one in the middle of the night too
+Twice a year go from house to house: chimneys, wiring, stoves, woodpiles, gas hoses, alarms
+At harvest, New Year and in high wind: people take turns to walk the village at night and check stoves and ashes
+```
+
+For duty rotas see [Community safety - watches and patrols](../07-everyday-living-skills/21-community-safety-and-disputes.md#watches-and-patrols), for burns and smoke see [After you get out: burns and smoke inhalation](#after-you-get-out-burns-and-smoke-inhalation), for firebreaks in woodland [Firewood and woodland management](../04-farming-and-animal-husbandry/09-firewood-and-woodland-management.md#protecting-the-forest).
+
+---
+
 ## 📝 Key points
 
 ### Seven rules for escaping a fire
@@ -1129,6 +1226,8 @@ In a nutshell:
   valve, call for help from outside
 - Forest fire: go into the wind, towards burnt ground and open spaces; do not run uphill
 - After escaping: anyone who inhaled smoke or was burnt must see a doctor
+- Volunteer fire team: call first, never enter thick smoke without breathing apparatus; if this house
+  cannot be saved, save the next one
 
 Principle:
 Life comes first!

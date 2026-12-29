@@ -357,6 +357,8 @@ ice house, insulated with thick layers of straw and sawdust
 As ice melts it absorbs a great deal of heat, and its temperature stays at 0°C
 ```
 
+For cutting ice, building an ice house and making an icebox see [Food processing and preservation - ice houses](../07-everyday-living-skills/01-food-processing-and-preservation.md#ice-houses-and-keeping-things-cold).
+
 ### 7.3 Compression refrigeration and heat pumps
 
 ```

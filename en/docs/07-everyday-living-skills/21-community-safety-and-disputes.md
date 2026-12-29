@@ -128,7 +128,7 @@ If you see something suspicious:
 ❌ Do not take knives or sticks to "teach them a lesson": it makes the conflict worse, and you may be badly hurt and held legally responsible
 ```
 
-For rotas see [Record-keeping, Trade and Division of Labour - Organising work](13-record-keeping-trade-and-division-of-labour.md#organising-work); for walkie-talkies see [Emergency Communication and Family Reunification - Walkie-talkies](../02-disaster-response/06-emergency-communication-and-family-reunification.md#walkie-talkies).
+For rotas see [Record-keeping, Trade and Division of Labour - Organising work](13-record-keeping-trade-and-division-of-labour.md#organising-work); for walkie-talkies see [Emergency Communication and Family Reunification - Walkie-talkies](../02-disaster-response/06-emergency-communication-and-family-reunification.md#walkie-talkies); if a fire is found at night see [Volunteer community fire team](../02-disaster-response/04-fire.md#volunteer-community-fire-team).
 
 ---
 

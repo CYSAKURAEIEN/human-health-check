@@ -5,6 +5,8 @@
 - [What to teach first](#what-to-teach-first)
 - [Teaching children and adults to read](#teaching-children-and-adults-to-read)
 - [Teaching arithmetic](#teaching-arithmetic)
+- [Teaching drawing](#teaching-drawing)
+- [Learning a foreign language](#learning-a-foreign-language)
 - [How to teach a craft](#how-to-teach-a-craft)
 - [Running a small school](#running-a-small-school)
 - [Music, games and sport](#music-games-and-sport)
@@ -110,6 +112,83 @@ Teaching adults:
 ```
 
 For mathematics see [Mathematics](../08-basic-science/01-mathematics.md); for the abacus see [Computing and Information – Abacus](../09-advanced-science-and-engineering/08-computing-and-information.md#11-the-abacus).
+
+---
+
+## Teaching drawing
+
+Whether a drawing looks lifelike does not matter; what matters is that **someone else can make the thing from it**. For a person who can sketch, one sheet of paper replaces an hour of talking.
+
+```
+Train the hand first (10 minutes at a time, for a week):
+1. Straight lines without a ruler: mark two points, look at the end point, draw in one stroke
+2. Squares, circles, ellipses: the rim of a cup seen at an angle is an ellipse; draw a light box first and fit the circle into it
+3. See everything as blocks, cylinders and cones put together
+
+Proportion: stretch out the arm, use the pencil as a ruler, shut one eye, measure how many times the width goes into the height, and draw that
+```
+
+```
+A sketch for making things needs six items:
+1. The view from straight in front (not at an angle)
+2. The view cut open: hatch the material that is cut; thickness and joints are then clear at a glance
+3. Sizes: only numbers really measured, with units; overall length, position of holes, thickness
+4. Enlarged details: joints, tenons and threads drawn separately and large
+5. Words with arrows: which material, which step first, where mistakes are easy
+6. Scale or something for comparison (a hand or a ruler beside it), the date and who drew it
+
+Check: show it to someone who has never seen the thing and let them say what each part is; redraw whatever they get wrong
+```
+
+```
+Plants, wounds, land: colour, size, smell, place and date written beside the drawing are more useful than likeness
+Maps: fix north first, measure distance in paces, mark water, roads, bridges and dangers, and write how many metres 1 cm stands for
+```
+
+![A sketch others can work from: front view, section and enlarged detail of a clay mug, with sizes, material, something for comparison and the date](../../images/explain-sketch.svg)
+
+*Figure: front, section, sizes, details, words, comparison - with all six, others can make it*
+
+Machine parts need three views, see [From craft to industry - how to draw](../11-rebuilding-the-industrial-revolution/12-from-technology-to-industry.md#53-how-to-draw-three-views); without pen and ink see [Pottery, glass and papermaking - ink and writing](11-pottery-glass-and-papermaking.md#ink-and-writing).
+
+---
+
+## Learning a foreign language
+
+People of the next village or country, foreign books and manuals, rescue teams and traders may all use another language. A community should have at least two people who know a foreign language; minority languages and sign language count too.
+
+```
+How much is enough:
+- About 50 sentences: ask the way, buy and sell, call for help
+- The 1000 commonest words: about seven or eight tenths of the words in everyday speech
+- About 3000 words: follow most everyday conversation
+- 30 minutes a day makes about 180 hours a year; the less alike two languages are, the longer it takes
+  (the US Foreign Service Institute allows about 2200 class hours for English speakers learning Chinese or Japanese)
+```
+
+```
+How to divide 30 minutes a day:
+1. Listen and repeat, 10 minutes: with a recording, or ask someone who speaks it to read aloud. First alike, then fast
+2. Words, 10 minutes: learn whole sentences, not single words. Your own language on the front of a card, the foreign one on the back;
+   think first, then turn it over
+   Review after 1 day → 3 days → 7 days → 14 days → 30 days; whatever you forget goes back to day 1
+3. Use it, 10 minutes: tell yourself what you did today; act out shopping and asking the way with a partner; write three lines of diary
+Reading: choose texts with no more than 5 unknown words in 100, and do not look up every one
+
+❌ Only reading, never speaking   ❌ Hours at once, then a week of nothing   ❌ Being afraid of mistakes
+```
+
+```
+Without teacher or textbook:
+- Find a speaker, point at things and ask "what is this", at actions and ask "what is he doing", and write down the sounds
+- Start from content you both know: bilingual manuals, medicine labels, scriptures, songs
+- Make your own phrase book sorted into first aid, numbers, food, time, directions and trade,
+  with the pronunciation, and copy it three times
+Old people who know a language: have them record and teach while they can; when interpreting, stop after each sentence and repeat the numbers
+⚠️ Interpreting for illness, doses and contracts: say it back and check it once more
+```
+
+Register who knows which language in the skills list of [Records, trade and division of labour](13-record-keeping-trade-and-division-of-labour.md); for sign language and deaf people see [Rehabilitation and assistive devices](../01-first-aid-and-family-health/20-rehabilitation-and-assistive-devices.md).
 
 ---
 
@@ -398,6 +477,8 @@ For making paper and ink see [Pottery, Glass and Papermaking – Papermaking](11
 6. Writing manuals: numbered steps, clear quantities and criteria, explain why, draw pictures, have a beginner try it
 7. Copy records several times and store them separately; numbers and doses must be checked by someone else
 8. Leave time to play every day and play all together once a week; no gambling, everyone can join in; after a blow to the head, no more play that day
+9. Drawing: front, section, sizes, details, words and comparison, so that others can make it from the sketch
+10. Foreign language: 30 minutes a day of listening, remembering and using; first 50 sentences, then the 1000 commonest words
 ```
 
 ---

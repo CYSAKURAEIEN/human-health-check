@@ -13,6 +13,7 @@
 - [When there is no breast milk](#when-there-is-no-breast-milk)
 - [Complementary food: 6 months to 2 years](#complementary-food-6-months-to-2-years)
 - [Growth: how to tell whether the child is doing well](#growth-how-to-tell-whether-the-child-is-doing-well)
+- [Developmental delay and autism](#developmental-delay-and-autism)
 - [📝 Key points](#-key-points)
 
 ---
@@ -377,7 +378,7 @@ For the danger of suddenly eating again see [Starting to eat again after long st
 |------|------------------|----------------|
 | 2-3 months | Lifts the head, smiles at people, follows things with the eyes | No smile and no reaction to loud sounds at 3 months |
 | 4-6 months | Rolls over, reaches for things, babbles | Does not roll over or grasp at 6 months |
-| 7-9 months | Sits alone, shy with strangers, passes toys from hand to hand | Cannot sit at 9 months |
+| 7-9 months | Sits alone, shy with strangers, passes toys from hand to hand | Cannot sit alone at 8 months |
 | 10-12 months | Stands holding on, waves goodbye, understands "no" | Cannot stand with support or point at 12 months |
 | 13-18 months | Walks alone, says a few words | Not walking, no meaningful words at 18 months |
 | 2 years | Runs, jumps with both feet, uses two-word phrases | No two-word phrases at 2 years |
@@ -396,6 +397,85 @@ For vaccines see [Infectious Disease at Home - Vaccines](15-infectious-disease-a
 
 ---
 
+## Developmental delay and autism
+
+Children develop at different speeds, but "late talkers turn out clever" and "he will grow out of it" often waste the best time. **If in doubt, have it checked: if nothing is wrong, half a day is lost; if something is, every day of earlier practice counts.**
+
+### Warning signs at each age
+
+This is the national screening list of warning signs for children's development used in China's basic public health service. At the given age, **any single item means going for a developmental check**; it is not a diagnosis. For premature babies count from the due date.
+
+| Age | Go for a check if any of these is true |
+|------|------|
+| 3 months | No reaction to very loud sounds; makes no sound or smile when played with; does not look at faces or follow with the eyes; cannot lift the head when lying on the front |
+| 6 months | Makes few sounds, does not laugh aloud; does not reach for things; fists stay clenched; cannot sit even with support |
+| 8 months | No reaction to sounds; cannot tell strangers from familiar people; does not pass toys from hand to hand; cannot sit alone |
+| 12 months | No reaction to the name being called; does not copy "bye-bye" or clapping; cannot pick up small things between thumb and forefinger; cannot stand holding on |
+| 18 months | Does not say "daddy" or "mummy" with meaning; does not point to people or things when asked; no eye contact; does not walk alone |
+| 2 years | Cannot name 3 things; does not do simple things when told; cannot eat with a spoon; cannot climb stairs holding a rail |
+| 2 and a half years | Does not say phrases of 2-3 words; narrow, rigid interests; does not show the need for the toilet; cannot run |
+| 3 years | Cannot say own name; no pretend play such as riding a stick as a horse; cannot copy a circle; cannot jump with both feet |
+| 4 years | No sentences with describing words; cannot wait or take turns; cannot dress alone; cannot stand on one foot |
+| 5 years | Cannot tell what happened; does not know own sex; cannot use chopsticks; cannot hop on one foot |
+| 6 years | Cannot say what he or she feels; cannot play group games with roles; cannot draw a square; cannot run fast |
+
+⚠️ At any age, a child who stops using words he had, or stops looking at people, must see a doctor soon.
+
+### What to check first
+
+```
+1. Hearing: when speech is late, first rule out deafness, above all in children with repeated middle ear infections
+2. Eyesight; thyroid; anaemia and lead poisoning (homes with old paint or lead vessels)
+3. Go to the child health or developmental behaviour clinic of a county maternal and child hospital or a children's hospital
+4. If you cannot get there yet: go through the table once a month, write down the date, record a video, and start practising at home meanwhile
+```
+
+### Autism
+
+In autism the brain develops differently from other people's; about 1 person in 127 worldwide has it. Common signs:
+
+```
+- Does not look at people, seems not to hear his name; does not point to show you things; does not share joy with you
+- Does not speak, or speaks as if reciting or repeats other people's words
+- Spins, flaps hands, lines things up over and over; screams when the route or the bowl is changed
+- Terrified of, or fascinated by, certain sounds, lights or clothing labels
+Abilities differ greatly: some need care all their lives, others live on their own and have special skills
+```
+
+```
+✓ Training is the main help, and the earlier the better, best before 6;
+  no medicine "cures" it (medicines only help with sleep, epilepsy, self-injury and the like)
+❌ It is not caused by cold parents, nor by vaccines: many large studies have ruled this out;
+   the paper that blamed the measles, mumps and rubella vaccine was found to be fraudulent and withdrawn
+❌ Do not pay for "stem cells", "detox", "hyperbaric oxygen" or "transfusion" treatments; some do harm
+❌ No hitting, no locking in, no tying up
+```
+
+### What to do at home every day
+
+Whatever the kind of delay, all of this helps; there is no need to wait for a diagnosis or to spend money:
+
+```
+1. Several times a day for 10-15 minutes, switch off screens, sit at the child's height and join in what he likes
+2. Use short sentences about what is there: "Ball. Here it comes." Then wait 5-10 seconds to give time for an answer
+3. Name whatever he looks at or points to; answer at once when he makes a sound, reaches out or glances at you
+4. Put wanted things where they can be seen but not reached, and wait for a look, a point or a sound before giving them
+5. Break a task into small steps (sock: pull over the heel → put on from the toes → the whole thing), teach one step at a time and praise success
+6. Do daily things in the same order; draw them on the wall; announce any change beforehand
+7. Slow in walking, sitting or using the hands: more time on the front, crawling, grasping and pinching, all as play
+```
+
+```
+Carers: take turns to rest; join up with other parents; tell neighbours and teachers what the child is like, there is nothing to hide
+In a disaster: the child may run off, not know how to ask for help, or panic at sirens →
+  sew name and phone number inside the clothes; have ear defenders, familiar toys and food; find a quiet corner of the shelter;
+  keep the familiar order of the day
+```
+
+For children who wander off see [Child safety](14-child-safety.md#preventing-children-getting-lost), for aids [Rehabilitation and assistive devices](20-rehabilitation-and-assistive-devices.md).
+
+---
+
 ## 📝 Key points
 
 ```
@@ -410,6 +490,7 @@ For vaccines see [Infectious Disease at Home - Vaccines](15-infectious-disease-a
 9. Start other food at 6 full months, iron-rich first, thick, varied, from 2-3 meals a day
 10. Before 1 year: no salt or sugar, no honey, no cow's milk in place of breast milk or formula
 11. Arm circumference under 11.5 cm or swollen feet → severe malnutrition, to a doctor at once
+12. Go through the warning-sign table: a single item at any age means a developmental check, hearing first; autism is helped by early training and has nothing to do with vaccines
 ```
 
 ---

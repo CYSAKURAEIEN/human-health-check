@@ -7,6 +7,7 @@
 - [Fermenting](#fermenting)
 - [Smoking](#smoking)
 - [Cellar storage](#cellar-storage)
+- [Ice houses and keeping things cold](#ice-houses-and-keeping-things-cold)
 - [Canning](#canning)
 - [Tofu](#tofu)
 - [High-risk foods and food poisoning](#high-risk-foods-and-food-poisoning)
@@ -229,6 +230,81 @@ For what to do with sprouted or green potatoes see [Vegetable growing – potato
 
 ---
 
+## Ice houses and keeping things cold
+
+Winter ice is free, and stored until summer it is a refrigerator. It is worth doing only where rivers and lakes freeze to 20 cm or more; further south use the methods at the end of this section.
+
+### Cutting ice
+
+```
+⚠️ Before working on ice, check it: clear, hard ice must be at least 20 cm thick for a group to work on it,
+   white ice with bubbles twice as thick; drill a hole and measure every few steps
+- At least two people, ropes round the waist, someone on the bank; carry ice picks and a long pole; not over flowing water or near bridge piers
+- Choose clean water with no latrines, livestock sheds or factories upstream; sweep off the snow first
+
+1. Mark a grid of about 40 cm × 50 cm, cut with a long-toothed saw and break off with a bar
+   (a block 20 cm thick weighs about 37 kg, a load for two)
+2. Tow blocks along the channel with ice hooks and pull them up a ramp; do it all in the coldest few days
+3. Mark the open water with branches and rope so that nobody falls in
+```
+
+To judge whether ice will bear you, see [Snow and polar survival - ice and falling through](../03-wilderness-survival/04-snow-and-polar-survival.md#ice-and-falling-through).
+
+### Building an ice house
+
+```
+Slow melting depends on four things:
+1. Big: the bigger the stack, the slower it melts. A stack 1 m on each side is gone before summer ends, and 2 m leaves only a small part;
+   3 m on each side (about 20 t) leaves about half with 30 cm of sawdust, or six to seven tenths with 45 cm; the bigger, the more is left
+2. Thick: 30-45 cm of dry sawdust below, around and on top; without sawdust use straw or husks, thicker still
+3. Dry: meltwater must run away, wet sawdust does not insulate →
+   gravel and battens underneath, and a drainpipe bent into a U that holds a little water to keep out warm air
+4. Tight: half underground, in shade, a small double door facing north, a double roof with moving air between
+
+Filling: block against block, crushed ice in the gaps, making one solid mass; cover with sawdust
+Taking ice: go early in the morning, be quick, and cover it again at once
+```
+
+```
+How much to store: to use 1 t in summer, store 2-3 t in winter (the ancient Rites of Zhou stored three times the need, for the same reason)
+⚠️ Blocks are slippery and heavy, and a high stack can fall on people: take from the top down, never dig under the stack
+⚠️ Natural ice is not clean: do not put it in drinks or against cooked food; cool only through a container
+```
+
+![Section of an ice house: half underground, 30 cm or more of dry sawdust below, around and above the stack, gravel drainage, a U-bend that keeps out warm air, a double door facing north and a ventilated roof](../../images/ice-house.svg)
+
+*Figure: an ice house depends on being big, thick, dry and tight (sketch, not to scale)*
+
+### Iceboxes
+
+```
+Wooden icebox: two layers of board with 10 cm of dry sawdust or foam board between, lined with sheet metal
+- Ice on top, because cold air sinks; food below; a small drain hole at the bottom with a bent pipe
+- A box about half a metre each way inside melts about 6-10 kg of ice a day in summer (more if it is opened often)
+- Keep a thermometer in it: only below 5°C is safe; for meat, milk and leftovers add up all the time spent above 5°C:
+  under 2 hours they can go back, at 2-4 hours eat them at once, over 4 hours throw them away (boiling does not make them safe)
+- Open it seldom; let hot food cool before it goes in
+
+Colder still: 3 parts crushed ice mixed with 1 part salt (by weight) falls to about -18°C
+  and can freeze a small tub; ⚠️ do not touch it with bare skin, it causes frostbite
+Transport: ice wrapped in quilts or straw mats melts several times more slowly than bare ice
+```
+
+### Where there is no ice
+
+```
+- Well: deep well water is cool all year; hang a sealed jar in a net just above the water (not in the drinking water)
+- Running water: weigh down a sealed crock in a mountain stream
+- Double clay pot: a small pot inside a large one, wet sand between, wet cloth on top, in moving air, water added every day
+  In hot (above 25°C) and dry (humidity under 40%) weather it stays about 8°C below the day's highest temperature,
+  and leafy vegetables keep several days longer. ⚠️ It does little in humid regions; meat, milk and leftovers are not safe in it
+- No cold at all: dry, salt or ferment instead, or eat it the same day
+```
+
+For the principles see [Thermodynamics - refrigeration](../09-advanced-science-and-engineering/03-thermodynamics-and-engines.md#71-evaporative-cooling-no-electricity-needed), for insulation [Long-term housing](05-long-term-shelter.md). For food in the refrigerator during a power cut see [Surviving in cities and high-rise homes](../02-disaster-response/11-surviving-in-cities-and-high-rise-homes.md).
+
+---
+
 ## Canning
 
 ### First tell acidic foods from low-acid foods
@@ -347,6 +423,7 @@ Safest and most recommended:
 1. Drying (grain, beans, vegetables, dried meat)
 2. Cellar storage (potatoes, sweet potatoes, Chinese cabbage, radishes)
 3. Salting (wait the full 20 days)
+4. Where ice is thick: store it in winter, big, thick, dry and tight; an icebox is safe only below 5°C
 
 Take care with:
 - Fermenting: keep it sealed; if mould of other colours appears, throw away the whole crock

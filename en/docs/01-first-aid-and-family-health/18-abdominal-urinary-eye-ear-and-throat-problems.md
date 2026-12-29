@@ -8,6 +8,7 @@
 - [Common belly pain that is not an emergency](#common-belly-pain-that-is-not-an-emergency)
 - [Urinary tract infection](#urinary-tract-infection)
 - [Urinary stones](#urinary-stones)
+- [Enlarged prostate](#enlarged-prostate)
 - [Cannot pass urine: acute urinary retention](#cannot-pass-urine-acute-urinary-retention)
 - [Red eye, eye pain and blurred vision](#red-eye-eye-pain-and-blurred-vision)
 - [Earache and hearing loss](#earache-and-hearing-loss)
@@ -305,6 +306,41 @@ Already diagnosed, the same as last time, and no danger signs:
 
 ---
 
+## Enlarged prostate
+
+After about 50, the prostate that surrounds a man's urethra slowly grows; this is very common. It is not cancer and does not turn into cancer, but both can feel the same early on, so have it checked once.
+
+```
+Signs: a thin stream, a long wait before it starts, dribbling, a feeling of not being empty;
+      passing urine often and urgently, getting up several times a night
+
+What you can do at home (often enough when signs are mild):
+✓ Drink nothing for 2 hours before bed, but drink enough by day; do not cut down all day long
+✓ Less alcohol, strong tea and coffee
+✓ After passing urine wait a moment and try again; do not strain
+✓ Go before leaving home and before bed; when the urge comes try to hold on for a few minutes and slowly lengthen the gaps
+✓ Prevent constipation: plenty of vegetables and wholegrains; walk every day
+❌ Cold and allergy medicines with pseudoephedrine or antihistamines: they may suddenly block the urine
+❌ Do not get up at night in the dark: sit for a moment before standing, so as not to fall
+```
+
+```
+Medicines (prescribed by a doctor):
+- Alpha blockers (such as tamsulosin): work in days to weeks. They cause dizziness on standing, so take the first few doses at bedtime;
+  tell the eye surgeon before a cataract operation
+- 5-alpha reductase inhibitors (such as finasteride): shrink the prostate, but the effect takes about half a year; they change the PSA test,
+  so tell the doctor before the blood test. Pregnant people must not touch broken tablets
+Check again every half year to a year; if medicine fails, or blockage or infection keeps coming back, there are operations
+```
+
+```
+⚠️ See a doctor for: blood in the urine; burning on passing urine, fever; signs getting steadily worse;
+   pain in the back or bones, weight loss; wetting the bed or a constantly swollen lower belly (the bladder may never empty, which harms the kidneys)
+☠️ Cannot pass urine at all, with a painful swollen lower belly → see the next section and go to hospital the same day
+```
+
+---
+
 ## Cannot pass urine: acute urinary retention
 
 ```
@@ -496,6 +532,7 @@ To make normal saline: 9 g of salt in 1 L of water, boiled and cooled (see the s
 9. Sudden loss of hearing in one ear → see a doctor within 3 days
 10. A sore throat with drooling and trouble breathing → go to an emergency department sitting up; do not press the tongue down
 11. Antibiotics are the doctor's decision; do not use leftovers
+12. Enlarged prostate: nothing to drink for 2 hours before bed, empty twice; blood in the urine needs a check; cold medicines with pseudoephedrine or antihistamines can block the urine
 ```
 
 ---
