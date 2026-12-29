@@ -1437,6 +1437,7 @@ Difficulty: ⭐ only needs reading and understanding → ⭐⭐⭐⭐⭐ needs y
 ## Related chapters
 
 - ⏮️ [Radio and vacuum tubes](14-radio-and-vacuum-tubes.md) - The last step of the Second Industrial Revolution
+- ⏮️ [Clocks and timekeeping](15-clocks-and-timekeeping.md) - One common time for the factory and the community
 - 🔗 [Power systems and applications](11-power-systems-and-applications.md) - Building and maintaining a small grid
 - ⏮️ [Overview and roadmap](00-overview-and-roadmap.md) - Stages and estimates of population and numbers of workers, with which this chapter agrees
 - 🔗 [Teaching and knowledge preservation](../07-everyday-living-skills/12-education-and-knowledge-preservation.md) - Literacy, arithmetic, apprenticeship, writing manuals, preserving records

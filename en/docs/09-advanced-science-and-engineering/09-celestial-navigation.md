@@ -400,6 +400,7 @@ Saros cycle: about 18 years 11 days; eclipses repeat roughly on this cycle
 - ⏮️ [Higher Mathematics](04-higher-mathematics.md) - trigonometric functions, series
 - ⏮️ [Modern Physics](06-modern-physics.md) - spectra, stars
 - 🔗 [Physics – Astronomy and the Earth](../08-basic-science/02-physics.md#9-astronomy-and-the-earth) - basics of the seasons, the calendar and measuring latitude
+- 🔗 [Clocks and Timekeeping](../11-rebuilding-the-industrial-revolution/15-clocks-and-timekeeping.md) - sundials, the equation-of-time table, water clocks and pendulum clocks
 - 🔗 [Trip Preparation and Calling for Help – Reading maps and contour lines](../03-wilderness-survival/07-trip-preparation-and-calling-for-help.md#reading-maps-and-contour-lines)
 - 🔗 [Technology Rebuilding Roadmap](00-technology-rebuilding-roadmap.md)
 

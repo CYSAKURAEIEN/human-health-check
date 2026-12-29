@@ -567,6 +567,7 @@ For converting Chinese market and imperial units see [Measurement and the Scient
 - ⏭️ [Logic](10-logic.md) - how to judge whether a conclusion stands up
 - 🔗 [Measurement and the Scientific Method](00-measurement-and-scientific-method.md) - unit conversion, measuring without instruments
 - 🔗 [Advanced Celestial Navigation](../09-advanced-science-and-engineering/09-celestial-navigation.md) - finding direction, measuring latitude, timekeeping
+- 🔗 [Clocks and Timekeeping](../11-rebuilding-the-industrial-revolution/15-clocks-and-timekeeping.md) - sundials, the noon line, how to make a pendulum clock
 - 🔗 [Advanced Chemistry – Electrochemistry](../09-advanced-science-and-engineering/05-advanced-chemistry.md#5-electrochemistry) - cells and electrolysis
 - 🔗 [Electrical Engineering and Electronics](../09-advanced-science-and-engineering/02-electrical-engineering-and-electronics.md) - meters
 - 🔗 [Main contents – Unit symbols](../../README.md#-unit-symbols) - the unit symbols used throughout the book

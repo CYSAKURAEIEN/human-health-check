@@ -28,10 +28,11 @@ This part expands "stages 2-5" of the [Technology Rebuilding Roadmap](../09-adva
 12. [Power Systems and Applications](11-power-systems-and-applications.md) - load estimate for a village or small-town station of about 10 kW, calculating conductor cross-section and voltage drop, fuses, switches and earthing, making arc lamps and carbon-filament lamps, electrolytic refining of copper and electroplating (why electrolytic aluminium cannot be done), electric heating and electric tools, telegraph and telephone, operation and maintenance, electrical safety
 13. [Internal Combustion Engines and Petroleum](13-internal-combustion-engines-and-petroleum.md) - compression ratio and efficiency, worked examples of power, reviving long-idle engines, whether old fuel can still be used, the principle of fractional distillation and why you must not refine oil in a pot, building and running a wood gas producer and guarding against carbon monoxide, worked design of a two-stroke hot-bulb engine of about 4 kW
 14. [Radio and Vacuum Tubes](14-radio-and-vacuum-tubes.md) - wavelength, propagation and tuning, using existing radios and walkie-talkies first, the coil, capacitor, detector, antenna and earth of a crystal set, the principle of diodes and triodes and why making them is hard, regeneration and oscillation, transmitting needs a licence and never uses sparks, organising a communication network
+15. [Clocks and Timekeeping](15-clocks-and-timekeeping.md) - how accurate it needs to be, equatorial and horizontal sundials, from sun time to clock time, the noon line, constant-level water clocks, sandglasses, incense and candles, how the anchor escapement works, a worked example of the train of a weight-driven clock with a seconds pendulum and how to adjust it, collecting and caring for mechanical and quartz watches, keeping standard time in a community
 
 ### Organisation
 
-15. [From Technology to Industry](12-from-technology-to-industry.md) - the difference between technology and industry, the factory system and division of labour, standardisation and interchangeable parts (preferred numbers, fits, gauges), unified weights and measures, drawings and technical documents, apprenticeship and schools, capital and accumulation, transport networks, occupational safety, environment and public health, roughly how many people each stage needs
+16. [From Technology to Industry](12-from-technology-to-industry.md) - the difference between technology and industry, the factory system and division of labour, standardisation and interchangeable parts (preferred numbers, fits, gauges), unified weights and measures, drawings and technical documents, apprenticeship and schools, capital and accumulation, transport networks, occupational safety, environment and public health, roughly how many people each stage needs
 
 ## ⚠️ Important warnings
 
@@ -59,6 +60,7 @@ This part expands "stages 2-5" of the [Technology Rebuilding Roadmap](../09-adva
 | Power Systems and Applications | ⭐⭐⭐⭐ | ☠️☠️☠️☠️ | Electric shock, electrical fires, falls from height |
 | Internal Combustion Engines and Petroleum | ⭐⭐⭐⭐ | ☠️☠️☠️☠️ | Carbon monoxide, fuel fires, bursting flywheels, crude backyard refining |
 | Radio and Vacuum Tubes | ⭐⭐⭐⭐⭐ | ☠️☠️☠️ | Lightning, touching power lines, high-voltage DC, imploding glass |
+| Clocks and Timekeeping | ⭐⭐⭐⭐ | ☠️☠️ | Mainsprings flying open, falling weights, eye damage from the Sun, radium dials |
 | From Technology to Industry | ⭐⭐⭐ | ☠️ | Organisational failure is commoner than technical failure |
 
 ## 📖 Learning path
@@ -78,6 +80,9 @@ This part expands "stages 2-5" of the [Technology Rebuilding Roadmap](../09-adva
    → power systems and applications
    → internal combustion engines and petroleum → radio and vacuum tubes
    (repairing existing ones can come earlier)
+   clocks and timekeeping: the noon line, sundials and repairing old clocks
+   from the first year; making pendulum clocks once there is a dividing
+   plate and someone who files well
 5. From technology to industry: read it from the first day; division of
    labour, measurement, drawings and apprenticeship decide whether the
    technology above can be passed on

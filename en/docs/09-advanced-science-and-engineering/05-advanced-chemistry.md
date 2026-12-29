@@ -452,6 +452,7 @@ Oil refining: fractional distillation by boiling point into petrol, kerosene, di
 - 🔗 [Technology Rebuilding Roadmap](00-technology-rebuilding-roadmap.md) - where the chemical industry fits in rebuilding technology
 - 🔗 [Metallurgy](../05-metallurgy/README.md) - the chemistry behind smelting
 - 🔗 [Pharmaceuticals](../06-pharmaceuticals/README.md) - extraction and purification
+- 🔗 [Glue, Paint, Dyes and Recycling Plastics and Rubber](../07-everyday-living-skills/24-glue-paint-dyes-and-recycling-plastics-and-rubber.md) - drying oils, mordants, reducing indigo, kinds of plastic
 
 ---
 

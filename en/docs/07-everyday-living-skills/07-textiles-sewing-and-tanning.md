@@ -24,7 +24,7 @@ Order of priority:
 4. Only as a last resort, spin and weave cloth from raw materials
 ```
 
-For measuring, cutting new clothes and making shoes, see [Tailoring and Shoemaking](23-tailoring-and-shoemaking.md). For the principles of dressing to keep warm, see [Snow and polar survival – Keeping warm](../03-wilderness-survival/04-snow-and-polar-survival.md#keeping-warm-the-most-critical).
+For dyeing cloth with plants and indigo, see [Glue, paint and dyes – Dyeing with plants](24-glue-paint-dyes-and-recycling-plastics-and-rubber.md#dyeing-with-plants). For measuring, cutting new clothes and making shoes, see [Tailoring and Shoemaking](23-tailoring-and-shoemaking.md). For the principles of dressing to keep warm, see [Snow and polar survival – Keeping warm](../03-wilderness-survival/04-snow-and-polar-survival.md#keeping-warm-the-most-critical).
 
 ---
 

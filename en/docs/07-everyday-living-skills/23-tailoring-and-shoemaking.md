@@ -425,4 +425,5 @@ For tanning leather see [Textiles, mending and tanning - Tanning](07-textiles-se
 
 ---
 
+**Next chapter**: [Glue, paint, dyes and recycling plastics and rubber](24-glue-paint-dyes-and-recycling-plastics-and-rubber.md)
 **Back**: [Chapter index](README.md) | [Main contents](../../README.md)

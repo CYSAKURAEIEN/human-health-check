@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="制靛和染蓝的步骤" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>靛蓝: 缸里黄绿,见风变蓝</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="400.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">靛蓝: 缸里黄绿,见风变蓝</text>
+<path d="M40,105 L52,210 L178,210 L190,105 Z" fill="#b9c96a" stroke="#5a3a1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="115" y="78" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">1 泡叶2-5天</text>
+<path d="M230,105 L242,210 L368,210 L380,105 Z" fill="#6f9fc0" stroke="#5a3a1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="305" y="78" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">2 加石灰,搅打</text>
+<path d="M420,105 L432,210 L558,210 L570,105 Z" fill="#dfeaf0" stroke="#5a3a1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="495" y="78" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">3 沉淀,取蓝泥</text>
+<path d="M610,105 L622,210 L748,210 L760,105 Z" fill="#b8c23a" stroke="#5a3a1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="685" y="78" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">4 碱性缸里养</text>
+<path d="M70,140 q14,-16 28,0 q-14,16 -28,0 Z" fill="#5a8f3d" stroke="#2e5a1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100,140 q14,-16 28,0 q-14,16 -28,0 Z" fill="#5a8f3d" stroke="#2e5a1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M135,140 q14,-16 28,0 q-14,16 -28,0 Z" fill="#5a8f3d" stroke="#2e5a1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M345,95 L305,165 M288,160 L322,172" fill="none" stroke="#7a5a3a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="250" cy="103" r="8" fill="#8fb8dc" stroke="#0b5cad" stroke-width="1.2"/>
+<circle cx="268" cy="103" r="8" fill="#8fb8dc" stroke="#0b5cad" stroke-width="1.2"/>
+<circle cx="286" cy="103" r="8" fill="#8fb8dc" stroke="#0b5cad" stroke-width="1.2"/>
+<circle cx="340" cy="103" r="8" fill="#8fb8dc" stroke="#0b5cad" stroke-width="1.2"/>
+<circle cx="356" cy="103" r="8" fill="#8fb8dc" stroke="#0b5cad" stroke-width="1.2"/>
+<path d="M430,185 L560,185 L557,208 L433,208 Z" fill="#1f3f8f" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="630" cy="103" r="7" fill="#3f62b0" stroke="#1f3f8f" stroke-width="1"/>
+<circle cx="650" cy="103" r="7" fill="#3f62b0" stroke="#1f3f8f" stroke-width="1"/>
+<circle cx="672" cy="103" r="7" fill="#3f62b0" stroke="#1f3f8f" stroke-width="1"/>
+<circle cx="695" cy="103" r="7" fill="#3f62b0" stroke="#1f3f8f" stroke-width="1"/>
+<circle cx="720" cy="103" r="7" fill="#3f62b0" stroke="#1f3f8f" stroke-width="1"/>
+<circle cx="740" cy="103" r="7" fill="#3f62b0" stroke="#1f3f8f" stroke-width="1"/>
+<path d="M195,160 L225,160" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<path d="M385,160 L415,160" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<path d="M575,160 L605,160" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<text x="115" y="235" font-size="13" fill="#444" text-anchor="middle">水变黄绿就捞叶</text>
+<text x="305" y="235" font-size="13" fill="#444" text-anchor="middle">石灰为水重的</text>
+<text x="305" y="252" font-size="13" fill="#444" text-anchor="middle">0.5-1.5%</text>
+<text x="495" y="235" font-size="13" fill="#444" text-anchor="middle">静置一夜,</text>
+<text x="495" y="252" font-size="13" fill="#444" text-anchor="middle">倒掉上面的水</text>
+<text x="685" y="235" font-size="13" fill="#444" text-anchor="middle">约25-35°C,约一周</text>
+<text x="685" y="252" font-size="13" fill="#444" text-anchor="middle">黄绿色、有蓝沫就好了</text>
+<path d="M20,285 L780,285" fill="none" stroke="#bbb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="400" y="312" font-size="17" fill="#222" text-anchor="middle" font-weight="bold">染</text>
+<path d="M120,360 L132,465 L258,465 L270,360 Z" fill="#b8c23a" stroke="#5a3a1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="165" y="335" width="60" height="85" rx="3" fill="#d8dc7a" stroke="#777" stroke-width="1.8" />
+<text x="195" y="490" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">浸几分钟</text>
+<path d="M360,335 L470,335" fill="none" stroke="#7a5a3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M375,335 L455,335 L455,455 L375,455 Z" fill="#7fa6a0" stroke="#555" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="415" y="490" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">见风约10分钟</text>
+<path d="M580,335 L690,335" fill="none" stroke="#7a5a3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M595,335 L675,335 L675,455 L595,455 Z" fill="#1f3f8f" stroke="#333" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="635" y="490" font-size="15" fill="#1f3f8f" text-anchor="middle" font-weight="bold">由绿变蓝</text>
+<path d="M285,400 L345,400" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<path d="M485,400 L565,400" fill="none" stroke="#0b5cad" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<path d="M330,325 Q265,308 232,328" fill="none" stroke="#c33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<text x="296" y="350" font-size="13" fill="#c33" text-anchor="middle" font-weight="bold">重复3-10次</text>
+</svg>

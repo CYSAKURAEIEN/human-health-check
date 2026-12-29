@@ -209,7 +209,7 @@ For using animal manure, see [Farming and animal husbandry – Soil improvement]
 |------|------|
 | Kitchen scraps (vegetable leaves, peel, leftovers) | Feed to chickens, ducks or pigs (⚠️ do not feed swill to pigs, see [Livestock](../04-farming-and-animal-husbandry/06-livestock.md)); or compost |
 | Combustibles (paper, wood, dry grass) | Kindling, fuel |
-| Plastics | Wash and reuse where possible; ❌ do not burn near where you live (the smoke is toxic) |
+| Plastics | Wash and reuse where possible; ❌ do not burn near where you live (the smoke is toxic); for sorting and reuse see [Plastic: find out which kind it is](24-glue-paint-dyes-and-recycling-plastics-and-rubber.md#plastic-find-out-which-kind-it-is) |
 | Metal, glass | Collect and reuse (metal can be remelted, see [Metallurgy](../05-metallurgy/README.md)) |
 | Anything else that cannot be used | Bury deep |
 

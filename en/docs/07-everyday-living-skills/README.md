@@ -31,6 +31,7 @@ These skills are useful in ordinary times, and they become critical when the wat
 21. [Community safety and dispute resolution](21-community-safety-and-disputes.md) - what to fear first, preventing theft, watches and patrols, receiving people from outside, calming conflicts, mediation, principles for dealing with broken rules, protecting people at risk, rumours, getting on with neighbouring villages
 22. [Cooking, dough and dairy](22-cooking-dough-and-dairy.md) - kitchen hygiene, fuel-saving heat-retention cooking, rice, three kinds of dough, raising dough and keeping a starter, steamed buns, noodles, dumplings and flatbreads, foods that are poisonous if undercooked, making milk safe, yoghurt, butter, cheese, cooking for a crowd
 23. [Tailoring and shoemaking](23-tailoring-and-shoemaking.md) - direction and quantity of cloth, taking measurements, ease, copying an old garment, worked examples of trousers and a flat-cut jacket, padded clothes and mittens, sewing machine faults, measuring feet, tyre sandals, layered-sole cloth shoes, leather and winter shoes
+24. [Glue, paint, dyes and recycling plastics and rubber](24-glue-paint-dyes-and-recycling-plastics-and-rubber.md) - choosing a glue, hide glue, fish glue, casein glue, paste, tung oil and other drying oils, oily rags that catch fire, raw lacquer and lacquer rash, coatings and pigments, lead in old paint, plant dyes and mordants, indigo, sorting and reusing plastics, old rubber, the principle of vulcanising
 
 ## ⚠️ The most important points
 
