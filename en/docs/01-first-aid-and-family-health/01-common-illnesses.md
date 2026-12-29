@@ -1011,7 +1011,7 @@ Related chapters: [Food Processing and Preservation - High-Risk Foods and Food P
 
 #### Storing
 ```
-✓ Fridge temperature: ≤4°C
+✓ Fridge temperature: below 5°C (about 4°C is best)
 ✓ Freezer: ≤-18°C
 ✓ Keep raw and cooked food apart
 ✓ Store sealed

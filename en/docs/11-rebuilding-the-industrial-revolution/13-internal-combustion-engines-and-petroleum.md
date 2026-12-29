@@ -469,7 +469,7 @@ cooling: about 30% of the fuel's heat goes into the cooling water = 4.2 ÷ 0.12 
   → an open hopper cools by evaporation; top up about 15 kg of water an hour
 
 flywheel: 0.9 m across → rim speed = 3.14 × 0.9 × 400 ÷ 60 ≈ 19 m/s ✓
-  keep cast-iron rims below about 25-30 m/s
+  keep cast-iron rims below about 25 m/s
 ```
 
 ### 6.3 Points in construction

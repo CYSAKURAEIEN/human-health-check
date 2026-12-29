@@ -301,7 +301,7 @@ Outflow and inland areas:
 
 | River system | Basin | Flow a year | As a depth over the whole basin | Notes |
 |------|---------|---------|----------------|------|
-| Yangtze | About 1.78 million km² | About 986 billion m³ | About 550 mm | More than a third of the country's water |
+| Yangtze | About 1.8 million km² | About 986 billion m³ | About 550 mm | More than a third of the country's water |
 | Pearl | About 440,000 km² | About 338 billion m³ | About 760 mm | Only a quarter of the Yangtze's area, but the most rain |
 | Songhua | About 560,000 km² | About 82 billion m³ | About 150 mm | Frozen in winter |
 | Huai | About 270,000 km² | About 60 billion m³ | About 220 mm | Between north and south; many droughts and floods |

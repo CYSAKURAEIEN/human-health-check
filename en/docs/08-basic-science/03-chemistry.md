@@ -469,9 +469,9 @@ Baking soda gives off carbon dioxide with acid:
   NaHCO₃ + CH₃COOH → CH₃COONa + H₂O + CO₂↑
   → raising dough (baking soda + something acidic), fire extinguishers
 
-⚠️ Acid or alkali splashed on skin or eyes: rinse at once with plenty of
-   clean water for at least 15 minutes (alkali does more harm; rinse for
-   30 minutes or more). Do not try to "neutralise" it with another acid or
+⚠️ Acid or alkali splashed on you: rinse at once with plenty of clean water.
+   Skin: more than 30 minutes. Eyes: at least 15-20 minutes, and more than
+   30 minutes for alkali (alkali does more harm). Do not try to "neutralise" it with another acid or
    alkali (this gives off heat and makes the burn worse)
 ```
 

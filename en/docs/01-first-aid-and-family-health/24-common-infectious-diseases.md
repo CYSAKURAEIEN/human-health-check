@@ -140,7 +140,7 @@ Prevention: group A and group A+C meningococcal vaccines are in the national pro
 |---|---------|--------|
 | Which mosquito | *Anopheles*, bites at night | *Aedes* (striped), bites by day |
 | Time from bite to illness | Usually 10-15 days, sometimes months | 4-10 days |
-| Signs | Shivering → high fever → heavy sweating; or just fever and headache every day | Sudden fever of about 40°C, pain behind the eyes, aching bones, rash |
+| Signs | Shivering → high fever → heavy sweating; or just fever and headache every day | Sudden fever of 39-40°C, pain behind the eyes, aching bones, rash |
 | Most dangerous | Falciparum malaria can kill within 24 hours | The two or three days around when the fever falls |
 | Danger signs | Confusion, fits, breathlessness, dark or bloody urine, jaundice | Severe belly pain, vomiting that will not stop, bleeding gums or nose, cold clammy hands and feet, marked restlessness or weakness |
 | What to do | Blood test the same day; once confirmed, finish the course the doctor prescribes | Drink plenty, rest, repeat blood tests every day; ❌ no ibuprofen or aspirin |

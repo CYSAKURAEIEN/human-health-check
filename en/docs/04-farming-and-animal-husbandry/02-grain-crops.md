@@ -1384,7 +1384,8 @@ Organic fertiliser (the main source after a disaster):
 Green manure:
 - In the south, grow Chinese milk vetch on rice fields in winter; in the north, grow leguminous green
   manures such as vetch, sweet clover or lucerne
-- Plough in at full flowering; plant the next crop about 1-2 weeks later
+- Plough in at full flowering; plant the next crop about 2-3 weeks later (it rots faster in
+  paddies, where ploughing in about 1-2 weeks before transplanting is enough)
 
 Reading leaf colour to find what is lacking:
 - Leaves pale yellow, old leaves yellow first → nitrogen deficiency

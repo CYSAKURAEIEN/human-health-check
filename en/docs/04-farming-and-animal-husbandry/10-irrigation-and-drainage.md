@@ -173,8 +173,8 @@ How much effort it takes:
 Worked example: 1 ha of maize, 100 m³ a day, water 3 m below the field
   = 100000 kg × 9.8 × 3 m ≈ 2.9 MJ ≈ 0.8 kWh (useful work)
   A man-powered water wheel or hand pump is about 50% efficient → 1.6 kWh needed
-  One person gives a steady 60 W or so: about 0.24 kWh in 4 hours a day, about 0.5 kWh for a strong worker treading a full 8 hours
-  → about 4-7 people treading
+  One person gives a steady 75 W or so: about 0.3 kWh in 4 hours a day, about 0.6 kWh for a strong worker treading a full 8 hours
+  → about 3-6 people treading
   This is why people in the past built gravity channels first and lifted water only when they had to
 ```
 
@@ -353,7 +353,7 @@ For dividing up work see [Record-keeping, Trade and Division of Labour](../07-ev
 2. At the peak take about 2-3 L/s from the source per ha (12 hours of irrigation a day)
 3. Dig and squeeze a handful of soil to judge moisture; when water is short, protect the stage that drought hurts most
 4. The main channel follows the contour on the high side, slope about 1/1000-1/2000; in sandy soil it must be lined
-5. Do not lift water if gravity will do: raising water 3 m for 1 ha takes 4-7 people treading
+5. Do not lift water if gravity will do: raising water 3 m for 1 ha takes 3-6 people treading
 6. Level the field; "shut off at 80%"
 7. Three ditches: bed furrow < cross ditch < perimeter ditch; dry soon after the rain stops
 8. Irrigating without draining makes salty land; drain first, then wash out the salt

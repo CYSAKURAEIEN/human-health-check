@@ -427,7 +427,7 @@ Chemical plant accidents, overturned hazardous-chemical tankers, pipeline leaks 
 
 4. Once you are clear:
    - Take off contaminated clothing (not over your head)
-   - Rinse your body (clean water, at least 15 minutes)
+   - Rinse your body (clean water, 15–20 minutes; if the skin is red or burning, more than 30 minutes)
    - Get medical help
    - Call 119/120 and report where the spill is, its colour and smell, and what you saw
 ```
@@ -497,7 +497,7 @@ If the spill is outside and you are inside:
 
 **Sulphuric acid (mist or liquid)**:
 ```
-- Sulphuric acid mist or dilute acid on the skin: rinse at once with plenty of running water for at least 15 minutes
+- Sulphuric acid mist or dilute acid on the skin: rinse at once with plenty of running water for more than 30 minutes
 - Concentrated liquid acid: first blot it off quickly with a dry cloth (do not wipe or smear), then immediately rinse with plenty of running water
 - A small amount of water on concentrated sulphuric acid gives off heat, so always use a large amount of water
 ```
@@ -543,7 +543,7 @@ For treating chemical burns, see [Wound and Injury Care – Chemical burns](../0
    - Rinse first, then find help or make calls; every minute of delay can affect eyesight
 2. Hold the eyelids open while rinsing
    - Injured eye lower, water running from the inner corner towards the outer corner
-3. At least 15–20 minutes
+3. At least 15–20 minutes; for alkalis (lime, caustic soda, ammonia water) more than 30 minutes
    - If it still hurts after the full time, keep rinsing, and keep rinsing on the way to hospital if you can
 4. Do not rub the eye
 5. Get medical help

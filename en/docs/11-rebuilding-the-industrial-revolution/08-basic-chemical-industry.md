@@ -239,7 +239,7 @@ In a gas leak:
    anyone who has breathed nitrogen oxides or chlorine must be observed for 24 hours even if they feel fine at the time
 
 Acid or alkali splashed on the body:
-1. Rinse at once with plenty of running water (skin at least 20–30 minutes, eyes more than 30 minutes)
+1. Rinse at once with plenty of running water (both skin and eyes for more than 30 minutes)
 2. Take off contaminated clothing while rinsing
 3. Do not "neutralise" instead of rinsing
 4. Concentrated sulphuric acid: quickly blot it off with a dry cloth first, then rinse with plenty of water

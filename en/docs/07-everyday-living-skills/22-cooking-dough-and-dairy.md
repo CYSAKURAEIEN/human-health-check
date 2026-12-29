@@ -46,7 +46,8 @@ For milling flour and rice see [Grain and oil processing](14-grain-and-oil-proce
 2. Separate: two chopping boards and two knives, one set for raw meat, one for cooked food;
              with only one set, cut what is eaten as it is first, then vegetables, raw meat last,
              and scald it with boiling water afterwards
-3. Cook through: over 70°C in the middle; bring soups and stews to the boil right through the pot
+3. Cook through: over 75°C in the middle (whole cuts of meat and fish may be a
+   little lower, see the table further down); bring soups and stews to the boil right through the pot
 4. Do not leave it standing: cooked food no more than 2 hours at room temperature, no more than
              1 hour in hot weather (above 30°C); either keep it above 60°C or put it below 5°C
 5. Clean water and ingredients: use water fit to drink for washing rice and vegetables and for dough
@@ -265,7 +266,7 @@ For the toxin in green beans some sources say 10 minutes' boiling is enough; one
 
 | Food | Temperature in the middle | How to tell without a thermometer |
 |------|---------|-------------------|
-| Chicken, duck, goose | 74°C | No bloody juice by the bone, the leg joint twists loose |
+| Chicken, duck, goose | 75°C | No bloody juice by the bone, the leg joint twists loose |
 | Minced meat, sausage | 71°C | No trace of pink when cut |
 | Whole cuts of pork, beef, mutton | 63°C, then 3 minutes off the fire | Clear juice runs when pierced with a chopstick |
 | Eggs | White and yolk both set | Boil 8-10 minutes |

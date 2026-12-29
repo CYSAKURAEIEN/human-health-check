@@ -275,8 +275,8 @@ People who do not farm live on other people's surplus. **The surplus decides how
 ```
 Worked example: how many people can a community of 1000 spare for industry?
 
-Food needed: about 250 kg of grain per person per year (plus beans, oil,
-  vegetables, meat)
+Food needed: about 250 kg of unprocessed grain per person per year (about
+  180 kg after husking and milling; plus beans, oil, vegetables, meat)
   1000 people × 250 kg = 250 t of grain per year
 
 With traditional animal-powered farming (average conditions), one farm worker
