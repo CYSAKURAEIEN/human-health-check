@@ -23,7 +23,8 @@
 2. Get the person away from the poison
    - Breathed in: move them to fresh air
    - On the skin: take off contaminated clothing; rinse skin and hair with plenty of clean water
-   - In the eyes: rinse with running clean water for 15-20 minutes
+   - In the eyes: rinse with running clean water for 15-20 minutes,
+     more than 30 minutes for alkalis
    - Swallowed: spit out whatever is left in the mouth; rinse the mouth with clean water (do not swallow it)
 
 3. Call 120 and tell them clearly:

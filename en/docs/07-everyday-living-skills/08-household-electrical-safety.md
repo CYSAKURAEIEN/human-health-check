@@ -170,7 +170,7 @@ Outdoors:
    not in use
 ❌ Do not fish or fly kites under power lines
 ❌ If you see a power line down on the ground, do not go near it; keep at least
-   8-10 m away and call the power supply service number 95598
+   10 m away and call the power supply service number 95598
 ```
 
 ---

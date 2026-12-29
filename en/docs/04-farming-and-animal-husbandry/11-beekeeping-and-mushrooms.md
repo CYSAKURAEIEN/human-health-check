@@ -193,7 +193,7 @@ How:
    without one, cut out the honeycomb, crush it and strain through gauze
 4. Filter, let it stand for a few days, skim off wax bits and foam
 5. Seal it away from light, in glass or ceramic; it keeps for years; crystals are normal
-   and melt in a warm water bath (no more than 45°C)
+   and melt in a warm water bath (no more than 40°C)
 
 Beeswax:
 1. Put the caps and old comb in a cloth bag and simmer in water (heat over water, never dry)

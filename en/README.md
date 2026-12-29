@@ -219,9 +219,18 @@ A field guide to common Chinese medicinal herbs: how to recognise them, where to
 
 A theory-and-practice route for recreating the two industrial revolutions (steam; electricity and chemicals) from scratch.
 
-- **Overview and roadmap**, **water wheels and windmills**, **precision machine tools and measurement**, **coal and coke**, **scaling up iron and steel**
-- **Steam engines**, **boilers and high-pressure steam**, **applications of steam power** (line shafts, textiles, mine pumping, ships, railways)
-- **Basic chemical industry** (principles and process flow only), **batteries and electromagnetism**, **generators and motors**, **power systems and their uses**
+- **Overview and roadmap**: the four elements of the industrial revolution, why it happened in Britain, what you need before starting from scratch, target population, time and graduation standard for each of the six stages, short cuts and steps that cannot be skipped, the most common causes of failure
+- **Water wheels, windmills and early mechanisation**: water and wind power calculations, overshot wheel design, dams and channels, gearing, mills, sawing, trip hammers and blowing
+- **Precision machine tools and measurement**: lapping three flat plates together, bootstrapping lathes and lead screws, boring machines, measuring tools, tolerances and interchangeability
+- **Coal and coke**: finding coal, small-scale mining, protection against firedamp and coal dust explosions and flooding, coking, gas lighting
+- **Scaling up iron and steel**: blast furnaces and coke blast furnaces, puddling, rolling and wire drawing, principles of steelmaking, large iron castings
+- **Steam engine principles and construction**: the Newcomen engine, Watt's improvements, design calculations and construction of a double-acting engine, commissioning and coal consumption
+- **Boilers and high-pressure steam**: boiler explosions, wall thickness calculations, safety fittings, water treatment, hydraulic testing, operating rules, high pressure and compound expansion
+- **Applications of steam power**: line shafts and belts, mechanised textiles, mine drainage and hoisting, steam hammers, steamships, railways, guarding against being caught in machinery
+- **Basic chemical industry**: principles and process flow of sulphuric acid, soda ash and caustic soda, hydrochloric acid and bleaching powder, glass and fertilisers; protection against poisoning, corrosion and pollution
+- **Batteries and electromagnetism**: electrostatic machines, home-made cells and accumulators, repeating Oersted and Faraday, home-made meters, wire insulation, the telegraph
+- **Generators and motors**: magnets, design calculations and construction of a direct-current generator, motors, principles of alternators and transformers
+- **Power systems and their uses**: small grids, voltage drop in wires, fuses and earthing, carbon-filament lamps, electrolytic copper refining and electroplating, electrical safety
 - **Internal combustion engines and petroleum**: reviving old engines, old fuel, the principle of refining, wood gas and guarding against carbon monoxide, worked design of a hot-bulb engine
 - **Radio and vacuum tubes**: how radio waves travel, the crystal set, the principle and difficulty of vacuum tubes, transmitting needs a licence, organising a communication network
 - **Clocks and timekeeping**: sundials, the noon line, water clocks and sandglasses, the escapement and pendulum, making a weight-driven clock, caring for old clocks, standard time for a community

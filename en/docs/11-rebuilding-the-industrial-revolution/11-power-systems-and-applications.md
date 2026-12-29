@@ -822,7 +822,7 @@ For the right way to dilute acid see [Chemistry – Diluting strong acid: acid i
 ```
 ⚠️ Safety in the plating room:
 - hydrogen is given off at the cathode in electrolysis: ventilate above the tanks; naked flames strictly forbidden
-- acid plating solution on the skin or in the eyes: rinse at once with plenty of clean water for over 15 minutes
+- acid plating solution on the skin or in the eyes: rinse at once with plenty of clean water: skin for more than 30 minutes, eyes for at least 15-20 minutes, then get medical help
 - spent plating solution contains heavy metals: never pour it into rivers or soakaways; settle it centrally and bury the sludge far from water sources
 - the plating-room floor is wet: wires and switches must be low-voltage (the tanks themselves need only a few volts)
 ```
@@ -1120,7 +1120,7 @@ Other rules:
 ```
 Rules for all residents (put on the notice board, teach every child):
 - do not touch wires, climb poles or fly kites under wires
-- if you see a fallen wire, keep at least 8-10 m away and tell the station;
+- if you see a fallen wire, keep at least 10 m away and tell the station;
   see Household electrical safety – Electricity in damp places
 - when a bulb fails, have the electrician change it; do not take lampholders apart yourself
 - if someone gets a shock: switch off first; do not pull the person with your hands

@@ -51,8 +51,8 @@ The whole process from iron ore to usable iron objects.
 - Carburised wrought iron → steel
 
 **Time cost:**
-- Building the furnace: 3-7 days
-- One iron smelt: 8-12 hours
+- Building the furnace: 10-11 days (mostly drying and firing, which cannot be skipped)
+- One iron smelt: 10-14 hours (not counting cooling)
 - Yield: 1-5 kg of iron per smelt
 
 ---
@@ -331,9 +331,9 @@ Making sheet-iron goods, iron wire and copper wire.
 
 | Task | Difficulty | Furnace-building time | Time per smelt | Success rate |
 |------|------|----------|--------------|--------|
-| Copper smelting | ★★☆☆☆ | 2-3 days | 3-5 hours | 60% |
-| Iron smelting (bloomery) | ★★★☆☆ | 5-7 days | 8-12 hours | 40-50% |
-| Iron smelting (liquid iron) | ★★★★☆ | 5-7 days | 8-12 hours | 20-30% |
+| Copper smelting | ★★☆☆☆ | About 5 days | 3-5 hours | 60% |
+| Iron smelting (bloomery) | ★★★☆☆ | 10-11 days | 8-12 hours | 40-50% |
+| Iron smelting (liquid iron) | ★★★★☆ | 10-11 days | 10-14 hours | 20-30% |
 | Steelmaking | ★★★★★ | 10-14 days | 12-24 hours | 10% |
 | Simple casting | ★★☆☆☆ | - | 1-2 hours | 70% |
 | Melting and casting salvaged aluminium | ★★☆☆☆ | 1-2 days | 1-2 hours | 70% |

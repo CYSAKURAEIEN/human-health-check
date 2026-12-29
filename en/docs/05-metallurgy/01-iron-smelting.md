@@ -1059,7 +1059,7 @@ For sandwiched steel see [Forging Simple Tools – Advanced techniques](03-forgi
 
 | Stage | Time | Labour |
 |------|------|------|
-| Building the furnace | 7-10 days | 2-3 people |
+| Building the furnace (laying, drying, firing, checking) | 10-11 days | 2-3 people |
 | Mining | 1-2 days | 2 people |
 | Making charcoal | 5-7 days | 1-2 people |
 | Preparing the ore | 1 day | 1 person |

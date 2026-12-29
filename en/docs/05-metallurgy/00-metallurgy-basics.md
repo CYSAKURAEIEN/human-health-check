@@ -979,7 +979,7 @@ For more on mercury and lead see [Other metals – Mercury](10-other-metals.md#7
 **Minor burns (red skin, blisters):**
 1. Rinse at once with cool water for 15-20 minutes
 2. Do not burst blisters
-3. Apply burn ointment or aloe vera juice
+3. Apply petroleum jelly or aloe vera gel (do not use medicated burn ointments on your own)
 4. Dress with sterile gauze
 
 ```

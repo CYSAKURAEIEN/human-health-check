@@ -446,8 +446,8 @@ For more detail see [Making Antibiotics – Garlic](../06-pharmaceuticals/02-ant
 - Garlic has an antiplatelet effect, and large amounts prolong bleeding time:
   eat less before surgery or a tooth extraction; people taking anticoagulants or
   antiplatelet drugs should not eat large amounts
-- Burned by garlic paste: treat as a burn, rinse under cool running water for at least
-  15 minutes; see a doctor for large blisters or a large area
+- Burned by garlic paste: treat as a burn, rinse under cool running water for
+  15-20 minutes; see a doctor for large blisters or a large area
 ```
 
 ### *Pugongying* (dandelion)

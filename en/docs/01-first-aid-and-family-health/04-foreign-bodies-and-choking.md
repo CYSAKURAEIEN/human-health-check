@@ -150,7 +150,8 @@ Immediate action:
 1. Rinse at once! No delay!
    (nothing matters more than water; rinse first, then phone, then
     look for containers)
-2. Rinse under running water for at least 15-20 minutes
+2. Rinse under running water for at least 15-20 minutes; for alkalis
+   (lime, cement, caustic soda) more than 30 minutes
 3. Hold the eyelids open while rinsing
 4. Keep rinsing while someone calls for an ambulance
 5. Take the chemical's container or label with you
@@ -184,7 +185,7 @@ Note:
 
 | Chemical | Examples | Notes |
 |--------|------|------|
-| Alkali | Lime, cement, drain cleaner, caustic soda, plant-ash water, lye water | **More dangerous than acid**: keeps penetrating deeper; may be very serious even if it doesn't hurt much at first; rinse for longer |
+| Alkali | Lime, cement, drain cleaner, caustic soda, plant-ash water, lye water | **More dangerous than acid**: keeps penetrating deeper; may be very serious even if it doesn't hurt much at first; rinse for more than 30 minutes |
 | Acid | Toilet-bowl cleaner, battery acid, sulphuric acid | Very painful, but most damage is fairly superficial; strong acids can still blind |
 | Other irritants | "84" bleach (sodium hypochlorite), washing-up liquid, chilli, petrol | Most improve after rinsing; see a doctor if still painful or vision is blurred |
 
@@ -194,7 +195,8 @@ Note:
 Quicklime gives off a lot of heat when it meets water:
 1. First gently brush the dry powder off the skin around the eye and
    the eyelids with a clean dry cloth or cotton bud
-2. Then rinse with plenty of water (as above, at least 15-20 minutes)
+2. Then rinse with plenty of water (same method; lime and cement are
+   alkalis, so rinse for more than 30 minutes)
 3. Always see a doctor — lime burns are often underestimated at first
 ```
 
@@ -1099,7 +1101,8 @@ Any object that goes into the skin (especially rusty ones, ones soiled with eart
 3. Loses consciousness → lay flat, CPR at once, look in the mouth
    before rescue breaths
 4. Chemical in the eye → rinse first! Hold the lids open and rinse
-   for at least 15-20 minutes; brush lime off before rinsing
+   for at least 15-20 minutes, more than 30 minutes for alkalis; brush
+   lime off before rinsing
 5. Button battery, several magnets, sharp objects → A&E at once;
    over 1 year old, after swallowing a battery, honey may be given
 6. Fish bone in the throat → no rice balls, no vinegar; only remove
