@@ -8,6 +8,7 @@
 - [Common knots](#common-knots)
 - [Finishing rope ends and splicing](#finishing-rope-ends-and-splicing)
 - [Uses of rope: securing loads, building, hoisting, drawing water](#uses-of-rope-securing-loads-building-hoisting-drawing-water)
+- [Bamboo and willow basketry](#bamboo-and-willow-basketry)
 - [Care and storage](#care-and-storage)
 - [Safety](#safety)
 
@@ -627,6 +628,74 @@ For water rescue see [Rescuing a companion from the water](../03-wilderness-surv
 
 ---
 
+## Bamboo and willow basketry
+
+Baskets, trays, winnowing pans, mats, fish traps and fences all work the same way: a few stiff pieces are the "stakes", supple ones the "weavers" that pass over and under them. No nails are needed, and damage can be mended. The north uses willow and vitex rods, the south bamboo.
+
+```
+⚠️ The edge of a bamboo strip is like a knife: wear gloves to split and scrape, cut away from yourself with nobody beside you, and wear glasses (strips spring back)
+⚠️ Baskets made from bamboo or wood treated with pesticide or preservative must not hold food
+```
+
+### Preparing bamboo strips
+
+```
+1. Choose moso or cizhu bamboo at least 3 years old, straight, with long joints; first-year shoots shrink and get beetles
+2. Season: cut in winter. One source gives under 5% beetle damage for winter-cut bamboo and about 26% for autumn-cut
+3. Splitting: in half, in half again, down to the width you need (about 3-10 mm for baskets)
+4. Layering: start the knife at the end, push and twist, and separate the outer skin layer from the inner layer
+   The outer layer is tough and stands water, for parts under load; the inner is brittle, for bottoms and linings; about 0.5-1 mm thick
+5. Scrape smooth and trim the edges to an even size
+6. Against insects and mould: boil 10-60 minutes in 0.4%-1.6% washing soda, rinse and dry; smoking helps too
+Keep strips damp while weaving: dry ones snap, so sprinkle or soak them for a while
+```
+
+### Preparing willow rods
+
+```
+1. Every year after leaf fall and before the buds open, cut this year's rods right down to the ground; next year a new crop grows
+   Rods cut every year are straight with few side shoots
+2. Fresh rods can be woven at once, but they shrink on drying and the basket goes loose → dry and store them, soak again before use
+3. Dried rods with bark: soak about 1 day for every 30 cm of length (about 5 days for 1.5 m), longer in the cold
+   White rods without bark: a few hours
+4. After soaking wrap them in a wet cloth overnight before weaving; when one winds round a finger without breaking, they are ready
+5. Dry the rods you did not use; do not leave them in water, they turn slimy
+```
+
+For planting willow cuttings and cutting in rotation see [Firewood and woodland management](../04-farming-and-animal-husbandry/09-firewood-and-woodland-management.md#cuttings-easiest-with-poplar-and-willow).
+
+### Four basic weaves
+
+| Weave | How it runs | Used for |
+|------|------|------|
+| Plain (over one, under one) | Over one stake, under the next; the next row the other way round | Basket sides, mats |
+| Twill (over two, under two) | Over two, under two, each row shifted by one | Dense and soft: mats, winnowing pans, grain bins |
+| Pairing | Two weavers together, twisted once after every stake | Strongest: basket bottoms, rims, fences |
+| Hexagonal | Strips cross in three directions, leaving six-sided holes | Light, little material: hen coops, back baskets, lampshades |
+
+![Four basic weaves: plain, twill, pairing, hexagonal](../../images/basket-weaves.svg)
+
+*Figure: pairing holds tightest and goes at the bottom and rim; the hexagonal weave uses least material*
+
+### Making a round basket
+
+```
+1. Base: 8 thick rods; split a slot in 4 of them and pass the other 4 through to make a cross
+2. Bind the cross with 2 rounds of pairing; then bend the rods apart one by one like the spokes of a wheel
+3. Weave the base in plain weave or pairing to the size you want (about 25 cm), slightly domed so that it stands firm
+4. Push 1-2 side stakes in beside each base rod end, crease them with a fingernail, bend them up and tie the tops together
+5. Start with 3-4 rounds of pairing at the bend, or the basket loses its shape; then plain weave upwards
+   With a single weaver going round in plain weave the number of stakes must be odd; with an even number use two weavers in turn
+   Beat each round down with a stick; when joining a new rod overlap the ends and leave them on the outside
+6. Rim: 2-3 rounds of pairing, soak the stakes, bend each down over the next two and tuck it inside
+7. Handle: bend a thick rod into a bow, push both ends deep down to the base and wrap it with thin rods
+The first will be crooked, the third will be usable. Give baskets for heavy loads an extra foot ring, and replace that first when it wears
+```
+
+Baskets, like rope, must be dried and kept off the ground, away from mould and rats; see the next section.
+
+---
+
 ## Care and storage
 
 ```
@@ -710,6 +779,7 @@ Cleaning:
 9. ☠️ Do not use home-made rope for climbing or rescue at height
 10. Do not stand in line with a loaded rope or inside a loop; keep loops and running nooses
     away from children
+11. Baskets: cut bamboo at least 3 years old in winter; soak dried willow about 1 day per 30 cm; pairing for bottom and rim; with a single weaver the number of stakes must be odd
 ```
 
 ---

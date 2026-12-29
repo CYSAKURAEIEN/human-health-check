@@ -9,6 +9,8 @@
 - [Chronic obstructive pulmonary disease (COPD)](#chronic-obstructive-pulmonary-disease-copd)
 - [Coronary heart disease and heart failure](#coronary-heart-disease-and-heart-failure)
 - [Chronic kidney disease and gout](#chronic-kidney-disease-and-gout)
+- [Anaemia](#anaemia)
+- [Thyroid disease](#thyroid-disease)
 - [When medicine runs out or there is no doctor](#when-medicine-runs-out-or-there-is-no-doctor)
 - [One-page record](#one-page-record)
 - [📝 Key points](#-key-points)
@@ -401,6 +403,103 @@ For herbs containing aristolochic acid see [Toxic herbs - Herbs containing arist
 
 ---
 
+## Anaemia
+
+Anaemia means too little haemoglobin, the part of the blood that carries oxygen. It is **not one illness but a signal**: before building the blood up, find out where it is going.
+
+| Who | Anaemia if haemoglobin is below | Severe |
+|------|------|------|
+| Adult men | 130 g/L | under 80 |
+| Adult women (not pregnant) | 120 g/L | under 80 |
+| Pregnant women (middle three months) | 110 g/L (105) | under 70 |
+| 6 months to under 2 years | 105 g/L | under 70 |
+| 2 to under 5 years | 110 g/L | under 70 |
+
+```
+Signs: tiredness, dizziness, feeling cold, headache, breathlessness and a pounding heart on the stairs
+Without a test: pull down the lower eyelid, look at the lines of the palm and the nail beds → pale
+  (colour shows only fairly severe cases; not being pale does not mean there is none)
+```
+
+```
+First ask where the blood went:
+- Heavy periods, recent birth, pregnancy, growing fast, long without meat → most likely lack of iron
+- ⚠️ Lack of iron in an adult man or a woman after menopause → assume slow bleeding from the stomach or bowel
+  and have both examined with a scope: ulcers, piles and bowel cancer are all possible
+- Long without meat, eggs or milk, part of the stomach removed, old age; with numb hands and feet and a smooth tongue → may lack vitamin B12
+- People from Guangdong, Guangxi, Hainan, Yunnan and elsewhere in the south, anaemic since childhood with relatives the same
+  → may be thalassaemia: do not take iron on your own, it builds up in the heart and liver; both partners should be tested before having children
+- Hookworm, schistosomiasis, malaria, chronic kidney disease, tuberculosis and arthritis can cause it too
+```
+
+```
+Making up a lack of iron:
+1. Food: red meat, animal blood, liver (little liver in pregnancy), fish; beans and leafy greens together with fresh vegetables and fruit
+   Tea, coffee and calcium tablets block iron: keep them 1-2 hours away from meals and iron tablets
+2. Iron tablets: the doctor decides type and dose; once a day is enough, several times a day is no better;
+   if they upset the stomach, take them every other day or after food
+3. Black stools are normal; only shiny, sticky, very foul black stools mean bleeding
+4. Go on for about 3 months after haemoglobin is normal, to refill the store
+5. No better after a month → go back and look for the cause, do not just take more
+☠️ Lock iron tablets away: a handful can kill a child
+```
+
+```
+⚠️ Go to hospital soon: breathless even when sitting, chest pain, fainting, a very fast heart, black or bloody stools
+⚠️ Anaemia with bruises, bleeding gums and repeated fever → blood test the same day; it may be a blood disease
+```
+
+For food sources of iron and other nutrients see [Nutrition and deficiency diseases](../07-everyday-living-skills/02-nutrition-and-deficiency-diseases.md#common-deficiency-diseases), for iron in pregnancy [Pregnancy care](19-pregnancy-care-and-infant-feeding.md#what-to-eat-and-supplement-in-pregnancy).
+
+---
+
+## Thyroid disease
+
+The thyroid lies below the Adam's apple, shaped like a butterfly, and sets the pace of the whole body. Making too much is an overactive thyroid, too little an underactive one; women have both more often than men. Only a blood test can confirm them.
+
+| | Overactive (too fast) | Underactive (too slow) |
+|------|------|------|
+| Weight | Thinner in spite of eating more | Heavier and puffy without eating much |
+| Heat and cold | Cannot bear heat, sweats | Cannot bear cold, dry skin |
+| Heart | Fast, pounding; shaking hands | Slow |
+| Mood | Hasty, sleepless | Listless, slow, low |
+| Bowels | More often | Constipated |
+| Other | Bulging eyes, light periods | Deeper voice, heavy periods, poor memory |
+
+```
+A lump in the neck: in a mirror, tip the head back, swallow a mouthful of water and see whether something below the Adam's apple moves up and down with it
+- Most are harmless, but each should have one ultrasound scan
+⚠️ Soon if it grows fast, is hard or fixed, or there is hoarseness, trouble swallowing or breathing
+```
+
+```
+Medicine for an underactive thyroid (levothyroxine):
+- Every morning on an empty stomach with plain water; wait 30-60 minutes before breakfast
+- Keep calcium and iron tablets 4 hours away from it
+- Most people take it for life. Missing a few days does no harm at once, but after some weeks you grow weaker and weaker
+- The dose follows blood tests; do not stop because you "feel well"
+⚠️ Tell the doctor at once if you are pregnant: the dose often has to go up, and a lack harms the child's brain
+
+Medicine for an overactive thyroid (thiamazole, propylthiouracil):
+- Usually taken for more than a year; stopping suddenly often brings it back. No kelp, laver or medicines with iodine
+☠️ Fever or sore throat while taking it → stop the medicine and have a blood test the same day: the white cells may be gone,
+   and an infection can kill. Most often in the first 3 months
+⚠️ Yellow skin or eyes, urine like strong tea → stop the medicine and see a doctor
+☠️ High fever, very fast heart, confusion, vomiting and diarrhoea in someone with an overactive thyroid → thyroid storm, call 120
+```
+
+```
+Newborns: heel blood is taken between 48 hours and 7 days after birth to test for an underactive thyroid. Treated at once,
+  the child grows up normally; after some months' delay the damage to the brain cannot be made good
+Areas short of iodine: when a whole village has thick necks, iodine is lacking → use iodised salt
+❌ More iodine is not better: in an overactive thyroid and some kinds of thyroiditis it makes things worse
+❌ Ask a doctor before taking "lump-dissolving" remedies or seaweed supplements
+```
+
+For iodised salt and lack of iodine see [Salt making - iodine](../07-everyday-living-skills/15-salt-making.md#iodine-the-biggest-weakness-of-home-made-salt); for what comes first when medicine runs out see the next section.
+
+---
+
 ## When medicine runs out or there is no doctor
 
 ```
@@ -464,6 +563,8 @@ Yearly checklist:
 8. Heart failure: weigh daily; 2 kg or more in 3 days means a doctor the same day
 9. No more than 5 g of salt a day, 150 minutes of activity a week, no smoking or alcohol
 10. When drugs run short, first save people with type 1 diabetes, on dialysis, with epilepsy or on long-term steroids
+11. Anaemia: first look for the bleeding; men and women after menopause short of iron need the stomach and bowel checked; iron once a day, locked away from children
+12. Fever or sore throat on medicine for an overactive thyroid → stop it and have a blood test the same day; take medicine for an underactive thyroid on an empty stomach and never stop it yourself
 ```
 
 ---

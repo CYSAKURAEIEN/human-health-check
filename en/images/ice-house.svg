@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" width="820" height="500" role="img" aria-label="Section of an ice house: dry sawdust around the ice, drainage below, ventilated double roof, small double door" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>Section of an ice house: big, thick, dry, tight</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="410.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">Section of an ice house: big, thick, dry, tight</text>
+<rect x="0.75" y="260" width="818" height="238" rx="0" fill="#e3d3b4" stroke="none" stroke-width="0" />
+<path d="M0,260 L180,260 M640,260 L820,260" fill="none" stroke="#7a5a3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M180,170 L180,420 L640,420 L640,170 Z" fill="#d9b36c" stroke="#555" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M182,170 L638,170 L638,205 L182,205 Z" fill="#fff" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="240" y="250" width="340" height="120" rx="0" fill="#cfe6f7" stroke="#0b5cad" stroke-width="2" />
+<path d="M296.6666666666667,250 L296.6666666666667,370" fill="none" stroke="#7fb2da" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M353.3333333333333,250 L353.3333333333333,370" fill="none" stroke="#7fb2da" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M410.0,250 L410.0,370" fill="none" stroke="#7fb2da" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M466.66666666666663,250 L466.66666666666663,370" fill="none" stroke="#7fb2da" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M523.3333333333333,250 L523.3333333333333,370" fill="none" stroke="#7fb2da" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M240,280 L580,280" fill="none" stroke="#7fb2da" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M240,310 L580,310" fill="none" stroke="#7fb2da" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M240,340 L580,340" fill="none" stroke="#7fb2da" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="410" y="318" font-size="17" fill="#0b5cad" text-anchor="middle" font-weight="bold">Ice: block against block</text>
+<circle cx="192" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="207" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="222" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="237" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="252" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="267" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="282" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="297" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="312" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="327" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="342" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="357" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="372" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="387" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="402" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="417" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="432" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="447" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="462" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="477" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="492" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="507" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="522" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="537" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="552" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="567" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="582" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="597" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="612" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<circle cx="627" cy="410" r="6.5" fill="#bbb" stroke="#777" stroke-width="1"/>
+<path d="M150,172 L410,70 L670,172" fill="none" stroke="#7a5a3a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M190,172 L410,92 L630,172" fill="none" stroke="#7a5a3a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M200,160 L335,108" fill="none" stroke="#0b5cad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<path d="M425,82 L425,48" fill="none" stroke="#0b5cad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ablue)" />
+<text x="440" y="60" font-size="14" fill="#0b5cad" text-anchor="start">Double roof, air moves between</text>
+<rect x="172" y="178" width="16" height="66" rx="0" fill="#a9743a" stroke="#333" stroke-width="2" />
+<rect x="140" y="178" width="12" height="66" rx="0" fill="#a9743a" stroke="#333" stroke-width="2" />
+<text x="70" y="195" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">Door: small,</text>
+<text x="70" y="213" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">double,</text>
+<text x="70" y="231" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">facing north</text>
+<path d="M585,310 L635,310" fill="none" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#ared)" marker-end="url(#ared)"/>
+<text x="728" y="290" font-size="14" fill="#8a5a10" text-anchor="middle" font-weight="bold">Dry sawdust</text>
+<text x="728" y="308" font-size="14" fill="#8a5a10" text-anchor="middle" font-weight="bold">30 cm or more</text>
+<text x="728" y="326" font-size="14" fill="#8a5a10" text-anchor="middle" font-weight="bold">on all sides</text>
+<text x="410" y="232" font-size="14" fill="#6a4a10" text-anchor="middle">sawdust</text>
+<path d="M620,416 L700,416 L700,445 Q700,462 715,462 Q730,462 730,445 L730,430 L800,430" fill="none" stroke="#555" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M620,416 L700,416 L700,445 Q700,462 715,462 Q730,462 730,445 L730,430 L800,430" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M700,440 L700,445 Q700,462 715,462 Q730,462 730,445 L730,440" fill="none" stroke="#5aa0d8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="715" y="488" font-size="13" fill="#0b5cad" text-anchor="middle" font-weight="bold">U-bend keeps warm air out</text>
+<text x="400" y="450" font-size="14" fill="#444" text-anchor="middle" font-weight="bold">Gravel and battens: meltwater runs away</text>
+<text x="90" y="300" font-size="14" fill="#7a5a3a" text-anchor="middle" font-weight="bold">Half</text>
+<text x="90" y="318" font-size="14" fill="#7a5a3a" text-anchor="middle" font-weight="bold">underground</text>
+</svg>

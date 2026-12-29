@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" role="img" aria-label="陶杯草图: 正面、剖面、把手细节、材料说明、易错处、比例参照和日期" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>一张别人照着能做的草图</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="410.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">一张别人照着能做的草图</text>
+<rect x="20" y="50" width="780" height="400" rx="4" fill="#fffdf5" stroke="#999" stroke-width="1.5" />
+<text x="150" y="82" font-size="16" fill="#0b5cad" text-anchor="middle" font-weight="bold">1 正面</text>
+<path d="M95,130 L95,250 Q95,260 105,260 L195,260 Q205,260 205,250 L205,130 Z" fill="#f3e3cf" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M95,130 L205,130" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M205,155 Q250,155 250,195 Q250,235 205,235" fill="none" stroke="#333" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M205,155 Q250,155 250,195 Q250,235 205,235" fill="none" stroke="#f3e3cf" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M95,285 L205,285 M95,265 L95,292 M205,265 L205,292" fill="none" stroke="#555" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="150" y="305" font-size="14" fill="#222" text-anchor="middle">80 mm</text>
+<path d="M70,130 L70,260 M62,130 L90,130 M62,260 L90,260" fill="none" stroke="#555" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="64" y="200" font-size="14" fill="#222" text-anchor="end">95</text>
+<text x="64" y="218" font-size="14" fill="#222" text-anchor="end">mm</text>
+<text x="400" y="82" font-size="16" fill="#0b5cad" text-anchor="middle" font-weight="bold">2 剖开</text>
+<clipPath id="cp"><path d="M345,130 L345,250 Q345,260 355,260 L445,260 Q455,260 455,250 L455,130 L445,130 L445,248 L355,248 L355,130 Z"/></clipPath><path d="M345,130 L345,250 Q345,260 355,260 L445,260 Q455,260 455,250 L455,130 L445,130 L445,248 L355,248 L355,130 Z" fill="#f3e3cf"/><g clip-path="url(#cp)" stroke="#8a5a2a" stroke-width="1.5"><line x1="190" y1="270" x2="340" y2="120"/><line x1="199" y1="270" x2="349" y2="120"/><line x1="208" y1="270" x2="358" y2="120"/><line x1="217" y1="270" x2="367" y2="120"/><line x1="226" y1="270" x2="376" y2="120"/><line x1="235" y1="270" x2="385" y2="120"/><line x1="244" y1="270" x2="394" y2="120"/><line x1="253" y1="270" x2="403" y2="120"/><line x1="262" y1="270" x2="412" y2="120"/><line x1="271" y1="270" x2="421" y2="120"/><line x1="280" y1="270" x2="430" y2="120"/><line x1="289" y1="270" x2="439" y2="120"/><line x1="298" y1="270" x2="448" y2="120"/><line x1="307" y1="270" x2="457" y2="120"/><line x1="316" y1="270" x2="466" y2="120"/><line x1="325" y1="270" x2="475" y2="120"/><line x1="334" y1="270" x2="484" y2="120"/><line x1="343" y1="270" x2="493" y2="120"/><line x1="352" y1="270" x2="502" y2="120"/><line x1="361" y1="270" x2="511" y2="120"/><line x1="370" y1="270" x2="520" y2="120"/><line x1="379" y1="270" x2="529" y2="120"/><line x1="388" y1="270" x2="538" y2="120"/><line x1="397" y1="270" x2="547" y2="120"/><line x1="406" y1="270" x2="556" y2="120"/><line x1="415" y1="270" x2="565" y2="120"/><line x1="424" y1="270" x2="574" y2="120"/><line x1="433" y1="270" x2="583" y2="120"/><line x1="442" y1="270" x2="592" y2="120"/><line x1="451" y1="270" x2="601" y2="120"/><line x1="460" y1="270" x2="610" y2="120"/><line x1="469" y1="270" x2="619" y2="120"/></g>
+<path d="M345,130 L345,250 Q345,260 355,260 L445,260 Q455,260 455,250 L455,130 L445,130 L445,248 L355,248 L355,130 Z" fill="none" stroke="#333" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M480,165 L457,165" fill="none" stroke="#555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<path d="M424,165 L443,165" fill="none" stroke="#555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<text x="485" y="170" font-size="14" fill="#222" text-anchor="start">壁厚6 mm</text>
+<path d="M400,300 L400,263" fill="none" stroke="#555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<text x="400" y="318" font-size="14" fill="#222" text-anchor="middle">底厚8 mm</text>
+<text x="680" y="82" font-size="16" fill="#0b5cad" text-anchor="middle" font-weight="bold">3 细节放大</text>
+<circle cx="680" cy="175" r="72" fill="#fff" stroke="#c33" stroke-width="2"/>
+<path d="M648,112 L648,238" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M622,130 L622,220" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="623.5" y="131" width="23" height="88" rx="0" fill="#f3e3cf" stroke="none" stroke-width="0" />
+<path d="M648,160 Q700,160 728,185" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M648,192 Q690,192 716,214" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M643,161 L653,167 M653,161 L643,167" fill="none" stroke="#c33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M643,168 L653,174 M653,168 L643,174" fill="none" stroke="#c33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M643,175 L653,181 M653,175 L643,181" fill="none" stroke="#c33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M643,182 L653,188 M653,182 L643,188" fill="none" stroke="#c33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="680" y="268" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">把手接口: 两面划毛,</text>
+<text x="680" y="286" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">抹泥浆再按上</text>
+<path d="M20,345 L800,345" fill="none" stroke="#999" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="374" font-size="14" fill="#222" text-anchor="start">4 材料: 细陶土。先拉杯身,半干再接把手。</text>
+<text x="40" y="400" font-size="14" fill="#222" text-anchor="start">5 易错: 底太厚会裂;晾干要慢。</text>
+<text x="40" y="428" font-size="14" fill="#222" text-anchor="start">6 参照:</text>
+<rect x="110" y="412" width="137" height="20" rx="0" fill="#ffe9a8" stroke="#8a6a00" stroke-width="1.5" />
+<path d="M110.0,412 L110.0,424" fill="none" stroke="#8a6a00" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M123.7,412 L123.7,419" fill="none" stroke="#8a6a00" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M137.4,412 L137.4,419" fill="none" stroke="#8a6a00" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M151.1,412 L151.1,419" fill="none" stroke="#8a6a00" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M164.8,412 L164.8,419" fill="none" stroke="#8a6a00" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M178.5,412 L178.5,424" fill="none" stroke="#8a6a00" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M192.2,412 L192.2,419" fill="none" stroke="#8a6a00" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M205.89999999999998,412 L205.89999999999998,419" fill="none" stroke="#8a6a00" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M219.6,412 L219.6,419" fill="none" stroke="#8a6a00" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M233.3,412 L233.3,419" fill="none" stroke="#8a6a00" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M247.0,412 L247.0,424" fill="none" stroke="#8a6a00" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="255" y="428" font-size="13" fill="#222" text-anchor="start">10 cm</text>
+<text x="785" y="428" font-size="14" fill="#222" text-anchor="end">日期、画的人</text>
+</svg>
