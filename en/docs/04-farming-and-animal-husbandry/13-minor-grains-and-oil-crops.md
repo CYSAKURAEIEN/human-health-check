@@ -75,15 +75,15 @@ Worked example (peanut, ordinary water and manure):
 
 | Crop | Where it suits | Growing time | Seed per ha | Harvest per ha (low input to good conditions) | Worst enemy |
 |------|----------------|--------------|-------------|-----------------------------------------------|-------------|
-| Peanut | Sandy loam; north and south China | about 110-150 days | about 200-250 kg kernels | about 2000-4000 kg in shell | Standing water, repeat cropping, mould |
+| Peanut | Sandy loam; north and south China | about 110-150 days | about 200-300 kg kernels | about 2000-4000 kg in shell | Standing water, repeat cropping, mould |
 | Rapeseed (winter) | Yangtze basin and south | about 180-230 days | about 3-6 kg sown direct | about 1200-2500 kg | Waterlogging, lack of boron |
-| Sesame | Huang-Huai and Jiang-Huai plains, well-drained land | about 85-110 days | about 6-7.5 kg | about 600-1500 kg | Standing water |
+| Sesame | Huang-Huai and Jiang-Huai plains, well-drained land | about 85-110 days | about 6-7.5 kg | about 600-1800 kg | Standing water |
 | Sunflower | Dry northern land, slightly saline soil | about 90-120 days | about 7-10 kg | about 1500-3000 kg | Birds, sclerotinia rot |
 | Foxtail millet | Dry northern land | about 90-120 days | about 4-8 kg | about 2000-4000 kg | Weeds, repeat cropping |
 | Broomcorn millet | The driest places | about 70-100 days | about 10-20 kg | about 1000-2500 kg | Shedding, birds |
 | Buckwheat | Cold high land; also as a catch crop | about 70-85 days | about 40-60 kg | about 800-1500 kg | Frost |
 | Taro | The south; moist, fertile land | about 200-230 days | about 1500-2500 kg seed corms | about 15000-30000 kg fresh | Drought, frost |
-| Chinese yam | Deep sandy loam | about 180-210 days | about 3000-4000 kg yam pieces | about 20000-35000 kg fresh | Standing water, stones |
+| Chinese yam | Deep sandy loam | about 180-210 days | about 3000-5000 kg yam pieces | about 15000-35000 kg fresh | Standing water, stones |
 
 ```
 How to choose:
@@ -111,9 +111,10 @@ Peanut flowers above ground and fruits below. After the flower fades, a "peg" gr
 1. Land: sandy loam is best; in clay you cannot pull the plants up. No peanut there for the last 2-3 years
 2. Seed: shell just before sowing (seed shelled early spoils); choose large, full kernels of normal colour
    ☠️ Mouldy or discoloured kernels are neither sown nor eaten
-3. Soil warmth: sow when the soil at 5 cm stays above 15°C on 5 mornings running (12°C for small-seeded types)
+3. Soil warmth: sow when the soil at 5 cm has stayed for 5 days above 17°C (large-seeded types) or 15°C (small-seeded)
+   (they will sprout at 2-3°C less, but many seeds rot and the stand is uneven)
 4. Spacing: rows 40-50 cm, hills 15-20 cm apart, 2 kernels per hill
-   → about 12 hills and 24 kernels per m²; about 20-25 g of seed per m²
+   → about 12 hills and 24 kernels per m²; about 20-30 g of seed per m²
 5. Depth: 3-5 cm; shallower in moist soil, deeper in sandy soil
 6. Manure: rotted manure and wood ash before sowing; on acid soil short of calcium add lime or gypsum
    (pods take calcium straight from the soil; without it the shells stay empty)
@@ -222,12 +223,12 @@ Dry sesame keeps well. Roasted and ground to paste it gives calcium as well as o
 
 ```
 Sowing: can be sown at 8-10°C at 5 cm; seedlings stand a short light frost
-Spacing: rows 60 cm, plants 30-40 cm, 2 seeds per hill thinned to 1; 3-5 cm deep
-         wider for large eating types, closer for small oil types
+Spacing: rows 60 cm, plants 30-40 cm for small oil types, 50-60 cm for large eating types;
+         2 seeds per hill thinned to 1; 3-5 cm deep
 Water:  deep roots, stands drought; needs water most in the 20 or so days from bud to flower
 Pollination: by bees. Without bees, gently touch the faces of two heads together in the morning; repeat after two or three days
 Lodging: earth up when knee-high
-Rotation: at least 3-4 years; watch for sclerotinia (rotten head with black grains) and broomrape (a small purplish-brown
+Rotation: at least 4 years, 5-8 years where there is broomrape; watch for sclerotinia (rotten head with black grains) and broomrape (a small purplish-brown
          leafless plant beside the root: pull and burn it before it seeds)
 ```
 
@@ -275,7 +276,7 @@ Harvest: when the grain is yellow and hard and no milk comes out when bitten. If
 ```
 ✓ Stands drought better and ripens earlier than foxtail millet: 70-100 days; the first choice when drought has delayed sowing
 ✓ Grown much the same way; 10-20 kg of seed per ha, 3-4 cm deep
-✓ Harvest when the seeds in the top two-thirds of the head are yellow: it ripens unevenly and sheds if you wait
+✓ Harvest when 70-80% of the seeds in the head are hard: it ripens unevenly and sheds if you wait; cut in the morning to lose less
 ✓ The sticky kind is for cakes and yellow rice; the non-sticky kind for parched millet and buns
 ```
 
@@ -369,7 +370,7 @@ In frost-free places such as south China and southern Yunnan, cassava can be gro
 ☠️ Four steps, none of which may be skipped:
 1. Peel off both layers of skin (most of the poison is there)
 2. Cut into thin slices or grate
-3. Soak in clean water for at least 3 days, changing the water every day
+3. Soak in clean water for 3-5 days, changing the water every day
 4. Boil thoroughly in fresh water with the lid off; throw the water away, do not drink it
 
 ❌ Eating it raw, just roasted, or boiled in its skin
@@ -450,13 +451,13 @@ Oil seeds spoil quickly; peanut seed is normally kept only one year. For drying,
 ```
 1. A family of 4 needs about 37 kg of oil a year: about 760 m² of peanut, or about 1000 m² of rapeseed or sunflower
 2. In the south grow rapeseed on winter-idle fields so it does not compete with food; peanut on sandy land
-3. Peanut: sow at 15°C soil, earth up before the rows close so pegs can enter loose soil
+3. Peanut: sow when the soil is above 15-17°C, earth up before the rows close so pegs can enter loose soil
 4. ☠️ Throw away whole batches of mouldy peanuts or sunflower seeds; pressing does not remove the poison
 5. Rapeseed hates waterlogging and lack of boron; cut at 70-80% yellow, in the morning dew
 6. One day of standing water kills sesame: high ridges, deep ditches; 3 years before sowing it again
 7. Tread foxtail millet in firmly after sowing; thin at 3-5 leaves
 8. Buckwheat and broomcorn millet are disaster seed: they can still be sown with over 80 days to frost
-9. ☠️ Cook taro right through; peel, slice, soak cassava 3 days and boil with the lid off; do not drink the water
+9. ☠️ Cook taro right through; peel, slice, soak cassava 3-5 days and boil with the lid off; do not drink the water
 10. Do not dig wild "taro" or "yam": giant taro and air potato are poisonous
 ```
 

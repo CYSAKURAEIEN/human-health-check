@@ -257,7 +257,7 @@ Baked bread: stuck to the inside wall of an earth oven, or buried in hot ash
 | Raw soya milk | After the "false boil" of froth, boil another 5-10 minutes |
 | Fresh daylily buds | Blanch, soak over 2 hours, throw away the water, then cook; eat little at a time; dried ones are safer |
 | Sprouting or green potatoes | Throw away whole |
-| Cassava | Peel, slice, soak at least 3 days changing the water, cook through; do not eat bitter cassava |
+| Cassava | Peel, slice, soak 3-5 days changing the water daily, cook through; do not eat bitter cassava |
 
 For the toxin in green beans some sources say 10 minutes' boiling is enough; one laboratory test still found it after 10 minutes and not after 20, so 20 minutes is given here. Dried beans are similar: the World Health Organization says soak at least 12 hours and boil vigorously for at least 10 minutes; a large pot of beans heats slowly, so 30 minutes is given here.
 

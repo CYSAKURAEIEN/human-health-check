@@ -48,7 +48,7 @@
 <path d="M711,330 Q714,307.2 723,292" fill="none" stroke="#8fae4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M575,280 L640,310" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
 <text x="530" y="200" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">赶进去: 约15-25 cm</text>
-<text x="690" y="280" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">赶出来: 约5-8 cm</text>
+<text x="690" y="280" font-size="14" fill="#c33" text-anchor="middle" font-weight="bold">赶出来: 约8-10 cm</text>
 <text x="630" y="356.0" font-size="12.5" fill="#444" text-anchor="middle">矮草(白三叶、黑麦草): 进约8-15 cm,出约4-5 cm</text>
 <text x="630" y="410" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">吃一半,留一半</text>
 </svg>

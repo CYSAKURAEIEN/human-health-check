@@ -88,7 +88,7 @@ How long to rest:
 
 Watch the grass, not the calendar:
 - Let animals in when it is about 15-25 cm high (short swards such as white clover and ryegrass, about 8-15 cm)
-- Take them out at about 5-8 cm (short swards about 4-5 cm)
+- Take them out at about 8-10 cm (short swards about 4-5 cm)
 - No more than 5-7 days per paddock: any longer and the new shoots are eaten a second time
 
 No wire fence: use rope nets, hurdles, brushwood, or herd them through in order;
@@ -185,7 +185,7 @@ Is it dry? Twist a handful: stems snap, no moisture comes out; about 15% moistur
 ☠️ Do not feed mouldy hay: abortion and poisoning. Mouldy sweet clover makes animals bleed inside without stopping
 ```
 
-Loose hay is bulky: only about 50-80 kg per m³. 10 sheep need about 2500 kg for the winter, that is a stack of **about 40 m³**. Raise it on timber, build the top to a point and cover it against rain.
+Loose hay is bulky: only about 60-90 kg per m³ when freshly stacked, about 100-150 kg once it has settled. 10 sheep need about 2500 kg for the winter, that is a fresh stack of **about 30-40 m³**. Raise it on timber, build the top to a point and cover it against rain.
 
 ---
 
@@ -399,7 +399,7 @@ Pregnancy and toxoplasmosis:
 ```
 Dogs: eat almost anything. Cooked grain (maize, millet, sweet potato) with meat, fish, egg, offal, bean pulp, vegetables
     At least about a third should be of animal origin; no salt
-    Dry food per day about 2-3% of body weight: about 200-300 g for a 10 kg dog; double for pups and nursing bitches
+    Dry food per day about 1.5-2% of body weight: about 150-200 g for a 10 kg dog (right when you can feel the ribs but not see them); double for pups and nursing bitches
 Cats: must have meat. On rice and leftovers alone they go blind and their hearts fail within months (lack of taurine)
     About 150-200 g a day of cooked meat, fish and offal with a little grain; mice count too
     Liver once or twice a week; too much is poisonous
@@ -427,15 +427,15 @@ If they eat something wrong: write down what, how much and when, and see a vet a
 
 | When | Dogs | Cats |
 |------|------|------|
-| From 6-8 weeks, every 3-4 weeks up to 16 weeks | Combined distemper, parvovirus, hepatitis | Combined panleukopenia, rhinotracheitis, calicivirus |
+| From 6-8 weeks, every 2-4 weeks, last dose not before 16 weeks | Combined distemper, parvovirus, hepatitis | Combined panleukopenia, rhinotracheitis, calicivirus |
 | At 3 months | **Rabies** | Rabies |
-| One year later | One booster of each | One booster of each |
-| After that | Rabies every year; combined vaccine as the vet advises | Same |
-| Worming | Pups from 2 weeks, every 2 weeks to 3 months; adults at least every 3 months | Kittens from 3 weeks; adults every 3 months |
+| At 6 months to 1 year | One booster of the combined vaccine; rabies booster one year after the first | Same |
+| After that | Rabies every year; combined vaccine as the vet advises (mostly every 3 years) | Same |
+| Worming | Pups from 2 weeks, every 2 weeks to 3 months; adults at least every 3 months, more often with small children in the home | Kittens from 3 weeks; adults every 3 months |
 
 ```
 ✓ In pastoral areas with hydatid disease (the north-west, Qinghai-Tibet, Inner Mongolia): treat dogs for tapeworm every month;
-  collect the droppings of the first days after treatment and bury them deep or burn them
+  collect the droppings of the first 5 days after treatment and bury them deep or burn them
 ✓ Use flea and tick treatment monthly from spring to autumn; feel the dog over for ticks before it comes indoors
 ☠️ Some drops for dogs contain permethrin and will poison a cat to death if put on it → read the label first
 ✓ Keep the vaccination certificate and dog tag; register at the police station or named office as the rules say

@@ -361,12 +361,12 @@ For judging lower belly pain see [Abdominal, Urinary, Eye, Ear and Throat Proble
 | Measles | At least 4 days after the rash; longer with pneumonia | Vaccinating unvaccinated family within 72 hours helps |
 | Chickenpox | All blisters have crusted (usually about 7 days) | Not nursed by anyone who has had neither the disease nor the vaccine |
 | Flu | 24 hours without fever and without fever medicine | Old people and pregnant women who had contact can ask a doctor |
-| Hand, foot and mouth disease | About 1 week after symptoms go (about 2 weeks in all) | Wipe toys and door handles with chlorine disinfectant |
+| Hand, foot and mouth disease | 1 week after all symptoms have gone (usually 14 days from the start) | Wipe toys and door handles with chlorine disinfectant |
 | Mumps | At least 5 days after the swelling starts, best until it is gone | |
-| Whooping cough | 5 days after starting an effective antibiotic; 3 weeks if untreated | Keep well away from small babies |
-| Scarlet fever | 24 hours after starting an effective antibiotic | Finish the medicine the doctor gave |
+| Whooping cough | 5 full days on an effective antibiotic; 21 days from the start if untreated | Keep well away from small babies |
+| Scarlet fever | 24 full hours on an effective antibiotic | Finish the medicine the doctor gave; some schools ask for 7 days from the start or a clear throat swab |
 | Tuberculosis of the lungs | The doctor decides (mostly after 2 weeks of effective treatment) | Keep taking the medicine to the end |
-| Hepatitis A | About 1 week after turning yellow | No cooking |
+| Hepatitis A | 3 full weeks from the start (many countries: 1 week after turning yellow) | No cooking |
 | Cholera, typhoid, dysentery | The doctor finds no bacteria in the stool | No cooking, no minding small children |
 
 These are general figures; if the doctor or CDC asks for something different, follow them.
