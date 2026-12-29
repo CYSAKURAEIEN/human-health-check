@@ -18,6 +18,8 @@ This part covers how to grow and raise common edible and useful plants and anima
 10. [Irrigation, drainage and field water works](10-irrigation-and-drainage.md) - crop water needs, looking at the soil, plants and sky, whether the source is enough, channels, lifting water, four kinds of surface irrigation, saving water, three-ditch drainage, salty land, ponds and cisterns, rules for running the water
 11. [Beekeeping and mushroom growing](11-beekeeping-and-mushrooms.md) - colonies and hives, catching swarms, management through the year, diseases and pests, taking honey, stings and honey safety; spawn, oyster mushrooms, shiitake and wood ear on logs, safety with edible fungi
 12. [Fibre crops and silkworms](12-fibre-crops-and-silkworms.md) - how much to grow, cotton (sowing, topping, picking, ginning), ramie, flax and retting, mulberry, raising silkworms, cocoons, reeling and silk wadding, silkworm diseases, keeping seed and the year's calendar
+13. [Minor grains and oil crops](13-minor-grains-and-oil-crops.md) - how much oil crop to grow, peanuts, rapeseed, sesame, sunflower, foxtail and broomcorn millet, buckwheat, taro, yam, cassava (poisonous, must be detoxified), what to replant after a disaster, rotation and keeping seed
+14. [Grazing, pasture, dogs and cats](14-grazing-pasture-dogs-and-cats.md) - matching animals to the grass, rotational grazing, sowing pasture, hay and preventing it catching fire, silage, bloat and poisonous plants, raising and training dogs, guard dogs for sheep, cats, what dogs and cats can eat, vaccination and worming, after a bite
 
 ## 🌱 Growing basics
 

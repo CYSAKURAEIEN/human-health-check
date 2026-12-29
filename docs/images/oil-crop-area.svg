@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="五种油料作物所需面积对比" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>一家4口一年的油要种多少地</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="380.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">一家4口一年的油要种多少地</text>
+<text x="380" y="56" font-size="13" fill="#555" text-anchor="middle">按每人每天约25 g油、一年约37 kg计算</text>
+<text x="108" y="110" font-size="15" fill="#222" text-anchor="end" font-weight="bold">花生</text>
+<rect x="120" y="88" width="102.96774193548387" height="32" rx="3" fill="#c98a3a" stroke="#555" stroke-width="1" />
+<text x="230.96774193548387" y="103" font-size="14" fill="#222" text-anchor="start" font-weight="bold">约760 m²</text>
+<text x="230.96774193548387" y="119" font-size="12" fill="#555" text-anchor="start">每公顷出油约490 kg</text>
+<text x="108" y="164" font-size="15" fill="#222" text-anchor="end" font-weight="bold">向日葵</text>
+<rect x="120" y="142" width="135.48387096774192" height="32" rx="3" fill="#e0b02a" stroke="#555" stroke-width="1" />
+<text x="263.48387096774195" y="157" font-size="14" fill="#222" text-anchor="start" font-weight="bold">约1000 m²</text>
+<text x="263.48387096774195" y="173" font-size="12" fill="#555" text-anchor="start">每公顷出油约375 kg</text>
+<text x="108" y="218" font-size="15" fill="#222" text-anchor="end" font-weight="bold">油菜</text>
+<rect x="120" y="196" width="135.48387096774192" height="32" rx="3" fill="#d9c62b" stroke="#555" stroke-width="1" />
+<text x="263.48387096774195" y="211" font-size="14" fill="#222" text-anchor="start" font-weight="bold">约1000 m²</text>
+<text x="263.48387096774195" y="227" font-size="12" fill="#555" text-anchor="start">每公顷出油约360 kg</text>
+<text x="108" y="272" font-size="15" fill="#222" text-anchor="end" font-weight="bold">芝麻</text>
+<rect x="120" y="250" width="203.2258064516129" height="32" rx="3" fill="#8a7a63" stroke="#555" stroke-width="1" />
+<text x="331.2258064516129" y="265" font-size="14" fill="#222" text-anchor="start" font-weight="bold">约1500 m²</text>
+<text x="331.2258064516129" y="281" font-size="12" fill="#555" text-anchor="start">每公顷出油约240 kg</text>
+<text x="108" y="326" font-size="15" fill="#222" text-anchor="end" font-weight="bold">大豆</text>
+<rect x="120" y="304" width="420.0" height="32" rx="3" fill="#9aa86a" stroke="#555" stroke-width="1" />
+<text x="548.0" y="319" font-size="14" fill="#222" text-anchor="start" font-weight="bold">约3100 m²</text>
+<text x="548.0" y="335" font-size="12" fill="#555" text-anchor="start">每公顷出油约120 kg</text>
+<text x="380" y="378" font-size="13" fill="#555" text-anchor="middle">低投入单产、土榨出油率;水肥好时面积可以减半</text>
+</svg>

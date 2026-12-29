@@ -177,6 +177,8 @@ Flies lay eggs in faeces, rubbish and dead animals; in summer they grow up in ab
 
 ## Rats and mice: block first, then kill
 
+For what a cat can and cannot do to guard a grain store, see [Grazing, Pasture, Dogs and Cats](../04-farming-and-animal-husbandry/14-grazing-pasture-dogs-and-cats.md#cats).
+
 ### Are there any?
 
 ```

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-label="Water supply and drainage in a tall block" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>After a power cut: upper floors go dry, lower floors flood</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="400.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">After a power cut: upper floors go dry, lower floors flood</text>
+<rect x="270" y="70" width="240" height="410" rx="0" fill="#f3f3f3" stroke="#333" stroke-width="2" />
+<path d="M270,111 L510,111" fill="none" stroke="#bbb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M270,152 L510,152" fill="none" stroke="#bbb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M270,193 L510,193" fill="none" stroke="#bbb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M270,234 L510,234" fill="none" stroke="#bbb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M270,275 L510,275" fill="none" stroke="#bbb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M270,316 L510,316" fill="none" stroke="#bbb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M270,357 L510,357" fill="none" stroke="#bbb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M270,398 L510,398" fill="none" stroke="#bbb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M270,439 L510,439" fill="none" stroke="#bbb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="300" y="48" width="70" height="22" rx="0" fill="#cfe3f7" stroke="#0b5cad" stroke-width="1.8" />
+<text x="290" y="64" font-size="13" fill="#0b5cad" text-anchor="end" font-weight="bold">Roof tank</text>
+<path d="M20,480 L780,480" fill="none" stroke="#7a5a3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M335,316 L335,70" fill="none" stroke="#0b5cad" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M335,350 L335,500 L200,500" fill="none" stroke="#0b5cad" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="335" cy="333" r="16" fill="#fff" stroke="#c33" stroke-width="2.5"/>
+<path d="M326,324 L344,342 M344,324 L326,342" fill="none" stroke="#c33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="250" y="322" font-size="13" fill="#c33" text-anchor="end" font-weight="bold">Pump: stops when</text>
+<text x="250" y="339" font-size="13" fill="#c33" text-anchor="end" font-weight="bold">the power fails</text>
+<rect x="272" y="72" width="236" height="242" rx="0" fill="#fdeaea" stroke="none" stroke-width="0" opacity="0.55"/>
+<rect x="272" y="356" width="236" height="122" rx="0" fill="#e6f3e6" stroke="none" stroke-width="0" opacity="0.6"/>
+<text x="250" y="160" font-size="14" fill="#c33" text-anchor="end" font-weight="bold">Upper floors: pump and</text>
+<text x="250" y="178" font-size="14" fill="#c33" text-anchor="end" font-weight="bold">tank. Dry soon after a</text>
+<text x="250" y="196" font-size="14" fill="#c33" text-anchor="end" font-weight="bold">power cut</text>
+<text x="250" y="405" font-size="14" fill="#2e7d32" text-anchor="end" font-weight="bold">Lower floors (below about</text>
+<text x="250" y="423" font-size="14" fill="#2e7d32" text-anchor="end" font-weight="bold">4-6): mains pressure,</text>
+<text x="250" y="441" font-size="14" fill="#2e7d32" text-anchor="end" font-weight="bold">may still have water</text>
+<text x="190" y="504" font-size="13" fill="#0b5cad" text-anchor="end" font-weight="bold">Mains</text>
+<path d="M450,78 L450,505 L640,505" fill="none" stroke="#7a5a3a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<text x="650" y="509" font-size="13" fill="#7a5a3a" text-anchor="start" font-weight="bold">Sewer</text>
+<rect x="462" y="90" width="26" height="18" rx="4" fill="#fff" stroke="#555" stroke-width="1.5" />
+<path d="M462,102 L452,108" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="462" y="131" width="26" height="18" rx="4" fill="#fff" stroke="#555" stroke-width="1.5" />
+<path d="M462,143 L452,149" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="462" y="172" width="26" height="18" rx="4" fill="#fff" stroke="#555" stroke-width="1.5" />
+<path d="M462,184 L452,190" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="462" y="213" width="26" height="18" rx="4" fill="#fff" stroke="#555" stroke-width="1.5" />
+<path d="M462,225 L452,231" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M432,100 L432,240" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<text x="530" y="110" font-size="14" fill="#7a5a3a" text-anchor="start" font-weight="bold">Every flush upstairs goes</text>
+<text x="530" y="128" font-size="14" fill="#7a5a3a" text-anchor="start" font-weight="bold">down the same stack</text>
+<path d="M560,494 L582,516 M582,494 L560,516" fill="none" stroke="#c33" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="571" y="540" font-size="13" fill="#c33" text-anchor="middle" font-weight="bold">Blocked here, or pump off</text>
+<rect x="462" y="455" width="26" height="18" rx="4" fill="#fff" stroke="#c33" stroke-width="2" />
+<path d="M475,455 Q478,425 498,436" fill="none" stroke="#c33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<text x="530" y="400" font-size="14" fill="#c33" text-anchor="start" font-weight="bold">Dirty water comes up through</text>
+<text x="530" y="418" font-size="14" fill="#c33" text-anchor="start" font-weight="bold">toilets and drains on the</text>
+<text x="530" y="436" font-size="14" fill="#c33" text-anchor="start" font-weight="bold">lowest floors</text>
+<path d="M528,425 L500,440" fill="none" stroke="#555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<text x="530" y="220" font-size="14" fill="#0b5cad" text-anchor="start" font-weight="bold">Not sure the drain is clear?</text>
+<text x="530" y="238" font-size="14" fill="#0b5cad" text-anchor="start" font-weight="bold">→ do not flush, use a bag toilet</text>
+</svg>

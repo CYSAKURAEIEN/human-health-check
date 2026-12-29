@@ -206,6 +206,8 @@ In recent years wild boar numbers have risen in many places, and they can be see
 
 ### Dogs
 
+For vaccinating your own dog see [Grazing, Pasture, Dogs and Cats](../04-farming-and-animal-husbandry/14-grazing-pasture-dogs-and-cats.md#vaccination-and-worming-for-dogs-and-cats); this section is only about meeting other people's dogs or strays.
+
 ```
 Guard dogs and stray dogs are common in villages and the mountains:
 ✓ Do not run (running makes them chase and bite)

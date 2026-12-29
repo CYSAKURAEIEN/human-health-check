@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" role="img" aria-label="几种常见传染病的传染期" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>哪几天会传给别人</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="410.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">哪几天会传给别人</text>
+<text x="290" y="62" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">第0天: 出症状(或出疹、腮肿)</text>
+<path d="M186,76 L186,366" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="186" y="386" font-size="12" fill="#555" text-anchor="middle">-4</text>
+<path d="M238,76 L238,366" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="238" y="386" font-size="12" fill="#555" text-anchor="middle">-2</text>
+<path d="M290,76 L290,366" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="290" y="386" font-size="12" fill="#555" text-anchor="middle">0</text>
+<path d="M342,76 L342,366" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="342" y="386" font-size="12" fill="#555" text-anchor="middle">2</text>
+<path d="M394,76 L394,366" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="394" y="386" font-size="12" fill="#555" text-anchor="middle">4</text>
+<path d="M446,76 L446,366" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="446" y="386" font-size="12" fill="#555" text-anchor="middle">6</text>
+<path d="M498,76 L498,366" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="498" y="386" font-size="12" fill="#555" text-anchor="middle">8</text>
+<path d="M550,76 L550,366" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="550" y="386" font-size="12" fill="#555" text-anchor="middle">10</text>
+<path d="M602,76 L602,366" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="602" y="386" font-size="12" fill="#555" text-anchor="middle">12</text>
+<path d="M654,76 L654,366" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="654" y="386" font-size="12" fill="#555" text-anchor="middle">14</text>
+<path d="M706,76 L706,366" fill="none" stroke="#ddd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="706" y="386" font-size="12" fill="#555" text-anchor="middle">16</text>
+<path d="M290,70 L290,366" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="170" y="112" font-size="14" fill="#222" text-anchor="end" font-weight="bold">麻疹(出疹)</text>
+<rect x="186" y="92" width="208" height="28" rx="0" fill="#dd5a5a" stroke="#a33" stroke-width="1.2" />
+<text x="402" y="111" font-size="13" fill="#444" text-anchor="start">出疹前4天到后4天</text>
+<text x="170" y="166" font-size="14" fill="#222" text-anchor="end" font-weight="bold">水痘(出疹)</text>
+<rect x="238" y="146" width="234" height="28" rx="0" fill="#dd5a5a" stroke="#a33" stroke-width="1.2" />
+<text x="480" y="165" font-size="13" fill="#444" text-anchor="start">到全部结痂</text>
+<text x="170" y="220" font-size="14" fill="#222" text-anchor="end" font-weight="bold">流感</text>
+<rect x="264" y="200" width="182" height="28" rx="0" fill="#dd5a5a" stroke="#a33" stroke-width="1.2" />
+<text x="454" y="219" font-size="13" fill="#444" text-anchor="start">头3天最强</text>
+<text x="170" y="274" font-size="14" fill="#222" text-anchor="end" font-weight="bold">腮腺炎(腮肿)</text>
+<rect x="238" y="254" width="182" height="28" rx="0" fill="#dd5a5a" stroke="#a33" stroke-width="1.2" />
+<text x="428" y="273" font-size="13" fill="#444" text-anchor="start">前2天到后5天</text>
+<text x="170" y="328" font-size="14" fill="#222" text-anchor="end" font-weight="bold">手足口病</text>
+<rect x="472" y="308" width="182" height="28" rx="0" fill="#f7c6c6" stroke="#c33" stroke-width="1.2" />
+<rect x="290" y="308" width="182" height="28" rx="0" fill="#dd5a5a" stroke="#a33" stroke-width="1.2" />
+<text x="662" y="318" font-size="12" fill="#444" text-anchor="start">第一周最强</text>
+<text x="662" y="334" font-size="12" fill="#444" text-anchor="start">大便里更久</text>
+<text x="446" y="408" font-size="13" fill="#555" text-anchor="middle">天</text>
+<text x="410" y="430" font-size="13" fill="#444" text-anchor="middle">深红: 传染期;浅红: 传染性变弱。发病前就会传,所以靠疫苗,不能只靠隔离</text>
+</svg>

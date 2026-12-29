@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 540" width="820" height="540" role="img" aria-label="发烧伴随表现对应的就医紧急程度" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>发烧: 看同时还有什么</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="410.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">发烧: 看同时还有什么</text>
+<rect x="330" y="50" width="160" height="44" rx="10" fill="#fde9d2" stroke="#c98a3a" stroke-width="2" />
+<text x="410" y="78" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">发烧,同时有……</text>
+<rect x="20" y="120" width="240" height="360" rx="8" fill="#fdeaea" stroke="#c33" stroke-width="2" />
+<rect x="20" y="120" width="240" height="36" rx="8" fill="#c33" stroke="#c33" stroke-width="2" />
+<text x="140" y="144" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">马上急诊</text>
+<path d="M410,94 L140,117" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<circle cx="36" cy="179" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="48" y="184" font-size="14" fill="#222" text-anchor="start">压不褪的红点、紫斑</text>
+<circle cx="36" cy="221" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="48" y="226" font-size="14" fill="#222" text-anchor="start">剧烈头痛、脖子硬</text>
+<circle cx="36" cy="263" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="48" y="268" font-size="14" fill="#222" text-anchor="start">叫不醒、抽搐</text>
+<circle cx="36" cy="305" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="48" y="310" font-size="14" fill="#222" text-anchor="start">接触过老鼠 + 尿少</text>
+<circle cx="36" cy="347" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="48" y="352" font-size="14" fill="#222" text-anchor="start">被狗猫咬过 + 怕水</text>
+<circle cx="36" cy="389" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="48" y="394" font-size="14" fill="#222" text-anchor="start">嗓子有扯不掉的灰白膜</text>
+<circle cx="36" cy="431" r="4" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="48" y="436" font-size="14" fill="#222" text-anchor="start">3个月以下的婴儿</text>
+<rect x="290" y="120" width="240" height="360" rx="8" fill="#fff4dc" stroke="#b8860b" stroke-width="2" />
+<rect x="290" y="120" width="240" height="36" rx="8" fill="#b8860b" stroke="#b8860b" stroke-width="2" />
+<text x="410" y="144" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">当天就医</text>
+<path d="M410,94 L410,117" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<circle cx="306" cy="179" r="4" fill="#b8860b" stroke="#b8860b" stroke-width="1"/>
+<text x="318" y="184" font-size="14" fill="#222" text-anchor="start">去过疟区 → 验血</text>
+<circle cx="306" cy="221" r="4" fill="#b8860b" stroke="#b8860b" stroke-width="1"/>
+<text x="318" y="226" font-size="14" fill="#222" text-anchor="start">被蜱叮、身上有黑痂</text>
+<circle cx="306" cy="263" r="4" fill="#b8860b" stroke="#b8860b" stroke-width="1"/>
+<text x="318" y="268" font-size="14" fill="#222" text-anchor="start">眼白发黄、尿像浓茶</text>
+<circle cx="306" cy="305" r="4" fill="#b8860b" stroke="#b8860b" stroke-width="1"/>
+<text x="318" y="310" font-size="14" fill="#222" text-anchor="start">大便有脓血</text>
+<rect x="560" y="120" width="240" height="360" rx="8" fill="#e8f1fb" stroke="#0b5cad" stroke-width="2" />
+<rect x="560" y="120" width="240" height="36" rx="8" fill="#0b5cad" stroke="#0b5cad" stroke-width="2" />
+<text x="680" y="144" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">几天内去查</text>
+<path d="M410,94 L680,117" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<circle cx="576" cy="179" r="4" fill="#0b5cad" stroke="#0b5cad" stroke-width="1"/>
+<text x="588" y="184" font-size="14" fill="#222" text-anchor="start">咳嗽2周以上 → 查结核</text>
+<circle cx="576" cy="221" r="4" fill="#0b5cad" stroke="#0b5cad" stroke-width="1"/>
+<text x="588" y="226" font-size="14" fill="#222" text-anchor="start">夜里出汗、变瘦</text>
+<circle cx="576" cy="263" r="4" fill="#0b5cad" stroke="#0b5cad" stroke-width="1"/>
+<text x="588" y="268" font-size="14" fill="#222" text-anchor="start">烧一周以上不退</text>
+<circle cx="576" cy="305" r="4" fill="#0b5cad" stroke="#0b5cad" stroke-width="1"/>
+<text x="588" y="310" font-size="14" fill="#222" text-anchor="start">烧烧停停、关节痛</text>
+<text x="588" y="328" font-size="14" fill="#222" text-anchor="start">+ 养羊养牛 → 查布病</text>
+<text x="410" y="510" font-size="13" fill="#444" text-anchor="middle">出疹 + 眼红 + 咳嗽像麻疹: 先打电话再去,戴口罩,别和其他孩子挤在一起</text>
+</svg>

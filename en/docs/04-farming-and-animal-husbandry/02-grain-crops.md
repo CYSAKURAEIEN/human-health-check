@@ -1140,6 +1140,8 @@ For making tofu and soya milk, see [Food processing and preservation - Tofu](../
 
 ## Sorghum
 
+For millets, buckwheat, taro, yam and cassava, and for oil crops such as peanuts and rapeseed, see [Minor Grains and Oil Crops](13-minor-grains-and-oil-crops.md).
+
 ### Basic information
 
 ```

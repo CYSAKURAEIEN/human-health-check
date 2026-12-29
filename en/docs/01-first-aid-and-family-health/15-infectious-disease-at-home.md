@@ -12,6 +12,8 @@
 
 ## How infectious diseases spread
 
+For how to recognise each disease, when it is an emergency and how long to isolate, see [Common Infectious Diseases](24-common-infectious-diseases.md).
+
 | Route | Common diseases | Main protection |
 |------|----------|----------|
 | Droplets, air | Flu, COVID-19, tuberculosis, measles, chickenpox | Wear a mask, ventilate, keep your distance |
