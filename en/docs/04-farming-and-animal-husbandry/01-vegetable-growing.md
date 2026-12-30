@@ -446,7 +446,7 @@ Wood ash (mainly potassium, also calcium):
 
 Green manure: on land left empty in winter, sow legume green manures such as
   Chinese milk vetch (south), hairy vetch or common vetch; dig them in when they
-  flower and plant vegetables 2-3 weeks later
+  flower and plant vegetables 2-4 weeks later
 Liquid manure: put weeds and vegetable leaves in a lidded bucket, add water and
   leave for 2-3 weeks; strain off the liquid, dilute it and pour on the roots
   as a top-dressing

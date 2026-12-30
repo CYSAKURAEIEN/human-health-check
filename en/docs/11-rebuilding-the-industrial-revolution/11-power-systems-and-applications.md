@@ -822,7 +822,7 @@ For the right way to dilute acid see [Chemistry – Diluting strong acid: acid i
 ```
 ⚠️ Safety in the plating room:
 - hydrogen is given off at the cathode in electrolysis: ventilate above the tanks; naked flames strictly forbidden
-- acid plating solution on the skin or in the eyes: rinse at once with plenty of clean water: skin for more than 30 minutes, eyes for at least 15-20 minutes, then get medical help
+- acid plating solution on the skin or in the eyes: rinse at once with plenty of clean water: both skin and eyes for more than 30 minutes, then get medical help
 - spent plating solution contains heavy metals: never pour it into rivers or soakaways; settle it centrally and bury the sludge far from water sources
 - the plating-room floor is wet: wires and switches must be low-voltage (the tanks themselves need only a few volts)
 ```

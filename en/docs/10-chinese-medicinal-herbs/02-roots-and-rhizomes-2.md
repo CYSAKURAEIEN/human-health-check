@@ -314,7 +314,7 @@ Most of this group invigorate blood or move qi, and **many are forbidden or to b
 - **Harvesting and processing**: dig in early summer when the stems and leaves have withered, remove the fibrous roots, wash, boil or steam until no white core remains, take out and sun-dry
 - **Storage**: protect from damp and insects
 - **Actions**: invigorates blood, moves qi, relieves pain. Used for pain in the chest, flanks and abdomen, chest obstruction with heart pain, absent or painful periods, stasis after childbirth, and swelling and pain from knocks and falls
-- **Dose**: 3-10 g; ground to powder and swallowed, 1.5-3 g each time (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g; ground to powder and swallowed, 1.5-3 g each time (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner)
 - **Cautions**: pregnant women should ask a doctor before use; do not combine it yourself with sedatives, sleeping pills or painkillers (all depress the central nervous system); for severe or persistent abdominal pain see a doctor first to find the cause, and do not mask it with painkillers
 
 ### 3.2 Yujin (curcuma root tuber)

@@ -665,7 +665,8 @@ For making oral rehydration salts see [Common Illnesses – Diarrhoea](01-common
 ```
 1. Cool/soak thoroughly in cold water
 2. Once clean and dry, apply:
-   - Petroleum jelly or aloe vera gel (keeps moist, relieves pain)
+   - Petroleum jelly or shop-bought aloe vera gel (keeps moist, relieves pain; do not put fresh aloe juice on
+     the burn: it irritates the wound and carries germs)
    - Antibiotic ointment if the skin is broken or there is a risk of infection
    - Silver sulfadiazine only on a doctor's advice: not on the face; must not be used
      by pregnant women or on babies under 2 months

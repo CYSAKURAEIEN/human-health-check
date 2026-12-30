@@ -503,7 +503,7 @@ Danger: barium compounds are highly toxic!
 - A bulging bottle means oxygen from breakdown; point the mouth away from you when opening it
 - To tell whether it still works: pour a little on blood from a wound or on a cut raw potato; **hardly any bubbling** means it no longer works
 
-**In the eye by accident:** rinse at once with plenty of clean water for at least 15 minutes, then see a doctor.
+**In the eye by accident:** rinse at once with plenty of clean water for at least 15-20 minutes, then see a doctor.
 
 ---
 
@@ -815,7 +815,7 @@ No disinfectant may be taken by mouth. In the following situations, give first a
 | "84" bleach, bleaching powder, potassium permanganate or hydrogen peroxide swallowed | Rinse the mouth with clean water and spit it out; call 120 | Do not make them vomit; do not drink vinegar or soda water to "neutralise" it |
 | Tincture of iodine or povidone-iodine swallowed | Rinse the mouth; call 120 | Do not make them vomit |
 | Alcohol swallowed (especially home-made alcohol) | Treat as alcohol poisoning and call 120; it may contain methanol, so see a doctor even if they seem fine at the time | Do not let the person go to sleep alone |
-| Splashed in the eye | Rinse at once with plenty of clean water for at least 15 minutes, blinking while rinsing, then see a doctor | Do not rub the eye |
+| Splashed in the eye | Rinse at once with plenty of clean water for at least 15-20 minutes (more than 30 minutes for bleach and bleaching powder, which are alkaline), blinking while rinsing, then see a doctor | Do not rub the eye |
 | Splashed on the skin | Take off wet clothing, rinse with clean water | — |
 | Chlorine gas breathed in (after mixing products) | Leave the area for somewhere well ventilated | If there is coughing, chest tightness or shortness of breath, do not assume "it will pass if I rest" |
 
