@@ -39,6 +39,8 @@ This chapter covers: how to set up a simple clinic, decide who goes first, ask a
 ⚠️ Surgery, anaesthesia, blood transfusion and intravenous drips are outside this chapter; do not try them yourself
 ```
 
+Why these cannot be done without equipment and monitoring: see [Basics of biology and medicine - Pain, anaesthesia and surgery](../08-basic-science/04-biology-and-medical-basics.md#8-pain-anaesthesia-and-surgery).
+
 ---
 
 ## Laying out the place

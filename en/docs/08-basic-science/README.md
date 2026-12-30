@@ -12,7 +12,7 @@ The other parts explain "how" (how to smelt iron, how to make soap, how to build
 2. [Mathematics](01-mathematics.md) - place value and fractions, teaching arithmetic from zero (column methods, the times table, long division, estimation and checking), factors and primes, ratio and dilution, equations and inequalities, sequences, Pythagoras' theorem and area and volume, ruler-and-compass constructions, radians, similarity and congruence, trigonometry and solving any triangle, exponents and logarithms, the ideas of calculus, probability and statistics, permutations, combinations and conditional probability, practical algorithms, logic and proof
 3. [Physics](02-physics.md) - Newton's laws, levers, pulleys and inclined planes, work and energy, water power, pressure and air pressure (water pumps, siphons, buoyancy), heat, sound and light, electricity and magnetism, atoms and radiation, astronomy and the calendar
 4. [Chemistry](03-chemistry.md) - elements and the reactivity series of metals, calculating with chemical equations, important reactions such as combustion, smelting, lime and fermentation, solution concentration, acids, bases and salts, basic organic chemistry, separation and purification, chemical safety
-5. [Basics of biology and medicine](04-biology-and-medical-basics.md) - cells and microorganisms, germ theory and how disinfection and sterilisation work, immunity and vaccines, antibiotics and resistance, deficiency diseases, heredity and seed selection, basic knowledge of the human body, ecology and agricultural biology, basics of epidemiology, a timeline of major discoveries
+5. [Basics of biology and medicine](04-biology-and-medical-basics.md) - cells and microorganisms, germ theory and how disinfection and sterilisation work, immunity and vaccines, how antibiotics work and how resistance spreads, deficiency diseases, heredity and seed selection, the human body and blood groups, the principles behind pain, anaesthesia and surgery, wound healing, ecology and agricultural biology, basics of epidemiology, a timeline of major discoveries
 6. [Periodic table](05-periodic-table.md) - the full periodic table, data and pronunciation for all 118 elements, patterns in periods and groups, common valences, how Chinese element names are formed, the elements most used in rebuilding, Mendeleev's predictions
 7. [Geology, minerals and soil](06-geology-minerals-and-soil.md) - the three main classes of rock, identifying minerals by Mohs hardness, streak and so on, common useful minerals, where to look for limestone, clay and ore deposits, where groundwater is, soil texture, pH and fertility, protecting topsoil
 8. [Weather observation and forecasting](07-weather-observation-and-forecasting.md) - what causes weather, reading the clouds and the sequence of a change in the weather, signs of thunderstorms, air pressure and wind, wind force scale, the reasoning behind weather sayings and how reliable they are, frost, home-made rain gauges and barometers, a weather diary, China's climate
@@ -35,6 +35,9 @@ The other parts explain "how" (how to smelt iron, how to make soap, how to build
 | Electromagnetic induction | How a generator works | [Electricity and magnetism](02-physics.md#7-electricity-and-magnetism) |
 | Reactivity series of metals | Knowing which metals are easy to smelt and which containers must not hold acid | [Common elements](03-chemistry.md#2-common-elements) |
 | Germ theory | Why handwashing, boiling, disinfection and isolation work | [Germ theory](04-biology-and-medical-basics.md#2-germ-theory-the-insight-that-changed-human-destiny) |
+| Antibiotics and resistance | Why they do nothing against viruses, and how resistance arises and spreads | [Antibiotics and resistance](04-biology-and-medical-basics.md#4-antibiotics-and-resistance) |
+| Wound healing | Why a dirty wound must not be stitched, and how infection spreads | [How a wound heals](04-biology-and-medical-basics.md#84-how-a-wound-heals) |
+| Anaesthesia and surgery | Why these cannot be done at home | [Pain, anaesthesia and surgery](04-biology-and-medical-basics.md#8-pain-anaesthesia-and-surgery) |
 | Periodic table | Inferring an element's properties and valence from its position | [Periodic table](05-periodic-table.md#4-how-to-read-the-periodic-table) |
 | The lime cycle | Burning lime, building walls, improving soil | [Important reactions](03-chemistry.md#4-important-reactions-that-changed-human-society) |
 
@@ -45,9 +48,11 @@ The other parts explain "how" (how to smelt iron, how to make soap, how to build
    are the foundation of everything else
 2. In mathematics, master the first four sections first (counting,
    proportion, equations, geometry); that is enough for everyday work
-3. Read Basics of biology and medicine all the way through: handwashing,
+3. Section 8 (pain, anaesthesia and surgery) explains what cannot be done
+   at home and why; read it alongside the first-aid part
+4. Read Basics of biology and medicine all the way through: handwashing,
    clean water, vaccines and nutrition are the ideas that save the most lives
-4. Look up physics and chemistry as you need them: mechanics for building,
+5. Look up physics and chemistry as you need them: mechanics for building,
    heat for heating and cooking, electromagnetism for generating power,
    chemical reactions for smelting, soap-making and brewing
 5. Read Logic together with the scientific method: one teaches how to get

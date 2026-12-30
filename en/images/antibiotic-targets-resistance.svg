@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" width="720" height="620" role="img" aria-label="How antibiotics work and how resistance spreads. 1 Antibiotics hit what only bacteria have: the cell wall (we have none), ribosomes unlike ours, the route by which bacteria make their own folate, and the enzymes they use to copy DNA. 2 Human cells lack these targets: no cell wall, different ribosomes and enzymes, folate from food, so antibiotics can kill bacteria inside the body without harming us. 3 Viruses have none of these targets: a virus enters our cells and uses their machinery, has no cell wall and no ribosomes of its own, so antibiotics do nothing. 4 Resistance is selected, not created: after treatment a few bacteria that happen to resist survive and multiply, and a plasmid carries the gene straight to other bacteria, even other species. What follows: colds and flu are viral, so antibiotics only select resistant bacteria; the more a drug is used the more resistance appears; drugs suppress bacteria while white cells finish the job, so food, rest and water matter too; prevention beats any treatment." font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>How antibiotics work and how resistance spreads</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="360.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">How antibiotics work and how resistance spreads</text>
+<rect x="14" y="46" width="340" height="250" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="26" y="70" font-size="15" fill="#222" text-anchor="start" font-weight="bold">1 Antibiotics hit what only bacteria have</text>
+<ellipse cx="106" cy="186" rx="76" ry="56" fill="#eef5fb" stroke="#333" stroke-width="2" />
+<ellipse cx="106" cy="186" rx="69" ry="49" fill="none" stroke="#0b5cad" stroke-width="2.5" />
+<circle cx="80" cy="168" r="9" fill="#cfe0f0" stroke="#333" stroke-width="1.4"/>
+<circle cx="80" cy="168" r="4" fill="#8fb8da" stroke="#333" stroke-width="1"/>
+<circle cx="128" cy="162" r="9" fill="#cfe0f0" stroke="#333" stroke-width="1.4"/>
+<circle cx="128" cy="162" r="4" fill="#8fb8da" stroke="#333" stroke-width="1"/>
+<circle cx="88" cy="212" r="9" fill="#cfe0f0" stroke="#333" stroke-width="1.4"/>
+<circle cx="88" cy="212" r="4" fill="#8fb8da" stroke="#333" stroke-width="1"/>
+<circle cx="132" cy="206" r="9" fill="#cfe0f0" stroke="#333" stroke-width="1.4"/>
+<circle cx="132" cy="206" r="4" fill="#8fb8da" stroke="#333" stroke-width="1"/>
+<path d="M72,192 q16,-18 32,0 t32,0" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M86,230 q18,-12 36,0" fill="none" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="106" y="266" font-size="12" fill="#555" text-anchor="middle">A bacterium</text>
+<rect x="196" y="102" width="13" height="13" rx="3" fill="#0b5cad" stroke="#0b5cad" stroke-width="1" />
+<text x="216" y="112" font-size="12" fill="#222" text-anchor="start">Cell wall</text>
+<text x="216" y="128" font-size="12" fill="#222" text-anchor="start">we have none</text>
+<rect x="196" y="144" width="13" height="13" rx="3" fill="#0b5cad" stroke="#0b5cad" stroke-width="1" />
+<text x="216" y="154" font-size="12" fill="#222" text-anchor="start">Ribosomes</text>
+<text x="216" y="170" font-size="12" fill="#222" text-anchor="start">unlike ours</text>
+<rect x="196" y="186" width="13" height="13" rx="3" fill="#2e7d32" stroke="#2e7d32" stroke-width="1" />
+<text x="216" y="196" font-size="12" fill="#222" text-anchor="start">Folate</text>
+<text x="216" y="212" font-size="12" fill="#222" text-anchor="start">it makes its own</text>
+<rect x="196" y="228" width="13" height="13" rx="3" fill="#c33" stroke="#c33" stroke-width="1" />
+<text x="216" y="238" font-size="12" fill="#222" text-anchor="start">Copying DNA</text>
+<text x="216" y="254" font-size="12" fill="#222" text-anchor="start">its own enzymes</text>
+<path d="M192,108 L122,140" fill="none" stroke="#555" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<path d="M192,150 L132,206" fill="none" stroke="#555" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<path d="M192,192 L104,192" fill="none" stroke="#555" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<path d="M192,234 L118,228" fill="none" stroke="#555" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<rect x="366" y="46" width="340" height="250" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="378" y="70" font-size="15" fill="#222" text-anchor="start" font-weight="bold">2 Human cells lack these targets</text>
+<ellipse cx="536" cy="170" rx="116" ry="58" fill="#fdf3f3" stroke="#333" stroke-width="2" />
+<circle cx="536" cy="170" r="28" fill="#f4c7c7" stroke="#333" stroke-width="1.6"/>
+<text x="536" y="175" font-size="11" fill="#555" text-anchor="middle">Nucleus</text>
+<circle cx="476" cy="142" r="11" fill="#f0dada" stroke="#333" stroke-width="1.5"/>
+<circle cx="596" cy="142" r="11" fill="#f0dada" stroke="#333" stroke-width="1.5"/>
+<circle cx="484" cy="204" r="11" fill="#f0dada" stroke="#333" stroke-width="1.5"/>
+<circle cx="592" cy="200" r="11" fill="#f0dada" stroke="#333" stroke-width="1.5"/>
+<text x="536" y="242" font-size="12" fill="#555" text-anchor="middle">No cell wall; ribosomes and enzymes differ</text>
+<text x="536" y="258" font-size="12" fill="#555" text-anchor="middle">from the bacterial ones; folate comes from food</text>
+<text x="536" y="286" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">→ so antibiotics can kill bacteria inside the body</text>
+<rect x="14" y="318" width="340" height="140" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="26" y="342" font-size="15" fill="#222" text-anchor="start" font-weight="bold">3 Viruses: none of these targets</text>
+<ellipse cx="80" cy="396" rx="44" ry="28" fill="#fdf3f3" stroke="#333" stroke-width="1.8" />
+<circle cx="120.0" cy="396.0" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<circle cx="108.2842712474619" cy="413.67766952966366" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<circle cx="80.0" cy="421.0" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<circle cx="51.7157287525381" cy="413.6776695296637" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<circle cx="40.0" cy="396.0" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<circle cx="51.71572875253809" cy="378.32233047033634" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<circle cx="79.99999999999999" cy="371.0" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<circle cx="108.2842712474619" cy="378.3223304703363" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="80" y="440" font-size="12" fill="#555" text-anchor="middle">A virus</text>
+<text x="150" y="372" font-size="11" fill="#555" text-anchor="start">Enters our cells and uses</text>
+<text x="150" y="387" font-size="11" fill="#555" text-anchor="start">their machinery</text>
+<text x="150" y="406" font-size="12" fill="#c33" text-anchor="start">No cell wall, and no</text>
+<text x="150" y="422" font-size="12" fill="#c33" text-anchor="start">ribosomes of its own</text>
+<text x="150" y="444" font-size="13" fill="#c33" text-anchor="start" font-weight="bold">→ antibiotics do nothing</text>
+<rect x="366" y="318" width="340" height="140" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="378" y="342" font-size="15" fill="#222" text-anchor="start" font-weight="bold">4 Resistance: selected, not created</text>
+<rect x="389" y="364" width="22" height="11" rx="5" fill="#cfe0f0" stroke="#333" stroke-width="1.2" />
+<rect x="419" y="364" width="22" height="11" rx="5" fill="#cfe0f0" stroke="#333" stroke-width="1.2" />
+<rect x="449" y="364" width="22" height="11" rx="5" fill="#cfe0f0" stroke="#333" stroke-width="1.2" />
+<rect x="479" y="364" width="22" height="11" rx="5" fill="#cfe0f0" stroke="#333" stroke-width="1.2" />
+<rect x="509" y="364" width="22" height="11" rx="5" fill="#f4c7c7" stroke="#c33" stroke-width="1.2" />
+<path d="M545,370 H585" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<rect x="589" y="364" width="22" height="11" rx="5" fill="#f4c7c7" stroke="#c33" stroke-width="1.2" />
+<rect x="619" y="364" width="22" height="11" rx="5" fill="#f4c7c7" stroke="#c33" stroke-width="1.2" />
+<rect x="649" y="364" width="22" height="11" rx="5" fill="#f4c7c7" stroke="#c33" stroke-width="1.2" />
+<rect x="679" y="364" width="22" height="11" rx="5" fill="#f4c7c7" stroke="#c33" stroke-width="1.2" />
+<text x="378" y="396" font-size="12" fill="#555" text-anchor="start">A few that happen to resist survive and multiply</text>
+<rect x="392" y="408" width="16" height="9" rx="4" fill="#f4c7c7" stroke="#c33" stroke-width="1.2" />
+<circle cx="412" cy="412" r="5" fill="#fff" stroke="#c33" stroke-width="1.4"/>
+<path d="M424,412 H452" fill="none" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<rect x="458" y="408" width="16" height="9" rx="4" fill="#cfe0f0" stroke="#333" stroke-width="1.2" />
+<circle cx="478" cy="412" r="5" fill="#fff" stroke="#c33" stroke-width="1.4"/>
+<text x="494" y="416" font-size="11" fill="#c33" text-anchor="start">A plasmid carries the gene</text>
+<text x="392" y="436" font-size="11" fill="#c33" text-anchor="start">straight to other bacteria, even other species</text>
+<rect x="14" y="474" width="692" height="130" rx="6" fill="#fdf3f3" stroke="#c33" stroke-width="1.5" />
+<text x="28" y="498" font-size="14" fill="#c33" text-anchor="start" font-weight="bold">⚠ What follows from this</text>
+<text x="30" y="522" font-size="12" fill="#222" text-anchor="start">· Colds and flu are viral: antibiotics do nothing but select resistant bacteria</text>
+<text x="30" y="542" font-size="12" fill="#222" text-anchor="start">· The more a drug is used, the more resistance; the genes then spread between bacteria</text>
+<text x="30" y="562" font-size="12" fill="#222" text-anchor="start">· Drugs suppress bacteria; white cells finish the job → food, rest and water matter too</text>
+<text x="30" y="582" font-size="12" fill="#222" text-anchor="start">· Prevention (washing hands and wounds, vaccination) beats any treatment</text>
+</svg>

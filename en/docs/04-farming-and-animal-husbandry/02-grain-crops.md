@@ -1359,7 +1359,7 @@ Common combinations:
   growing either alone
 ```
 
-For the reasons behind rotation, see [Biology and medicine basics - Biology in agriculture](../08-basic-science/04-biology-and-medical-basics.md#82-biology-in-farming).
+For the reasons behind rotation, see [Biology and medicine basics - Biology in agriculture](../08-basic-science/04-biology-and-medical-basics.md#92-biology-in-farming).
 
 ### Fertilising and soil fertility
 

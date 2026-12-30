@@ -83,6 +83,8 @@ Small, clean cuts with straight edges (e.g. a kitchen knife cut on a fingertip):
    the wound and causes deep infection
 ```
 
+For the four stages of healing and the difference between first and second intention, see [Basics of biology and medicine - How a wound heals](../08-basic-science/04-biology-and-medical-basics.md#84-how-a-wound-heals).
+
 ### Steps
 
 #### 1. Stop the bleeding

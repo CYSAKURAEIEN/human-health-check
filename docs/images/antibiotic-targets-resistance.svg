@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" width="720" height="620" role="img" aria-label="抗生素的作用靶点与耐药。①抗生素攻击细菌独有的部位: 细胞壁(人没有)、与人不同的核糖体、细菌自己合成叶酸的路线、细菌复制DNA用的酶。②人的细胞没有这些靶点: 没有细胞壁,核糖体和酶都不一样,叶酸从食物来,所以抗生素能进到身体里杀菌而不伤人。③病毒一个靶点都没有: 病毒钻进人的细胞、借用人的机器复制,没有细胞壁,没有自己的核糖体,抗生素无效。④耐药是筛选出来的,不是药造出来的: 用药后少数天生不怕的细菌活下来并繁殖成一片;质粒把耐药基因直接传给别的细菌,甚至传给别的菌种。由此得出: 感冒流感是病毒引起的,吃抗生素没用,只会筛选出耐药菌;哪里用药多哪里耐药菌就多;药物把细菌压下去,最后清场的是白细胞,所以营养、休息、补水同样重要;预防比任何治疗都便宜有效。" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>抗生素的作用靶点与耐药</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="360.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">抗生素的作用靶点与耐药</text>
+<rect x="14" y="46" width="340" height="250" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="26" y="70" font-size="15" fill="#222" text-anchor="start" font-weight="bold">① 抗生素攻击细菌独有的部位</text>
+<ellipse cx="106" cy="186" rx="76" ry="56" fill="#eef5fb" stroke="#333" stroke-width="2" />
+<ellipse cx="106" cy="186" rx="69" ry="49" fill="none" stroke="#0b5cad" stroke-width="2.5" />
+<circle cx="80" cy="168" r="9" fill="#cfe0f0" stroke="#333" stroke-width="1.4"/>
+<circle cx="80" cy="168" r="4" fill="#8fb8da" stroke="#333" stroke-width="1"/>
+<circle cx="128" cy="162" r="9" fill="#cfe0f0" stroke="#333" stroke-width="1.4"/>
+<circle cx="128" cy="162" r="4" fill="#8fb8da" stroke="#333" stroke-width="1"/>
+<circle cx="88" cy="212" r="9" fill="#cfe0f0" stroke="#333" stroke-width="1.4"/>
+<circle cx="88" cy="212" r="4" fill="#8fb8da" stroke="#333" stroke-width="1"/>
+<circle cx="132" cy="206" r="9" fill="#cfe0f0" stroke="#333" stroke-width="1.4"/>
+<circle cx="132" cy="206" r="4" fill="#8fb8da" stroke="#333" stroke-width="1"/>
+<path d="M72,192 q16,-18 32,0 t32,0" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M86,230 q18,-12 36,0" fill="none" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="106" y="266" font-size="12" fill="#555" text-anchor="middle">细菌</text>
+<rect x="196" y="102" width="13" height="13" rx="3" fill="#0b5cad" stroke="#0b5cad" stroke-width="1" />
+<text x="216" y="112" font-size="12" fill="#222" text-anchor="start">细胞壁</text>
+<text x="216" y="128" font-size="12" fill="#222" text-anchor="start">人的细胞没有</text>
+<rect x="196" y="144" width="13" height="13" rx="3" fill="#0b5cad" stroke="#0b5cad" stroke-width="1" />
+<text x="216" y="154" font-size="12" fill="#222" text-anchor="start">核糖体</text>
+<text x="216" y="170" font-size="12" fill="#222" text-anchor="start">与人的不一样</text>
+<rect x="196" y="186" width="13" height="13" rx="3" fill="#2e7d32" stroke="#2e7d32" stroke-width="1" />
+<text x="216" y="196" font-size="12" fill="#222" text-anchor="start">叶酸</text>
+<text x="216" y="212" font-size="12" fill="#222" text-anchor="start">自己合成</text>
+<rect x="196" y="228" width="13" height="13" rx="3" fill="#c33" stroke="#c33" stroke-width="1" />
+<text x="216" y="238" font-size="12" fill="#222" text-anchor="start">复制DNA</text>
+<text x="216" y="254" font-size="12" fill="#222" text-anchor="start">用自己的酶</text>
+<path d="M192,108 L122,140" fill="none" stroke="#555" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<path d="M192,150 L132,206" fill="none" stroke="#555" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<path d="M192,192 L104,192" fill="none" stroke="#555" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<path d="M192,234 L118,228" fill="none" stroke="#555" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<rect x="366" y="46" width="340" height="250" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="378" y="70" font-size="15" fill="#222" text-anchor="start" font-weight="bold">② 人的细胞没有这些靶点</text>
+<ellipse cx="536" cy="170" rx="116" ry="58" fill="#fdf3f3" stroke="#333" stroke-width="2" />
+<circle cx="536" cy="170" r="28" fill="#f4c7c7" stroke="#333" stroke-width="1.6"/>
+<text x="536" y="175" font-size="11" fill="#555" text-anchor="middle">细胞核</text>
+<circle cx="476" cy="142" r="11" fill="#f0dada" stroke="#333" stroke-width="1.5"/>
+<circle cx="596" cy="142" r="11" fill="#f0dada" stroke="#333" stroke-width="1.5"/>
+<circle cx="484" cy="204" r="11" fill="#f0dada" stroke="#333" stroke-width="1.5"/>
+<circle cx="592" cy="200" r="11" fill="#f0dada" stroke="#333" stroke-width="1.5"/>
+<text x="536" y="242" font-size="12" fill="#555" text-anchor="middle">没有细胞壁;核糖体和酶都和细菌的不一样</text>
+<text x="536" y="258" font-size="12" fill="#555" text-anchor="middle">叶酸从食物里来,不用自己合成</text>
+<text x="536" y="286" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">→ 所以抗生素能进到身体里杀菌而不伤人</text>
+<rect x="14" y="318" width="340" height="140" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="26" y="342" font-size="15" fill="#222" text-anchor="start" font-weight="bold">③ 病毒: 一个靶点都没有</text>
+<ellipse cx="80" cy="396" rx="44" ry="28" fill="#fdf3f3" stroke="#333" stroke-width="1.8" />
+<circle cx="120.0" cy="396.0" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<circle cx="108.2842712474619" cy="413.67766952966366" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<circle cx="80.0" cy="421.0" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<circle cx="51.7157287525381" cy="413.6776695296637" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<circle cx="40.0" cy="396.0" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<circle cx="51.71572875253809" cy="378.32233047033634" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<circle cx="79.99999999999999" cy="371.0" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<circle cx="108.2842712474619" cy="378.3223304703363" r="5" fill="#c33" stroke="#c33" stroke-width="1"/>
+<text x="80" y="440" font-size="12" fill="#555" text-anchor="middle">病毒</text>
+<text x="150" y="372" font-size="11" fill="#555" text-anchor="start">钻进人的细胞,</text>
+<text x="150" y="387" font-size="11" fill="#555" text-anchor="start">借用人的机器复制</text>
+<text x="150" y="406" font-size="12" fill="#c33" text-anchor="start">没有细胞壁,</text>
+<text x="150" y="422" font-size="12" fill="#c33" text-anchor="start">没有自己的核糖体</text>
+<text x="150" y="444" font-size="13" fill="#c33" text-anchor="start" font-weight="bold">→ 抗生素无效</text>
+<rect x="366" y="318" width="340" height="140" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="378" y="342" font-size="15" fill="#222" text-anchor="start" font-weight="bold">④ 耐药: 筛选出来的,不是药造出来的</text>
+<rect x="389" y="364" width="22" height="11" rx="5" fill="#cfe0f0" stroke="#333" stroke-width="1.2" />
+<rect x="419" y="364" width="22" height="11" rx="5" fill="#cfe0f0" stroke="#333" stroke-width="1.2" />
+<rect x="449" y="364" width="22" height="11" rx="5" fill="#cfe0f0" stroke="#333" stroke-width="1.2" />
+<rect x="479" y="364" width="22" height="11" rx="5" fill="#cfe0f0" stroke="#333" stroke-width="1.2" />
+<rect x="509" y="364" width="22" height="11" rx="5" fill="#f4c7c7" stroke="#c33" stroke-width="1.2" />
+<path d="M545,370 H585" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<rect x="589" y="364" width="22" height="11" rx="5" fill="#f4c7c7" stroke="#c33" stroke-width="1.2" />
+<rect x="619" y="364" width="22" height="11" rx="5" fill="#f4c7c7" stroke="#c33" stroke-width="1.2" />
+<rect x="649" y="364" width="22" height="11" rx="5" fill="#f4c7c7" stroke="#c33" stroke-width="1.2" />
+<rect x="679" y="364" width="22" height="11" rx="5" fill="#f4c7c7" stroke="#c33" stroke-width="1.2" />
+<text x="378" y="396" font-size="12" fill="#555" text-anchor="start">用药后少数天生不怕的活下来,繁殖成一片</text>
+<rect x="392" y="408" width="16" height="9" rx="4" fill="#f4c7c7" stroke="#c33" stroke-width="1.2" />
+<circle cx="412" cy="412" r="5" fill="#fff" stroke="#c33" stroke-width="1.4"/>
+<path d="M424,412 H452" fill="none" stroke="#c33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ared)" />
+<rect x="458" y="408" width="16" height="9" rx="4" fill="#cfe0f0" stroke="#333" stroke-width="1.2" />
+<circle cx="478" cy="412" r="5" fill="#fff" stroke="#c33" stroke-width="1.4"/>
+<text x="494" y="416" font-size="11" fill="#c33" text-anchor="start">质粒把耐药基因</text>
+<text x="392" y="436" font-size="11" fill="#c33" text-anchor="start">直接传给别的细菌,甚至传给别的菌种</text>
+<rect x="14" y="474" width="692" height="130" rx="6" fill="#fdf3f3" stroke="#c33" stroke-width="1.5" />
+<text x="28" y="498" font-size="14" fill="#c33" text-anchor="start" font-weight="bold">⚠ 由此得出的几条</text>
+<text x="30" y="522" font-size="12" fill="#222" text-anchor="start">· 感冒、流感是病毒引起的,吃抗生素没用,只会筛选出耐药菌</text>
+<text x="30" y="542" font-size="12" fill="#222" text-anchor="start">· 哪里用药多,哪里耐药菌就多;耐药基因还会在细菌之间传开</text>
+<text x="30" y="562" font-size="12" fill="#222" text-anchor="start">· 药物把细菌压下去,最后清场的是白细胞 → 营养、休息、补水同样重要</text>
+<text x="30" y="582" font-size="12" fill="#222" text-anchor="start">· 预防(洗手、清洗伤口、接种疫苗)比任何治疗都便宜、有效</text>
+</svg>
