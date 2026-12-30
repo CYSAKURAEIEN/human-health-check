@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 676" width="720" height="676" role="img" aria-label="How a wound heals. 1 Bleeding stops, minutes: vessels narrow, platelets clump and fibrin weaves a clot, so bleeding stops and the wound is sealed. 2 Inflammation, about 1-3 days: white cells move in and clear bacteria and dead tissue; redness, swelling, heat and pain are normal and do not mean infection. 3 Rebuilding, 3 days to 3 weeks: new vessels and collagen grow and skin creeps in from the edges, so the wound shrinks day by day. 4 Remodelling, weeks to over a year: collagen rearranges, the scar flattens and fades, and strength returns to about 80 per cent. Healing by first intention: a clean wound with tidy edges closed in time heals fast with a small scar, for clean cuts within a few hours of injury. Healing by second intention: the wound is left open and fills from the bottom, which is slower and leaves a bigger scar but is the only safe way for dirty wounds such as bites, punctures and infected wounds, which are rinsed and left to drain. Stitching a dirty wound makes a closed, airless pocket that traps bacteria and dead tissue; tetanus and gas-gangrene bacteria thrive without air, so the rule is to rinse thoroughly rather than close. How infection spreads, see a doctor as soon as any of these appears: local pus, spreading redness and hardness, a red line running upwards, fever and chills, sepsis." font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>How a wound heals</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="360.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">How a wound heals</text>
+<rect x="14" y="46" width="340" height="150" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="26" y="70" font-size="14" fill="#222" text-anchor="start" font-weight="bold">1 Bleeding stops</text>
+<text x="26" y="88" font-size="11" fill="#555" text-anchor="start">minutes</text>
+<rect x="220" y="74" width="120" height="14" rx="0" fill="#f6d7cc" stroke="#333" stroke-width="1.4" />
+<rect x="220" y="88" width="120" height="40" rx="0" fill="#f6e3dc" stroke="#333" stroke-width="1.4" />
+<rect x="220" y="128" width="120" height="20" rx="0" fill="#fbf3d9" stroke="#333" stroke-width="1.4" />
+<path d="M262,74 L298,74 L289,114 L271,114 Z" fill="#f4c7c7" stroke="#333" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="26" y="118.0" font-size="11.5" fill="#222" text-anchor="start">Vessels narrow, platelets</text>
+<text x="26" y="133.5" font-size="11.5" fill="#222" text-anchor="start">clump, fibrin forms a clot</text>
+<text x="26" y="149.0" font-size="11.5" fill="#222" text-anchor="start">→ bleeding stops, wound sealed</text>
+<rect x="366" y="46" width="340" height="150" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="378" y="70" font-size="14" fill="#222" text-anchor="start" font-weight="bold">2 Inflammation</text>
+<text x="378" y="88" font-size="11" fill="#555" text-anchor="start">about 1-3 days</text>
+<rect x="572" y="74" width="120" height="14" rx="0" fill="#f6d7cc" stroke="#333" stroke-width="1.4" />
+<rect x="572" y="88" width="120" height="40" rx="0" fill="#f6e3dc" stroke="#333" stroke-width="1.4" />
+<rect x="572" y="128" width="120" height="20" rx="0" fill="#fbf3d9" stroke="#333" stroke-width="1.4" />
+<path d="M618,74 L646,74 L639,108 L625,108 Z" fill="#fff" stroke="#333" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="604" cy="98" r="5" fill="#fff" stroke="#0b5cad" stroke-width="1.6"/>
+<circle cx="630" cy="106" r="5" fill="#fff" stroke="#0b5cad" stroke-width="1.6"/>
+<circle cx="650" cy="92" r="5" fill="#fff" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="378" y="118.0" font-size="11.5" fill="#222" text-anchor="start">White cells clear bacteria</text>
+<text x="378" y="133.5" font-size="11.5" fill="#222" text-anchor="start">and dead tissue</text>
+<text x="378" y="149.0" font-size="11.5" fill="#222" text-anchor="start">→ redness, swelling, heat</text>
+<text x="378" y="164.5" font-size="11.5" fill="#222" text-anchor="start">and pain are normal</text>
+<rect x="14" y="206" width="340" height="150" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="26" y="230" font-size="14" fill="#222" text-anchor="start" font-weight="bold">3 Rebuilding</text>
+<text x="26" y="248" font-size="11" fill="#555" text-anchor="start">3 days to 3 weeks</text>
+<rect x="220" y="234" width="120" height="14" rx="0" fill="#f6d7cc" stroke="#333" stroke-width="1.4" />
+<rect x="220" y="248" width="120" height="40" rx="0" fill="#f6e3dc" stroke="#333" stroke-width="1.4" />
+<rect x="220" y="288" width="120" height="20" rx="0" fill="#fbf3d9" stroke="#333" stroke-width="1.4" />
+<path d="M272,234 L288,234 L284,254 L276,254 Z" fill="#fff" stroke="#333" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M260,240 H306" fill="none" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="26" y="278.0" font-size="11.5" fill="#222" text-anchor="start">New vessels and collagen form,</text>
+<text x="26" y="293.5" font-size="11.5" fill="#222" text-anchor="start">skin creeps in from the edges</text>
+<text x="26" y="309.0" font-size="11.5" fill="#222" text-anchor="start">→ the wound shrinks daily</text>
+<rect x="366" y="206" width="340" height="150" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="378" y="230" font-size="14" fill="#222" text-anchor="start" font-weight="bold">4 Remodelling</text>
+<text x="378" y="248" font-size="11" fill="#555" text-anchor="start">weeks to over a year</text>
+<rect x="572" y="234" width="120" height="14" rx="0" fill="#f6d7cc" stroke="#333" stroke-width="1.4" />
+<rect x="572" y="248" width="120" height="40" rx="0" fill="#f6e3dc" stroke="#333" stroke-width="1.4" />
+<rect x="572" y="288" width="120" height="20" rx="0" fill="#fbf3d9" stroke="#333" stroke-width="1.4" />
+<path d="M629,234 L635,234 L633,242 L630,242 Z" fill="#eee" stroke="#333" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M616,238 H654" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="378" y="278.0" font-size="11.5" fill="#222" text-anchor="start">Collagen rearranges; the scar</text>
+<text x="378" y="293.5" font-size="11.5" fill="#222" text-anchor="start">flattens and fades</text>
+<text x="378" y="309.0" font-size="11.5" fill="#222" text-anchor="start">→ strength back to about 80%</text>
+<rect x="14" y="372" width="344" height="166" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="26" y="396" font-size="14" fill="#2e7d32" text-anchor="start" font-weight="bold">Healing by first intention: clean wound closed</text>
+<rect x="40" y="412" width="290" height="14" rx="0" fill="#f6d7cc" stroke="#333" stroke-width="1.4" />
+<rect x="40" y="426" width="290" height="40" rx="0" fill="#f6e3dc" stroke="#333" stroke-width="1.4" />
+<rect x="40" y="466" width="290" height="20" rx="0" fill="#fbf3d9" stroke="#333" stroke-width="1.4" />
+<path d="M181,412 L189,412 L187,448 L183,448 Z" fill="#fff" stroke="#333" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="510" font-size="12" fill="#222" text-anchor="start">Tidy edges closed in time → fast, small scar</text>
+<text x="40" y="528" font-size="11" fill="#555" text-anchor="start">For clean cuts, within a few hours of injury</text>
+<rect x="366" y="372" width="340" height="166" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="378" y="396" font-size="14" fill="#0b5cad" text-anchor="start" font-weight="bold">Healing by second intention: left open</text>
+<rect x="392" y="412" width="286" height="14" rx="0" fill="#f6d7cc" stroke="#333" stroke-width="1.4" />
+<rect x="392" y="426" width="286" height="40" rx="0" fill="#f6e3dc" stroke="#333" stroke-width="1.4" />
+<rect x="392" y="466" width="286" height="20" rx="0" fill="#fbf3d9" stroke="#333" stroke-width="1.4" />
+<path d="M507,412 L563,412 L549,456 L521,456 Z" fill="#fff" stroke="#333" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M520,452 q14,16 28,0" fill="none" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="392" y="510" font-size="12" fill="#222" text-anchor="start">Slower and a bigger scar, but dirty wounds need it</text>
+<text x="392" y="528" font-size="11" fill="#555" text-anchor="start">Bites, punctures, infected wounds: rinse and drain</text>
+<rect x="14" y="552" width="692" height="50" rx="6" fill="#fdf3f3" stroke="#c33" stroke-width="1.5" />
+<text x="28" y="576.0" font-size="12.5" fill="#c33" text-anchor="start" font-weight="bold">❌ Stitching a dirty wound makes a closed, airless pocket that traps bacteria and dead tissue</text>
+<text x="28" y="594" font-size="12" fill="#c33" text-anchor="start">Tetanus and gas-gangrene bacteria thrive without air → the rule is: rinse thoroughly rather than close</text>
+<text x="14" y="632" font-size="12" fill="#222" text-anchor="start" font-weight="bold">How infection spreads (see a doctor as soon as any of these appears):</text>
+<rect x="14" y="642" width="72" height="20" rx="4" fill="#fff" stroke="#555" stroke-width="1.2" />
+<text x="50.0" y="656" font-size="11" fill="#222" text-anchor="middle">Local pus</text>
+<path d="M89,652 H101" fill="none" stroke="#555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<rect x="104" y="642" width="124" height="20" rx="4" fill="#fff" stroke="#555" stroke-width="1.2" />
+<text x="166.0" y="656" font-size="11" fill="#222" text-anchor="middle">Spreading redness</text>
+<path d="M231,652 H243" fill="none" stroke="#555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<rect x="246" y="642" width="122" height="20" rx="4" fill="#fff" stroke="#555" stroke-width="1.2" />
+<text x="307.0" y="656" font-size="11" fill="#222" text-anchor="middle">A red line upwards</text>
+<path d="M371,652 H383" fill="none" stroke="#555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<rect x="386" y="642" width="100" height="20" rx="4" fill="#fdf3f3" stroke="#c33" stroke-width="1.2" />
+<text x="436.0" y="656" font-size="11" fill="#c33" text-anchor="middle">Fever and chills</text>
+<path d="M489,652 H501" fill="none" stroke="#555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<rect x="504" y="642" width="60" height="20" rx="4" fill="#fdf3f3" stroke="#c33" stroke-width="1.2" />
+<text x="534.0" y="656" font-size="11" fill="#c33" text-anchor="middle">Sepsis</text>
+</svg>

@@ -43,7 +43,7 @@
 - There is no reliable case of anyone making it successfully in the wild
 
 **Conclusion: stock finished antibiotics before collapse (see Section 6); do not try to make them.**
-Mouldy bread and fruit cannot be used as treatment either (see Q2).
+Mouldy bread and fruit cannot be used as treatment either (see Q2). For the principles behind the three obstacles - yield, impurities and dose - see [Basics of biology and medicine - Why mouldy bread is not a medicine](../08-basic-science/04-biology-and-medical-basics.md#44-why-mouldy-bread-is-not-a-medicine).
 
 ### 1.3 Emergency treatment of penicillin allergy (when using stocked penicillin)
 

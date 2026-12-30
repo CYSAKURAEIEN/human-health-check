@@ -174,7 +174,7 @@ The mathematics, physics, chemistry, biology and medicine that have most shaped 
 - **Mathematics**: teaching arithmetic from zero, ratios and dilution, equations and sequences, Pythagoras' theorem, area and volume, ruler-and-compass constructions, trigonometry and triangulation, exponents and logarithms, the ideas of calculus, probability, statistics and combinatorics, logic and proof
 - **Physics**: simple machines, work and energy, water power, air pressure and buoyancy, heat, sound and light, electricity and magnetism, astronomy and the calendar
 - **Chemistry**: elements and the reactivity series of metals, calculating with equations, important reactions such as combustion, smelting, lime and fermentation, concentration, acids, bases and salts, chemical safety
-- **Basics of biology and medicine**: germ theory and how disinfection works, immunity and vaccines, antibiotics and resistance, deficiency diseases, heredity and selection, epidemiology
+- **Basics of biology and medicine**: germ theory and how disinfection works, immunity and vaccines, how antibiotics work and how resistance spreads, deficiency diseases, heredity and selection, blood groups and transfusion, the principles behind pain, anaesthesia and surgery, wound healing, epidemiology
 - **Periodic table**: the full periodic table, data for 118 elements, periodic trends and valence, how Chinese element names are formed
 - **Geology, minerals and soil**: identifying rocks and minerals, finding ore, clay and groundwater, soil texture, pH and fertility
 - **Weather observation and forecasting**: reading clouds, air pressure and wind, the Beaufort scale, frost, home-made instruments and a weather diary
@@ -428,7 +428,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 
 <!-- 示意图目录开始: 由 tools/build_figure_index.py 生成,不要手工编辑 -->
 
-350 diagrams in all (355 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
+352 diagrams in all (357 placements; a few appear in two related chapters), listed by part and chapter; click a name to jump to the section it is in.
 
 ### I. First Aid and Family Health Handbook
 
@@ -559,7 +559,7 @@ Compound units use "/" to mean "per", e.g. m/s (metres per second), kg/ha (kilog
 - **[Mathematics](docs/08-basic-science/01-mathematics.md)**: [Common area and volume formulas](docs/08-basic-science/01-mathematics.md#45-volume-formulas)
 - **[Physics](docs/08-basic-science/02-physics.md)**: [Levers and pulleys](docs/08-basic-science/02-physics.md#22-pulleys) · [Wheel and axle, and the screw](docs/08-basic-science/02-physics.md#24-wheel-and-axle-and-the-screw) · [Water wheels: overshot and undershot](docs/08-basic-science/02-physics.md#33-water-power-waterwheels-and-watermills) · [DC circuits: Ohm's law, series and parallel](docs/08-basic-science/02-physics.md#73-series-and-parallel)
 - **[Chemistry](docs/08-basic-science/03-chemistry.md)**: [pH and a home-made acid-base indicator](docs/08-basic-science/03-chemistry.md#61-ph)
-- **[Biology and Medical Basics](docs/08-basic-science/04-biology-and-medical-basics.md)**: [How germs spread and how to stop them](docs/08-basic-science/04-biology-and-medical-basics.md#22-what-follows-from-it)
+- **[Biology and Medical Basics](docs/08-basic-science/04-biology-and-medical-basics.md)**: [How germs spread and how to stop them](docs/08-basic-science/04-biology-and-medical-basics.md#22-what-follows-from-it) · [How antibiotics work and how resistance spreads](docs/08-basic-science/04-biology-and-medical-basics.md#43-how-resistance-arises-and-spreads) · [How a wound heals](docs/08-basic-science/04-biology-and-medical-basics.md#84-how-a-wound-heals)
 - **[The Periodic Table](docs/08-basic-science/05-periodic-table.md)**: [The periodic table: structure and the elements most used in rebuilding](docs/08-basic-science/05-periodic-table.md#6-the-elements-most-used-in-rebuilding)
 - **[Geology, Minerals and Soil](docs/08-basic-science/06-geology-minerals-and-soil.md)**: [Soil texture: the rolling test and the jar test](docs/08-basic-science/06-geology-minerals-and-soil.md#52-simple-soil-texture-tests)
 - **[Weather Observation and Forecasting](docs/08-basic-science/07-weather-observation-and-forecasting.md)**: [Reading the clouds](docs/08-basic-science/07-weather-observation-and-forecasting.md#21-the-main-clouds)

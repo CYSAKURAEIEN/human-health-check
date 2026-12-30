@@ -281,7 +281,7 @@ Conclusions:
   Example: with R₀ = 4, about 75% of people need to be immune
 ```
 
-For the related concepts see [Biology and Medicine Basics – Basic epidemiology](../08-basic-science/04-biology-and-medical-basics.md#9-basics-of-epidemiology).
+For the related concepts see [Biology and Medicine Basics – Basic epidemiology](../08-basic-science/04-biology-and-medical-basics.md#10-basics-of-epidemiology).
 
 ### 5.6 Euler's method: solving numerically step by step
 

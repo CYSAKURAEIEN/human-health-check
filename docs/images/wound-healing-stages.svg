@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 676" width="720" height="676" role="img" aria-label="伤口愈合的四个阶段。①止血期,几分钟: 血管收缩,血小板聚集,纤维蛋白织成凝块,血止住,伤口被封上。②炎症期,约1-3天: 白细胞进来清除细菌和坏死组织,红、肿、热、痛是正常的,不等于感染。③增生期,约3天到3周: 长出新生血管和胶原,上皮从边缘向中间爬,伤口一天天变浅变小。④重塑期,几周到一年以上: 胶原重新排列,瘢痕变平、变淡,强度最多恢复到约八成。一期愈合: 干净伤口对合,边缘整齐、及时对合,长得快、瘢痕小,适用于干净的切割伤、受伤后几小时内。二期愈合: 敞开从底部长,时间长、瘢痕大,但脏伤口只能这样,咬伤、刺伤、感染伤口冲洗后敞开引流。把脏伤口缝起来等于造出一个封闭、缺氧的腔,把细菌和坏死组织关在里面,破伤风杆菌、产气荚膜杆菌正是在缺氧环境里繁殖,所以原则是彻底冲洗重于缝合。感染扩散的次序,出现任何一条就尽快就医: 局部化脓,周围发红发硬,向上走的红线,发热寒战,脓毒症。" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>伤口愈合的四个阶段</title>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0b5cad"/></marker><marker id="ared" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c33"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker><marker id="agray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker></defs>
+<text x="360.0" y="30" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">伤口愈合的四个阶段</text>
+<rect x="14" y="46" width="340" height="150" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="26" y="70" font-size="14" fill="#222" text-anchor="start" font-weight="bold">① 止血期</text>
+<text x="26" y="88" font-size="11" fill="#555" text-anchor="start">几分钟</text>
+<rect x="220" y="74" width="120" height="14" rx="0" fill="#f6d7cc" stroke="#333" stroke-width="1.4" />
+<rect x="220" y="88" width="120" height="40" rx="0" fill="#f6e3dc" stroke="#333" stroke-width="1.4" />
+<rect x="220" y="128" width="120" height="20" rx="0" fill="#fbf3d9" stroke="#333" stroke-width="1.4" />
+<path d="M262,74 L298,74 L289,114 L271,114 Z" fill="#f4c7c7" stroke="#333" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="26" y="118.0" font-size="11.5" fill="#222" text-anchor="start">血管收缩,血小板聚集,</text>
+<text x="26" y="133.5" font-size="11.5" fill="#222" text-anchor="start">纤维蛋白织成凝块</text>
+<text x="26" y="149.0" font-size="11.5" fill="#222" text-anchor="start">→ 血止住,伤口被封上</text>
+<rect x="366" y="46" width="340" height="150" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="378" y="70" font-size="14" fill="#222" text-anchor="start" font-weight="bold">② 炎症期</text>
+<text x="378" y="88" font-size="11" fill="#555" text-anchor="start">约1-3天</text>
+<rect x="572" y="74" width="120" height="14" rx="0" fill="#f6d7cc" stroke="#333" stroke-width="1.4" />
+<rect x="572" y="88" width="120" height="40" rx="0" fill="#f6e3dc" stroke="#333" stroke-width="1.4" />
+<rect x="572" y="128" width="120" height="20" rx="0" fill="#fbf3d9" stroke="#333" stroke-width="1.4" />
+<path d="M618,74 L646,74 L639,108 L625,108 Z" fill="#fff" stroke="#333" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="604" cy="98" r="5" fill="#fff" stroke="#0b5cad" stroke-width="1.6"/>
+<circle cx="630" cy="106" r="5" fill="#fff" stroke="#0b5cad" stroke-width="1.6"/>
+<circle cx="650" cy="92" r="5" fill="#fff" stroke="#0b5cad" stroke-width="1.6"/>
+<text x="378" y="118.0" font-size="11.5" fill="#222" text-anchor="start">白细胞进来清除细菌和坏死组织</text>
+<text x="378" y="133.5" font-size="11.5" fill="#222" text-anchor="start">→ 红、肿、热、痛是正常的,</text>
+<text x="378" y="149.0" font-size="11.5" fill="#222" text-anchor="start">不等于感染</text>
+<rect x="14" y="206" width="340" height="150" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="26" y="230" font-size="14" fill="#222" text-anchor="start" font-weight="bold">③ 增生期</text>
+<text x="26" y="248" font-size="11" fill="#555" text-anchor="start">约3天-3周</text>
+<rect x="220" y="234" width="120" height="14" rx="0" fill="#f6d7cc" stroke="#333" stroke-width="1.4" />
+<rect x="220" y="248" width="120" height="40" rx="0" fill="#f6e3dc" stroke="#333" stroke-width="1.4" />
+<rect x="220" y="288" width="120" height="20" rx="0" fill="#fbf3d9" stroke="#333" stroke-width="1.4" />
+<path d="M272,234 L288,234 L284,254 L276,254 Z" fill="#fff" stroke="#333" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M260,240 H306" fill="none" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="26" y="278.0" font-size="11.5" fill="#222" text-anchor="start">长出新生血管和胶原,</text>
+<text x="26" y="293.5" font-size="11.5" fill="#222" text-anchor="start">上皮从边缘向中间爬</text>
+<text x="26" y="309.0" font-size="11.5" fill="#222" text-anchor="start">→ 伤口一天天变浅变小</text>
+<rect x="366" y="206" width="340" height="150" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="378" y="230" font-size="14" fill="#222" text-anchor="start" font-weight="bold">④ 重塑期</text>
+<text x="378" y="248" font-size="11" fill="#555" text-anchor="start">几周-1年以上</text>
+<rect x="572" y="234" width="120" height="14" rx="0" fill="#f6d7cc" stroke="#333" stroke-width="1.4" />
+<rect x="572" y="248" width="120" height="40" rx="0" fill="#f6e3dc" stroke="#333" stroke-width="1.4" />
+<rect x="572" y="288" width="120" height="20" rx="0" fill="#fbf3d9" stroke="#333" stroke-width="1.4" />
+<path d="M629,234 L635,234 L633,242 L630,242 Z" fill="#eee" stroke="#333" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M616,238 H654" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="378" y="278.0" font-size="11.5" fill="#222" text-anchor="start">胶原重新排列,瘢痕变平、变淡</text>
+<text x="378" y="293.5" font-size="11.5" fill="#222" text-anchor="start">→ 强度最多恢复到原来的八成左右</text>
+<rect x="14" y="372" width="344" height="166" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="26" y="396" font-size="14" fill="#2e7d32" text-anchor="start" font-weight="bold">一期愈合: 干净伤口对合</text>
+<rect x="40" y="412" width="290" height="14" rx="0" fill="#f6d7cc" stroke="#333" stroke-width="1.4" />
+<rect x="40" y="426" width="290" height="40" rx="0" fill="#f6e3dc" stroke="#333" stroke-width="1.4" />
+<rect x="40" y="466" width="290" height="20" rx="0" fill="#fbf3d9" stroke="#333" stroke-width="1.4" />
+<path d="M181,412 L189,412 L187,448 L183,448 Z" fill="#fff" stroke="#333" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="510" font-size="12" fill="#222" text-anchor="start">边缘整齐、及时对合 → 长得快、瘢痕小</text>
+<text x="40" y="528" font-size="11" fill="#555" text-anchor="start">适用: 干净的切割伤,受伤后几小时内</text>
+<rect x="366" y="372" width="340" height="166" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1.5" />
+<text x="378" y="396" font-size="14" fill="#0b5cad" text-anchor="start" font-weight="bold">二期愈合: 敞开从底部长</text>
+<rect x="392" y="412" width="286" height="14" rx="0" fill="#f6d7cc" stroke="#333" stroke-width="1.4" />
+<rect x="392" y="426" width="286" height="40" rx="0" fill="#f6e3dc" stroke="#333" stroke-width="1.4" />
+<rect x="392" y="466" width="286" height="20" rx="0" fill="#fbf3d9" stroke="#333" stroke-width="1.4" />
+<path d="M507,412 L563,412 L549,456 L521,456 Z" fill="#fff" stroke="#333" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M520,452 q14,16 28,0" fill="none" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="392" y="510" font-size="12" fill="#222" text-anchor="start">时间长、瘢痕大,但脏伤口只能这样</text>
+<text x="392" y="528" font-size="11" fill="#555" text-anchor="start">咬伤、刺伤、感染伤口: 冲洗后敞开引流</text>
+<rect x="14" y="552" width="692" height="50" rx="6" fill="#fdf3f3" stroke="#c33" stroke-width="1.5" />
+<text x="28" y="576.0" font-size="12.5" fill="#c33" text-anchor="start" font-weight="bold">❌ 把脏伤口缝起来 = 造出一个封闭、缺氧的腔,把细菌和坏死组织关在里面</text>
+<text x="28" y="594" font-size="12" fill="#c33" text-anchor="start">破伤风杆菌、产气荚膜杆菌正是在缺氧环境里繁殖 → 原则是: 彻底冲洗 &gt; 缝合</text>
+<text x="14" y="632" font-size="12" fill="#222" text-anchor="start" font-weight="bold">感染扩散的次序(出现任何一条就尽快就医):</text>
+<rect x="14" y="642" width="76" height="20" rx="4" fill="#fff" stroke="#555" stroke-width="1.2" />
+<text x="52.0" y="656" font-size="11" fill="#222" text-anchor="middle">局部化脓</text>
+<path d="M93,652 H105" fill="none" stroke="#555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<rect x="108" y="642" width="104" height="20" rx="4" fill="#fff" stroke="#555" stroke-width="1.2" />
+<text x="160.0" y="656" font-size="11" fill="#222" text-anchor="middle">周围发红发硬</text>
+<path d="M215,652 H227" fill="none" stroke="#555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<rect x="230" y="642" width="112" height="20" rx="4" fill="#fff" stroke="#555" stroke-width="1.2" />
+<text x="286.0" y="656" font-size="11" fill="#222" text-anchor="middle">向上走的红线</text>
+<path d="M345,652 H357" fill="none" stroke="#555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<rect x="360" y="642" width="76" height="20" rx="4" fill="#fdf3f3" stroke="#c33" stroke-width="1.2" />
+<text x="398.0" y="656" font-size="11" fill="#c33" text-anchor="middle">发热寒战</text>
+<path d="M439,652 H451" fill="none" stroke="#555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#agray)" />
+<rect x="454" y="642" width="66" height="20" rx="4" fill="#fdf3f3" stroke="#c33" stroke-width="1.2" />
+<text x="487.0" y="656" font-size="11" fill="#c33" text-anchor="middle">脓毒症</text>
+</svg>

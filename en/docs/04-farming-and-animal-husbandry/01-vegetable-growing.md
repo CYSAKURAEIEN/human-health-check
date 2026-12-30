@@ -374,7 +374,7 @@ Windbreaks and cold frames (northern tradition):
 
 ## Compost and manure
 
-High yields from a vegetable plot come from heavy applications of organic manure year after year. **All manure must be fully rotted before use**: fresh manure burns roots, attracts root maggots, and carries parasite eggs and germs onto the vegetables. For the basic compost recipe see [this part's README – Improving soil](README.md#improving-soil); for why composting kills germs see [Biology and medicine basics – Biology in farming](../08-basic-science/04-biology-and-medical-basics.md#82-biology-in-farming).
+High yields from a vegetable plot come from heavy applications of organic manure year after year. **All manure must be fully rotted before use**: fresh manure burns roots, attracts root maggots, and carries parasite eggs and germs onto the vegetables. For the basic compost recipe see [this part's README – Improving soil](README.md#improving-soil); for why composting kills germs see [Biology and medicine basics – Biology in farming](../08-basic-science/04-biology-and-medical-basics.md#92-biology-in-farming).
 
 ### How to make compost
 
