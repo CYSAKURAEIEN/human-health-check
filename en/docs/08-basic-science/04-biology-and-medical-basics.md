@@ -242,9 +242,10 @@ This also explains a few things:
 Bactericidal drugs kill bacteria outright
 Bacteriostatic drugs stop them multiplying, leaving your immune system to
 clear the rest
-  → people with normal immunity can use either;
-    for people whose immunity is very poor (chemotherapy, advanced HIV,
-    severe malnutrition) a bacteriostatic drug is often not enough
+  → for most infections, clinical trials find the two kinds work about
+    equally well; bactericidal drugs are not "stronger". For heart-valve
+    infection, meningitis and patients with very few white cells such
+    comparisons are lacking, and the doctor decides which to use
 
 So "treating an infection with antibiotics" is really the drug and the
 immune system working together: the drug pushes the bacteria down, and
@@ -304,8 +305,8 @@ bacteria" and "a drug that cures illness" lie three obstacles:
 
 1. Yield: almost all Penicillium found in the wild makes no penicillin, or
    next to none; what industry uses are high-yield strains obtained by
-   decades of repeated mutation and selection, yielding orders of
-   magnitude more than the original wild strain
+   decades of repeated mutation and selection, yielding over a
+   thousand times more than the original wild strain
 2. Impurities: other moulds usually grow on the same patch, and some of
    them make toxins (aflatoxin, patulin); a crude extract also holds a
    great deal of protein and other products, which can cause a severe
@@ -481,8 +482,9 @@ antibodies against whichever marker you do not have:
   Group B: B on the red cells, anti-A in the plasma
   Group AB: both markers, neither antibody
   Group O: neither marker, both antibodies
-These antibodies are there from the start, without any previous
-transfusion — which is why the very first wrong transfusion can kill
+These antibodies need no previous transfusion: from about 3-6 months after
+birth the body makes them by itself, on meeting similar markers carried by
+gut bacteria — which is why the very first wrong transfusion can kill
 
 What happens with the wrong blood:
   The recipient's antibodies latch onto the donor's red cells
@@ -490,16 +492,18 @@ What happens with the wrong blood:
   → free haemoglobin blocks the kidney tubules and clotting is set off
   → severe back pain, shivering and fever, falling blood pressure, urine
     the colour of soy sauce, acute kidney failure
-  → a few tens of millilitres of mismatched blood can be fatal
+  → the more is given the greater the danger, but no amount is "safe":
+    one child is reported to have died after only about 25 mL
 
-Rh group: a separate set of markers, negative or positive; about 99% of Han
+Rh group: a separate set of markers, negative or positive; about 99.7% of Han
 Chinese are positive
-- An Rh negative person given Rh positive blood makes antibodies, and a
-  second transfusion then causes haemolysis
+- An Rh negative person given Rh positive blood may make antibodies, and
+  a second transfusion may then cause haemolysis
 - An Rh negative mother carrying an Rh positive baby may also make
   antibodies, which harm a later baby
-  → the modern answer is anti-D immunoglobulin after birth, miscarriage or
-    injury
+  → the modern answer is anti-D immunoglobulin, given in hospital at about
+    28 weeks of pregnancy and within 72 hours after birth, miscarriage or
+    an injury to the abdomen
 ```
 
 ```
@@ -527,7 +531,7 @@ Why a transfusion has to be done in a medical facility:
   job is to stop the bleeding and get to hospital, not to "replace blood"
 ```
 
-History: transfusions in the 19th century often killed the patient on the spot, and why was not understood until Landsteiner found the ABO groups in 1901. With sodium citrate anticoagulation in the 1910s, blood could be stored and moved, and transfusion went from a gamble to routine treatment.
+History: transfusions in the 19th century sometimes saved the patient and sometimes killed them, and why was not understood until Landsteiner found the ABO groups in 1901. Sodium citrate came into use as an anticoagulant in 1914-1915, and with glucose added in 1916 blood could be kept for several days; only then did transfusion gradually go from a gamble to routine treatment.
 
 For the medication information card see [Chronic medication stockpile](../01-first-aid-and-family-health/08-chronic-medication-stockpile.md); for heavy bleeding on the spot see [Basic first aid](../01-first-aid-and-family-health/00-basic-first-aid.md).
 
@@ -573,8 +577,9 @@ General anaesthesia:
     · the respiratory centre is suppressed → breathing becomes shallow or
       stops
     · the protective reflexes of the throat are lost → stomach contents
-      flow back into the airway, one of the commonest causes of death
-      under general anaesthesia, which is why nothing is eaten beforehand
+      flow back into the airway (aspiration). In a UK national survey about
+      half of the deaths from airway problems under anaesthesia were due to
+      this, which is why nothing is eaten beforehand
     · blood pressure and body temperature fall
   → general anaesthesia essentially puts a person in a state where someone
     else has to maintain their breathing and circulation
@@ -591,11 +596,12 @@ The therapeutic window (the distance between an effective dose and a toxic one) 
 
 History: before ether anaesthesia was demonstrated publicly in 1846, surgery meant holding the patient down while the surgeon raced the clock, and an amputation was measured in minutes; only with anaesthesia could surgery slow down enough to be precise. Early chloroform anaesthesia, on the other hand, killed a good many people through abnormal heart rhythms — a reminder that "effective" and "safe" are two different things.
 
-### 8.3 How surgery went from almost certain death to routine
+### 8.3 How surgery went from a desperate gamble to routine
 
 ```
-In the mid-19th century the death rate from abdominal surgery was so high
-that no surgeon wanted to operate.
+In the mid-19th century about three in ten patients died after an operation
+that opened the abdomen, even in the most experienced hands of the day, and
+many surgeons refused to operate.
 That it is routine today rests on four things at once, none of which can
 be left out:
 
@@ -612,7 +618,8 @@ be left out:
 At home or in the wild not one of the four can be met:
 without anaesthesia the operation cannot be completed, without control of
 bleeding the patient dies of haemorrhage, without asepsis of infection, and
-without transfusion and antibiotics they do not survive the days after.
+without transfusion and antibiotics they often do not survive the days
+after a major operation.
 That is why this handbook goes as far as "this needs surgery" and no
 further.
 ```
@@ -623,22 +630,24 @@ further.
 Four stages (the timing varies with the person and the wound):
 1. Bleeding stops (within minutes): vessels narrow, platelets clump, and
    fibrin weaves a clot
-2. Inflammation (about 1-3 days): white cells arrive and clear bacteria
+2. Inflammation (the first few days, strongest on days 1-2): white cells arrive and clear bacteria
    and dead tissue
    → it looks red, swollen, hot and painful. This is normal and is not
      the same as infection
-3. Rebuilding (about 3 days to 3 weeks): new vessels and collagen grow,
+3. Rebuilding (about day 4 to week 3, longer for large wounds): new vessels and collagen grow,
    and skin cells creep in from the edges
-4. Remodelling (weeks to more than a year): the collagen rearranges and
+4. Remodelling (from about week 3, for up to 1-2 years): the collagen rearranges and
    the scar gradually flattens and fades
-   → healed skin regains at most about 80% of its original strength
+   → after about 3 months it has regained 70-80% of its original
+     strength, and it never gets much beyond 80%
 
 Healing by first intention: a clean wound with tidy edges, closed in time,
 grows straight together and leaves a small scar
 Healing by second intention: the wound is left open and fills in from the
 bottom; it takes longer and the scar is larger
-  → dirty wounds, bites and infected wounds must heal this way, or be
-    cleaned and watched for a few days before they are closed
+  → dirty wounds, bites and infected wounds usually heal this way, or are
+    cleaned by a doctor and watched for a few days before they are closed
+    (a doctor sometimes cleans and closes a shallow bite on the face at once)
 
 ❌ Why a dirty wound must not be stitched: closing it creates a sealed,
    airless pocket with the bacteria and dead tissue shut inside. Tetanus
@@ -658,8 +667,8 @@ What makes healing faster or slower:
 - Local factors: a foreign body left inside, repeated movement pulling the
   wound, continued pressure
 
-The order in which an infection spreads (see a doctor as soon as any of
-these appears):
+The rough order in which an infection spreads (not every step always
+appears; see a doctor as soon as any one of them does):
   local pus → the skin around it red and hard (cellulitis) → a red line
   running up towards the heart → fever and shivering (bacteria in the
   blood) → sepsis and shock
@@ -684,8 +693,8 @@ For treating wounds in practice see [Wounds and injuries](../01-first-aid-and-fa
 ```
 ⚠️ This table does not change because "there really is no doctor".
    Attempting the right-hand column without the means to do it is usually
-   not a gamble worth taking but the way to turn someone who might have
-   lived into someone who almost certainly will not —
+   not a gamble worth taking: it makes someone who might have lived die
+   sooner —
    bleeding, aspiration and infection all have no remedy at home.
 ✓ What really raises survival is the left-hand column: stop the bleeding,
   clean the wound, splint it, give fluids, keep them warm, and move them
