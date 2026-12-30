@@ -48,11 +48,11 @@ The other parts explain "how" (how to smelt iron, how to make soap, how to build
    are the foundation of everything else
 2. In mathematics, master the first four sections first (counting,
    proportion, equations, geometry); that is enough for everyday work
-3. Section 8 (pain, anaesthesia and surgery) explains what cannot be done
+3. Read Basics of biology and medicine all the way through: handwashing,
+   clean water, vaccines and nutrition are the ideas that save the most lives;
+   Section 8 (pain, anaesthesia and surgery) explains what cannot be done
    at home and why; read it alongside the first-aid part
-4. Read Basics of biology and medicine all the way through: handwashing,
-   clean water, vaccines and nutrition are the ideas that save the most lives
-5. Look up physics and chemistry as you need them: mechanics for building,
+4. Look up physics and chemistry as you need them: mechanics for building,
    heat for heating and cooking, electromagnetism for generating power,
    chemical reactions for smelting, soap-making and brewing
 5. Read Logic together with the scientific method: one teaches how to get
