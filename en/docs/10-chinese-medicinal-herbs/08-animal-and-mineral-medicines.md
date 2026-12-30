@@ -333,20 +333,20 @@ Common reminders for insect and worm medicines:
 
 ### 2.6 Tubiechong (ground beetle)
 
-- **Tubiechong (Zhechong, Dibiechong, Tuyuan)**: Chinese 土鳖虫; *Eupolyphaga sinensis* Walker, *Steleophaga plancyi* (Boleny)
-- **Source**: The dried body of the female of *Eupolyphaga sinensis* Walker or *Steleophaga plancyi* (Boleny) (Corydiidae, wingless cockroach family)
+- **Tubiechong (Zhechong, Dibiechong, Tuyuan)**: Chinese 土鳖虫; *Eupolyphaga sinensis* Walker, *Polyphaga plancyi* Bolivar
+- **Source**: The dried body of the female of *Eupolyphaga sinensis* Walker or *Polyphaga plancyi* Bolivar (written *Steleophaga plancyi* in the 2020 Pharmacopoeia) (Corydiidae, wingless cockroach family)
 - **Distribution and habitat**: In the wild they live in loose soil in dark, damp places such as the bases of walls in old houses, under kitchen stoves and in granaries; **almost all of what is on sale is captive-bred**
 - **Key identification features**:
   - *Eupolyphaga sinensis*: **flat and ovate**, 1.3-3 cm long, 1.2-2.4 cm wide; narrower at the front, wider at the back; **back purplish-brown, glossy, wingless**
   - The pronotum is well developed and covers the head; 9 abdominal back plates, **overlapping like roof tiles**; underside reddish-brown, with 3 pairs of legs
-  - *Steleophaga plancyi*: 2.2-3.7 cm long, 1.4-2.5 cm wide; back blackish-brown, usually with pale yellowish-brown patches and small black dots along the edge
+  - *Polyphaga plancyi*: 2.2-3.7 cm long, 1.4-2.5 cm wide; back blackish-brown, usually with pale yellowish-brown patches and small black dots along the edge
   - Loose and brittle, crumbles easily; **fishy, foul smell**, taste slightly salty
 - **Fakes**: **"Golden-edged Tubie"** (*chibian shuizhe*, with a golden-yellow border) and other species passed off; mud, sand or salt added for weight (experience); the males have wings and are not used as medicine
 - **Harvesting and processing**: On the farm they are caught, scalded to death, and sun-dried or oven-dried
 - **Storage**: Keep in a ventilated, dry place; **protect from insects** (easily attacked by insects and easily turns oily)
 - **Toxicity**: Marked "**slightly toxic**" in the Pharmacopoeia
 - **Actions**: Breaks up blood and expels stasis, joins sinews and bones
-- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2020 edition; use only under the guidance of a TCM practitioner)
+- **Dose**: 3-10 g (Chinese Pharmacopoeia, 2025 edition; use only under the guidance of a TCM practitioner)
 - **Cautions**: **Forbidden in pregnancy**; not for people with heavy periods, a bleeding tendency, or who are taking anticoagulant or antiplatelet drugs (experience). **A fracture must first be immobilised and seen by a doctor**, see [Wounds and injuries](../01-first-aid-and-family-health/02-wounds-and-injuries.md); do not rely only on "bone-joining medicines"
 
 ### 2.7 Shuizhi (leech)

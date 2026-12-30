@@ -175,7 +175,7 @@ Key points:
   high spots show mud and grow weeds, low spots drown the seedlings
 - Pack the bunds firm and repair rat and crab holes, or the water will not stay
 - Keep the inlet and outlet separate, so each field can be filled and drained on its own
-- Winter green manure (Chinese milk vetch etc.) is ploughed in and left to rot about 1-2 weeks
+- Winter green manure (Chinese milk vetch etc.) is ploughed in and left to rot about 10-20 days
   before transplanting
 ```
 
@@ -1384,8 +1384,8 @@ Organic fertiliser (the main source after a disaster):
 Green manure:
 - In the south, grow Chinese milk vetch on rice fields in winter; in the north, grow leguminous green
   manures such as vetch, sweet clover or lucerne
-- Plough in at full flowering; plant the next crop about 2-3 weeks later (it rots faster in
-  paddies, where ploughing in about 1-2 weeks before transplanting is enough)
+- Plough in at full flowering; plant the next crop about 2-4 weeks later (it rots faster in
+  paddies, where ploughing in about 10-20 days before transplanting is enough)
 
 Reading leaf colour to find what is lacking:
 - Leaves pale yellow, old leaves yellow first → nitrogen deficiency

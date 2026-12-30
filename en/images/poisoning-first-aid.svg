@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 950" width="720" height="950" role="img" aria-label="General first aid for poisoning. 1 Protect yourself first: a strange smell at the scene, or people collapsing one after another, may mean toxic gas; do not rush in; wear gloves when handling pesticides or chemicals. 2 Get the person away from the poison: if inhaled, move them to fresh air and open doors and windows (hold your breath, in and out quickly); on the skin, remove contaminated clothing and rinse skin and hair with plenty of water; in the eyes, rinse with running water for 15-20 minutes; if swallowed, spit out what is left in the mouth and rinse the mouth with water without swallowing. 3 Call 120 and say clearly what was swallowed or touched, roughly how much and when, and the person's age, rough weight and current condition; mainland China has no national poison helpline yet. 4 Take the bottle, packaging, leftover tablets and vomit to hospital. 5 Unconscious but breathing: recovery position; no response and no normal breathing: start CPR at once. Do not: do not make them vomit; do not give vinegar, milk, raw egg, mung bean soup or other folk remedies unless a doctor or 120 clearly tells you to; give nothing by mouth to anyone not fully conscious; go to hospital even if they seem fine." font-family="'Noto Sans','Noto Sans CJK SC',Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 950" width="720" height="950" role="img" aria-label="General first aid for poisoning. 1 Protect yourself first: a strange smell at the scene, or people collapsing one after another, may mean toxic gas; do not rush in; wear gloves when handling pesticides or chemicals. 2 Get the person away from the poison: if inhaled, move them to fresh air and open doors and windows (hold your breath, in and out quickly); on the skin, remove contaminated clothing and rinse skin and hair with plenty of water; in the eyes, rinse with running water for 15-20 minutes, more than 30 minutes for strong acids and alkalis; if swallowed, spit out what is left in the mouth and rinse the mouth with water without swallowing. 3 Call 120 and say clearly what was swallowed or touched, roughly how much and when, and the person's age, rough weight and current condition; mainland China has no national poison helpline yet. 4 Take the bottle, packaging, leftover tablets and vomit to hospital. 5 Unconscious but breathing: recovery position; no response and no normal breathing: start CPR at once. Do not: do not make them vomit; do not give vinegar, milk, raw egg, mung bean soup or other folk remedies unless a doctor or 120 clearly tells you to; give nothing by mouth to anyone not fully conscious; go to hospital even if they seem fine." font-family="'Noto Sans','Noto Sans CJK SC',Arial,sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
 <title>General first aid for poisoning</title>
 <defs>
@@ -79,9 +79,10 @@
 <circle cx="34" cy="80" r="4" fill="#222"/>
 <text x="76" y="26" font-size="14" font-weight="bold">In the eyes</text>
 <g font-size="13"><text x="76" y="48">Rinse under running</text><text x="76" y="66">water for</text></g>
-<text x="76" y="90" font-size="18" font-weight="bold" fill="#c33">15-20 minutes</text>
-<text x="76" y="112" font-size="12" fill="#555">See Foreign Bodies:</text>
-<text x="76" y="127" font-size="12" fill="#555">chemicals in the eye</text>
+<text x="76" y="86" font-size="18" font-weight="bold" fill="#c33">15-20 minutes</text>
+<text x="76" y="102" font-size="12" font-weight="bold" fill="#c33">Strong acid/alkali: 30+</text>
+<text x="76" y="118" font-size="12" fill="#555">See Foreign Bodies:</text>
+<text x="76" y="132" font-size="12" fill="#555">chemicals in the eye</text>
 </g>
 <!-- swallowed -->
 <g transform="translate(235,182)">

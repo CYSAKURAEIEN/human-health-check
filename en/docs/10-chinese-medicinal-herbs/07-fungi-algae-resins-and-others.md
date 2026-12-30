@@ -350,7 +350,7 @@ There is also a poisonous resin herb, ***Tenghuang*** (gamboge), which is for ex
 - **Look-alikes**: **camphor** (also white crystals extracted from the camphor tree, with a sharper smell, more like a "camphorwood chest") **is not *Bingpian***; taken by mouth it can cause fits, and **a few grams swallowed by a child can kill**; mothballs and camphor balls (mostly naphthalene or p-dichlorobenzene) must never be used as medicine
 - **Storage**: **seal**, keep in a cool place; *Bingpian* is extremely volatile and left open it "gets less and less"
 - **Actions**: opens the orifices and restores consciousness, clears heat and relieves pain
-- **Dose** (Chinese Pharmacopoeia, 2020 edition; use under the guidance of a TCM practitioner):
+- **Dose** (Chinese Pharmacopoeia, 2025 edition; use under the guidance of a TCM practitioner):
   - *Bingpian* (synthetic borneol), *Aipian*: 0.15-0.3 g, in pills and powders; for external use, ground to powder and dabbed on the affected area
   - Natural *Bingpian*: 0.3-0.9 g, in pills and powders; for external use, a suitable amount
   - **Not used in decoctions** (it evaporates as soon as it is heated)

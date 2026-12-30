@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 806" width="720" height="806" role="img" aria-label="中毒的通用处理。①先保护自己: 现场有异味、有人接连倒下,可能是有毒气体,不要贸然进入;接触农药、化学品时戴手套。②让中毒者脱离毒物: 吸入的转移到空气新鲜处,打开门窗通风(屏住呼吸快进快出);皮肤沾染的脱去污染衣物,用大量清水冲洗皮肤和头发;眼睛用流动清水冲洗15-20分钟;口服的吐出嘴里剩余的东西,清水漱口,不要咽下。③拨打120,说清楚吃了或接触了什么、大概多少、什么时间,中毒者年龄、大概体重和现在的情况;中国大陆暂无全国统一的中毒咨询热线。④把毒物的瓶子、包装、剩余药片、呕吐物带去医院。⑤意识不清但有呼吸,侧卧位(恢复体位);无反应、无正常呼吸,立即CPR。不要做: 不要催吐;不要灌醋、牛奶、生鸡蛋、绿豆汤等偏方,除非医生或120明确让你这样做;不要给意识不清的人喂任何东西;看起来没事也要去医院。" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 806" width="720" height="806" role="img" aria-label="中毒的通用处理。①先保护自己: 现场有异味、有人接连倒下,可能是有毒气体,不要贸然进入;接触农药、化学品时戴手套。②让中毒者脱离毒物: 吸入的转移到空气新鲜处,打开门窗通风(屏住呼吸快进快出);皮肤沾染的脱去污染衣物,用大量清水冲洗皮肤和头发;眼睛用流动清水冲洗15-20分钟,强酸和碱类30分钟以上;口服的吐出嘴里剩余的东西,清水漱口,不要咽下。③拨打120,说清楚吃了或接触了什么、大概多少、什么时间,中毒者年龄、大概体重和现在的情况;中国大陆暂无全国统一的中毒咨询热线。④把毒物的瓶子、包装、剩余药片、呕吐物带去医院。⑤意识不清但有呼吸,侧卧位(恢复体位);无反应、无正常呼吸,立即CPR。不要做: 不要催吐;不要灌醋、牛奶、生鸡蛋、绿豆汤等偏方,除非医生或120明确让你这样做;不要给意识不清的人喂任何东西;看起来没事也要去医院。" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
 <title>中毒的通用处理</title>
 <defs>
@@ -76,9 +76,10 @@
 <circle cx="34" cy="80" r="4" fill="#222"/>
 <text x="76" y="26" font-size="14" font-weight="bold">眼睛</text>
 <g font-size="13"><text x="76" y="48">用流动清水冲洗</text></g>
-<text x="76" y="76" font-size="20" font-weight="bold" fill="#c33">15-20分钟</text>
-<text x="76" y="100" font-size="12" fill="#555">详见《异物处理》</text>
-<text x="76" y="115" font-size="12" fill="#555">化学品入眼</text>
+<text x="76" y="70" font-size="18" font-weight="bold" fill="#c33">15-20分钟</text>
+<text x="76" y="88" font-size="12" font-weight="bold" fill="#c33">强酸和碱类30分钟以上</text>
+<text x="76" y="103" font-size="12" fill="#555">详见《异物处理》</text>
+<text x="76" y="118" font-size="12" fill="#555">化学品入眼</text>
 </g>
 <!-- 口服 -->
 <g transform="translate(235,162)">

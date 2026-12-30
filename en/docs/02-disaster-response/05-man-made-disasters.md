@@ -543,7 +543,7 @@ For treating chemical burns, see [Wound and Injury Care – Chemical burns](../0
    - Rinse first, then find help or make calls; every minute of delay can affect eyesight
 2. Hold the eyelids open while rinsing
    - Injured eye lower, water running from the inner corner towards the outer corner
-3. At least 15–20 minutes; for alkalis (lime, caustic soda, ammonia water) more than 30 minutes
+3. At least 15–20 minutes; for strong acids and alkalis (lime, caustic soda, ammonia water) more than 30 minutes
    - If it still hurts after the full time, keep rinsing, and keep rinsing on the way to hospital if you can
 4. Do not rub the eye
 5. Get medical help
@@ -1084,7 +1084,7 @@ When power and water stay off for weeks or several regions are hit at once, see 
 - Work out the wind direction
 - Evacuate upwind
 - Seal yourself indoors (upstairs)
-- Take off clothes and rinse; rinse eyes for 15–20 minutes
+- Take off clothes and rinse; rinse eyes for 15–20 minutes (more than 30 minutes for strong acids and alkalis)
 
 **Nuclear radiation**:
 - Time, distance, shielding

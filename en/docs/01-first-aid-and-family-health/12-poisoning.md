@@ -24,7 +24,7 @@
    - Breathed in: move them to fresh air
    - On the skin: take off contaminated clothing; rinse skin and hair with plenty of clean water
    - In the eyes: rinse with running clean water for 15-20 minutes,
-     more than 30 minutes for alkalis
+     more than 30 minutes for strong acids and alkalis
    - Swallowed: spit out whatever is left in the mouth; rinse the mouth with clean water (do not swallow it)
 
 3. Call 120 and tell them clearly:
@@ -60,7 +60,7 @@ For chemicals in the eye, see [Foreign bodies - chemicals in the eye](04-foreign
 
 ![General poisoning first aid: protect yourself, get the person away from the poison, call 120, take the poison with you, watch consciousness and breathing, and what not to do](../../images/poisoning-first-aid.svg)
 
-*Figure: General poisoning first aid: protect yourself first, then get the person away from the poison; rinse eyes for 15-20 minutes; do not make them vomit and do not give folk remedies*
+*Figure: General poisoning first aid: protect yourself first, then get the person away from the poison; rinse eyes for 15-20 minutes (more than 30 minutes for strong acids and alkalis); do not make them vomit and do not give folk remedies*
 
 ---
 

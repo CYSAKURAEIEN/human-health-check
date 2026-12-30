@@ -471,7 +471,7 @@ Baking soda gives off carbon dioxide with acid:
 
 ⚠️ Acid or alkali splashed on you: rinse at once with plenty of clean water.
    Skin: more than 30 minutes. Eyes: at least 15-20 minutes, and more than
-   30 minutes for alkali (alkali does more harm). Do not try to "neutralise" it with another acid or
+   30 minutes for strong acid or alkali (alkali does more harm). Do not try to "neutralise" it with another acid or
    alkali (this gives off heat and makes the burn worse)
 ```
 

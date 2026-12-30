@@ -244,7 +244,7 @@ For first aid for allergy see [Acute symptoms](../01-first-aid-and-family-health
 ✓ Milk paint does not stand rain; outdoors it needs a coat of drying oil on top
 ✓ Remove rust and grease from iron first, then two coats of paint
 ⚠️ Vapour of turpentine and petrol catches fire and makes people dizzy → fresh air and no open flame
-⚠️ Lime burns the eyes → wear glasses; if it gets in, first brush away the lime powder, then hold the eyelids open and rinse with clean water for at least 15-20 minutes, and see a doctor
+⚠️ Lime burns the eyes → wear glasses; if it gets in, first brush away the lime powder, then hold the eyelids open and rinse with clean water for more than 30 minutes, and see a doctor
 ```
 
 For where lime comes from see [Lime and building materials](16-lime-and-building-materials.md); for lime burns in the eye see [Foreign bodies](../01-first-aid-and-family-health/04-foreign-bodies-and-choking.md).

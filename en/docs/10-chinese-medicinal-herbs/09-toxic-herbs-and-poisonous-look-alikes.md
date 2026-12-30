@@ -574,7 +574,7 @@ Medical students' mnemonic (to help recognise it, not for self-diagnosis):
 ✓ Keep Chinese patent medicines containing Chansu out of children's
   reach, and use them strictly as the leaflet or the doctor says
 ✓ If the fluid splashes into the eyes: rinse at once with running water
-  for at least 15 minutes, then see a doctor
+  for at least 15-20 minutes, then see a doctor
 ```
 
 ### 2.22 Pishi and Pishuang (arsenolite and white arsenic)
